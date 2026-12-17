@@ -1,16 +1,19 @@
 # bioTriage-data
 
-Literature snapshots of [bioTriage-Open](https://haonl-7.github.io/bioTriage/),
-mirrored daily by `.github/workflows/sync.yml` from the public site repository
-(`haonL-7/bioTriage`).
+Daily snapshots of the literature published by
+[bioTriage-Open](https://haonl-7.github.io/bioTriage/).
+
+Mirrored by `.github/workflows/sync.yml`: it clones the site's `gh-pages` branch
+(what visitors actually receive), copies the data files, keeps a dated copy under
+`snapshots/<YYYY-MM-DD>/` and prunes anything older than 90 days.
 
 ## Layout
 
 ```
 channels/<channel>/papers.json       latest snapshot per channel (<= 60 papers)
 evidence/news.json                    evidence-monitor snapshot
-corpus/<domain>.json                  retrieval corpus built from the snapshots
-snapshots/<YYYY-MM-DD>/<channel>.json daily copy, kept for history
+corpus/<domain>.json                  retrieval corpus
+snapshots/<YYYY-MM-DD>/<channel>.json daily copy, kept for 90 days
 ```
 
 Each paper carries `title`, `abstract`, `journal`, `doi`, `pub_date`, `source`,
@@ -18,7 +21,6 @@ Each paper carries `title`, `abstract`, `journal`, `doi`, `pub_date`, `source`,
 
 ## Notes
 
-- The workflow runs at 03:30 Beijing time (19:30 UTC), after the site build.
-- Snapshots accumulate; prune or squash `snapshots/` if the repository grows.
+- The workflow runs at 19:30 UTC (03:30 Beijing), after the site build.
 - No secrets are required: the site repository is public and this workflow only
   writes to its own repository.

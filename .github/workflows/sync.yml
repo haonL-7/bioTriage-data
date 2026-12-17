@@ -1,7 +1,7 @@
 name: Sync literature data
 
-# Mirrors the data published by the bioTriage site repository.
-# The site repo is public, so this workflow needs no cross-repo token.
+# Mirrors what the bioTriage site actually publishes (the gh-pages branch).
+# The site repository is public, so no cross-repo token is needed.
 
 on:
   schedule:
@@ -17,24 +17,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch the site repository
-        run: git clone --depth 1 https://github.com/haonL-7/bioTriage.git /tmp/site
+      - name: Fetch the published site
+        run: git clone --depth 1 --branch gh-pages https://github.com/haonL-7/bioTriage.git /tmp/site
 
       - name: Copy snapshots
         run: |
           TODAY=$(date -u +%Y-%m-%d)
           mkdir -p channels evidence corpus "snapshots/$TODAY"
-          for d in /tmp/site/ai-news/_site/*/data/papers.json; do
+          for d in /tmp/site/*/data/papers.json; do
             ch=$(basename "$(dirname "$(dirname "$d")")")
             case "$ch" in evidence|api|assets) continue ;; esac
             mkdir -p "channels/$ch"
             cp "$d" "channels/$ch/papers.json"
             cp "$d" "snapshots/$TODAY/$ch.json"
           done
-          if [ -f /tmp/site/ai-news/_site/evidence/data/news.json ]; then
-            cp /tmp/site/ai-news/_site/evidence/data/news.json evidence/news.json
+          if [ -f /tmp/site/evidence/data/news.json ]; then
+            cp /tmp/site/evidence/data/news.json evidence/news.json
           fi
           cp /tmp/site/corpus/*.json corpus/ 2>/dev/null || true
+
+      - name: Prune snapshots older than 90 days
+        run: |
+          n=$(ls -1 snapshots | wc -l)
+          if [ "$n" -gt 90 ]; then
+            ls -1 snapshots | sort | head -n -90 | while read -r d; do rm -rf "snapshots/$d"; done
+          fi
 
       - name: Commit
         run: |
