@@ -1,0 +1,84 @@
+{
+ "updated_at": "2026-12-17",
+ "source": "aella (LAION / Inference.net) core-biomedical + nutrition subset",
+ "filter": "core biomedical umbrellas + nutrition/diet keywords; titles required; dedup by title",
+ "total": 29998,
+ "chunks": 15,
+ "shards": [
+  {
+   "name": "part-000.json",
+   "count": 2000,
+   "sha256": "448e3792e3947baac903de158b95ce2c73902b1bbf0b648cdd75d666336d0311"
+  },
+  {
+   "name": "part-001.json",
+   "count": 2000,
+   "sha256": "4bd588f32fd49b505e5a1dd98eabb7a821df7e987f0ef7310a2dc486f20feb19"
+  },
+  {
+   "name": "part-002.json",
+   "count": 2000,
+   "sha256": "116980c89b53b57c952d87d842f69fe0451918742819340420912a4839614cc5"
+  },
+  {
+   "name": "part-003.json",
+   "count": 2000,
+   "sha256": "997013cb631e70d89017c252842273d765c53f7c6c123de672e100c08308c7f7"
+  },
+  {
+   "name": "part-004.json",
+   "count": 2000,
+   "sha256": "299fef2e9771082e34dc4177b9ae40a7ff281bab6b12e230cea3a61738a2771e"
+  },
+  {
+   "name": "part-005.json",
+   "count": 2000,
+   "sha256": "9863b873092c7c45cb5ae209a79732e0c5de47610034ecf96e123d4898e9ee9e"
+  },
+  {
+   "name": "part-006.json",
+   "count": 2000,
+   "sha256": "0fb787987ce63389269200d8dc410c52733f4b12593b865ca6cbbbec5ea7bb5b"
+  },
+  {
+   "name": "part-007.json",
+   "count": 2000,
+   "sha256": "63ccff28f80250afb937ca641f528b32874003d139666b0fc8f52f7bb5c2fb0e"
+  },
+  {
+   "name": "part-008.json",
+   "count": 2000,
+   "sha256": "dcd4b772e3680ecbb32d28382c0bd6d39f7ce8cc0564016f46fb71c9895940f1"
+  },
+  {
+   "name": "part-009.json",
+   "count": 2000,
+   "sha256": "61fed3bcc8cceefc0f1bf4bdd4934028ed8c26a9b8bb91841bfa28fd794de383"
+  },
+  {
+   "name": "part-010.json",
+   "count": 2000,
+   "sha256": "fc3ab724f74d5fc22578ec4343964bfe28f5f6bd32624b41cfb582e5a8f9865a"
+  },
+  {
+   "name": "part-011.json",
+   "count": 2000,
+   "sha256": "19679a92609bffa3d20a2a849109ce6df64f0f1271607db30191f62f1131c1c0"
+  },
+  {
+   "name": "part-012.json",
+   "count": 2000,
+   "sha256": "2e6c5b115ef1e6978cbe344ec95af2f1185b9dfee3a9faf58884554301aa28d9"
+  },
+  {
+   "name": "part-013.json",
+   "count": 2000,
+   "sha256": "892ca331e4f5a0a4a891047bb08d80970f8e187522c180a239ca329fd71b1e53"
+  },
+  {
+   "name": "part-014.json",
+   "count": 1998,
+   "sha256": "c9bd3c6e658862e9ecbe3cbb01e42fbe2e7f62bca760dffd6f34a48ae4f0f757"
+  }
+ ]
+}
