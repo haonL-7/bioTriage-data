@@ -19,6 +19,8 @@
    "url": "https://doi.org/10.1016%2Fj.isci.2026.118329",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "organoids",
    "year": 2026,
    "ingested_at": "2026-12-22",
    "pool": "hot",
@@ -33,8 +35,7 @@
    "authors": "Fardin F",
    "tags": [
     "metabolomics",
-    "population-genetics",
-    "clinical"
+    "methodology"
    ],
    "journal": "RSC advances",
    "doi": "10.1039/d6ra07969e",
@@ -42,6 +43,8 @@
    "url": "https://doi.org/10.1039%2Fd6ra07969e",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-16",
    "pool": "hot",
@@ -57,7 +60,7 @@
    "tags": [
     "cancer",
     "review",
-    "methodology"
+    "microbiome"
    ],
    "journal": "Experimental hematology & oncology",
    "doi": "10.1186/s40164-026-00873-2",
@@ -65,6 +68,8 @@
    "url": "https://doi.org/10.1186%2Fs40164-026-00873-2",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L2",
+   "confidence_cue": "animal model",
    "year": 2026,
    "ingested_at": "2026-12-15",
    "pool": "hot",
@@ -88,6 +93,8 @@
    "url": "https://doi.org/10.1186%2Fs13321-026-01353-9",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-14",
    "pool": "hot",
@@ -112,6 +119,8 @@
    "url": "https://doi.org/10.1021%2Facs.jcim.6c03361",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-12-14",
    "pool": "hot",
@@ -129,7 +138,7 @@
     "network-analysis",
     "drug-discovery",
     "machine-learning",
-    "systems-biology"
+    "neuroscience"
    ],
    "journal": "Journal of chemical information and modeling",
    "doi": "10.1021/acs.jcim.6c03396",
@@ -137,6 +146,8 @@
    "url": "https://doi.org/10.1021%2Facs.jcim.6c03396",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "dataset",
    "year": 2026,
    "ingested_at": "2026-12-14",
    "pool": "hot",
@@ -151,8 +162,7 @@
    "authors": "Mısır BA",
    "tags": [
     "drug-discovery",
-    "methodology",
-    "clinical"
+    "methodology"
    ],
    "journal": "RSC advances",
    "doi": "10.1039/d6ra08113d",
@@ -160,6 +170,8 @@
    "url": "https://doi.org/10.1039%2Fd6ra08113d",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-12-14",
    "pool": "hot",
@@ -183,6 +195,8 @@
    "url": "https://doi.org/10.1021%2Facs.jcim.6c03271",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-12-09",
    "pool": "hot",
@@ -206,6 +220,8 @@
    "url": "https://doi.org/10.1039%2Fd6ra09327b",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-12-09",
    "pool": "hot",
@@ -220,8 +236,8 @@
    "authors": "Matsumoto N",
    "tags": [
     "machine-learning",
-    "LLM",
-    "tool"
+    "tool",
+    "database"
    ],
    "journal": "Bioinformatics (Oxford, England)",
    "doi": "10.1093/bioinformatics/btag926",
@@ -229,6 +245,8 @@
    "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag926",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "dataset",
    "year": 2026,
    "ingested_at": "2026-12-09",
    "pool": "hot",
@@ -245,7 +263,6 @@
     "drug-discovery",
     "machine-learning",
     "deep-learning",
-    "methodology",
     "review"
    ],
    "journal": "ACS omega",
@@ -254,6 +271,8 @@
    "url": "https://doi.org/10.1021%2Facsomega.6c07068",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
@@ -269,8 +288,7 @@
    "tags": [
     "review",
     "clinical",
-    "machine-learning",
-    "neuroscience"
+    "machine-learning"
    ],
    "journal": "JMIR aging",
    "doi": "10.2196/94726",
@@ -278,6 +296,8 @@
    "url": "https://doi.org/10.2196%2F94726",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
@@ -303,29 +323,8 @@
    "url": "https://doi.org/10.1002%2Fadvs.79091",
    "evidence_level": "",
    "significance": "Medium",
-   "year": 2026,
-   "ingested_at": "2026-12-08",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "beyondclassicreductionismadatadriventargetedparadigmfornaturalproductdrugdiscove",
-   "domain": "ai-drug-discovery",
-   "source": "channel",
-   "title": "Beyond classic reductionism: A data-driven targeted paradigm for natural product drug discovery.",
-   "abstract": "Natural products have long been associated with the problems of \"chemical complexity\" and \"obscure mechanisms\", and despite rapid technological progress, problems at the research front are becoming increasingly prominent: given that traditional Chinese medicine (TCM) formulas are highly heterogeneous evidence-based practices with extensive intrinsic variability, compositional diversity and complex pathways, conventional reductionist biomedical research finds it difficult to analyse them. Without a basic change in the system, the forced deconstruction of these formulas under a classic reduction",
-   "authors": "Lu Y",
-   "tags": [
-    "drug-discovery",
-    "systems-biology",
-    "methodology"
-   ],
-   "journal": "Pharmacological research",
-   "doi": "10.1016/j.phrs.2026.109818",
-   "pmid": "43154437",
-   "url": "https://doi.org/10.1016%2Fj.phrs.2026.109818",
-   "evidence_level": "",
-   "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "deep learning",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
@@ -340,10 +339,8 @@
    "authors": "Magnaldi I",
    "tags": [
     "tool",
-    "methodology",
     "drug-discovery",
-    "machine-learning",
-    "systems-biology"
+    "machine-learning"
    ],
    "journal": "Regulatory toxicology and pharmacology : RTP",
    "doi": "10.1016/j.yrtph.2026.106312",
@@ -351,6 +348,8 @@
    "url": "https://doi.org/10.1016%2Fj.yrtph.2026.106312",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "in silico",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
@@ -366,7 +365,7 @@
    "tags": [
     "spatial-omics",
     "transcriptomics",
-    "machine-learning"
+    "methodology"
    ],
    "journal": "Journal of translational medicine",
    "doi": "10.1186/s12967-026-09276-7",
@@ -374,6 +373,8 @@
    "url": "https://doi.org/10.1186%2Fs12967-026-09276-7",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "benchmark",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
@@ -397,6 +398,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234502",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "dataset",
    "year": 2026,
    "ingested_at": "2026-12-07",
    "pool": "hot",
@@ -420,6 +423,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234493",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "docking",
    "year": 2026,
    "ingested_at": "2026-12-06",
    "pool": "hot",
@@ -443,6 +448,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234470",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "deep learning",
    "year": 2026,
    "ingested_at": "2026-12-04",
    "pool": "hot",
@@ -466,6 +473,8 @@
    "url": "https://doi.org/10.1186%2Fs12859-026-06719-2",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-12-04",
    "pool": "hot",
@@ -488,11 +497,13 @@
    "pmid": "43139215",
    "url": "https://doi.org/10.1016%2Fj.exppara.2026.109236",
    "evidence_level": "",
-   "significance": "Medium",
+   "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-12-04",
    "pool": "hot",
-   "quality": 80
+   "quality": 67
   },
   {
    "id": "hitidentificationandoptimizationintheeraofaimlpowereddrugdiscovery",
@@ -511,11 +522,13 @@
    "pmid": "43134081",
    "url": "https://doi.org/10.1080%2F17460441.2026.2769815",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-04",
    "pool": "hot",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "usinginvitropharmacologicalprofilingtosupportriskassessmentofpharmaceuticalsandc",
@@ -535,6 +548,8 @@
    "url": "https://doi.org/10.1016%2Fj.yrtph.2026.106308",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-12-03",
    "pool": "hot",
@@ -549,7 +564,7 @@
    "authors": "Avila-Sorrosa A",
    "tags": [
     "drug-discovery",
-    "structural-biology",
+    "methodology",
     "microbiology"
    ],
    "journal": "Molecules (Basel, Switzerland)",
@@ -558,6 +573,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234453",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in silico",
    "year": 2026,
    "ingested_at": "2026-12-03",
    "pool": "hot",
@@ -572,8 +589,8 @@
    "authors": "Espley SG",
    "tags": [
     "machine-learning",
-    "methodology",
-    "drug-discovery"
+    "drug-discovery",
+    "methodology"
    ],
    "journal": "Chemical science",
    "doi": "10.1039/d6sc05965a",
@@ -581,6 +598,8 @@
    "url": "https://doi.org/10.1039%2Fd6sc05965a",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "machine learning",
    "year": 2026,
    "ingested_at": "2026-12-02",
    "pool": "hot",
@@ -594,8 +613,8 @@
    "abstract": "This study aimed to develop simvastatin (SIM)- and luteolin (LUT)-loaded nanostructured lipid carriers (NLCs) coated with chitosan (CS) and to characterize them as a candidate delivery platform for MDA-MB-231 triple-negative breast cancer (TNBC) cells, in which a negatively charged, reportedly hypersialylated glycocalyx has been described. The NLC formulations were prepared and characterized in terms of particle size, polydispersity index, zeta potential, and entrapment efficiency (EE). Their stability was monitored over 24 weeks under refrigerated and ambient storage conditions. Hemocompatibi",
    "authors": "Alzhrani RF",
    "tags": [
-    "drug-discovery",
     "cancer",
+    "drug-discovery",
     "methodology"
    ],
    "journal": "International journal of molecular sciences",
@@ -604,8 +623,35 @@
    "url": "https://doi.org/10.3390%2Fijms272310895",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in silico",
    "year": 2026,
    "ingested_at": "2026-12-02",
+   "pool": "hot",
+   "quality": 67
+  },
+  {
+   "id": "beyondclassicreductionismadatadriventargetedparadigmfornaturalproductdrugdiscove",
+   "domain": "ai-drug-discovery",
+   "source": "channel",
+   "title": "Beyond classic reductionism: A data-driven targeted paradigm for natural product drug discovery.",
+   "abstract": "Natural products have long been associated with the problems of \"chemical complexity\" and \"obscure mechanisms\", and despite rapid technological progress, problems at the research front are becoming increasingly prominent: given that traditional Chinese medicine (TCM) formulas are highly heterogeneous evidence-based practices with extensive intrinsic variability, compositional diversity and complex pathways, conventional reductionist biomedical research finds it difficult to analyse them. Without a basic change in the system, the forced deconstruction of these formulas under a classic reduction",
+   "authors": "Lu Y",
+   "tags": [
+    "drug-discovery",
+    "methodology",
+    "systems-biology"
+   ],
+   "journal": "Pharmacological research",
+   "doi": "10.1016/j.phrs.2026.109818",
+   "pmid": "43154437",
+   "url": "https://doi.org/10.1016%2Fj.phrs.2026.109818",
+   "evidence_level": "",
+   "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
+   "year": 2026,
+   "ingested_at": "2026-12-01",
    "pool": "hot",
    "quality": 67
   },
@@ -619,7 +665,7 @@
    "tags": [
     "machine-learning",
     "drug-discovery",
-    "systems-biology"
+    "review"
    ],
    "journal": "CPT: pharmacometrics & systems pharmacology",
    "doi": "10.1002/psp4.70386",
@@ -627,6 +673,8 @@
    "url": "https://doi.org/10.1002%2Fpsp4.70386",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -649,11 +697,13 @@
    "pmid": "43169384",
    "url": "https://doi.org/10.1002%2Ffsn3.72709",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
+   "confidence": "L2",
+   "confidence_cue": "mice",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "amulticomputationalapproachfordiscoveryofdenguevirustherapeuticsfromlemongrasscy",
@@ -673,6 +723,8 @@
    "url": "https://doi.org/10.1002%2Fopen.70362",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "molecular dynamics",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -686,8 +738,8 @@
    "abstract": "Two five-membered carbocyclic compounds (4a and 4b), incorporating electron-donating methyl (CH3) and electron-withdrawing nitro (NO2) groups, were synthesized and fully characterized using spectroscopic methods and single-crystal X-ray diffraction. Crystallographic and Hirshfeld surface analyses reflected clear differences in geometry of the molecules and intermolecular interactions. Density functional theory (DFT/B3LYP/6-311G) calculations provided frontier orbital energies, global reactivity descriptors, and electrostatic potential maps, highlighting enhanced polarity and reactivity for com",
    "authors": "Mumtaz K",
    "tags": [
-    "drug-discovery",
     "structural-biology",
+    "drug-discovery",
     "methodology"
    ],
    "journal": "ChemistryOpen",
@@ -696,6 +748,8 @@
    "url": "https://doi.org/10.1002%2Fopen.70367",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -711,7 +765,7 @@
    "tags": [
     "single-cell",
     "drug-discovery",
-    "clinical"
+    "transcriptomics"
    ],
    "journal": "Materials today. Bio",
    "doi": "10.1016/j.mtbio.2026.103885",
@@ -719,6 +773,8 @@
    "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103885",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "dataset",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -742,6 +798,8 @@
    "url": "https://doi.org/10.1098%2Frsif.2025.1275",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -765,6 +823,8 @@
    "url": "https://doi.org/10.1002%2Fansa.70118",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in silico",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
@@ -780,19 +840,20 @@
    "tags": [
     "cancer",
     "transcriptomics",
-    "machine-learning",
-    "review"
+    "machine-learning"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310839",
    "pmid": "43176276",
    "url": "https://doi.org/10.3390%2Fijms272310839",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-11-29",
    "pool": "hot",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "antiplasmodialactivityofleafderivedcompoundsfrommonanthotaxislittoralisinsilicoa",
@@ -804,7 +865,7 @@
    "tags": [
     "drug-discovery",
     "methodology",
-    "microbiology"
+    "plants"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310778",
@@ -812,6 +873,8 @@
    "url": "https://doi.org/10.3390%2Fijms272310778",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-11-27",
    "pool": "hot",
@@ -826,9 +889,8 @@
    "authors": "Franey BW",
    "tags": [
     "drug-discovery",
-    "protein-structure",
     "machine-learning",
-    "methodology"
+    "structural-biology"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310700",
@@ -836,6 +898,8 @@
    "url": "https://doi.org/10.3390%2Fijms272310700",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "molecular dynamics",
    "year": 2026,
    "ingested_at": "2026-11-26",
    "pool": "hot",
@@ -851,8 +915,7 @@
    "tags": [
     "drug-discovery",
     "structural-biology",
-    "microbiology",
-    "review"
+    "microbiology"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310710",
@@ -860,6 +923,8 @@
    "url": "https://doi.org/10.3390%2Fijms272310710",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-11-26",
    "pool": "hot",
@@ -883,6 +948,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234294",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "in vitro",
    "year": 2026,
    "ingested_at": "2026-11-25",
    "pool": "hot",
@@ -905,11 +972,13 @@
    "pmid": "43173817",
    "url": "https://doi.org/10.3390%2Fcancers18233767",
    "evidence_level": "",
-   "significance": "Medium",
+   "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-11-25",
    "pool": "hot",
-   "quality": 80
+   "quality": 67
   },
   {
    "id": "interpretablemachinelearningmodelofreceptordynamicsrevealsat1rallosteryandanegat",
@@ -929,6 +998,8 @@
    "url": "https://doi.org/10.21203%2Frs.3.rs-11606425%2Fv1",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "molecular dynamics",
    "year": 2026,
    "ingested_at": "2026-11-24",
    "pool": "hot",
@@ -952,6 +1023,8 @@
    "url": "https://doi.org/10.64898%2F2026.11.22.767421",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "cell lines",
    "year": 2026,
    "ingested_at": "2026-11-24",
    "pool": "hot",
@@ -965,12 +1038,10 @@
    "abstract": "Chronic obstructive pulmonary disease (COPD) is a heterogeneous condition arising from interactions among genetic susceptibility, environmental exposures, altered cellular responses and progressive lung injury. This complexity limits the ability of conventional clinical measures or any single molecular layer to explain differences in disease development, progression and treatment response. This review examines how artificial intelligence (AI)-mediated integration of selected omics including genomics, epigenomics, transcriptomics, single-cell and spatial omics, proteomics, metabolomics, lipidom",
    "authors": "Bentaher A",
    "tags": [
-    "multi-omics",
     "machine-learning",
+    "multi-omics",
     "review",
-    "clinical",
-    "transcriptomics",
-    "single-cell"
+    "clinical"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310637",
@@ -978,6 +1049,8 @@
    "url": "https://doi.org/10.3390%2Fijms272310637",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-11-24",
    "pool": "hot",
@@ -1001,6 +1074,8 @@
    "url": "https://doi.org/10.3390%2Fmolecules31234239",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-11-21",
    "pool": "hot",
@@ -1024,6 +1099,8 @@
    "url": "https://doi.org/10.2147%2FDDDT.S655569",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "deep learning",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1039,7 +1116,7 @@
    "tags": [
     "transcriptomics",
     "clinical",
-    "methodology"
+    "genomics"
    ],
    "journal": "Frontiers in endocrinology",
    "doi": "10.3389/fendo.2026.1929626",
@@ -1047,6 +1124,8 @@
    "url": "https://doi.org/10.3389%2Ffendo.2026.1929626",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1062,7 +1141,7 @@
    "tags": [
     "machine-learning",
     "drug-discovery",
-    "microbiome"
+    "microbiology"
    ],
    "journal": "Frontiers in microbiology",
    "doi": "10.3389/fmicb.2026.2025257",
@@ -1070,6 +1149,8 @@
    "url": "https://doi.org/10.3389%2Ffmicb.2026.2025257",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1085,7 +1166,7 @@
    "tags": [
     "cancer",
     "transcriptomics",
-    "biomarker"
+    "drug-discovery"
    ],
    "journal": "Frontiers in oncology",
    "doi": "10.3389/fonc.2026.1976138",
@@ -1093,6 +1174,8 @@
    "url": "https://doi.org/10.3389%2Ffonc.2026.1976138",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1107,9 +1190,8 @@
    "authors": "Kırboğa KK",
    "tags": [
     "drug-discovery",
-    "systems-biology",
-    "network-analysis",
     "machine-learning",
+    "systems-biology",
     "review"
    ],
    "journal": "Frontiers in pharmacology",
@@ -1118,6 +1200,8 @@
    "url": "https://doi.org/10.3389%2Ffphar.2026.1968876",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1140,6 +1224,8 @@
    "url": "https://doi.org/10.1177%2F23821205261511525",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1163,10 +1249,37 @@
    "url": "https://doi.org/10.2147%2FDDDT.S639364",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1b",
+   "confidence_cue": "retrospective",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
    "quality": 80
+  },
+  {
+   "id": "integratingmlqsarandmoleculardockingforthediscoveryofpotentialantitrichomonascom",
+   "domain": "ai-drug-discovery",
+   "source": "channel",
+   "title": "Integrating ML-QSAR and molecular docking for the discovery of potential anti-Trichomonas compounds within the Brazilian Natural Products DatabaseFIRST REVIEW ROUND - REVIEWERS' COMMENTSREVIEWERS' COMMENTS.",
+   "abstract": "Trichomoniasis, caused by Trichomonas vaginalis, is the most prevalent non-viral sexually transmitted infection worldwide. Metronidazole and tinidazole remain highly effective for most infections, but relying on a single drug class poses a strategic risk, motivating proactive diversification of the antitrichomonal arsenal.",
+   "authors": "Silva ICVD",
+   "tags": [
+    "drug-discovery",
+    "machine-learning",
+    "database"
+   ],
+   "journal": "Memorias do Instituto Oswaldo Cruz",
+   "doi": "10.1590/0074-02760260138",
+   "pmid": "43202985",
+   "url": "https://doi.org/10.1590%2F0074-02760260138",
+   "evidence_level": "",
+   "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "docking",
+   "year": 2026,
+   "ingested_at": "2026-01-01",
+   "pool": "archive",
+   "quality": 67
   },
   {
    "id": "computationalapproachesforphytochemicalbasedantimalarialdrugdiscoverytargetingme",
@@ -1177,8 +1290,8 @@
    "authors": "Nggada JD",
    "tags": [
     "drug-discovery",
-    "machine-learning",
-    "review"
+    "review",
+    "metabolomics"
    ],
    "journal": "Frontiers in pharmacology",
    "doi": "10.3389/fphar.2026.1955371",
@@ -1186,6 +1299,8 @@
    "url": "https://doi.org/10.3389%2Ffphar.2026.1955371",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1201,9 +1316,7 @@
    "tags": [
     "transcriptomics",
     "single-cell",
-    "network-analysis",
-    "immunology",
-    "clinical"
+    "network-analysis"
    ],
    "journal": "PloS one",
    "doi": "10.1371/journal.pone.0364337",
@@ -1211,6 +1324,8 @@
    "url": "https://doi.org/10.1371%2Fjournal.pone.0364337",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1226,7 +1341,7 @@
    "tags": [
     "proteomics",
     "population-genetics",
-    "methodology"
+    "clinical"
    ],
    "journal": "International journal of chronic obstructive pulmonary disease",
    "doi": "10.2147/COPD.S643367",
@@ -1234,6 +1349,8 @@
    "url": "https://doi.org/10.2147%2FCOPD.S643367",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1257,6 +1374,8 @@
    "url": "https://doi.org/10.3389%2Ffchem.2026.2008003",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1a",
+   "confidence_cue": "computational",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1271,8 +1390,8 @@
    "authors": "Akinwale OL",
    "tags": [
     "drug-discovery",
-    "review",
-    "machine-learning"
+    "machine-learning",
+    "review"
    ],
    "journal": "Bioinformatics and biology insights",
    "doi": "10.1177/11779322261489961",
@@ -1280,6 +1399,8 @@
    "url": "https://doi.org/10.1177%2F11779322261489961",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1294,9 +1415,8 @@
    "authors": "Babu MYA",
    "tags": [
     "drug-discovery",
-    "metabolomics",
     "plants",
-    "methodology"
+    "microbiology"
    ],
    "journal": "Bioinformatics and biology insights",
    "doi": "10.1177/11779322261512551",
@@ -1304,6 +1424,8 @@
    "url": "https://doi.org/10.1177%2F11779322261512551",
    "evidence_level": "",
    "significance": "Low",
+   "confidence": "L1b",
+   "confidence_cue": "correlat",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
@@ -1329,6 +1451,8 @@
    "url": "https://doi.org/10.34133%2Fcsbj.0283",
    "evidence_level": "",
    "significance": "Medium",
+   "confidence": "L1b",
+   "confidence_cue": "cohort",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",

@@ -1,0 +1,1918 @@
+{
+  "channel": "metagenomics-informatics",
+  "generated_at": "2026-12-18T22:28:12.390830",
+  "count": 58,
+  "papers": [
+    {
+      "id": "8b66cd029c91",
+      "title": "Impact of Glycyrrhizic acid and/ or Photobiomodulation therapy on oral squamous cell carcinoma (computational analysis, in vivo and in vitro study).",
+      "abstract": "Oral squamous cell carcinoma (OSCC) is a common malignancy worldwide with high mortality. Traditional therapeutic techniques are frequently associated with poor prognosis and multiple adverse effects. New natural compounds such as Glycyrrhizic acid (GA) exhibit anti-inflammatory and anticancer activities. Photobiomodulation (PBM), also known as Low-level laser therapy (LLLT), has shown promising effects in preventing oral mucositis, yet there are controversial reports regarding its effectiveness in cancer therapy.",
+      "journal": "BMC oral health",
+      "doi": "10.1186/s12903-026-10259-9",
+      "pmid": "43200004",
+      "first_author": "Elsherbini AM",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12903-026-10259-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12903-026-10259-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200004/"
+        }
+      ],
+      "summary": "This study investigates the effects of Glycyrrhizic acid (GA), a natural compound with anti-inflammatory and anticancer properties, and/or Photobiomodulation (PBM/LLLT) therapy on oral squamous cell carcinoma (OSCC) using computational analysis, in vivo, and in vitro approaches. The abstract frames the context of OSCC's high mortality and the limitations of traditional therapies, noting that PBM has shown promise for oral mucositis but remains controversial for cancer therapy. No specific findings or results are reported in the provided abstract.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "d18bc9b56527",
+      "title": "CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells.",
+      "abstract": "Differential abundance analysis is fundamental to microbiome research and provides valuable insights into host-microbe interactions. However, microbiome data are compositional, highly sparse (with many zero counts), and influenced by differential experimental biases across taxa. Standard statistical methods often overlook these features. Many approaches analyze relative abundances without accounting for compositionality or rely on pseudocounts, potentially leading to spurious associations and inadequate false discovery rate (FDR) control.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag933",
+      "pmid": "43168458",
+      "first_author": "Satten GA",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag933",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag933"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168458/"
+        }
+      ],
+      "summary": "CAFT is a compositional log-linear model designed for differential abundance analysis of microbiome data that explicitly handles zero counts without relying on pseudocounts. It addresses the compositional nature, high sparsity, and taxon-specific experimental biases that standard methods often overlook, aiming to reduce spurious associations and improve false discovery rate control.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "methodology",
+        "metagenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ef6e220dddf1",
+      "title": "Metagenomic profiling reveals distinct oropharyngeal dysbiosis and altered functional potential in interstitial lung disease with superimposed infection.",
+      "abstract": "The upper respiratory microbiome in interstitial lung disease (ILD) remains poorly characterized, particularly in the context of superimposed infection. This study aimed to delineate the oropharyngeal microbial and functional signatures across different ILD subgroups. We performed metagenomic sequencing on oropharyngeal swabs collected from 85 patients stratified into three cohorts: ILD-only (n = 42), ILD with superimposed infection (n = 21), and infection-related ILD (n = 22, defined as interstitial changes entirely attributable to infection). Intergroup comparisons of microbial composition, ",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02902-26",
+      "pmid": "43164466",
+      "first_author": "Zhang M",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02902-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02902-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43164466/"
+        }
+      ],
+      "summary": "This study used metagenomic sequencing of oropharyngeal swabs from 85 patients to compare the upper respiratory microbiome across three groups: ILD-only, ILD with superimposed infection, and infection-related ILD. The authors report distinct oropharyngeal dysbiosis and altered functional potential associated with ILD subgroups, particularly in the context of superimposed infection.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "56738c92fac7",
+      "title": "Profiling the intratumoral microbiome in murine pancreatic ductal adenocarcinoma: a longitudinal assessment of contamination sources and decontamination strategies.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) harbors a distinct intratumoral microbiome. Yet rigorous characterization of its composition is hampered by pervasive environmental and procedural contamination. Sources of contamination have not been thoroughly explored, and the methods of decontamination have not been sufficiently evaluated. We systematically collected 337 negative control (NCT) samples comprising paraffin from formalin-fixed paraffin-embedded (FFPE) samples, lysis buffer, and sterile water over a period of 4 years, processed by different laboratory personnel (LP). All samples were seq",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.01098-26",
+      "pmid": "43164647",
+      "first_author": "Dang L",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.01098-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.01098-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43164647/"
+        }
+      ],
+      "summary": "This study systematically profiled contamination sources affecting intratumoral microbiome analysis in a murine PDAC model, collecting 337 negative control samples (FFPE paraffin, lysis buffer, sterile water) over four years across different laboratory personnel. The work evaluates decontamination strategies to improve rigor in low-biomass microbiome characterization.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "afd9e8010c61",
+      "title": "StrainVis: interactive visual strain-level analysis of microbiome data.",
+      "abstract": "Microbiomes contain multiple conspecific strains whose genomic differences arise from both single nucleotide variants (SNVs) and structural variation (insertions, deletions, recombination). Recently, computational tools for assessing strain-level differences based either on average nucleotide identity (ANI) or on the average pairwise synteny (APSS) of strains became available. These tools are sensitive, correspondingly, to either SNVs or to structural variation. However, strain-level analyses remain technically challenging and fragmented across approaches, and combining these complementary sig",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.01371-26",
+      "pmid": "43164637",
+      "first_author": "Paz I",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.01371-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.01371-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43164637/"
+        }
+      ],
+      "summary": "StrainVis is an interactive visualization tool for strain-level microbiome analysis that integrates complementary signals from average nucleotide identity (sensitive to single nucleotide variants) and average pairwise synteny (sensitive to structural variation). It addresses the fragmentation of existing strain-level computational approaches by combining these complementary signals into a single visual analysis framework.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "tool",
+        "metagenomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "91033c31ed65",
+      "title": "Think twice, spend once: choosing microbiome sequencing strategies.",
+      "abstract": "Genomics and metagenomics are at the forefront of microbiology research, driven by large-scale microbiome sequencing. Designing these studies involves trade-offs that are often poorly understood, leaving researchers uncertain about how choices in replication, read allocation, and sequencing depth may influence results. Recent research shows that these decisions can significantly affect abundance estimates, genome reconstruction, estimates of variability, and data interpretation. Here, we explore these challenges, offering conceptual frameworks and practical tools to navigate the complex method",
+      "journal": "Trends in microbiology",
+      "doi": "10.1016/j.tim.2026.11.008",
+      "pmid": "43161158",
+      "first_author": "Bastiaanssen FTS",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tim.2026.11.008",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tim.2026.11.008"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161158/"
+        }
+      ],
+      "summary": "This review examines the trade-offs involved in designing large-scale microbiome sequencing studies, particularly around replication, read allocation, and sequencing depth. It highlights how these design choices can significantly affect abundance estimates, genome reconstruction, variability estimates, and data interpretation, and offers conceptual frameworks and practical tools to help researchers navigate these decisions.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "97ded9cd1898",
+      "title": "Microbiota and epigenetic regulation in breast cancer therapy response: A systematic review.",
+      "abstract": "Breast cancer (BC) is the most frequently diagnosed malignancy in women worldwide, with substantial heterogeneity in biological subtypes and therapeutic response. Estrogen receptor (ER) positive BC accounts for approximately 75% of BC cases, and endocrine therapy remains a cornerstone of its clinical management. Nevertheless, both primary and acquired endocrine resistance represent major therapeutic challenges. Increasing evidence suggests that the microbiota and epigenetic regulation may influence cancer progression and treatment response across BC subtypes, potentially contributing to variab",
+      "journal": "Critical reviews in oncology/hematology",
+      "doi": "10.1016/j.critrevonc.2026.105760",
+      "pmid": "43160338",
+      "first_author": "Aránega-Martín L",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105760",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105760"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160338/"
+        }
+      ],
+      "summary": "This systematic review examines evidence that the gut and tumor microbiota, together with epigenetic regulation, may influence breast cancer progression and response to endocrine therapy, particularly in ER-positive disease where primary and acquired resistance remain major clinical challenges. The authors synthesize findings across breast cancer subtypes to assess how microbial and epigenetic factors could contribute to variability in therapeutic response.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "epigenomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "8d9ae4507bc3",
+      "title": "Scaling up microbiome data analysis across multiple dimensions.",
+      "abstract": "Microbiome studies increasingly combine broader populations, longitudinal sampling, multi-omic measurements, and diverse host species. These expansions allow researchers to address complementary questions, but also pose significant requirements for downstream analysis. This review examines computational advances that aim to address these requirements, focusing on analyzing heterogeneous cohorts, reconstructing and comparing microbiome trajectories, connecting findings across molecular domains, and comparing patterns across hosts. We argue that such scaled-up data and corresponding methods mark",
+      "journal": "Current opinion in biotechnology",
+      "doi": "10.1016/j.copbio.2026.103597",
+      "pmid": "43159836",
+      "first_author": "Borenstein E",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.copbio.2026.103597",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.copbio.2026.103597"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159836/"
+        }
+      ],
+      "summary": "This review examines computational advances for analyzing microbiome data that is expanding in scale and complexity, including broader populations, longitudinal sampling, multi-omic measurements, and diverse host species. It focuses on methods for handling heterogeneous cohorts, reconstructing and comparing microbiome trajectories, connecting findings across molecular domains, and comparing patterns across hosts.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "review"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "352538238033",
+      "title": "Evaluating the concordance between 16S rRNA-based functional profiles and measured stool metabolomics.",
+      "abstract": "16S rRNA gene-derived functional predictions using tools such as PICRUSt2 and Tax4Fun2 are increasingly used for integrative microbiome-metabolome analyses when shotgun metagenomics is not available. However, it has not been evaluated how the predicted KEGG Orthology (KO) profiles correlate with measured stool metabolites or if the choice of tool influences downstream analyses. In this study, using four paired stool 16S rRNA gene amplicon and metabolomics data sets and predicted KO abundances, we examined concordance through a hypothesis-free maximum KO-metabolite correlation analysis, a bioch",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03580-26",
+      "pmid": "43158261",
+      "first_author": "Sharma A",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03580-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03580-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158261/"
+        }
+      ],
+      "summary": "This study evaluates how well 16S rRNA gene-based functional predictions (from tools like PICRUSt2 and Tax4Fun2) correlate with measured stool metabolites across four paired amplicon-metabolomics datasets. Using a hypothesis-free maximum KO-metabolite correlation analysis, the authors assess concordance and whether the choice of prediction tool affects downstream integrative analyses.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "c296d4e69840",
+      "title": "Gut Microbiota and Oral and Oropharyngeal Cancer: A Bidirectional Two-sample Mendelian Randomisation Study.",
+      "abstract": "According to several studies, oral and oropharyngeal cancer is linked to the gut microbiota. The association between gut microbiota and oral and oropharyngeal cancer has yielded conflicting results due to confounding factors, and the causal relationship between them remains undetermined.",
+      "journal": "Oral health & preventive dentistry",
+      "doi": "10.3290/j.ohpd.c_2877",
+      "pmid": "43158102",
+      "first_author": "Liu W",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3290%2Fj.ohpd.c_2877",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3290%2Fj.ohpd.c_2877"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158102/"
+        }
+      ],
+      "summary": "This study uses bidirectional two-sample Mendelian randomisation to test whether gut microbiota causally influence oral and oropharyngeal cancer, and vice versa. The authors note that prior observational links between gut microbiota and these cancers are conflicting and confounded, leaving causality unresolved.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "population-genetics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fe6d4a2f62e2",
+      "title": "Microbial DNA decay within stalagmites preserves a molecular record of time.",
+      "abstract": "Ancient DNA (aDNA) offers direct insights into past ecosystems, but its potential as a chronological tool has remained limited by uncertain damage rates and depositional influences. We propose stalagmites as natural, time-resolved archives that preserve microbial aDNA within stable calcite matrices, preventing post-depositional mixing and minimizing contamination. Employing optimized extraction protocols and de novo metagenomic assembly, we analyze microbial DNA decay within stalagmite TM-17 from Tham Doun Mai cave, Laos, which records regular growth over 38 ka. We focus damage pattern analysi",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-79804-y",
+      "pmid": "43155080",
+      "first_author": "Winkler L",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-79804-y",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-79804-y"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43155080/"
+        }
+      ],
+      "summary": "This study proposes stalagmites as natural, time-resolved archives of ancient microbial DNA, since their stable calcite matrices prevent post-depositional mixing and limit contamination. Using optimized extraction and de novo metagenomic assembly on a stalagmite from Laos that grew over 38,000 years, the authors analyze microbial DNA decay patterns to assess its potential as a chronological tool.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "39d2375633ac",
+      "title": "Multi-Omics Processing Pipeline (MOPP): coverage-guided denoising of microbial metagenomic, metatranscriptomic, and metatranslatomic profiles.",
+      "abstract": "Microbial community function is increasingly studied using sequencing-based approaches that move beyond taxonomic profiling, including metagenomics, metatranscriptomics, and metaribosome profiling. Metaribosome profiling, or metaRibo-Seq, enables genome-wide measurement of microbial translation by sequencing ribosome-protected mRNA fragments from complex communities. Constrained by ribosome size, these fragments are typically ~30 nucleotides long. Reference-based analysis of RNA-derived microbial omics is vulnerable to spurious taxonomic and functional assignments, and this short read length m",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.00584-26",
+      "pmid": "43152651",
+      "first_author": "Weng Y",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.00584-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.00584-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152651/"
+        }
+      ],
+      "summary": "MOPP is a multi-omics processing pipeline that performs coverage-guided denoising of microbial metagenomic, metatranscriptomic, and metatranslatomic (metaRibo-Seq) profiles. The authors address the problem that reference-based analysis of short RNA-derived reads, such as ~30-nt ribosome-protected fragments, is prone to spurious taxonomic and functional assignments. The pipeline is designed to reduce these false assignments across the three omics layers.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "09ad5b2c413e",
+      "title": "Longitudinal multi-omics reveals host-associated divergence in rhizosphere assembly, root exudate chemistry and microbial functional potential in Kentucky bluegrass and switchgrass.",
+      "abstract": "When nonnative plants colonize new ecosystems, they can trigger ecological and biochemical changes that facilitate establishment and persistence. Early rhizosphere microbial assembly can be important because initial plant-soil interactions can shape longer-term microbial dynamics and plant-soil feedback. However, how microbiome assembly differs among contrasting grass species during early establishment remains poorly understood. We hypothesized that differences in root exudate chemistry between Kentucky bluegrass (Poa pratensis L.) and switchgrass (Panicum virgatum) would be associated with di",
+      "journal": "Journal of experimental botany",
+      "doi": "10.1093/jxb/erag613",
+      "pmid": "43152417",
+      "first_author": "Camuy-Vélez LA",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fjxb%2Ferag613",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fjxb%2Ferag613"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152417/"
+        }
+      ],
+      "summary": "This study uses longitudinal multi-omics to compare how two grass species, Kentucky bluegrass and switchgrass, assemble their rhizosphere microbiomes during early establishment. The authors link differences in root exudate chemistry to divergent microbial community assembly and functional potential between the two hosts. The work highlights host-associated divergence in plant-soil interactions during early colonization.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "metabolomics",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "5a100c8397e0",
+      "title": "Evaluating the fecal microbiome profile of pre-weaned bull calves supplemented with galacto-oligosaccharide using shotgun metagenomics.",
+      "abstract": "Galacto-oligosaccharide (GOS) is a prebiotic derived from whey that has shown potential for modulating neonatal calf gut health. This study investigated increasing GOS inclusion rates on the intestinal microbiome of neonatal calves using shotgun metagenomics. Eighty-eight newborn Holstein bull calves, aged 2 to 5 days, were blocked by initial BW (44.3 ± 3.20 kg) and randomly assigned to one of four treatments. Treatments included a 22:20 (crude protein: fat) amino acid-balanced milk replacer (MR) supplemented with 0 (Control), 2, 4, or 8 g/d of GOS. The GOS inclusion rate remained consistent a",
+      "journal": "Journal of animal science",
+      "doi": "10.1093/jas/skag376",
+      "pmid": "43150558",
+      "first_author": "Ike KA",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fjas%2Fskag376",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fjas%2Fskag376"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150558/"
+        }
+      ],
+      "summary": "This study used shotgun metagenomics to assess how increasing dietary inclusion rates of galacto-oligosaccharide (GOS), a whey-derived prebiotic, affect the fecal microbiome of 88 pre-weaned Holstein bull calves fed milk replacer. Calves were blocked by body weight and randomly assigned to 0, 2, 4, or 8 g/d GOS treatments. The abstract is truncated and does not report the specific microbiome findings.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8f18c7c04545",
+      "title": "Functional shotgun metagenomics improves host genomic prediction of growth traits in rainbow trout.",
+      "abstract": "Predicting animal phenotypes using host genomic information alone remains challenging, motivating interest in whether additional biological data layers can improve predictive performance. Here, we evaluated whether fecal microbiome-derived profiles, particularly functional shotgun metagenomic features, provide predictive information complementary to that captured by host genomic data for growth-related traits in rainbow trout. Using host pedigree, host low-coverage whole-genome sequencing data, and fecal shotgun metagenomic profiles from 351 fish, we compared the predictive performance of pedi",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02557-26",
+      "pmid": "43146923",
+      "first_author": "Ahmed RO",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02557-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02557-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146923/"
+        }
+      ],
+      "summary": "This study tested whether fecal microbiome data, especially functional shotgun metagenomic features, can improve prediction of growth traits in rainbow trout beyond host genomic information alone. Using pedigree, low-coverage whole-genome sequencing, and fecal shotgun metagenomic profiles from 351 fish, the authors compared predictive performance across data layers. The abstract is truncated, so the specific performance results are not reported here.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eccc6ae166fe",
+      "title": "Integrated Omics and Immunoinformatics for Novel Plasmodium falciparum Multi-Epitope Vaccine Design.",
+      "abstract": "Malaria vaccine development is challenged by the life-cycle complexity of Plasmodium falciparum and limited characterization of potential antigens. We integrated functional genomics, stage-resolved transcriptomics, proteomics, population variation, and immunoinformatics to prioritize undercharacterized proteins and design a T-cell-based multi-epitope vaccine candidate with potential multistage relevance. From 24 proteins previously prioritized based on essentiality and nonhomology to human and gut microbiome proteins four candidates (Pf3D7_0608100, Pf3D7_0802400, Pf3D7_0806700, and Pf3D7_11065",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232285",
+      "pmid": "43177472",
+      "first_author": "Mamudu CO",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232285",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232285"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177472/"
+        }
+      ],
+      "summary": "This study integrated functional genomics, stage-resolved transcriptomics, proteomics, population variation data, and immunoinformatics to prioritize undercharacterized Plasmodium falciparum proteins and design a T-cell-based multi-epitope vaccine candidate. Starting from 24 proteins previously prioritized for essentiality and non-homology to human and gut microbiome proteins, four candidates were selected for vaccine design with potential multistage relevance.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "proteomics",
+        "immunology",
+        "drug-discovery",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2df3b100eabd",
+      "title": "Achieving symbiont-level evenness in nuclear gene recovery using parallel dual target capture.",
+      "abstract": "Symbiotic systems underpin major ecological and evolutionary processes, yet many fundamental questions about these interactions remain unresolved because symbiotic partners are physically inseparable and occur in highly asymmetric abundances. This imbalance limits the joint recovery of genomic data from multiple partners from metagenomic samples, constraining analyses of specificity, co-diversification, community assembly, and ecological interactions.",
+      "journal": "Applications in plant sciences",
+      "doi": "10.1002/aps3.70095",
+      "pmid": "43141109",
+      "first_author": "Muscavitch ZM",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Faps3.70095",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Faps3.70095"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141109/"
+        }
+      ],
+      "summary": "The paper addresses the challenge of recovering genomic data from physically inseparable symbiotic partners that occur in highly asymmetric abundances, which limits joint genomic analysis from metagenomic samples. The authors propose a parallel dual target capture approach aimed at achieving symbiont-level evenness in nuclear gene recovery. This would enable analyses of specificity, co-diversification, community assembly, and ecological interactions in symbiotic systems.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "faa1ef029718",
+      "title": "Wagyu Science and Engineering Through Bioinformatics and Computational Biology: From Multiscale Evidence to Testable Design Hypotheses.",
+      "abstract": "Wagyu beef quality emerges from interactions among inherited variation, developmental history, fibro-adipogenic progenitors, tissue mechanics, rumen ecology, systemic metabolism, and postmortem chemistry. This critical integrative narrative review combines Wagyu-specific evidence with transferable computational methods. Literature was identified through six documented PubMed search strings (January 1990-October 2026; 705 unique records), citation searching, and targeted methodological retrieval. For each principal study, population (Japanese Black, other Japanese breeds, fullblood Wagyu outsid",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232240",
+      "pmid": "43177427",
+      "first_author": "Cabrera HS",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232240",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232240"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177427/"
+        }
+      ],
+      "summary": "This integrative narrative review synthesizes Wagyu-specific evidence on beef quality—spanning genetics, development, fibro-adipogenic progenitors, tissue mechanics, rumen ecology, metabolism, and postmortem chemistry—with transferable computational and bioinformatics methods. Literature was gathered via six documented PubMed search strings (705 unique records), citation searching, and targeted methodological retrieval. The review aims to convert multiscale evidence into testable design hypotheses for Wagyu science and engineering.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "systems-biology",
+        "metagenomics",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "a5ba61219fbd",
+      "title": "The genome sequence of pavonine herpesvirus 1, a novel mardivirus infecting peafowl.",
+      "abstract": "Avian alphaherpesviruses of the genus Mardivirus include several economically important pathogens, such as the tumour-causing Marek's disease virus 1 (MDV-1) of chickens. However, the diversity of related viruses in wild and non-model avian hosts remains poorly characterized. Here, we describe the genome of pavonine herpesvirus 1 (PaHv1), a novel mardivirus infecting peafowl (Pavo spp.). Through de novo assembly of reads generated from whole-genome sequencing of 370 captive peafowl, we generated a single viral genomic scaffold of 134,149 bp in length and an estimated total genome size of ~146 ",
+      "journal": "Microbial genomics",
+      "doi": "10.1099/mgen.0.001844",
+      "pmid": "43196822",
+      "first_author": "Fiddaman SR",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fmgen.0.001844",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fmgen.0.001844"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43196822/"
+        }
+      ],
+      "summary": "This study reports the genome sequence of pavonine herpesvirus 1 (PaHv1), a novel mardivirus found in peafowl, assembled de novo from whole-genome sequencing of 370 captive birds. The authors generated a 134,149 bp viral genomic scaffold with an estimated total genome size of ~146 kb, expanding knowledge of avian alphaherpesvirus diversity beyond well-studied poultry pathogens like Marek's disease virus.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ae3aaaae50e5",
+      "title": "Baseline Gut Microbiome Composition Informs About Cognitive Changes in Lifestyle and Diet Interventions in Older Adults.",
+      "abstract": "Multidomain lifestyle interventions are a promising approach to protect cognitive health in older adults, potentially through effects on the gut microbiome and metabolome. The POINTER‐Microbiome ancillary study of U.S. POINTER, a large, multi‐site randomized controlled clinical trial, investigates whether multidomain lifestyle interventions alter gut microbial profiles and how these changes relate to cognitive function over time.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43184582",
+      "first_author": "Patel L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184582/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184582/"
+        }
+      ],
+      "summary": "This ancillary study of the U.S. POINTER randomized trial examines whether multidomain lifestyle and diet interventions in older adults alter gut microbial profiles and how those changes relate to cognitive function over time. The abstract frames the study around the hypothesis that baseline microbiome composition may inform cognitive responses to lifestyle interventions, though no results are reported.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "aging"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8863bd896918",
+      "title": "Exploratory shotgun metagenomic analysis of microbiome-symptom relationships in post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome.",
+      "abstract": "Post-infectious myalgic encephalomyelitis/chronic fatigue syndrome (PI-ME/CFS) is a complex multisystem disorder with poorly defined biological markers. Alterations in the gut microbiome have been reported, but their relationship to symptom burden remains unclear.",
+      "journal": "Medicine in microecology",
+      "doi": "10.1016/j.medmic.2026.100186",
+      "pmid": "43157409",
+      "first_author": "Vizioli C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.medmic.2026.100186",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.medmic.2026.100186"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43157409/"
+        }
+      ],
+      "summary": "This exploratory shotgun metagenomic study examines gut microbiome composition in post-infectious myalgic encephalomyelitis/chronic fatigue syndrome (PI-ME/CFS) and its relationship to symptom burden. The abstract notes that microbiome alterations have been previously reported in this disorder, but their link to symptoms remains unclear, framing the study as an exploratory investigation into microbiome-symptom relationships.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9ad2d7788c6f",
+      "title": "Shotgun metagenomic analysis reveals regional and strain-level structuring in traditional Caucasus kefir.",
+      "abstract": "Kefir is a fermented milk thought to have originated from the Caucasus. It is a complex beverage traditionally produced using kefir grains, yet the extent to which regional inheritance and microbial strain dynamics shape kefir microbiomes remains poorly understood. Here, we applied a shotgun metagenomic sequencing-based approach to characterize traditional kefir grains and milk kefirs collected from the Kabardino-Balkaria (KB) and Karachay-Cherkessia (KC) Republics of the Caucasus. Using taxonomic profiling and community-level functional analysis, combined with metagenome-assembled genomes (MA",
+      "journal": "Microbial genomics",
+      "doi": "10.1099/mgen.0.001913",
+      "pmid": "43152540",
+      "first_author": "Ancla JB",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fmgen.0.001913",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fmgen.0.001913"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152540/"
+        }
+      ],
+      "summary": "This study used shotgun metagenomic sequencing to characterize traditional kefir grains and milk kefirs from two Caucasus regions (Kabardino-Balkaria and Karachay-Cherkessia). Taxonomic profiling, functional analysis, and metagenome-assembled genomes revealed regional and strain-level structuring of the kefir microbiome. The findings show that geographic origin and microbial strain dynamics shape traditional kefir communities.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "179d9cba5f28",
+      "title": "Bifidobacterium animalis subsp. lactis BL-99 Modulates Maternal and Fetal Immunity and Improves Fetal Weight in High-Fat Diet-Induced Obese Pregnant Mice.",
+      "abstract": "Maternal obesity is associated with gut dysbiosis, immune dysregulation, and adverse pregnancy outcomes. This study investigated whether Bifidobacterium animalis subsp. lactis BL-99 (BL-99) modulates maternal metabolism and immunity and influences fetal development in high-fat diet-induced obese pregnant mice.",
+      "journal": "American journal of reproductive immunology (New York, N.Y. : 1989)",
+      "doi": "10.1111/aji.70366",
+      "pmid": "43187256",
+      "first_author": "Wekema L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Faji.70366",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Faji.70366"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43187256/"
+        }
+      ],
+      "summary": "This study investigated whether the probiotic Bifidobacterium animalis subsp. lactis BL-99 can counteract the effects of maternal obesity in high-fat diet-fed pregnant mice. The authors examined how BL-99 supplementation affects maternal metabolism, immune function, and fetal development, with the abstract indicating a focus on fetal weight outcomes. The findings suggest that BL-99 modulates maternal and fetal immunity and improves fetal weight in this obese pregnancy model.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "cc221011d5af",
+      "title": "A Multi‐organ Murine Metabolomics Atlas Reveals Molecular Dysregulations in Alzheimer’s Disease Murine Models.",
+      "abstract": "Alzheimer's Disease (AD), a progressive neurodegenerative disorder, is a leading cause of dementia and death, impacting 7 million individuals in the USA alone. While the precise aetiology of this disease remains unclear, recent research suggests a potential role of the gut microbiota in its pathogenesis.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43184612",
+      "first_author": "Zuffa S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184612/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184612/"
+        }
+      ],
+      "summary": "This study presents a multi-organ metabolomics atlas from murine models of Alzheimer's disease, aimed at revealing molecular dysregulations across tissues. The abstract frames the work around the hypothesis that gut microbiota may contribute to AD pathogenesis, but no specific findings are reported in the available text.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiome",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "5133fe013abd",
+      "title": "A Multigenus Intratumoral Microbiota Pattern Associated With Gleason-Defined Aggressiveness in Prostate Adenocarcinoma.",
+      "abstract": "Prostate adenocarcinoma (PRAD) is clinically heterogeneous, and the Gleason score remains central to identifying aggressive disease. Tumor-associated microbiota have been detected in multiple tumor types, but microbiota patterns associated with aggressive PRAD remain incompletely characterized.",
+      "journal": "Cancer reports (Hoboken, N.J.)",
+      "doi": "10.1002/cnr2.70788",
+      "pmid": "43162186",
+      "first_author": "Zhou L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcnr2.70788",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcnr2.70788"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162186/"
+        }
+      ],
+      "summary": "This study investigates whether tumor-associated microbiota patterns are linked to Gleason-defined aggressiveness in prostate adenocarcinoma, a clinically heterogeneous cancer. The authors characterize a multigenus intratumoral microbiota pattern associated with aggressive disease, addressing a gap in knowledge about how microbial communities relate to prostate cancer severity.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "metagenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cc6bbbc87dd7",
+      "title": "Pretreatment gut microbiome composition as a pharmacomicrobiomic prognosticator of conventional and biologic DMARD response in rheumatoid arthritis: A critical narrative review.",
+      "abstract": "Rheumatoid arthritis is a chronic inflammatory disease that is estimated to affect 17.6 million people worldwide. Even with the development of biologic therapies, 30-40% of patients do not respond to the first-line therapy and others lose their response to therapy over time. Current serological and clinical predictors show limited accuracy, highlighting the need for more reliable treatment-response biomarkers.",
+      "journal": "Comparative immunology reports",
+      "doi": "10.1016/j.cirep.2026.200307",
+      "pmid": "43156342",
+      "first_author": "Al-Budairi AS",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cirep.2026.200307",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cirep.2026.200307"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156342/"
+        }
+      ],
+      "summary": "This narrative review examines evidence that pretreatment gut microbiome composition may predict response to conventional and biologic DMARDs in rheumatoid arthritis, a disease affecting roughly 17.6 million people where 30-40% of patients fail first-line therapy. The authors argue that current serological and clinical predictors have limited accuracy, motivating the search for microbiome-based treatment-response biomarkers.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "b016890d3263",
+      "title": "Different Cooking-Induced C3G-BRS Complexes and Their Association with Glycolipid Metabolic Improvement in Diabetic Mice.",
+      "abstract": "Black rice, a whole grain rich in anthocyanins, is recognized as a promising dietary intervention for hypoglycemic effect. The improvement in glucolipid metabolism caused by black rice may be related to the formation of complexes between anthocyanins and starch under cooking conditions, and the effects of different cooking conditions on hyperglycemia improvement warrant further attention.",
+      "journal": "Nutrients",
+      "doi": "10.3390/nu18234020",
+      "pmid": "43174986",
+      "first_author": "Wu A",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fnu18234020",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fnu18234020"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174986/"
+        }
+      ],
+      "summary": "This study examines how different cooking conditions affect the formation of complexes between anthocyanins (C3G) and black rice starch (BRS), and how those complexes relate to improvements in glycolipid metabolism in diabetic mice. The authors frame the hypoglycemic benefits of black rice as potentially driven by anthocyanin–starch complex formation during cooking, highlighting cooking conditions as a variable worth further study.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "1c52c3ba3a99",
+      "title": "The Microbiome Landscape Across Laryngeal, Oral, and Hypopharyngeal Squamous Cell Carcinoma: A Comprehensive Cross-Cohort Analysis of Diagnostic and Prognostic Signatures.",
+      "abstract": "Background and Objectives: Intratumor and intramucosal bacteria have been implicated in head-and-neck squamous cell carcinoma (HNSCC), but biomarker studies have used heterogeneous sampling materials, 16S regions and sequencing platforms, and few have been validated across independent cohorts. We aimed to quantify the relative contributions of disease, anatomical site and technical batch to microbial community structure, define cross-cohort consensus biomarkers, and compare the transferability of taxonomic versus functional signatures. Materials and Methods: We integrated four 16S rRNA-gene da",
+      "journal": "Cancers",
+      "doi": "10.3390/cancers18233809",
+      "pmid": "43173859",
+      "first_author": "Sun K",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcancers18233809",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcancers18233809"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173859/"
+        }
+      ],
+      "summary": "This study integrates four 16S rRNA-gene datasets to examine how disease, anatomical site (laryngeal, oral, hypopharyngeal), and technical batch shape microbial community structure in head-and-neck squamous cell carcinoma. It aims to define cross-cohort consensus biomarkers and compare how well taxonomic versus functional microbial signatures transfer between independent cohorts.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "cancer"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "2abdb5055f48",
+      "title": "Leveraging Architectural Diversity for DNA Sequence Classification.",
+      "abstract": "High-throughput sequencing technologies generate vast amounts of raw DNA data, whose accurate functional annotation and classification without manual feature extraction remain central challenges in computational genomics. While deep learning methods have shown remarkable success in specialized tasks, such as viral genome detection in metagenomic samples, a systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks is still lacking. In this study, we benchmark four architecture families: multi-branch CNN ensembles, self-attention models, a novel ",
+      "journal": "Sensors (Basel, Switzerland)",
+      "doi": "10.3390/s26237480",
+      "pmid": "43177066",
+      "first_author": "Simion R",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fs26237480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fs26237480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177066/"
+        }
+      ],
+      "summary": "This study benchmarks four deep learning architecture families—multi-branch CNN ensembles, self-attention models, and a novel architecture—for classifying DNA sequences without manual feature extraction. The work addresses the lack of systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks, motivated by the growth of high-throughput sequencing data.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "deep-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "340a5e3504eb",
+      "title": "Long-Read Metagenomic Detection of Helminths in Sheep from Three Smallholder Production Units in Paredones, Central Chile: A Curated Reference-Database Approach.",
+      "abstract": "Helminth infections affect sheep health and productivity, and some species may also be relevant to human health. However, high-resolution molecular information on helminths infecting sheep in Chile remains limited. This study evaluated an Oxford Nanopore long-read metagenomic workflow for species-level helminth detection in sheep from smallholder farms in the O'Higgins Region, central Chile. Forty-four fecal samples from three smallholder production units were examined by conventional coproparasitology and coproculture. Parasite-positive material was subsequently used to generate two non-equiv",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232169",
+      "pmid": "43177355",
+      "first_author": "Rojo G",
+      "pub_date": "2026-11-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232169",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232169"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177355/"
+        }
+      ],
+      "summary": "This study tested an Oxford Nanopore long-read metagenomic workflow, paired with a curated reference database, for species-level detection of helminths in sheep feces from three smallholder farms in central Chile. Forty-four fecal samples were first screened by conventional coproparasitology and coproculture, and parasite-positive material was then used for long-read sequencing. The work provides high-resolution molecular information on helminths infecting sheep in a region where such data were previously limited.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "244192ff87ff",
+      "title": "Synthetic Microbial Communities: Construction Strategies and Applications in Agriculture, Medicine, and Fermented Foods.",
+      "abstract": "Synthetic microbial communities (SynComs), constructed through the controlled assembly of at least two microbial strains with defined identities and evaluated for their collective functions or interactions among members, provide tractable models for investigating complex microbial systems and modulating target functions. Advances in microbial cultivation, multi-omics, and metabolic modeling have attracted increasing interest in the applications of SynComs in agriculture, medicine, and fermented foods. This review summarizes the design principles and top-down and bottom-up construction strategi",
+      "journal": "Foods (Basel, Switzerland)",
+      "doi": "10.3390/foods15234206",
+      "pmid": "43177490",
+      "first_author": "Chen X",
+      "pub_date": "2026-11-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Ffoods15234206",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Ffoods15234206"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177490/"
+        }
+      ],
+      "summary": "This review summarizes design principles and top-down and bottom-up construction strategies for synthetic microbial communities (SynComs), which are assembled from at least two defined microbial strains to model complex microbial systems and modulate target functions. It highlights how advances in microbial cultivation, multi-omics, and metabolic modeling are driving growing interest in SynCom applications across agriculture, medicine, and fermented foods.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "synthetic-biology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9abc424d46fd",
+      "title": "Shotgun metagenomics dataset of goat manure and maize rhizosphere from an integrated crop-livestock system.",
+      "abstract": "This data article describes paired-end shotgun metagenomic reads and processed annotation from 27 agricultural and environmental samples collected from a single integrated crop-livestock system in North-West Province, South Africa. The sampling set comprised 12 goat manure samples, 12 maize-rhizosphere composite soil samples from the integrated system, and 3 control rhizosphere soil samples collected from a field without livestock integration. Metagenomic DNA was extracted using the ZymoBIOMICS DNA Miniprep Kit, assessed with a Nanophotometer NP80 Touch, mechanically fragmented to an approxima",
+      "journal": "Data in brief",
+      "doi": "10.1016/j.dib.2026.113480",
+      "pmid": "43169583",
+      "first_author": "Babalola OO",
+      "pub_date": "2026-08-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dib.2026.113480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dib.2026.113480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169583/"
+        }
+      ],
+      "summary": "This data article reports paired-end shotgun metagenomic reads and processed annotations from 27 samples collected in an integrated crop-livestock system in South Africa, including 12 goat manure samples, 12 maize-rhizosphere soil samples, and 3 control rhizosphere soils from a field without livestock integration. DNA was extracted with a commercial kit and mechanically fragmented prior to sequencing. The dataset provides a resource for studying microbial communities in manure and rhizosphere soils under livestock integration.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "cbe225c7065d",
+      "title": "Dataset on bacterial community dynamics in Samia ricini (eri silk) pupae-based formulations with graded protein supplementation using 16S rRNA metagenome analysis.",
+      "abstract": "Bacterial communities associated with Samia ricini (eri silkworm) pupae-based formulations containing different levels of eri pupae protein powder were characterized using 16S rRNA gene amplicon sequencing. Four samples representing Formulation 1 (0%), Formulation 2 (10%), Formulation 3 (30%), and raw eri silkworm pupae were analyzed. The dataset describes the observed bacterial taxonomic composition and diversity patterns across these samples. As each formulation group was represented by a single sample, the findings are descriptive and exploratory and do not support statistical inference reg",
+      "journal": "Data in brief",
+      "doi": "10.1016/j.dib.2026.113496",
+      "pmid": "43169569",
+      "first_author": "Lalbiakmawia B",
+      "pub_date": "2026-08-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dib.2026.113496",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dib.2026.113496"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169569/"
+        }
+      ],
+      "summary": "This dataset characterizes bacterial community composition and diversity in Samia ricini (eri silkworm) pupae-based formulations with graded levels of eri pupae protein powder (0%, 10%, 30%) plus raw pupae, using 16S rRNA gene amplicon sequencing. The work provides descriptive, exploratory taxonomic and diversity profiles across the four samples. Because each formulation group had only a single sample, the findings do not support statistical inference.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "5e09e7fd66cb",
+      "title": "Reshaping the therapeutic paradigm of chronic kidney disease: a multi-omics perspective on the gut microbiota-metabolite-immunity axis.",
+      "abstract": "Chronic kidney disease (CKD) is a global health burden with complex pathogenesis and limited therapies, necessitating novel systems-level targets. The gut microbiota-metabolite-immunity axis has emerged as a critical framework for CKD pathophysiology. Integrating metagenomics, metabolomics, immunomics, and single-cell/spatial technologies, this review demonstrates how multi-omics uncovers functional microbial shifts, such as loss of SCFA-producing taxa and enrichment of uremic toxin synthesis pathways, and grades candidate targets along a continuum from association, through mechanistic plausib",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2001197",
+      "pmid": "43195632",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2001197",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2001197"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195632/"
+        }
+      ],
+      "summary": "This review synthesizes multi-omics evidence on the gut microbiota-metabolite-immunity axis in chronic kidney disease, highlighting functional microbial shifts such as loss of short-chain fatty acid-producing taxa and enrichment of uremic toxin synthesis pathways. It integrates metagenomics, metabolomics, immunomics, and single-cell/spatial technologies to grade candidate therapeutic targets along a continuum from association to mechanistic plausibility.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "155c6c22dbf3",
+      "title": "Integrated stool metagenomic and serum metabolomic profiling of Clostridioides difficile-associated inflammatory bowel disease.",
+      "abstract": "Symptoms of Clostridioides difficile infection and inflammatory bowel disease (IBD) flares overlap, while a positive nucleic acid amplification test for toxigenic C. difficile does not establish active toxin production. We investigated stool microbial and circulating molecular features associated with symptomatic toxigenic C. difficile detection in adults with IBD.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2001557",
+      "pmid": "43189838",
+      "first_author": "Xing W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2001557",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2001557"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189838/"
+        }
+      ],
+      "summary": "This study integrates stool metagenomic and serum metabolomic profiling to identify microbial and circulating molecular features associated with symptomatic toxigenic C. difficile detection in adults with inflammatory bowel disease. The work addresses the diagnostic challenge that C. difficile infection and IBD flares present with overlapping symptoms and that a positive nucleic acid amplification test does not confirm active toxin production.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "metabolomics",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "143b9caaa9dd",
+      "title": "Alterations in gut microbiota in kidney transplant recipients with COVID-19 infection.",
+      "abstract": "Kidney transplant recipients (KTRs) are vulnerable to severe COVID-19, but gut microbial features associated with active infection in this population remain incompletely characterized. This exploratory study compared gut microbial profiles between KTRs with active COVID-19 and uninfected KTRs and evaluated the within-cohort discriminatory performance of microbial signatures.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1956247",
+      "pmid": "43189207",
+      "first_author": "Wang Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1956247",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1956247"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189207/"
+        }
+      ],
+      "summary": "This exploratory study compared gut microbial profiles between kidney transplant recipients with active COVID-19 and uninfected recipients, aiming to characterize microbial features associated with infection in this vulnerable population. It also evaluated how well microbial signatures could discriminate between infected and uninfected individuals within the cohort.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "d217d0049b1e",
+      "title": "Understanding rubber soil microbiomes: dynamics and restoration perspectives.",
+      "abstract": "The cultivation of rubber (Hevea brasiliensis) and the processing of natural rubber (NR) are important economic opportunities supporting nearly 40 million people worldwide. The commercial benefit of rubber has led to an approximately 1.8-fold expansion of its cultivated area over the past three decades, converting natural forest into monoculture systems and raising concerns about soil degradation, biodiversity loss, and ecosystem sustainability. Long-term rubber monoculture can alter soil physicochemical properties, carbon and nitrogen cycling, and bacterial and fungal community composition. A",
+      "journal": "Frontiers in microbiomes",
+      "doi": "10.3389/frmbi.2026.2010081",
+      "pmid": "43178774",
+      "first_author": "Ahmed S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffrmbi.2026.2010081",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffrmbi.2026.2010081"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178774/"
+        }
+      ],
+      "summary": "This review examines how the expansion of rubber (Hevea brasiliensis) monoculture plantations affects soil microbiomes, including changes in soil physicochemical properties, carbon and nitrogen cycling, and bacterial and fungal community composition. It highlights concerns about soil degradation, biodiversity loss, and ecosystem sustainability arising from converting natural forest to monoculture systems, and discusses restoration perspectives.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e695bdb38c43",
+      "title": "Targeted metagenomic sequencing analysis of respiratory pathogen communities in Western Chongqing, China: roles of age, season, and ecological assembly processes.",
+      "abstract": "This study aims to characterize respiratory pathogen communities in western Chongqing using tNGS and to examine age and seasonal associations.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1929905",
+      "pmid": "43178194",
+      "first_author": "Deng M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1929905",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1929905"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178194/"
+        }
+      ],
+      "summary": "This study uses targeted next-generation sequencing (tNGS) to characterize respiratory pathogen communities in western Chongqing, China, and examines how age and season relate to pathogen community composition. It also considers ecological assembly processes in shaping these communities.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "90a418558e1b",
+      "title": "Phylogeny-informed reclassification and lineage-specific quantification reveal the ecological niche of Candidatus Nitrosomaritimum in coastal wetlands.",
+      "abstract": "Candidatus Nitrosomaritimum is a widespread genus of ammonia-oxidizing archaea (AOA) in coastal and marine sediments. However, its ecological distribution remains poorly resolved because it is not represented as a distinct genus in the widely used 16S rRNA gene reference databases, and lineage-specific quantification tools are lacking. Here, we combined 16S ribosomal RNA (rRNA) gene sequences from the SILVA rRNA sequence database with those extracted from reference genomes and metagenome-assembled genomes in the Genome Taxonomy Database (GTDB) to reconstruct a refined phylogeny of the family N",
+      "journal": "ISME communications",
+      "doi": "10.1093/ismeco/ycag340",
+      "pmid": "43169960",
+      "first_author": "Zhao Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fismeco%2Fycag340",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fismeco%2Fycag340"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169960/"
+        }
+      ],
+      "summary": "The authors reconstructed a refined phylogeny of the ammonia-oxidizing archaea family containing Candidatus Nitrosomaritimum by combining SILVA 16S rRNA sequences with those from GTDB reference genomes and metagenome-assembled genomes, addressing its absence as a distinct genus in common 16S databases. They developed lineage-specific quantification tools and used them to characterize the ecological niche of this genus in coastal wetlands.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "database"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "261b57a97c8e",
+      "title": "Traditional Chinese medicine syndrome phenotypes, microbial function and precision immunometabolism in ulcerative colitis.",
+      "abstract": "Ulcerative colitis (UC) can look similar in clinic while differing in epithelial injury, microbial function, metabolite exposure and immune activation. Microbiome studies commonly report taxonomic associations; traditional Chinese medicine (TCM) studies more often report syndrome classifications or treatment outcomes. A causal account connecting these findings to mucosal biology is still lacking. We examine whether TCM syndrome phenotypes can serve as clinical priors, with microbial functions and metabolites linking them to mucosal immune endotypes and, ultimately, treatment response. We cover",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2036108",
+      "pmid": "43169510",
+      "first_author": "Sun Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2036108",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2036108"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169510/"
+        }
+      ],
+      "summary": "This review examines whether traditional Chinese medicine (TCM) syndrome phenotypes in ulcerative colitis can act as clinical priors, with microbial functions and metabolites linking them to mucosal immune endotypes and treatment response. It argues that a causal account connecting taxonomic microbiome associations and TCM syndrome classifications to mucosal biology is still lacking, and proposes an immunometabolic framework to bridge these domains.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9888ed932c6e",
+      "title": "Comorbidity-associated lung microbiome dysbiosis and inflammation- and cytotoxicity-associated transcript changes in pediatric pneumonia.",
+      "abstract": "Comorbidities are common in children with pneumonia and are linked to poorer outcomes, yet their impact on the lung microbiome and local immune defense remains largely unexplored.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1953436",
+      "pmid": "43168667",
+      "first_author": "Ma X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1953436",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1953436"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168667/"
+        }
+      ],
+      "summary": "This study examines how comorbidities in children with pneumonia relate to changes in the lung microbiome and to transcript-level changes associated with inflammation and cytotoxicity. The authors frame this as an underexplored area, noting that comorbidities are common in pediatric pneumonia and linked to poorer outcomes, but their effects on the lung microbiome and local immune defense are largely unknown.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "transcriptomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9e52a17547a3",
+      "title": "Mixed probiotic treatment is associated with improved stool hydration and carmine-red-stool latency in loperamide-treated mice.",
+      "abstract": "Loperamide-associated constipation and probiotic effects are often assessed using stool phenotypes, fecal short-chain fatty acids (SCFAs), and microbiome readouts. We re-examined a five-group mouse experiment after reconciling original animal records with analysis tables.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1961245",
+      "pmid": "43168553",
+      "first_author": "Zeng X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1961245",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1961245"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168553/"
+        }
+      ],
+      "summary": "This study re-examined a five-group mouse experiment on loperamide-induced constipation after reconciling original animal records with analysis tables. It reports that mixed probiotic treatment is associated with improved stool hydration and carmine-red-stool latency in loperamide-treated mice, assessed alongside stool phenotypes, fecal short-chain fatty acids, and microbiome readouts.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "68930ca26c60",
+      "title": "Identification and profiling of gastrointestinal mucosal microbiota across different gastrointestinal microhabitats in a cohort of 186 patients with gastrointestinal cancer.",
+      "abstract": "The anatomical continuity of the gastrointestinal tract and processes like intestinal metaplasia are thought to shape the tumor-specific mucosal microbiota in gastric cancer (GC) and colorectal cancer (CRC). Although overlapping microbial OTUs-including similar oral-derived taxa-have been observed, systematic comparisons to identify cancer-type-specific microbial signatures remain lacking.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1897778",
+      "pmid": "43157172",
+      "first_author": "Peng Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1897778",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1897778"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43157172/"
+        }
+      ],
+      "summary": "This study characterizes the mucosal microbiota across different gastrointestinal microhabitats in a cohort of 186 patients with gastric or colorectal cancer, aiming to identify cancer-type-specific microbial signatures. The authors note that anatomical continuity and processes like intestinal metaplasia may shape tumor-specific mucosal communities, and that systematic comparisons between GC and CRC are lacking despite overlapping OTUs including oral-derived taxa.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "cancer"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "70cf998f8624",
+      "title": "Host-driven ecological organization of the salivary microbiome across pregnancy, metabolic and periodontal phenotypes.",
+      "abstract": "The salivary microbiome reflects oral and systemic physiology, but the ecological principles governing its assembly remain unclear. This study integrates network analysis and neutral community modelling to interpret microbial community organization, host associations, and assembly processes.",
+      "journal": "Journal of oral microbiology",
+      "doi": "10.1080/20002297.2026.2756133",
+      "pmid": "43141939",
+      "first_author": "Balan P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F20002297.2026.2756133",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F20002297.2026.2756133"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141939/"
+        }
+      ],
+      "summary": "This study applies network analysis and neutral community modelling to the salivary microbiome to examine how microbial community organization and assembly processes relate to host factors across pregnancy, metabolic, and periodontal phenotypes. The work aims to clarify the ecological principles governing salivary microbiome assembly and its associations with host physiology.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "network-analysis",
+        "metagenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8a12d2c1843b",
+      "title": "Virus-associated DNA sequences in the gut metagenome of the citrus root weevil Diaprepes abbreviatus reveal Eupolintoviridae and Caudoviricetes as predominant groups.",
+      "abstract": "The citrus root weevil (Diaprepes abbreviatus) is a major agricultural pest affecting citrus and other crops in the Caribbean and southern United States. While previous studies have characterized the gut bacterial microbiome of D. abbreviatus, little is known about virus-associated DNA sequences in its gut metagenome. Here, we present a preliminary analysis of virus-associated DNA sequences within the gut metagenome of D. abbreviatus, aimed at identifying taxonomic diversity and putative functional sequences. Adult gut samples were sequenced, assembled, and analyzed using geNomad and Cenote-Ta",
+      "journal": "FEMS microbes",
+      "doi": "10.1093/femsmc/xtag058",
+      "pmid": "43141861",
+      "first_author": "Santiago-Rodriguez TM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Ffemsmc%2Fxtag058",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Ffemsmc%2Fxtag058"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141861/"
+        }
+      ],
+      "summary": "This study provides a preliminary characterization of virus-associated DNA sequences in the gut metagenome of the citrus root weevil, an important agricultural pest. Using geNomad and Cenote-Taker for analysis, the authors identify Eupolintoviridae and Caudoviricetes as the predominant viral groups present in the weevil gut. The work expands on prior bacterial microbiome studies by adding a viral dimension to the gut metagenome of this pest.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8f8154b0fb73",
+      "title": "Tree-based machine learning prioritizes candidate viral sequences in human plasma metagenomic dark matter.",
+      "abstract": "Emerging and neglected viral diseases often circulate silently, remaining undetected by conventional surveillance systems, particularly when associated with unknown or genetically divergent agents. Metagenomic sequencing has become a powerful tool for the untargeted detection of viruses in clinical samples. However, a substantial fraction of metagenomic sequences remains taxonomically unclassified, commonly referred to as viral \"dark matter\", owing to the extensive genetic diversity of viruses and limitations of current reference databases and reference-based taxonomic classification methods.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1937919",
+      "pmid": "43140744",
+      "first_author": "de Campos GM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1937919",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1937919"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140744/"
+        }
+      ],
+      "summary": "This paper applies tree-based machine learning to prioritize candidate viral sequences among taxonomically unclassified \"dark matter\" reads from human plasma metagenomic data. The approach aims to surface potentially novel or divergent viral agents that conventional reference-based classification methods miss.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "machine-learning",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "4eb40abb0997",
+      "title": "Carnosic acid mitigates high-fat-diet-induced obesity in mice associated with remodeling of the gut microbiota-SCFA-hepatic axis: an integrated multi-omics study.",
+      "abstract": "Carnosic acid (CA) is a phenolic diterpene, mainly introduced into the human diet through culinary herbs and functional foods. CA exhibits a broad spectrum of pharmacological activities, including antioxidant, anti-inflammatory, antimicrobial, neuroprotective, and anticancer properties. Despite these promising activities, CA has also been reported in some studies to possess anti-obesity activity; however, systematic research on its anti-obesity efficacy and mechanism of action is still lacking.",
+      "journal": "Frontiers in nutrition",
+      "doi": "10.3389/fnut.2026.2023371",
+      "pmid": "43190013",
+      "first_author": "Li X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnut.2026.2023371",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnut.2026.2023371"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190013/"
+        }
+      ],
+      "summary": "This study investigates whether carnosic acid (CA), a dietary phenolic diterpene found in culinary herbs, can reduce high-fat-diet-induced obesity in mice and how it acts through the gut microbiota, short-chain fatty acids (SCFAs), and liver. Using an integrated multi-omics approach, the authors report that CA mitigates obesity in association with remodeling of this gut microbiota-SCFA-hepatic axis.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiome",
+        "metabolomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "5648be182484",
+      "title": "The oral resistome: sampling frames, surveillance blind spots, and what a national probability sample would resolve.",
+      "abstract": "The oral cavity carries a large and diverse pool of antimicrobial resistance genes, and dentistry accounts for a substantial share of outpatient antibiotic prescribing. Studies to date have found resistance genes in every population examined, and where comparisons have been made, carriage differs by country, by age and by periodontal status. Determinants at the population level have not been identified, because previous studies depended on non-representative designs such as clinical series, volunteer groups, cohorts assembled for other purposes, twin cohorts, single institutions or sequence re",
+      "journal": "Frontiers in oral health",
+      "doi": "10.3389/froh.2026.2010248",
+      "pmid": "43189759",
+      "first_author": "Al-Soneidar WA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffroh.2026.2010248",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffroh.2026.2010248"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189759/"
+        }
+      ],
+      "summary": "This paper argues that the oral cavity harbors a large, diverse pool of antimicrobial resistance genes and that dentistry contributes substantially to outpatient antibiotic prescribing, yet existing studies rely on non-representative sampling designs (clinical series, volunteers, convenience cohorts) that cannot identify population-level determinants. The authors highlight surveillance blind spots and propose that a national probability sample would resolve these gaps by enabling generalizable estimates of resistome carriage across countries, ages, and periodontal status.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "58cce79ac72f",
+      "title": "16S rRNA gene amplicon sequencing: reference materials, quality control, and harmonization in microbiome research.",
+      "abstract": "Bacterial 16S rRNA gene amplicon sequencing is the predominant method for characterizing microbial community structure in clinical, environmental, and industrial microbiomes. Yet the field lacks universally adopted reference standards and harmonized quality control metrics, so equivalent specimens processed in different laboratories yield systematically discordant taxonomic profiles. This discordance arises from pre-analytical variables (collection, preservation, transport, storage), analytical variables (DNA extraction, primer selection, amplicon region, sequencing platform), and post-analyti",
+      "journal": "Frontiers in microbiomes",
+      "doi": "10.3389/frmbi.2026.2022224",
+      "pmid": "43178942",
+      "first_author": "Saeed MI",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffrmbi.2026.2022224",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffrmbi.2026.2022224"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178942/"
+        }
+      ],
+      "summary": "This review addresses the lack of universal reference standards and harmonized quality control metrics in bacterial 16S rRNA gene amplicon sequencing, which causes equivalent specimens processed in different laboratories to yield systematically discordant taxonomic profiles. It catalogs the sources of this discordance across pre-analytical variables (collection, preservation, transport, storage), analytical variables (DNA extraction, primer selection, amplicon region, sequencing platform), and post-analytical factors, and discusses reference materials and harmonization strategies for microbiome research.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3bea0652bb8f",
+      "title": "Oral microbiome dysbiosis: a potential non-invasive correlate of premature ejaculation.",
+      "abstract": "To characterize alterations in the oral microbiota of patients with premature ejaculation (PE) and to evaluate the potential of oral microbial markers as a non-invasive indicator for PE.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1916051",
+      "pmid": "43178041",
+      "first_author": "Qiao Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1916051",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1916051"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178041/"
+        }
+      ],
+      "summary": "This study characterizes alterations in the oral microbiota of patients with premature ejaculation (PE) and evaluates whether oral microbial markers could serve as a non-invasive indicator for the condition. The abstract reports only the study's aims, without presenting specific findings or results.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "metagenomics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "559d2dd7bb15",
+      "title": "The gut microbiome-mucosal immune interface in Crohn's disease: a narrative review of selected compartments and pathways.",
+      "abstract": "Crohn's disease (CD) involves interactions between microbial communities, the epithelial barrier, and mucosal immunity that vary along the intestine. We conducted a structured narrative review using a discovery library from PubMed and Web of Science searches with an original cutoff of July 20, 2026, supplemented by targeted source additions during peer review. Sources were selected for their relevance to anatomical site, microbial function, host response, and study design, rather than through exhaustive eligibility screening. Bacterial dysbiosis has the broadest human evidence, while fungal an",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1976514",
+      "pmid": "43169504",
+      "first_author": "Liu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1976514",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1976514"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169504/"
+        }
+      ],
+      "summary": "This narrative review examines how gut microbial communities, the epithelial barrier, and mucosal immunity interact along different regions of the intestine in Crohn's disease. The authors report that bacterial dysbiosis has the strongest human evidence among the microbial compartments reviewed, while evidence for other compartments such as fungi is more limited. The review is structured around anatomical site, microbial function, host response, and study design rather than exhaustive systematic screening.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "5901c5c6fbe2",
+      "title": "Transcriptomic and microbiomic profiling reveals candidate genes and microbes associated with basal cell carcinoma.",
+      "abstract": "Concurrent analysis of the transcriptome and microbiome in basal cell carcinoma (BCC) has not been reported. Therefore, we sequenced the transcriptome and microbiome and explored their molecular mechanisms in BCC.",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.1994425",
+      "pmid": "43164052",
+      "first_author": "Wei F",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.1994425",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.1994425"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43164052/"
+        }
+      ],
+      "summary": "This study reports the first concurrent profiling of both the transcriptome and microbiome in basal cell carcinoma (BCC), sequencing both to explore their molecular mechanisms. The authors identify candidate genes and microbes associated with BCC, though the abstract provides no specific findings or results.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiome",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e9b7453e6e35",
+      "title": "Comparison of Uterine and Vaginal Microbiota and Antimicrobial Resistance Profiles in Bitches and Queens With Pyometra.",
+      "abstract": "This study aimed to compare bacterial isolates and antimicrobial susceptibility patterns between vaginal and endometrial samples from bitches and queens with pyometra and to assess the agreement between culture findings from the two sampling sites.",
+      "journal": "Veterinary medicine international",
+      "doi": "10.1155/vmi/7484329",
+      "pmid": "43163491",
+      "first_author": "Martins J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fvmi%2F7484329",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fvmi%2F7484329"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163491/"
+        }
+      ],
+      "summary": "This study compares bacterial isolates and antimicrobial susceptibility patterns between vaginal and endometrial samples from bitches and queens with pyometra, and assesses how well culture findings from the two sampling sites agree. The aim is to determine whether vaginal sampling can reliably reflect uterine infection and resistance profiles in these animals.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e8ed55a21f61",
+      "title": "Mapping the microbiota-gut-brain axis in comorbid functional bowel disorders and anxiety/depression: a bibliometric analysis.",
+      "abstract": "Functional bowel disorders (FBDs) frequently coexist with anxiety and depression. Accumulating evidence links this clinical overlap to the microbiota-gut-brain axis. Despite a rapidly expanding volume of literature, a comprehensive quantitative evaluation of this interdisciplinary field remains lacking. This study aims to evaluate the evolutionary trajectory, current research hotspots, and specific molecular mechanisms underlying these comorbid conditions.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2034621",
+      "pmid": "43162927",
+      "first_author": "Qu S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2034621",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2034621"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162927/"
+        }
+      ],
+      "summary": "This bibliometric analysis aims to quantitatively map the literature on the microbiota-gut-brain axis in comorbid functional bowel disorders and anxiety/depression. It seeks to characterize the field's evolutionary trajectory, current research hotspots, and the molecular mechanisms proposed to underlie these comorbid conditions. The study addresses the lack of a comprehensive quantitative evaluation of this rapidly expanding interdisciplinary area.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4c03388598f1",
+      "title": "Vaginal microbiome alterations associated with HPV infection and cervical dysplasia in apparently healthy Togolese women.",
+      "abstract": "Persistent high-risk human papillomavirus (HR-HPV) infection is the main cause of cervical cancer; however, the role of vaginal microbiome dysbiosis in HPV positivity and cervical dysplasia remains poorly characterized in sub-Saharan Africa. This study examined cervicovaginal microbiome profiles associated with HR-HPV infection and cervical dysplasia among apparently healthy women in Togo.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1804079",
+      "pmid": "43162849",
+      "first_author": "Kamassa EH",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1804079",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1804079"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162849/"
+        }
+      ],
+      "summary": "This study examined cervicovaginal microbiome profiles in apparently healthy Togolese women to assess associations with high-risk HPV infection and cervical dysplasia. It addresses a poorly characterized question about vaginal microbiome dysbiosis and HPV-related cervical disease in sub-Saharan Africa.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7a641294dda1",
+      "title": "A machine learning-based subtyping method of pancreatic ductal adenocarcinoma by tumor microbiome and transcriptional expression.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal cancer, characterized by distinct molecular subtypes with varying prognoses. Recent advances have highlighted the role of the microbiome in modulating the tumor microenvironment and influencing cancer progression. Microbial abundance is associated with the malignancy of PDAC and can influence the inflammatory, immune, and metabolic responses in the tumor microenvironment, leading to changes in tumor gene expression patterns. This, in turn, reveals the molecular characteristics, subtype differences, and interactions within the tumor mic",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.1951823",
+      "pmid": "43162618",
+      "first_author": "Cui E",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.1951823",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.1951823"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162618/"
+        }
+      ],
+      "summary": "This study presents a machine learning-based method for subtyping pancreatic ductal adenocarcinoma (PDAC) by integrating tumor microbiome data with transcriptional expression profiles. The approach leverages the known influence of microbial abundance on tumor microenvironment inflammation, immunity, and metabolism to reveal molecular subtype differences and interactions within the tumor. The work aims to improve PDAC subtype classification by combining microbial and gene expression features.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "microbiome",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "7ce0445ff5ae",
+      "title": "Toward microbiome-driven precision periodontal medicine: integrating multi-omics profiling, host-microbiome interactions, and personalized therapeutic strategies.",
+      "abstract": "Periodontitis is a heterogeneous microbiome-driven inflammatory disease in which patients receiving comparable therapeutic interventions frequently exhibit different clinical outcomes. This biological variability highlights the need to move beyond severity-based classification toward precision periodontal medicine approaches that integrate microbial ecology, host response, metabolic activity, and longitudinal treatment trajectories. Recent advances in multi-omics technologies, including metagenomics, metabolomics, proteomics, and host-response profiling, have enabled high-resolution characteri",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1972864",
+      "pmid": "43157307",
+      "first_author": "Su G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.1972864",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.1972864"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43157307/"
+        }
+      ],
+      "summary": "This review argues that periodontitis is a heterogeneous, microbiome-driven inflammatory disease in which patients with similar severity respond differently to the same treatments, motivating a shift from severity-based classification to precision periodontal medicine. It highlights how multi-omics technologies—metagenomics, metabolomics, proteomics, and host-response profiling—enable high-resolution characterization of microbial ecology, host response, and metabolic activity to guide personalized therapeutic strategies.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5ed83d74e772",
+      "title": "Impact of Probiotic Supplementation in Oral Wound Healing: A Systematic Review.",
+      "abstract": "Postoperative pain, swelling, and functional limitations are frequent after oral surgery and may impair postoperative recovery and quality of life. Increasing evidence suggests that the oral microbiota influences wound healing and inflammatory responses. Probiotics may modulate microbial balance and host immunity, and have been proposed as adjunctive therapies. This systematic review evaluated randomized controlled trials investigating probiotic administration for improving oral surgical wound-healing and postoperative outcomes.",
+      "journal": "International journal of dentistry",
+      "doi": "10.1155/ijod/8426293",
+      "pmid": "43156902",
+      "first_author": "Marchio V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fijod%2F8426293",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fijod%2F8426293"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156902/"
+        }
+      ],
+      "summary": "This systematic review evaluated randomized controlled trials on probiotic supplementation as an adjunct to improve oral surgical wound healing and postoperative outcomes such as pain, swelling, and functional limitations. The rationale is that probiotics may modulate the oral microbiota and host immune responses, which influence wound healing and inflammation.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    }
+  ]
+}

@@ -1,0 +1,1551 @@
+{
+  "channel": "single-cell-omics",
+  "generated_at": "2026-12-18T22:33:01.344908",
+  "count": 47,
+  "papers": [
+    {
+      "id": "33fdd5cf8c63",
+      "title": "Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system.",
+      "abstract": "The autonomic nervous system actively regulates peripheral inflammation, but whether it shapes antiviral immunity within the central nervous system (CNS) remains poorly defined. To address this, mice underwent a left cervical vagotomy (VGX) prior to intracranial infection with the neurotropic JHM strain of mouse hepatitis virus (JHMV). VGX resulted in increased viral burden despite reduced expression of inflammatory mediators, including Ifng, Cxcl9, and Cxcl10. This was accompanied by diminished accumulation and effector function of virus-specific CD8+ T cells within the brain. Spatial transcr",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2622280123",
+      "pmid": "43191625",
+      "first_author": "Murray K",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2622280123",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2622280123"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191625/"
+        }
+      ],
+      "summary": "In mice, severing the left cervical vagus nerve before intracranial infection with a neurotropic coronavirus increased viral burden in the brain despite lower expression of inflammatory mediators such as Ifng, Cxcl9, and Cxcl10. Vagotomy also reduced the accumulation and effector function of virus-specific CD8+ T cells in the brain, suggesting vagal regulation of adrenergic tone supports effective antiviral immunity in the central nervous system.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "neuroscience",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "fb3f6d8ce410",
+      "title": "Categorization and analysis of 16 computational methods for estimating cell potency from single-cell RNA-seq data.",
+      "abstract": "Inferring hidden cellular dynamics from static single-cell RNA sequencing (scRNA-seq) data remains a critical challenge. Beyond pseudotime trajectories and RNA velocities, cell potency provides another perspective by estimating cellular differentiation potential from gene expression levels. We review 16 computational methods that define cell potency under different, sometimes contrasting, assumptions. On the basis of how they summarize gene expression into a potency measure, we categorize them into average-based, entropy-based, and knowledge-based methods. Using a unified set of mathematical n",
+      "journal": "Cell systems",
+      "doi": "10.1016/j.cels.2026.101762",
+      "pmid": "42956748",
+      "first_author": "Wang Q",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cels.2026.101762",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cels.2026.101762"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42956748/"
+        }
+      ],
+      "summary": "This review categorizes 16 computational methods for estimating cell potency (differentiation potential) from static single-cell RNA-seq data into average-based, entropy-based, and knowledge-based approaches. The authors analyze these methods under a unified mathematical framework, highlighting their differing and sometimes contrasting assumptions about how gene expression reflects cellular differentiation potential.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "45ba42cf9cb3",
+      "title": "CardioVerse: An AI-Assisted Integrative Cardiac Multi-Omics Database.",
+      "abstract": "The heart undergoes extensive molecular and cellular remodeling across development, aging, and disease, yet the resulting multi-omics data remain scattered across modalities and platforms, limiting the exploration of cardiac regulatory programs across multiple omics modalities. Here we present CardioVerse, an AI-assisted integrative cardiac multi-omics database that unifies eight modalities (single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, TF ChIP-seq, histone ChIP-seq, ATAC-seq, proteomics, and metabolomics) across four species within a unified platform for data exploration and ana",
+      "journal": "Protein & cell",
+      "doi": "10.1093/procel/pwag086",
+      "pmid": "43179219",
+      "first_author": "Xu P",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fprocel%2Fpwag086",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fprocel%2Fpwag086"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179219/"
+        }
+      ],
+      "summary": "CardioVerse is an AI-assisted database that integrates eight cardiac omics modalities—including single-cell and bulk RNA-seq, spatial transcriptomics, ChIP-seq, ATAC-seq, proteomics, and metabolomics—across four species into a single platform. It is designed to enable exploration of cardiac regulatory programs across multiple omics layers during heart development, aging, and disease.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "multi-omics",
+        "transcriptomics",
+        "epigenomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d3ce0c09c6dd",
+      "title": "GM-CSF regulates conserved ILC-like transcriptional states and myeloid signaling during ulceration in Crohn's disease.",
+      "abstract": "Macrophage (M-), granulocyte (G-), and granulocyte-macrophage (GM-) colony-stimulating factors (CSFs) regulate myeloid cell function, yet their relative roles during inflammation remain poorly defined. To uncover how CSFs shape spatial immune niches in Crohn's disease, we performed Xenium single-cell spatial transcriptomics on ileal tissues, revealing cell-type-specific expression and source-target interactions for each CSF. GM-CSF, unlike M-CSF or G-CSF, was locally enriched in ulcerated regions where lymphocytes adjacent to macrophage aggregates signaled through STAT5 phosphorylation. To stu",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.110437",
+      "pmid": "43170263",
+      "first_author": "Morrison JK",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.110437",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.110437"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170263/"
+        }
+      ],
+      "summary": "Using Xenium single-cell spatial transcriptomics on ileal tissue from Crohn's disease patients, the authors mapped cell-type-specific expression and source-target interactions for M-, G-, and GM-CSF. GM-CSF, unlike the other CSFs, was locally enriched in ulcerated regions, where lymphocytes adjacent to macrophage aggregates signaled via STAT5 phosphorylation. The work links GM-CSF to conserved ILC-like transcriptional states and myeloid signaling in ulceration.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "single-cell",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3995d3b10732",
+      "title": "A versatile set of computational tools for inference of genetic ancestry from human molecular data.",
+      "abstract": "Molecular properties of human diseases and conditions often exhibit dependence on the genetic ancestry of the donor. In order to make more human molecular data available for ancestry-informed research, we developed a computational framework termed Robust Ancestry Inference using Data Synthesis (RAIDS) for inference of genetic ancestry from sequence data that pose challenges to genotyping. The data-synthesis procedure, underlying RAIDS, makes it a unique tool capable of rigorously assessing and optimizing the accuracy of inference for each individual molecular profile, with no resort to cohort ",
+      "journal": "bioRxiv : the preprint server for biology",
+      "doi": "10.64898/2026.10.09.758080",
+      "pmid": "42999047",
+      "first_author": "Belleau P",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.10.09.758080",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.10.09.758080"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42999047/"
+        }
+      ],
+      "summary": "The authors present RAIDS (Robust Ancestry Inference using Data Synthesis), a computational framework for inferring genetic ancestry from human molecular data that is difficult to genotype. A data-synthesis procedure lets the tool rigorously assess and optimize inference accuracy for each individual molecular profile without relying on cohort-level information.",
+      "significance": "Medium",
+      "tags": [
+        "population-genetics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "431971ec7bd6",
+      "title": "A systematic cross-modal approach identifies astrocytic VCAM1 as a regulator of hippocampal synapse development.",
+      "abstract": "Astrocyte-mediated cell-cell interactions at synapses are essential for circuit formation, but how they regulate synapse development remains incompletely characterized. Here, we take a systematic cross-modal approach to identify uncharacterized astrocytic cell-surface proteins (CSPs) at the hippocampal tripartite synapse. Combining single-cell spatial transcriptomics targeting a previous hippocampal synaptic dataset with systematic antibody-based profiling establishes GPR37L1, HepaCAM, and VCAM1 as astrocytic perisynaptic CSPs. Mapping synaptic interaction partners using affinity purification-",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118456",
+      "pmid": "43159249",
+      "first_author": "Geyskens C",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118456",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118456"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159249/"
+        }
+      ],
+      "summary": "Using a cross-modal approach combining single-cell spatial transcriptomics with antibody-based profiling, the authors identified GPR37L1, HepaCAM, and VCAM1 as astrocytic cell-surface proteins localized at hippocampal perisynaptic sites. Affinity purification mapping of synaptic interaction partners further implicated astrocytic VCAM1 as a regulator of hippocampal synapse development.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "single-cell",
+        "neuroscience"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "4c7c240651a8",
+      "title": "Navigating the Molecular Trajectory of MASLD From Foundational Microarrays to Single-Cell and Spatially Resolved Multi-Omics.",
+      "abstract": "Transcriptomic profiling has reshaped metabolic dysfunction-associated steatotic liver disease (MASLD) from a predominantly histological concept into a dynamic molecular spectrum. In this structured scoping review reported in accordance with the PRISMA Extension for Scoping Reviews (PRISMA-ScR), we synthesize 71 curated public transcriptomic dataset entries (representing 63 independent biological cohort groups across 62 primary studies) spanning microarrays, bulk RNA sequencing (RNA-seq), single-cell/single-nucleus RNA sequencing (sc/snRNA-seq), and spatially resolved multi-omics, appraised us",
+      "journal": "The Kaohsiung journal of medical sciences",
+      "doi": "10.1002/kjm2.70329",
+      "pmid": "43157926",
+      "first_author": "Li WC",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fkjm2.70329",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fkjm2.70329"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43157926/"
+        }
+      ],
+      "summary": "This scoping review synthesizes 71 curated public transcriptomic dataset entries from 62 primary studies to chart how transcriptomic profiling has reframed MASLD from a histological concept into a dynamic molecular spectrum. It spans technologies from microarrays and bulk RNA-seq to single-cell/single-nucleus RNA-seq and spatially resolved multi-omics.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "d4b33e04a743",
+      "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer.",
+      "abstract": "Charged multivesicular body protein 2 A (CHMP2A), a component of the endosomal sorting complex required for transport III (ESCRT-III), participates in membrane remodeling and vesicle trafficking. However, its pan-cancer relevance and association with the tumor immune microenvironment remain incompletely understood.",
+      "journal": "BMC medical genomics",
+      "doi": "10.1186/s12920-026-02546-9",
+      "pmid": "43188214",
+      "first_author": "Tan Q",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12920-026-02546-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12920-026-02546-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188214/"
+        }
+      ],
+      "summary": "This study integrates pan-cancer and spatial transcriptomic data to investigate CHMP2A, an ESCRT-III component involved in membrane remodeling and vesicle trafficking, and its relationship to the tumor immune microenvironment. The authors suggest that CHMP2A plays context-dependent roles across cancer types, though the abstract does not report specific findings.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "spatial-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "609474c668f2",
+      "title": "MuSpec: an unsupervised multi-scale spatial-niche encoder recovers conserved granuloma niches and generates computational host-directed repurposing hypotheses in human pulmonary tuberculosis.",
+      "abstract": "Tuberculosis (TB) granulomas are spatially organised host-pathogen structures, and the spatial arrangement of immune and stromal cells within the granuloma shapes disease outcome. Spatial transcriptomics can now resolve these structures at single-cell resolution, but most spatial-niche models have been developed and validated on tumour tissue. There is a shortage of unsupervised methods benchmarked on infectious-disease granulomas, and little evidence on how such niche models behave under input noise, missing modalities, and cross-sample transfer-the conditions that decide whether a niche atla",
+      "journal": "Journal of translational medicine",
+      "doi": "10.1186/s12967-026-09276-7",
+      "pmid": "43167860",
+      "first_author": "Gou Y",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12967-026-09276-7",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12967-026-09276-7"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167860/"
+        }
+      ],
+      "summary": "MuSpec is an unsupervised multi-scale spatial-niche encoder designed for spatial transcriptomics of infectious-disease tissue, specifically human pulmonary tuberculosis granulomas. It recovers conserved granuloma niches and uses them to generate computational host-directed drug repurposing hypotheses. The authors also evaluate the model's robustness to input noise, missing modalities, and cross-sample transfer.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "e0baa2779994",
+      "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data.",
+      "abstract": "Several different methods exist for multimodal integration of single cell RNA-seq (scRNA-seq) and chromatin accessibility (scATAC-seq) data. However, these methods either suffer from quadratic memory and runtime complexity, which hinders their applicability to large datasets, or trade off geometric fidelity for efficiency, which limits performance when modalities have disjoint features. Consequently, there is no existing framework that simultaneously preserves manifold structure and scales to organism-wide multimodal single cell datasets.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag883",
+      "pmid": "43146817",
+      "first_author": "Bhattaram S",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag883",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag883"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146817/"
+        }
+      ],
+      "summary": "The authors introduce scSAGA, a method for integrating multimodal single-cell data (scRNA-seq and scATAC-seq) based on sampled Gromov-Wasserstein optimal transport. The approach aims to overcome the quadratic memory and runtime complexity of existing methods while preserving manifold structure, enabling scaling to organism-wide datasets even when modalities have disjoint features.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "012978d94bc6",
+      "title": "Integrative Pan-Cancer Transcriptomic Analysis Links an Itaconate-Associated Macrophage Program to Immune Dysfunction.",
+      "abstract": "Tumor-associated macrophages (TAMs) are pivotal regulators of the tumor immune microenvironment, and their metabolic reprogramming impacts cancer progression and therapy responses. Itaconate, a TCA (tricarboxylic acid) cycle-derived metabolite synthesized by IRG1/ACOD1, is a key immunometabolite in macrophages. However, the pan-cancer landscape of macrophage-mediated itaconate metabolism and its clinical relevance remain unclear. We integrated scRNA-seq data from 135 human datasets covering 40 tumor categories (approximately 4.26 million cells) to profile itaconate-associated transcriptional p",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310989",
+      "pmid": "43176426",
+      "first_author": "Liu C",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310989",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310989"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176426/"
+        }
+      ],
+      "summary": "This pan-cancer integrative analysis of single-cell RNA-seq data from 135 datasets (~4.26 million cells across 40 tumor types) profiles itaconate-associated transcriptional programs in tumor-associated macrophages. The authors link an itaconate-associated macrophage program to immune dysfunction in the tumor microenvironment, highlighting IRG1/ACOD1-mediated itaconate metabolism as a clinically relevant immunometabolic axis.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "cancer",
+        "immunology",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "ffe499f4f046",
+      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK+ Macrophages as a Potential Therapeutic Target.",
+      "abstract": "Gastric cancer (GC) exhibits high heterogeneity that complicates patient stratification and treatment strategy. In this study, we developed POST (Precision Oncology guided by Single-cell Techniques), a multimodal framework integrating single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathological image to link patient stratification with therapeutic target prioritization. Leveraging the diagnostic counterpart of POST, patients are stratified into low-risk (LR) and high-risk (HR) subgroups by gene expression profiles, with distinct survival outcomes. The HR group has low sensi",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79130",
+      "pmid": "43128208",
+      "first_author": "Chen S",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79130",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79130"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43128208/"
+        }
+      ],
+      "summary": "The authors present POST, a multimodal framework that integrates single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathology images to stratify gastric cancer patients into low- and high-risk subgroups with distinct survival outcomes. Applying this framework, they identify MERTK+ macrophages as a potential therapeutic target in the high-risk group.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "cancer",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f746512bd80",
+      "title": "Cross-Disease Single-Nucleus and Spatial Transcriptomics Identify Partially Shared ISR-Associated Lipid-Remodeling Microglial Features in Alzheimer's and Parkinson's Diseases.",
+      "abstract": "Alzheimer's disease (AD) and Parkinson's disease (PD) arise from distinct proteinopathies but may share microglial stress and lipid-remodeling features. We integrated human single-nucleus RNA sequencing, spatial transcriptomics, chromatin accessibility, bulk transcriptomics, and genetic datasets to investigate an integrated stress response (ISR)-associated microglial state. Across 3936 shared genes, donor-paired state signatures showed modest concordance (Spearman ρ = 0.210), retained after excluding state-defining genes. Definition-excluded module analyses identified overlapping functional fe",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310960",
+      "pmid": "43176399",
+      "first_author": "Zhang G",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310960",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310960"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176399/"
+        }
+      ],
+      "summary": "This study integrates human single-nucleus RNA-seq, spatial transcriptomics, chromatin accessibility, bulk transcriptomics, and genetic data to test whether Alzheimer's and Parkinson's disease share an integrated stress response (ISR)-associated microglial state with lipid-remodeling features. Across 3936 shared genes, donor-paired state signatures showed only modest concordance (Spearman ρ = 0.210), which persisted after excluding state-defining genes, and module analyses identified partially overlapping functional features. The findings indicate that ISR-associated lipid-remodeling microglial signatures are only partially shared between AD and PD rather than fully conserved.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "4d2f12ba0b35",
+      "title": "Extracellular Matrix-Associated Molecular Classification of Muscle-Invasive Bladder Cancer Reveals a Prognostic Keratinizing Epithelial State Linked to Stromal-Immune Remodeling.",
+      "abstract": "Muscle-invasive bladder cancer (MIBC) is an aggressive, molecularly heterogeneous malignancy associated with poor survival. The extracellular matrix (ECM) directly regulates tumor invasion and differentiation, and ECM remodeling is closely associated with the formation of the immune microenvironment. However, ECM-based characterization of MIBC heterogeneity remains limited. Using non-negative matrix factorization of ECM-regulatory gene expression in 92 tumors, we identified four molecular subtypes. C1, C2, and C3 featured urothelial differentiation and fatty acid metabolism, stromal remodeling",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310958",
+      "pmid": "43176396",
+      "first_author": "Zheng Y",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310958",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310958"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176396/"
+        }
+      ],
+      "summary": "Using non-negative matrix factorization of ECM-regulatory gene expression across 92 muscle-invasive bladder cancer tumors, the authors identified four molecular subtypes. Three subtypes (C1–C3) showed urothelial differentiation and fatty acid metabolism along with stromal remodeling, and the study highlights a prognostic keratinizing epithelial state linked to stromal-immune remodeling.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "064ac9c6edda",
+      "title": "SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention.",
+      "abstract": "Joint analysis of multiple spatial transcriptomics slices can extend tissue coverage and support comparisons across samples or developmental stages. However, slice-specific variation must be reduced while spatially organized biological signals are retained. Graph-based integration is affected by two practical sources of uncertainty: incomplete spot-level expression can weaken local representation learning, and a single mutual-nearest-neighbor (MNN) correspondence may not represent all plausible cross-slice matches. We present SpaRMA, a two-stage spatial graph framework combining masked spot re",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232241",
+      "pmid": "43177428",
+      "first_author": "Yang J",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232241",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232241"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177428/"
+        }
+      ],
+      "summary": "SpaRMA is a two-stage spatial graph framework for integrating multiple spatial transcriptomics slices that addresses two sources of uncertainty: incomplete spot-level expression and reliance on a single mutual-nearest-neighbor correspondence for cross-slice matching. It combines masked spot reconstruction with multi-positive attention to reduce slice-specific variation while retaining spatially organized biological signals.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e08d12711f63",
+      "title": "Has2 Haploinsufficiency Aggravates Alveolar Airspace Enlargement and Airway Eosinophilia in a Papain-Induced Mouse Model of Asthma-COPD Overlap.",
+      "abstract": "Asthma-COPD overlap (ACO) features airway inflammation, tissue remodeling and systemic comorbidities. We investigated hyaluronan synthase 2 (HAS2) using a papain-induced murine ACO-like model, RNA-seqFISH spatial transcriptomics, and human multi-omics. Among papain-treated mice, Has2 heterozygotes had greater alveolar airspace enlargement and higher bronchoalveolar lavage fluid eosinophil counts than wild-type mice. Gastrocnemius mass at harvest was also lower in heterozygotes. At day 25, we detected no genotype difference in lung IL-4, IL-5 or IL-13 per milligram of homogenate protein in papa",
+      "journal": "Cells",
+      "doi": "10.3390/cells15232203",
+      "pmid": "43176632",
+      "first_author": "Wei Z",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15232203",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15232203"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176632/"
+        }
+      ],
+      "summary": "In a papain-induced mouse model of asthma-COPD overlap, mice with only one functional copy of the hyaluronan synthase 2 gene (Has2) developed worse alveolar airspace enlargement, more airway eosinophils, and lower gastrocnemius muscle mass than wild-type mice. The study combined this model with RNA-seq, spatial transcriptomics (FISH), and human multi-omics data, though no genotype difference in lung IL-4, IL-5, or IL-13 levels was detected at day 25.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "spatial-omics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "eba65033579b",
+      "title": "A diagnostic plasma omics‐biomarker panel for Alzheimer’s Disease based on microglial single‐cell transcriptomics.",
+      "abstract": "There is an unmet need for accurate biomarkers to identify subjects at risk to develop Alzheimer’s disease (AD) years before symptoms. The role of neuroinflammation and microglia in the pathogenesis of AD are well‐established. In this study we develop a blood‐based omics‐biomarker panel composed of neuroinflammatory and immune response genes dysregulated at the earliest phases of AD.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43184366",
+      "first_author": "Lutz MW",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184366/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184366/"
+        }
+      ],
+      "summary": "This study develops a blood-based omics biomarker panel for Alzheimer's disease built from neuroinflammatory and immune-response genes identified through microglial single-cell transcriptomics. The panel targets genes dysregulated in the earliest phases of AD, aiming to identify at-risk individuals years before symptom onset.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ff9cd0b64f78",
+      "title": "Transcriptomic Sequencing Reveals Chronic IFN-γ Inflammation Phenocopies the Aging Ovarian Immune Landscape but Diverges in Double Negative T Cell Expansion.",
+      "abstract": "Whether chronic inflammation drives ovarian immune aging or merely accompanies it remains unclear.",
+      "journal": "American journal of reproductive immunology (New York, N.Y. : 1989)",
+      "doi": "10.1111/aji.70348",
+      "pmid": "43117907",
+      "first_author": "Sharma Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Faji.70348",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Faji.70348"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43117907/"
+        }
+      ],
+      "summary": "This study uses transcriptomic sequencing to compare the ovarian immune landscape of aged mice with that of mice subjected to chronic IFN-γ-driven inflammation. Chronic IFN-γ inflammation phenocopies much of the aging ovarian immune profile, but the two conditions diverge in the expansion of double-negative T cells. The work suggests inflammation can recapitulate aspects of ovarian immune aging while highlighting specific cellular differences.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "aging"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "487e7ab7039e",
+      "title": "Integrative bulk and single-cell transcriptomics identifies a HERC5-linked immune-attenuated risk program for pulmonary metastasis/relapse in osteosarcoma.",
+      "abstract": "Pulmonary metastasis/relapse (PM/R) is a major cause of osteosarcoma treatment failure. We aimed to develop a compact transcriptomic PM/R risk score and characterize associated immune and single-cell programs.",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103070",
+      "pmid": "42858644",
+      "first_author": "Li Z",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42858644/"
+        }
+      ],
+      "summary": "This study integrates bulk and single-cell transcriptomic data to build a compact risk score for predicting pulmonary metastasis or relapse in osteosarcoma, a major cause of treatment failure. The authors also characterize the immune and single-cell programs associated with this risk score, highlighting a HERC5-linked immune-attenuated program.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "09eb2acec39d",
+      "title": "A Real-Data-Driven Framework for Evaluating Differential Transcript Usage Methods Across Long-Read Bulk, Single-Cell, and Spatial Transcriptomics.",
+      "abstract": "Differential transcript usage (DTU) analysis reveals transcript-level regulation in alternative splicing. With the rapid adoption of long-read sequencing in bulk, single-cell, and spatial transcriptomics, reliable evaluation of DTU methods under real biological conditions becomes essential. Current evaluation frameworks mainly rely on simulated data, which can introduce bias and may not reflect true regulatory mechanisms. A real-data-driven framework is constructed to evaluate DTU methods across long-read bulk, single-cell, and spatial transcriptomics. The framework includes two key components",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.77756",
+      "pmid": "42755034",
+      "first_author": "Zhang C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.77756",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.77756"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42755034/"
+        }
+      ],
+      "summary": "This paper presents a real-data-driven framework for benchmarking differential transcript usage (DTU) methods across long-read bulk, single-cell, and spatial transcriptomics, addressing the bias introduced by simulation-based evaluations. The framework is built around two key components for evaluating DTU methods under realistic biological conditions.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "56da5d396e49",
+      "title": "A Composite interaction Score: Prioritizing cell-cell interactions from single-cell RNA-seq with application to pre-menopausal epithelial barriers.",
+      "abstract": "Cell-cell interactions (CCIs) govern tissue homeostasis, immune regulation, and barrier defense. To study these processes, multiple computational tools have been developed to infer CCIs from single-cell RNA-sequencing (scRNA-seq) data, but each tool relies on distinct scoring metrics, making their results difficult to reconcile. Consequently, no standard framework exists for prioritizing predicted CCIs. Simple consensus strategies, such as averaging ranks, treat agreement across the entire spectrum equally and often fail to highlight the most biologically meaningful CCIs.",
+      "journal": "Journal of advanced research",
+      "doi": "10.1016/j.jare.2026.03.046",
+      "pmid": "41875947",
+      "first_author": "Kholod O",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jare.2026.03.046",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jare.2026.03.046"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41875947/"
+        }
+      ],
+      "summary": "The authors address the lack of a standard framework for prioritizing cell-cell interactions inferred from single-cell RNA-seq data, noting that existing tools use distinct scoring metrics that are hard to reconcile and that simple consensus approaches like rank averaging fail to highlight the most biologically meaningful interactions. They propose a composite interaction score and apply it to pre-menopausal epithelial barriers.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "ab9e43f54a94",
+      "title": "The Redox‐sensitive Pet Tracer 18F‐ROStrace Identifies Increased Vulnerability of APOE4 Female Mice to Neuroinflammation During Midlife.",
+      "abstract": "APOE4 represents the strongest genetic risk factor for late‐onset AD (LOAD). APOE4 is associated with mitochondrial dysfunction and neuroinflammation, but these changes are difficult to detect in vivo. We designed a redox sensitive PET probe to address this critical need.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43185641",
+      "first_author": "Zhu Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185641/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43185641/"
+        }
+      ],
+      "summary": "The authors developed a redox-sensitive PET tracer, 18F-ROStrace, to detect mitochondrial oxidative stress and neuroinflammation in vivo. Using this probe, they report that APOE4 female mice show increased vulnerability to neuroinflammation during midlife, a finding relevant to the strongest genetic risk factor for late-onset Alzheimer's disease.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "imaging",
+        "aging"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "1f2e1a45f3ae",
+      "title": "Integrating Quantitative MRI and Spatial Transcriptomics to Infer Molecular Features of the Living Parkinson's Disease Brain.",
+      "abstract": "Profiling molecular features of neurodegeneration in living patients is challenging due to limited accessibility to brain tissue. In this work, we combine in‐vivo ultra‐high resolution 7T quantitative MRI (qMRI) metrics with molecular information from ex‐vivo spatially resolved transcriptomics (SRT) data across cortical depths.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43183706",
+      "first_author": "Thomas GE",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183706/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43183706/"
+        }
+      ],
+      "summary": "This work proposes integrating in-vivo ultra-high resolution 7T quantitative MRI metrics with ex-vivo spatially resolved transcriptomics data across cortical depths to infer molecular features of neurodegeneration in living Parkinson's disease patients. The approach aims to overcome the challenge of limited access to brain tissue for molecular profiling in living patients.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "dd0c88ca899e",
+      "title": "Sex differences in brain hemodynamics, behavior, and molecular Signatures in Middle‐Aged Mice.",
+      "abstract": "Aging females face a disproportionately high risk of neurodegenerative diseases, including Alzheimer’s disease (AD), with vulnerability emerging during midlife and increasing sharply later in life. Midlife female aging is characterized by hormonal variability and evolving neurovascular and metabolic regulation, preceding the complete estrogen loss associated with menopause. However, integrative studies combining behavior, cerebrovascular physiology, and spatial gene expression across this vulnerable period remain scarce, particularly in controlled experimental models.",
+      "journal": "Alzheimer's & Dementia",
+      "doi": "",
+      "pmid": "43183442",
+      "first_author": "Gutiérrez‐Jiménez E",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183442/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43183442/"
+        }
+      ],
+      "summary": "This study examines sex differences in brain hemodynamics, behavior, and molecular signatures in middle-aged mice, a period when females face elevated risk for neurodegenerative disease. The authors highlight that integrative studies combining behavior, cerebrovascular physiology, and spatial gene expression during midlife female aging are scarce, motivating their controlled experimental approach.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "spatial-omics",
+        "aging"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "3f9262fd247c",
+      "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches.",
+      "abstract": "Histopathological features are widely used for diagnostics in clinical practice. However, despite its widespread use, histopathology does not reveal the full cellular and molecular composition of known pathological niches. Here we generated a spatially resolved molecular atlas of approximately 3.7 million human skin cells to decode 26 skin niches in health and disease. Several disease-associated niches corresponded to known histopathological features, and we defined their cellular and molecular features, co-localizations and interactions. Additionally, we identify niches not recognized from st",
+      "journal": "Nature medicine",
+      "doi": "10.1038/s41591-026-04738-3",
+      "pmid": "43167388",
+      "first_author": "Steele L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41591-026-04738-3",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41591-026-04738-3"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167388/"
+        }
+      ],
+      "summary": "This study built a spatially resolved molecular atlas of roughly 3.7 million human skin cells, decoding 26 skin niches across health and disease. Many disease-associated niches matched known histopathological features, and the authors characterized their cellular and molecular composition, co-localizations, and interactions. They also identified niches not previously recognized from standard histopathology.",
+      "significance": "High",
+      "tags": [
+        "spatial-omics",
+        "single-cell",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "62ca1427edae",
+      "title": "Isocitrate dehydrogenase-associated remodeling of tumor-associated macrophage states in glioma: an integrated single-cell and bulk-transcriptomic analysis.",
+      "abstract": "Tumor-associated macrophages (TAMs) and related myeloid populations exhibit considerable heterogeneity in glioma. Isocitrate dehydrogenase (IDH) status is associated with the immune microenvironment, but cell-state composition, within-state expression and bulk-tissue signature enrichment provide different levels of evidence. We examined IDH-associated myeloid programs and their context-dependent prognostic relevance.",
+      "journal": "Translational cancer research",
+      "doi": "10.21037/tcr-2026-2564",
+      "pmid": "43140843",
+      "first_author": "Wang M",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21037%2Ftcr-2026-2564",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21037%2Ftcr-2026-2564"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140843/"
+        }
+      ],
+      "summary": "This study integrates single-cell and bulk transcriptomic data to examine how IDH mutation status in glioma relates to the composition and expression programs of tumor-associated macrophage and myeloid cell states. The authors distinguish between cell-state composition, within-state expression, and bulk-tissue signature enrichment as separate lines of evidence, and assess the context-dependent prognostic relevance of IDH-associated myeloid programs.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d978271750de",
+      "title": "PRSS23 Upregulation in Psoriatic Dermal Fibroblasts: Insights from Single-Cell and Spatial Transcriptomic Analyses.",
+      "abstract": "PRSS23 is associated with fibroblast populations in fibrotic skin diseases, but its role in psoriasis is unclear. We analyzed public single-cell RNA sequencing and spatial transcriptomic datasets and examined the effects of cytokine stimulation and PRSS23 knockdown in cultured normal human dermal fibroblasts. In patient-paired pseudobulk analysis, PRSS23 expression was higher in lesional than in matched non-lesional fibroblasts in all seven patients (log2 fold change = 1.85, false discovery rate = 0.0223). This increase was observed across multiple fibroblast subpopulations, and spatial transc",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310829",
+      "pmid": "43176267",
+      "first_author": "Morita A",
+      "pub_date": "2026-11-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310829",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310829"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176267/"
+        }
+      ],
+      "summary": "Using public single-cell and spatial transcriptomic datasets plus cultured fibroblast experiments, the authors found that PRSS23 is upregulated in lesional versus matched non-lesional dermal fibroblasts from all seven psoriasis patients examined, with the increase spanning multiple fibroblast subpopulations. Cytokine stimulation and PRSS23 knockdown experiments in normal human dermal fibroblasts were also performed to probe the gene's regulation and function.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "763cb05d2163",
+      "title": "DVCAlign: A Dual-View Graph Alignment Framework for Spatial Transcriptomics Data.",
+      "abstract": "Integrating spatial transcriptomics sections is important for comparative analysis across samples, conditions and developmental stages, but remains difficult when sections differ in overlap, boundary geometry or developmental state. Existing approaches may rely primarily on transcriptional similarity, physical proximity or a shared latent representation, which can produce false matches in unmatched regions or blur local tissue boundaries. Here we present DVCAlign, a dual-view graph framework that separates spatial continuity from spatially local molecular similarity, fuses the two views at the",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232210",
+      "pmid": "43177397",
+      "first_author": "Meng C",
+      "pub_date": "2026-11-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232210",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232210"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177397/"
+        }
+      ],
+      "summary": "DVCAlign is a dual-view graph framework for aligning spatial transcriptomics sections that separates spatial continuity from spatially local molecular similarity and fuses the two views. This design aims to reduce false matches in unmatched regions and preserve local tissue boundaries when sections differ in overlap, boundary geometry, or developmental state.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1304b3b94f76",
+      "title": "RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning.",
+      "abstract": "Most existing methods for performing differential expression testing using single-cell RNA-seq data evaluate genes independently and primarily detect shifts in mean RNA levels. These methods may thus miss RNAs that distinguish experimental groups jointly or through changes in the shape of genes' expression distributions. To address this limitation, we developed RecurSieve, an iterative ensemble learning method that combines shared expression classification with unsupervised clustering to recursively identify gene sets with group-based expression differences. Because experimental labels apply t",
+      "journal": "bioRxiv : the preprint server for biology",
+      "doi": "10.64898/2026.11.24.768193",
+      "pmid": "43134343",
+      "first_author": "Mittal A",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.11.24.768193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.11.24.768193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134343/"
+        }
+      ],
+      "summary": "RecurSieve is a Python package that uses iterative ensemble machine learning combined with unsupervised clustering to detect subtle gene expression differences between experimental groups in single-cell RNA-seq data. Unlike standard methods that test genes independently and focus on mean shifts, it identifies gene sets that jointly distinguish groups or differ in the shape of their expression distributions.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "1c6d6a45264f",
+      "title": "SpermaStage: Mapping Single-Cell Transcriptomes to a Tubule-Associated Cyclic Reference of Spermatogenesis.",
+      "abstract": "Tissue dissociation removes native cellular coordinates, although gene expression can retain information associated with tissue organisation. We developed SpermaStage to map mouse germ-cell transcriptomes to a tubule-associated cyclic reference. The classifier transfers twelve equal-width computational bins defined from a spatial transcriptomic atlas. Development used two animals, with a third animal held out. Across held-out tubules, exact-bin and within-one-bin agreement were 57.18% and 91.96%, respectively; in the held-out animal they were 44.38% and 86.49%. Within pachytene spermatocytes, ",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232189",
+      "pmid": "43177376",
+      "first_author": "Gong Z",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232189",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232189"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177376/"
+        }
+      ],
+      "summary": "SpermaStage is a classifier that maps dissociated mouse germ-cell transcriptomes back onto a tubule-associated cyclic reference of spermatogenesis, using twelve equal-width computational bins derived from a spatial transcriptomic atlas. Trained on two animals and tested on a held-out third, it achieved 57.18% exact-bin and 91.96% within-one-bin agreement across held-out tubules, and 44.38% exact-bin and 86.49% within-one-bin agreement in the held-out animal. The work shows that gene expression retains information about native tissue coordinates even after dissociation.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "6fc351592587",
+      "title": "A method to disentangle enhancer-gene interactions from latent factors in single-cell multi-omics data.",
+      "abstract": "Mapping regulatory elements to their target genes in the cell types relevant to disease is essential for interpreting non-coding variants identified by genome-wide association studies. Single-cell multiome data, which simultaneously measure accessible chromatin and gene expression per cell, allow such peak-gene links to be inferred within individual cell types. However, shared technical and biological variation across genes and peaks, such as cell cycle, cell quality, and inter-sample differences, creates spurious links, while including sample covariates to control for this variation inadverte",
+      "journal": "bioRxiv : the preprint server for biology",
+      "doi": "10.64898/2026.11.24.768923",
+      "pmid": "43134242",
+      "first_author": "Nguyen ND",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.11.24.768923",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.11.24.768923"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134242/"
+        }
+      ],
+      "summary": "The authors present a method for inferring enhancer-gene links from single-cell multiome data (chromatin accessibility plus gene expression) while disentangling true regulatory interactions from shared latent technical and biological variation such as cell cycle, cell quality, and inter-sample differences. The approach addresses the problem that naively including sample covariates to control this variation can inadvertently remove real regulatory signal, which otherwise produces spurious peak-gene links.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "epigenomics",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "379190a96456",
+      "title": "Cellular Heterogeneity and Neuroimmune Crosstalk in CNS Pathology: Single-Cell Transcriptomic Perspectives.",
+      "abstract": "Central nervous system (CNS) disorders, including traumatic and ischemic injuries, multiple sclerosis, Alzheimer's disease, and Parkinson's disease, are shaped by coordinated, often maladaptive, interactions among microglia, astrocytes, oligodendrocyte lineage cells, neurons, and infiltrating peripheral immune cells. Since many of these responses are restricted to specific cell states or disease stages, bulk assays can miss important sources of heterogeneity. Single-cell RNA sequencing (scRNA-seq) and related technologies, including single-nucleus RNA sequencing (snRNA-seq) and spatial transcr",
+      "journal": "Cells",
+      "doi": "10.3390/cells15232153",
+      "pmid": "43176583",
+      "first_author": "Xu L",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15232153",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15232153"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176583/"
+        }
+      ],
+      "summary": "This review synthesizes how single-cell and single-nucleus RNA sequencing, along with spatial transcriptomics, reveal cellular heterogeneity and neuroimmune crosstalk across CNS pathologies such as traumatic/ischemic injury, multiple sclerosis, Alzheimer's, and Parkinson's disease. It argues that because many disease-relevant responses are confined to specific cell states or disease stages, bulk assays miss key heterogeneity that single-cell approaches can resolve.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "25933f420938",
+      "title": "Scalable cell-state-resolved TWAS identified dynamic autoimmune disease genes along functional programs.",
+      "abstract": "Transcriptome-wide association studies (TWAS) are widely used to prioritize genes for complex diseases. TWAS typically trains models on expression quantitative disease locus (eQTL) reference data to predict gene expression from genotype, then tests for association between the predicted expression and disease. With the rapid growth of single-cell eQTL data, there is a pressing need for methods that can fully leverage cell-level information. We previously developed TWiST, the first method for TWAS at cell-state resolution. TWiST is powerful, but training its prediction model is computationally e",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "doi": "10.64898/2026.11.20.26368605",
+      "pmid": "43134708",
+      "first_author": "Yu S",
+      "pub_date": "2026-11-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.11.20.26368605",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.11.20.26368605"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134708/"
+        }
+      ],
+      "summary": "The authors present a scalable extension of TWiST, a method for transcriptome-wide association studies (TWAS) that resolves gene-disease associations at the level of individual cell states rather than bulk tissue. This allows TWAS models to leverage the growing body of single-cell eQTL reference data, identifying dynamic autoimmune disease genes along functional programs. The work addresses the computational bottleneck of training cell-state-resolved prediction models.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "single-cell",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "64ef6eb9ce57",
+      "title": "Ultralow-volume shallow microwell-based collection and processing for scalable spatial proteome mapping of tissues.",
+      "abstract": "Multi-ome mapping technologies for precise comprehensive characterization of tissues at high spatial resolutions are crucial for providing insights into tissue heterogeneity and microenvironment within spatial context. However, proteome mapping technologies lag far behind other transcriptome (genome) mapping technologies. Here we report an Ultralow-volume, Shallow, Microwell plate-based voxel Collection and Processing coupled with mass spectrometry (MS) method, termed USMCP-MS, for robust scalable proteome mapping of tissues at high spatial resolutions. This method was built upon the design of",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-78797-y",
+      "pmid": "43073280",
+      "first_author": "Xu Z",
+      "pub_date": "2026-11-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-78797-y",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-78797-y"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43073280/"
+        }
+      ],
+      "summary": "The authors present USMCP-MS, a method that uses ultralow-volume shallow microwell plates for voxel collection and processing coupled with mass spectrometry to enable scalable spatial proteome mapping of tissues at high spatial resolution. The approach addresses the lag of proteome mapping technologies behind transcriptome mapping technologies for characterizing tissue heterogeneity and microenvironment in spatial context.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "spatial-omics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "73e12a0cb9c8",
+      "title": "Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder.",
+      "abstract": "Single-cell RNA sequencing (scRNA-seq) provides detailed, genome-wide gene expression profiles at single-cell resolution, enabling the identification of disease-driving cell types and genes. However, scRNA-seq remains costly, and there are extremely limited samples generated in even the most extensive human disease studies. In contrast, bulk RNA-seq data is abundant but averages gene expression across all cell types, losing cell-specific detail. To further leverage this abundance of RNA-seq data, methods have been developed to infer cell type proportions and average expression from bulk data u",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1014979",
+      "pmid": "43084611",
+      "first_author": "Kim M",
+      "pub_date": "2026-11-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1014979",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1014979"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084611/"
+        }
+      ],
+      "summary": "The authors present a Gaussian mixture variational autoencoder that generates single-cell RNA-seq expression profiles from bulk RNA-seq data, aiming to recover cell-type-specific detail that bulk sequencing averages away. This approach seeks to exploit the abundance of bulk RNA-seq data to compensate for the limited availability and high cost of scRNA-seq samples in disease studies.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8b18920bed91",
+      "title": "Integrative genetic and transcriptomic analysis reveals HLA-DPA1-associated immune remodeling in Hashimoto's thyroiditis.",
+      "abstract": "Hashimoto's thyroiditis (HT) is a common autoimmune thyroid disease, but how inherited regulatory variation, transcript splicing, tissue-level dysregulation, and cell-type-specific immune remodeling converge on key genes remains unclear.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2011544",
+      "pmid": "43168633",
+      "first_author": "Liu Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2011544",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2011544"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168633/"
+        }
+      ],
+      "summary": "This study integrates genetic and transcriptomic data to investigate how inherited regulatory variation, alternative splicing, and tissue-level dysregulation converge on key genes in Hashimoto's thyroiditis. The analysis identifies HLA-DPA1 as a central gene associated with immune remodeling in the disease.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7892adc6ab71",
+      "title": "Spatially resolved multi-omics identifies an EndMT-like cell-enriched progression niche for prognostic and immunotherapeutic stratification in MIBC.",
+      "abstract": "Muscle-invasive bladder cancer (MIBC) is a clinically aggressive and highly heterogeneous malignancy. The driving mechanisms remain incompletely defined, with a particular lack of systematic understanding of the spatial remodeling mechanisms within the tumor microenvironment (TME), especially those involving endothelial cells and their endothelial-to-mesenchymal transition (EndMT).",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1973642",
+      "pmid": "43163138",
+      "first_author": "Feng X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1973642",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1973642"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163138/"
+        }
+      ],
+      "summary": "This study uses spatially resolved multi-omics to characterize the tumor microenvironment of muscle-invasive bladder cancer (MIBC), focusing on endothelial cells and their endothelial-to-mesenchymal transition (EndMT). The authors identify an EndMT-like cell-enriched progression niche that they propose can be used for prognostic and immunotherapeutic stratification of MIBC patients.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a22eab70f515",
+      "title": "ETS1 as a Candidate Biomarker for Sepsis‑Associated Acute Respiratory Distress Syndrome: Multi‑Omics Analysis and Clinical Validation.",
+      "abstract": "This multi‑omics study aimed to screen candidate molecules associated with the transition from sepsis to sepsis‑associated ARDS, and provide preliminary biological evidence for risk‑stratification research.",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S661246",
+      "pmid": "43080822",
+      "first_author": "Leng L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S661246",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S661246"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43080822/"
+        }
+      ],
+      "summary": "This multi-omics study screened for candidate molecules associated with the progression from sepsis to sepsis-associated acute respiratory distress syndrome (ARDS), identifying ETS1 as a candidate biomarker. The work combines multi-omics analysis with clinical validation to provide preliminary biological evidence supporting risk-stratification research.",
+      "significance": "Low",
+      "tags": [
+        "multi-omics",
+        "clinical",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "48bb956ad179",
+      "title": "Two-stage spatial transcriptomic profiling of parathyroid tumors: an exploratory pilot study.",
+      "abstract": "Parathyroid neoplasms comprise benign adenomas, atypical parathyroid tumors (APT), and parathyroid carcinomas (PC). Spatial transcriptomics provides an opportunity to characterize the spatial organization and transcriptional heterogeneity of parathyroid tumors; however, its application to APT and PC remains largely unexplored. In this exploratory pilot study, we aimed to characterize the spatial transcriptomic landscape of parathyroid tissue using a compartment-based analytical strategy to resolve endocrine and non-endocrine transcriptional states.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1990622",
+      "pmid": "43201040",
+      "first_author": "Park HS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1990622",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1990622"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201040/"
+        }
+      ],
+      "summary": "This exploratory pilot study applies spatial transcriptomics to parathyroid neoplasms, including benign adenomas, atypical parathyroid tumors, and parathyroid carcinomas, which have not been previously characterized with this approach. The authors use a compartment-based analytical strategy to resolve endocrine and non-endocrine transcriptional states within the tissue architecture.",
+      "significance": "Low",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "022422f8632a",
+      "title": "Candidate Gene Prioritization and Cell-Type-Resolved Genetic Mapping for Ten Female Reproductive Disorders via Multi-Omics Integration: An Integrative Genetic Association Study.",
+      "abstract": "How genetic susceptibility variants act across molecular layers and immune cells in female reproductive and gynecological disorders remains incompletely characterized.",
+      "journal": "International journal of women's health",
+      "doi": "10.2147/IJWH.S670140",
+      "pmid": "43190116",
+      "first_author": "Yu C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJWH.S670140",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJWH.S670140"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190116/"
+        }
+      ],
+      "summary": "This integrative genetic association study examines how genetic susceptibility variants for ten female reproductive and gynecological disorders act across molecular layers and immune cell types. The authors combine multi-omics data with cell-type-resolved genetic mapping to prioritize candidate genes for these conditions. The work addresses the gap in understanding how risk variants function across molecular and cellular contexts in female reproductive health.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "multi-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "734f44fb244b",
+      "title": "Single-cell and spatial transcriptomics characterize glial stress-defense responses and oligodendrocyte-lineage programs after ischemic stroke.",
+      "abstract": "Glial stress responses and oligodendrocyte-lineage changes coexist after ischemic stroke, but their cellular and spatial relationships remain incompletely resolved. We reanalyzed three public mouse datasets spanning single-cell and spatial transcriptomics. The discovery dataset contained 7,262 cells from control and days 1, 3, and 7 after permanent middle cerebral artery occlusion (MCAO). Each condition comprised one pooled library from three animals, and time-course and trajectory summaries were descriptive. Stress, inflammatory, and antioxidant-defense programs differed among glial compartme",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364078",
+      "pmid": "43185972",
+      "first_author": "Ling K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364078",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364078"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43185972/"
+        }
+      ],
+      "summary": "This study reanalyzed three public mouse datasets combining single-cell and spatial transcriptomics to map glial stress responses and oligodendrocyte-lineage changes after ischemic stroke. Using 7,262 cells across control and days 1, 3, and 7 post-MCAO, the authors describe distinct stress, inflammatory, and antioxidant-defense programs across glial compartments, with time-course and trajectory analyses presented descriptively. The work provides a cellular and spatial characterization of glial responses to stroke, though findings are limited by pooled libraries and descriptive analysis.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "transcriptomics",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "6aa2eac5a931",
+      "title": "Oral octocrylene aggravates experimental colitis: multiscale transcriptomic analysis and in vivo evaluation.",
+      "abstract": "How environmental chemicals intersect with epithelial defense and mucosal immune dysregulation in ulcerative colitis (UC) remains incompletely understood. In this study, we combined interpretable machine learning with multiscale human transcriptomics and an experimental colitis model to map candidate links between octocrylene, epithelial vulnerability, and mucosal inflammation. Chemoinformatic target nomination and bulk differential-expression screening yielded 25 candidates; cross-cohort modeling and Shapley-based interpretation prioritized ATP-binding cassette subfamily G member 2 (ABCG2). A",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2000824",
+      "pmid": "43178838",
+      "first_author": "Dong Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2000824",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2000824"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178838/"
+        }
+      ],
+      "summary": "This study combined interpretable machine learning with multiscale human transcriptomic analysis and an in vivo experimental colitis model to investigate how the environmental chemical octocrylene may contribute to ulcerative colitis. Chemoinformatic target nomination and differential-expression screening identified 25 candidate genes, with cross-cohort modeling and Shapley-based interpretation prioritizing ABCG2 as a key candidate linking octocrylene to epithelial vulnerability and mucosal inflammation. The authors report that oral octocrylene aggravates experimental colitis.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "machine-learning",
+        "microbiome"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "94ff343a9cf6",
+      "title": "Reconstructing the cellular ecosystem of autoimmune thyroid disease using single-cell and spatial transcriptomics.",
+      "abstract": "Autoimmune thyroid diseases (AITD), primarily Hashimoto's thyroiditis (HT) and Graves' disease (GD), arise from complex interactions among immune, stromal, vascular, and thyroid follicular cell (TFC) compartments. Conventional histology and bulk transcriptomics have provided important insights but are limited in resolving cellular heterogeneity and spatial organization. Recent applications of single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics (ST) have enabled high-resolution characterization of thyroid autoimmune microenvironments, yet a comprehensive review of these findings ",
+      "journal": "Therapeutic advances in endocrinology and metabolism",
+      "doi": "10.1177/20420188261512041",
+      "pmid": "43169148",
+      "first_author": "Yan S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F20420188261512041",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F20420188261512041"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169148/"
+        }
+      ],
+      "summary": "This review synthesizes recent single-cell RNA sequencing and spatial transcriptomics studies of autoimmune thyroid disease, focusing on Hashimoto's thyroiditis and Graves' disease. It highlights how these technologies resolve cellular heterogeneity and spatial organization across immune, stromal, vascular, and thyroid follicular cell compartments that bulk approaches cannot capture. The review aims to consolidate a comprehensive picture of the thyroid autoimmune microenvironment.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "transcriptomics",
+        "review",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f2863eb069d3",
+      "title": "Integrated single-cell and spatial transcriptomics identifies a PLAUR-associated MMP7+epithelial-POSTN+fibroblast ecosystem in gastric cancer.",
+      "abstract": "Gastric cancer (GC) remains a major global health burden, and long-term survival remains poor despite advances in treatment. The varied responses to therapy reflect the complexity of GC and highlight the need to understand how tumor, stromal, and immune cells, including those involved in innate immunity, contribute to disease progression and patient outcomes.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1981157",
+      "pmid": "43168957",
+      "first_author": "Liu L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1981157",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1981157"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168957/"
+        }
+      ],
+      "summary": "This study integrates single-cell and spatial transcriptomics to characterize the cellular ecosystem of gastric cancer, identifying a PLAUR-associated interaction between MMP7+ epithelial cells and POSTN+ fibroblasts. The work highlights how tumor, stromal, and immune cell populations, including innate immune components, may contribute to disease progression and variable therapy responses.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "54882824a280",
+      "title": "High-Risk HPV Integration Reprograms Cis-Regulatory Architecture through HPV-Specific Stripe Transcription Factors.",
+      "abstract": "Background: The integration of high-risk human papillomavirus (hrHPV) DNA into the host genome contributes to persistent viral infection and malignant progression in hrHPV-related carcinomas, but the integration-associated cis-regulatory programs remain incompletely defined, limiting the identification of potential therapeutic vulnerabilities. We aimed to characterize the regulatory architecture associated with hrHPV integration and evaluate its functional relevance in preclinical models. Methods: Human cervical epithelial organoids carrying integrated HPV16 upstream regulatory region-E6/E7 se",
+      "journal": "Cancer communications (London, England)",
+      "doi": "10.34133/cancomm.0078",
+      "pmid": "43168834",
+      "first_author": "Cao C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fcancomm.0078",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fcancomm.0078"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168834/"
+        }
+      ],
+      "summary": "This study characterizes how integration of high-risk HPV DNA into the host genome reshapes cis-regulatory programs in cervical epithelial organoids carrying integrated HPV16 regulatory regions and E6/E7. The authors identify HPV-specific \"stripe\" transcription factors as mediators of this regulatory reprogramming and evaluate the functional relevance of the resulting architecture in preclinical models.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "epigenomics",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "990c26909dc8",
+      "title": "Evolution of glaucoma transcriptomics across technologies, ocular compartments, and research themes: a bibliometric and thematic analysis, 2006-2026.",
+      "abstract": "Glaucoma transcriptomics spans analytical platforms, ocular compartments, and biological questions. We characterized its knowledge structure, temporal evolution, and research priorities.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2029707",
+      "pmid": "43168793",
+      "first_author": "Zhao C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2029707",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2029707"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168793/"
+        }
+      ],
+      "summary": "This bibliometric and thematic analysis characterizes the knowledge structure, temporal evolution, and research priorities of glaucoma transcriptomics from 2006 to 2026 across analytical platforms, ocular compartments, and biological questions. It maps how the field has developed over two decades.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fd377bfa1091",
+      "title": "AI and multiomics in stem cell-based repair after ischemic stroke: current evidence and validation priorities.",
+      "abstract": "AI and multiomics can describe therapeutic cell and extracellular-vesicle (EV) products and the postischemic environment, but a molecular signature matters only if it changes a defined development or treatment decision. Existing reviews address stroke single-cell and spatial biology, AI in stem-cell multiomics, or AI-enabled regenerative engineering. This critical narrative review connects those topics through three decisions: whether a finished product has reproducible activity, which host conditions permit that activity, and whether a patient gains benefit attributable to treatment. We compa",
+      "journal": "Frontiers in neuroscience",
+      "doi": "10.3389/fnins.2026.1995076",
+      "pmid": "43163385",
+      "first_author": "Wu J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnins.2026.1995076",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnins.2026.1995076"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163385/"
+        }
+      ],
+      "summary": "This critical narrative review connects AI and multiomics approaches to three practical decisions in stem cell-based stroke repair: whether a finished cell or extracellular-vesicle product has reproducible activity, which host conditions allow that activity, and whether a patient actually benefits from treatment. The authors argue that molecular signatures are only meaningful if they change a defined development or treatment decision, and they compare existing evidence across these decision points to identify validation priorities.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "machine-learning",
+        "transcriptomics",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    }
+  ]
+}
