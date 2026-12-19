@@ -1,0 +1,1927 @@
+{
+  "channel": "ai-drug-discovery",
+  "generated_at": "2026-12-19T21:50:00.075422",
+  "count": 58,
+  "papers": [
+    {
+      "id": "f72e1d69bbc2",
+      "title": "New approach methodologies for translational drug discovery.",
+      "abstract": "New approach methodologies (NAMs) are increasingly used to support human-relevant drug discovery, translational pharmacology, and safety assessment. Experimental NAMs include spheroids, organoids, assembloids, engineered microtissues, microphysiological systems, and precision-cut tissue slices. Computational NAMs include physiologically based pharmacokinetic modeling, quantitative systems pharmacology, artificial intelligence and machine learning, quantitative structure-activity relationship modeling, and multi-omics analytics. This review examines how experimental and computational NAMs can b",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118329",
+      "pmid": "43140649",
+      "first_author": "Xu Y",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118329",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118329"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140649/"
+        }
+      ],
+      "summary": "This review surveys new approach methodologies (NAMs) used to make drug discovery more human-relevant, covering experimental models such as spheroids, organoids, assembloids, engineered microtissues, microphysiological systems, and precision-cut tissue slices, alongside computational approaches including PBPK modeling, quantitative systems pharmacology, AI/ML, QSAR, and multi-omics analytics. It examines how these experimental and computational NAMs can be combined to support translational pharmacology and safety assessment.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "c80b4e13a013",
+      "title": "Design and synthesis of α-bromo-2-chlorophenylacetic acid-based thiosemicarbazones as tyrosinase inhibitors with antimelanogenic activity: integrated kinetic, cellular, 3D-QSAR, molecular docking, MD, and ADMET studies.",
+      "abstract": "Tyrosinase is a copper-containing oxidase that catalyzes the rate-limiting steps of melanogenesis and remains a promising target for treating hyperpigmentation disease. Herein, we synthesized α-bromo-2-chlorophenylacetic acid-derived thiosemicarbazones (1d-18d) in good yields (79-87%). In vitro evaluation identified several potent tyrosinase inhibitors. Among them, 6d emerged as the lead (IC50 = 9.68 ± 0.18 µM), followed by 3d (11.36 ± 0.19 µM) and 9d (12.26 ± 0.21 µM), compared with the reference inhibitor kojic acid (IC50 = 18.30 ± 0.41 µM). A kinetic study showed competitive inhibition for ",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra08993c",
+      "pmid": "43195668",
+      "first_author": "Khan H",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra08993c",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra08993c"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195668/"
+        }
+      ],
+      "summary": "The authors synthesized a series of α-bromo-2-chlorophenylacetic acid-derived thiosemicarbazones and identified several as potent tyrosinase inhibitors, with compound 6d being the most active (IC50 = 9.68 µM), outperforming the reference inhibitor kojic acid (IC50 = 18.30 µM). Kinetic analysis indicated competitive inhibition, and the work was supported by cellular antimelanogenic assays plus 3D-QSAR, molecular docking, MD simulations, and ADMET profiling.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "62073866565a",
+      "title": "Advanced strategies for disease modelling and therapeutic discovery in acute myeloid leukaemia.",
+      "abstract": "Acute myeloid leukaemia (AML) is a challenging haematological malignancy marked by high relapse rates and poor prognosis, largely driven by therapy-resistant leukaemic stem cells (LSCs) residing in the bone marrow (BM) microenvironment. Increasing evidence underscores the critical role of the BM niche in supporting LSC quiescence, immune evasion, and chemoresistance. Traditional 2D cultures and many animal models do not fully reproduce the spatial, biochemical and cellular complexity of the human leukaemic niche, limiting mechanistic investigation and translation. Recent bioengineering advance",
+      "journal": "Experimental hematology & oncology",
+      "doi": "10.1186/s40164-026-00873-2",
+      "pmid": "43194213",
+      "first_author": "Tsigkos IA",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs40164-026-00873-2",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs40164-026-00873-2"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43194213/"
+        }
+      ],
+      "summary": "This review discusses how the bone marrow microenvironment supports therapy-resistant leukaemic stem cells in acute myeloid leukaemia, driving relapse and poor prognosis. It argues that traditional 2D cultures and animal models fail to capture the spatial, biochemical, and cellular complexity of the human leukaemic niche, and highlights recent bioengineering advances as improved platforms for disease modelling and therapeutic discovery.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "review",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "3299083da9f7",
+      "title": "Pgfs++: molecular property improvement under synthesis and diversity constraints.",
+      "abstract": "Improving molecular properties, such as drug-likeness or binding affinity, is a recurring task in early-stage drug discovery. However, molecules optimized in an unconstrained chemical space have limited practical value if they cannot be synthesized. Policy Gradient for Forward Synthesis (PGFS) is a synthesis-aware reinforcement learning (RL) method for molecular improvement, but its use of reactant embedding prediction makes reactant selection indirect, which, as we show, limits learning effectiveness. We first develop PGFS+, in which reaction templates and second reactants are represented by ",
+      "journal": "Journal of cheminformatics",
+      "doi": "10.1186/s13321-026-01353-9",
+      "pmid": "43188250",
+      "first_author": "Zhang B",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13321-026-01353-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13321-026-01353-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188250/"
+        }
+      ],
+      "summary": "The paper introduces PGFS++, an extension of the synthesis-aware reinforcement learning method PGFS for improving molecular properties such as drug-likeness or binding affinity. The authors show that PGFS's indirect reactant selection via reactant embedding prediction limits learning effectiveness, and address this by representing reaction templates and second reactants more directly. The method aims to optimize molecules while respecting synthesis feasibility and diversity constraints.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "737337d1470b",
+      "title": "Tetrazolo[1,5-α]quinoline Schiff base derivatives as potential dual-acting antidiabetic and anti-Alzheimer's agents: in vitro and computational studies.",
+      "abstract": "Tetrazolo-1,5-quinoline Schiff base derivatives were synthesized and their structures were characterized by spectroscopic methods. The inhibitory activities of the synthesized compounds on acetylcholinesterase (AChE), butyrylcholinesterase (BChE), α-amylase, and α-glycosidase enzymes, as well as their antioxidant capacities, were evaluated using IC50 values via DPPH, ABTS, FRAP, and CUPRAC methods. The highest AChE activity in cholinesterase inhibition was observed in compound number 4 (IC50 = 0.32 ± 0.04 µM), while the highest BChE activity was observed in compound number 7 (IC50 = 0.79 ± 0.1",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra08113d",
+      "pmid": "43189907",
+      "first_author": "Mısır BA",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra08113d",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra08113d"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189907/"
+        }
+      ],
+      "summary": "The authors synthesized tetrazolo[1,5-α]quinoline Schiff base derivatives and tested them for inhibitory activity against acetylcholinesterase, butyrylcholinesterase, α-amylase, and α-glycosidase, along with antioxidant capacity. Compound 4 showed the strongest AChE inhibition (IC50 = 0.32 µM) and compound 7 the strongest BChE inhibition (IC50 = 0.79 µM). Computational studies were also performed to support the experimental findings.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "174b360f75b8",
+      "title": "A High-Throughput 3D Chromatin Fingerprint Platform for Drug Discovery.",
+      "abstract": "The high attrition rate (∼90%) in clinical drug development is driven in part by preclinical models that insufficiently capture the physiological context and cellular state changes underlying human disease. Here, we present a novel drug discovery platform that combines an engineered, physiologically relevant 3D tissue model with an AI-driven, high-dimensional chromatin fingerprint readout to assess drug-induced cellular reprogramming. As a proof of concept, we apply this platform to idiopathic pulmonary fibrosis (IPF), demonstrating that our assay recapitulates healthy and fibrotic lung tissue",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79210",
+      "pmid": "43181983",
+      "first_author": "Roy B",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79210",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79210"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181983/"
+        }
+      ],
+      "summary": "The authors present a drug discovery platform that pairs an engineered 3D tissue model with an AI-driven, high-dimensional chromatin fingerprint readout to measure drug-induced cellular reprogramming. As a proof of concept in idiopathic pulmonary fibrosis (IPF), the assay recapitulates healthy and fibrotic lung tissue states.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "epigenomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "47c9d473db8b",
+      "title": "Artificial Intelligence and Machine Learning in Drug Discovery and Development: Is Imperfect AI Better than an Animal Model?",
+      "abstract": "Artificial intelligence (AI) is reshaping toxicology into a predictive and data-driven discipline capable of addressing complex challenges in drug and chemical safety assessment. Advances in AI, machine learning, and the expanding availability of toxicological data have enabled meaningful progress in predictive modeling, mechanistic inference, and risk evaluation. Here we illustrate the use of AI and machine learning in key drug safety applications, including Target Safety Assessments (TSAs), generative toxicogenomics models such as Tox-GAN, toxicological pathology analyses, and the potential ",
+      "journal": "International journal of toxicology",
+      "doi": "10.1177/10915818261494578",
+      "pmid": "43177802",
+      "first_author": "Behl M",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F10915818261494578",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F10915818261494578"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177802/"
+        }
+      ],
+      "summary": "This paper reviews how AI and machine learning are being applied to drug and chemical safety assessment, covering target safety assessments, generative toxicogenomics models like Tox-GAN, and toxicological pathology analysis. It frames the question of whether imperfect AI predictions can outperform traditional animal models in predictive toxicology.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "8915a1c90091",
+      "title": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling.",
+      "abstract": "The accurate prediction of drug-target interactions (DTIs) is a key challenge in computational drug discovery which plays a central role in the identification of mutation-specific inhibitors and the systematic repurposing of existing therapeutic agents. For example, despite the importance of protein kinases as therapeutic targets, their complex polypharmacology and the emergence of resistance mutations resulted in the need for improved computational methods to assist with drug development. Herein, we present TargetTrace, a deep learning-based application capable of predicting potential target ",
+      "journal": "Journal of chemical information and modeling",
+      "doi": "10.1021/acs.jcim.6c03271",
+      "pmid": "43156136",
+      "first_author": "Nada HH",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jcim.6c03271",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jcim.6c03271"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156136/"
+        }
+      ],
+      "summary": "TargetTrace is a deep learning framework for predicting drug-target interactions at residue-level resolution, with interpretability built in. It is motivated by the need to identify mutation-specific kinase inhibitors and support systematic drug repurposing, addressing polypharmacology and resistance mutations in protein kinases.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "deep-learning",
+        "protein-structure"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "bbb515a3c44d",
+      "title": "Stilbene derivatives from Gnetum montanum as dual inhibitors of xanthine oxidase and α-glucosidase: in vitro evaluation, molecular docking, and ADMET profiling.",
+      "abstract": "Gout and type 2 diabetes mellitus are common metabolic disorders that share similar metabolic disturbances, and the long term-use of clinical drugs (allopurinol for xanthine oxidase (XO) and acarbose for α-glucosidase) may be linked to several side effects. This study led to the isolation of three new stilbene derivatives (1-3), together with two known compounds (4-5) from the lianas of Gnetum montanum. Montastilbene A (1) showed the strongest XO inhibition (IC50 = 18.53 ± 0.63 µM) (95% confidence interval (CI): 17.14 to 19.93), while montastilbene C (3) showed the strongest α-glucosidase inhi",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra09327b",
+      "pmid": "43163736",
+      "first_author": "Do TNV",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra09327b",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra09327b"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163736/"
+        }
+      ],
+      "summary": "This study isolated three new stilbene derivatives (plus two known compounds) from Gnetum montanum lianas and tested them as dual inhibitors of xanthine oxidase and α-glucosidase, enzymes targeted in gout and type 2 diabetes. Montastilbene A showed the strongest xanthine oxidase inhibition (IC50 = 18.53 µM) and montastilbene C the strongest α-glucosidase inhibition, with molecular docking and ADMET profiling also reported.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "metabolomics",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "c67069709174",
+      "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.",
+      "abstract": "As biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as agent harnessing and loop engineering without introducing hallucination or workflow fragmentation. Researchers, regardless of technical expertise, need tools that streamline complex data analysis and deliver meaningful, actionable insights grounded in both data and established bio",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag926",
+      "pmid": "43158317",
+      "first_author": "Matsumoto N",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag926",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag926"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158317/"
+        }
+      ],
+      "summary": "EcoXAI is an autonomous agentic AI ecosystem designed to help researchers navigate large, heterogeneous biomedical datasets and knowledge graphs. It aims to streamline complex data analysis and deliver explainable, actionable insights grounded in data and established biological knowledge, while avoiding hallucination and workflow fragmentation. The tool is intended for researchers regardless of technical expertise.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "tool",
+        "systems-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "6f6b04ff8945",
+      "title": "Trust in Machine Learning-Aided Docking: A Systematic Review of Good Practices for Chemically Reliable Predictions.",
+      "abstract": "The massive growth of chemical libraries presents both an opportunity and a challenge in large-scale virtual screening. Machine learning (ML) algorithms have successfully accelerated this process with surrogate docking models that learn patterns between molecular representations and docking scores for ranking undocked molecules. Deep learning (DL), which represents the majority of ML-boosted docking approaches, has a sophisticated capability of finding nonlinear, complex relationships in voluminous data. However, DL algorithms operate as black boxes, face difficulties in generalization and rai",
+      "journal": "ACS omega",
+      "doi": "10.1021/acsomega.6c07068",
+      "pmid": "43169395",
+      "first_author": "da Silva CFA",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsomega.6c07068",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsomega.6c07068"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169395/"
+        }
+      ],
+      "summary": "This systematic review examines good practices for machine learning-aided molecular docking, focusing on the reliability of surrogate models that predict docking scores to accelerate large-scale virtual screening. It highlights that deep learning approaches, while powerful at capturing complex nonlinear relationships, operate as black boxes and face challenges in generalization, raising concerns about chemical reliability of predictions.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "deep-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "0eac2303ffa8",
+      "title": "AI-Powered Support for Mild Cognitive Impairment and Dementia: Scoping Review.",
+      "abstract": "AI has emerged as a promising technology in health care, offering potential benefits in assessment, diagnosis, drug discovery, and clinical trials for various diseases. Dementia, an incurable condition characterized by progressive cognitive decline, remains a major neurodegenerative disorder with no effective treatment to slow its progression. This scoping review maps AI-powered applications as interventions to support individuals with dementia and individuals with mild cognitive impairment (MCI), a condition characterized by cognitive decline more pronounced than expected for an individual's ",
+      "journal": "JMIR aging",
+      "doi": "10.2196/94726",
+      "pmid": "43159118",
+      "first_author": "Alqadri A",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2196%2F94726",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2196%2F94726"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159118/"
+        }
+      ],
+      "summary": "This scoping review maps AI-powered applications designed as interventions to support people with dementia and mild cognitive impairment (MCI). It surveys the landscape of AI use in this area, noting that dementia is an incurable neurodegenerative condition with no effective treatment to slow progression.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "b3f805ee936f",
+      "title": "Network-Informed Deep Learning Framework for Pathway-Guided Active Pharmaceutical Ingredient Prioritization Against Drug-Induced Liver Injury.",
+      "abstract": "Leveraging high-throughput omics data provides an opportunity to translate biological insights into active pharmaceutical ingredient (API)-based therapeutics for complex diseases. This process needs to be wielded by exploring coordinated pathways rather than single targets, which remains an unmet challenge. Here, we present a network-informed deep-learning framework that links disease transcriptomes to chemical space through the prediction of molecule-pathway interaction landscapes. Moving beyond conventional target-driven paradigms, this coordinated pathway-empowered strategy provides a compu",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79091",
+      "pmid": "43155850",
+      "first_author": "Xiao K",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79091",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79091"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43155850/"
+        }
+      ],
+      "summary": "The authors present a network-informed deep-learning framework that connects disease transcriptomes to chemical space by predicting molecule-pathway interaction landscapes, rather than relying on single-target approaches. This pathway-guided strategy is applied to prioritize active pharmaceutical ingredients against drug-induced liver injury.",
+      "significance": "Medium",
+      "tags": [
+        "deep-learning",
+        "network-analysis",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "a31c11eaa2b0",
+      "title": "A generic computational framework to identify chemical-protein interactions in the gastrointestinal receptome: Applications in next generation risk assessment.",
+      "abstract": "Next-generation risk assessment (NGRA) requires integrating mechanistic understanding of chemical toxicity at the cellular and molecular levels detailing modes of action and adverse outcome pathways at a biological network scale. New Approach Methodologies (NAMs) offer promising means to identify molecular initiating events and key events within biological networks. Here, we present a fully open, high-throughput, AI-supported in silico pipeline integrating ligand-based virtual screening and 3D molecular modeling for network-level target-ligand interaction analysis. As a proof of concept, the g",
+      "journal": "Regulatory toxicology and pharmacology : RTP",
+      "doi": "10.1016/j.yrtph.2026.106312",
+      "pmid": "43148840",
+      "first_author": "Magnaldi I",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.yrtph.2026.106312",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.yrtph.2026.106312"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148840/"
+        }
+      ],
+      "summary": "The authors present an open, high-throughput, AI-supported in silico pipeline that combines ligand-based virtual screening with 3D molecular modeling to map chemical-protein interactions across the gastrointestinal receptome at the network level. As a proof of concept, the framework is applied to support next-generation risk assessment by identifying molecular initiating events and key events within biological networks.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "systems-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "609474c668f2",
+      "title": "MuSpec: an unsupervised multi-scale spatial-niche encoder recovers conserved granuloma niches and generates computational host-directed repurposing hypotheses in human pulmonary tuberculosis.",
+      "abstract": "Tuberculosis (TB) granulomas are spatially organised host-pathogen structures, and the spatial arrangement of immune and stromal cells within the granuloma shapes disease outcome. Spatial transcriptomics can now resolve these structures at single-cell resolution, but most spatial-niche models have been developed and validated on tumour tissue. There is a shortage of unsupervised methods benchmarked on infectious-disease granulomas, and little evidence on how such niche models behave under input noise, missing modalities, and cross-sample transfer-the conditions that decide whether a niche atla",
+      "journal": "Journal of translational medicine",
+      "doi": "10.1186/s12967-026-09276-7",
+      "pmid": "43167860",
+      "first_author": "Gou Y",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12967-026-09276-7",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12967-026-09276-7"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43167860/"
+        }
+      ],
+      "summary": "MuSpec is an unsupervised multi-scale spatial-niche encoder designed for spatial transcriptomics of infectious-disease tissue, specifically human pulmonary tuberculosis granulomas. The authors show it recovers conserved granuloma niches and use the resulting niche representations to generate computational host-directed drug repurposing hypotheses. The work also evaluates how the niche model behaves under input noise, missing modalities, and cross-sample transfer.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "a58c9561dea7",
+      "title": "Benford's Law in Drug Discovery and Biomedical Science.",
+      "abstract": "A single digit can preserve a surprising amount of information about a scientific dataset. The first significant digits of many scientific measurements follow a logarithmic distribution known as Benford's law. Its simplicity makes it attractive for examining the expanding datasets used in drug discovery. Interpretation is more demanding. A departure from the expected distribution may reveal a recording error, but it may also arise from an assay threshold, the selection of compounds, or a biological constraint. Conversely, agreement does not establish that individual measurements are correct. T",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234502",
+      "pmid": "43176933",
+      "first_author": "García-Sosa AT",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234502",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234502"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176933/"
+        }
+      ],
+      "summary": "This paper examines the use of Benford's law—a logarithmic distribution of first significant digits—as a diagnostic tool for scientific datasets in drug discovery and biomedical science. It emphasizes that deviations from the expected distribution can indicate recording errors, but may also stem from assay thresholds, compound selection, or biological constraints, while agreement does not guarantee individual measurement accuracy.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "04f6e29d904d",
+      "title": "Targeted LC-MS/MS Phytochemical Profiling of Root and Aerial Part Extracts of Asphodelus acaulis Desf.: Antioxidant and α-Amylase Inhibitory Activities with Molecular Docking and ADMET Prediction.",
+      "abstract": "Type 2 diabetes is characterized by chronic hyperglycemia and is closely linked to oxidative stress and impaired antioxidant defenses. Inhibiting carbohydrate-digesting enzymes, such as α-amylase, is a strategy to control postprandial glycemia, and plant-derived metabolites are increasingly investigated as potential natural inhibitors. Asphodelus acaulis Desf. is an endemic North African species that remains poorly investigated from both phytochemical and biological perspectives. This study aimed to characterize the phytochemical composition of root and aerial part extracts and to evaluate the",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234493",
+      "pmid": "43176925",
+      "first_author": "Berkani F",
+      "pub_date": "2026-12-06",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234493",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234493"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176925/"
+        }
+      ],
+      "summary": "This study profiles the phytochemical composition of root and aerial part extracts from Asphodelus acaulis, an understudied North African endemic plant, using targeted LC-MS/MS. The extracts were evaluated for antioxidant and α-amylase inhibitory activities, with molecular docking and ADMET predictions used to assess the potential of identified metabolites as natural α-amylase inhibitors for managing postprandial glycemia in type 2 diabetes.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "f7908e0e4523",
+      "title": "Orienting Synthesis for Drug Discovery: A Taxonomy of Synthetic Strategies, Workflows, and Progression Frameworks.",
+      "abstract": "Synthetic strategy shapes which molecules can be prepared and which discovery hypotheses can be tested. This review distinguishes established oriented-synthesis strategies from analogue-access approaches, discovery workflows, platforms, and enabling methods, and compares their objectives and trade-offs. We examine the roles of property control, sustainable synthesis, fragment-based discovery, DNA-encoded libraries, late-stage functionalization, automation, high-throughput experimentation, and deep learning. We propose progression-oriented synthesis (PrOS) as a framework for selecting synthetic",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234470",
+      "pmid": "43176902",
+      "first_author": "Kozyra P",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234470",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234470"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176902/"
+        }
+      ],
+      "summary": "This review distinguishes established oriented-synthesis strategies from analogue-access approaches, discovery workflows, platforms, and enabling methods in drug discovery, comparing their objectives and trade-offs. It examines property control, sustainable synthesis, fragment-based discovery, DNA-encoded libraries, late-stage functionalization, automation, high-throughput experimentation, and deep learning, and proposes progression-oriented synthesis (PrOS) as a framework for selecting synthetic strategies.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "054734810f89",
+      "title": "Enhancing QSAR-based prediction of acetylcholinesterase inhibitors via RA-SMOGN data augmentation and explainable machine learning.",
+      "abstract": "One of the critical therapeutic targets for symptomatic therapy is acetylcholinesterase (AChE), and the discovery of potent inhibitors is a high priority. The Quantitative Structure-Activity Relationship (QSAR) model is a helpful computational tool to estimate bioactivity of compounds. But regression-type QSAR models are frequently plagued by distribution of activities, descriptor over-representation and restricted predictive power. To address these issues, this study introduces a new regression-aware data augmentation system using a Residual Adaptive Synthetic Minority Over-Sampling Technique",
+      "journal": "BMC bioinformatics",
+      "doi": "10.1186/s12859-026-06719-2",
+      "pmid": "43140072",
+      "first_author": "Ghanem I",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12859-026-06719-2",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12859-026-06719-2"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140072/"
+        }
+      ],
+      "summary": "This study introduces RA-SMOGN, a regression-aware data augmentation method that generates synthetic compounds to address imbalanced activity distributions and descriptor over-representation in QSAR modeling. Applied to acetylcholinesterase inhibitor prediction, the approach is paired with explainable machine learning to improve predictive power and interpretability of bioactivity estimates.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "955faf1a7d68",
+      "title": "AI-driven identification of novel anti-infectives against Acanthamoeba keratitis.",
+      "abstract": "Acanthamoeba keratitis is a sight-threatening corneal infection. Currently there are no pathogen-specific drugs and therapy relies on antiseptics such as polyhexamethylene biguanide and chlorhexidine, which are active against trophozoites but poorly effective against cysts and associated with ocular toxicity. Several chemically diverse compounds, including miltefosine, azoles, statins, and selected kinase inhibitors, have demonstrated anti-Acanthamoeba activity in vitro, indicating that amoebae possess multiple targets. However, systematic discovery of new molecules has been limited by low-thr",
+      "journal": "Experimental parasitology",
+      "doi": "10.1016/j.exppara.2026.109236",
+      "pmid": "43139215",
+      "first_author": "Siddiqui R",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.exppara.2026.109236",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.exppara.2026.109236"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139215/"
+        }
+      ],
+      "summary": "This paper describes an AI-driven approach to identify new anti-infective compounds against Acanthamoeba keratitis, a sight-threatening corneal infection for which no pathogen-specific drugs currently exist. The authors note that existing antiseptic therapies are poorly effective against cysts and cause ocular toxicity, and that systematic discovery of new molecules has been limited.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "5562a2ba0c28",
+      "title": "Hit identification and optimization in the era of AI/ML-powered drug discovery.",
+      "abstract": "The life cycle of drug discovery and development is time-consuming, costly, and hampered by an alarming attrition rate, thereby leaving numerous unmet medical needs unaddressed. Understanding the various drug discovery techniques and their interplay is required for success. AI/ML techniques combined with experimental approaches are increasingly demonstrating their ability to accelerate drug discovery and reduce its steep cost.",
+      "journal": "Expert opinion on drug discovery",
+      "doi": "10.1080/17460441.2026.2769815",
+      "pmid": "43134081",
+      "first_author": "Kombo DC",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F17460441.2026.2769815",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F17460441.2026.2769815"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134081/"
+        }
+      ],
+      "summary": "This review discusses how AI/ML techniques, combined with experimental approaches, are being used to accelerate hit identification and optimization in drug discovery. It frames these methods against the high cost, long timelines, and attrition rates of traditional drug development, emphasizing the need to understand how different techniques interact.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bcee4c4fcdbd",
+      "title": "Fluorinated Schiff Bases: Synthesis with Structural Analysis, Antimicrobial Activity and In Silico ADMET Evaluation.",
+      "abstract": "Diseases caused by microorganisms represent a major challenge to global health, causing more than 18 million deaths annually and threatening the well-being of millions more. Various bacteria, viruses, fungi, and parasites have significant repercussions, primarily in tropical and subtropical regions with limited healthcare infrastructure. Parasitic infections such as schistosomiasis, onchocerciasis, leishmaniasis, and American trypanosomiasis (Chagas disease) are classified as neglected tropical diseases by the World Health Organization (WHO). The treatment of these conditions is often limited ",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234453",
+      "pmid": "43176885",
+      "first_author": "Avila-Sorrosa A",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234453",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234453"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176885/"
+        }
+      ],
+      "summary": "This paper reports the synthesis and structural characterization of fluorinated Schiff base compounds and evaluates their antimicrobial activity against disease-causing microorganisms. The authors also perform in silico ADMET (absorption, distribution, metabolism, excretion, and toxicity) profiling to assess the drug-likeness of these compounds. The work is motivated by the global burden of infectious diseases, including neglected tropical parasitic infections, and the need for new antimicrobial agents.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "eb99e5ff1bf1",
+      "title": "Simvastatin- and Luteolin-Co-Loaded Cationic Nanostructured Lipid Carriers Reduce Viability of Triple-Negative Breast Cancer Cells: Oxidative Stress, Mitochondrial Depolarization, and Sialylation-Related Targets Identified In Silico.",
+      "abstract": "This study aimed to develop simvastatin (SIM)- and luteolin (LUT)-loaded nanostructured lipid carriers (NLCs) coated with chitosan (CS) and to characterize them as a candidate delivery platform for MDA-MB-231 triple-negative breast cancer (TNBC) cells, in which a negatively charged, reportedly hypersialylated glycocalyx has been described. The NLC formulations were prepared and characterized in terms of particle size, polydispersity index, zeta potential, and entrapment efficiency (EE). Their stability was monitored over 24 weeks under refrigerated and ambient storage conditions. Hemocompatibi",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310895",
+      "pmid": "43176333",
+      "first_author": "Alzhrani RF",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310895",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310895"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176333/"
+        }
+      ],
+      "summary": "This study developed chitosan-coated nanostructured lipid carriers co-loaded with simvastatin and luteolin, characterized their physicochemical properties and 24-week stability, and tested them against MDA-MB-231 triple-negative breast cancer cells. The formulations reduced cancer cell viability and were associated with oxidative stress and mitochondrial depolarization, while in silico analysis identified sialylation-related targets.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "nanomedicine"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "c4b43b8bce59",
+      "title": "Beyond classic reductionism: A data-driven targeted paradigm for natural product drug discovery.",
+      "abstract": "Natural products have long been associated with the problems of \"chemical complexity\" and \"obscure mechanisms\", and despite rapid technological progress, problems at the research front are becoming increasingly prominent: given that traditional Chinese medicine (TCM) formulas are highly heterogeneous evidence-based practices with extensive intrinsic variability, compositional diversity and complex pathways, conventional reductionist biomedical research finds it difficult to analyse them. Without a basic change in the system, the forced deconstruction of these formulas under a classic reduction",
+      "journal": "Pharmacological research",
+      "doi": "10.1016/j.phrs.2026.109818",
+      "pmid": "43154437",
+      "first_author": "Lu Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.phrs.2026.109818",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.phrs.2026.109818"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43154437/"
+        }
+      ],
+      "summary": "This paper argues that conventional reductionist biomedical approaches struggle to analyze traditional Chinese medicine formulas due to their compositional diversity, intrinsic variability, and complex pathways. It proposes a data-driven targeted paradigm for natural product drug discovery as an alternative to forced deconstruction of these complex formulas.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5069e7ca730b",
+      "title": "AI/ML-Enabled Human Pharmacokinetic Prediction for Small Molecules: Evidence Landscape and Hybrid PBPK Integration.",
+      "abstract": "Accurate prediction of human pharmacokinetics (PK) remains a central challenge in drug discovery and development, particularly before first-in-human studies. Data-driven modeling approaches, including quantitative structure-activity relationship (QSAR) models and modern machine learning (ML), have increasingly been explored to complement conventional in vitro, animal, allometric, and physiologically based pharmacokinetic (PBPK) approaches. This review summarizes original research studies published between 2010 and 2025 that developed ML-based models for predicting human PK of small-molecule dr",
+      "journal": "CPT: pharmacometrics & systems pharmacology",
+      "doi": "10.1002/psp4.70386",
+      "pmid": "43152195",
+      "first_author": "Cai L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fpsp4.70386",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fpsp4.70386"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152195/"
+        }
+      ],
+      "summary": "This review surveys original research from 2010 to 2025 on machine learning models for predicting human pharmacokinetics of small molecules, covering QSAR and modern ML approaches. It maps the evidence landscape and discusses how these data-driven methods can be integrated with conventional in vitro, animal, allometric, and PBPK approaches to support drug discovery before first-in-human studies.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "f4ee1732c750",
+      "title": "Jujubogenin From Medicinal and Edible Homologous Materials Modulates BChE Activity and Exerts Neuroprotective Effects in APP/PS1 Mice.",
+      "abstract": "Alzheimer's disease (AD) is characterized by a complex pathophysiological landscape, which significantly limits the effectiveness of single-target therapeutic approaches. Medicinal and edible homologous materials (MEHMs) are potential sources of multi-target neuroprotective agents, yet their active components and mechanisms remain unclear. Network pharmacology combined with GraphBAN offers an effective approach for screening MEHM-derived bioactive compounds for AD. In this study, 106 MEHMs were systematically analyzed via network pharmacology and GraphBAN. Active compounds and their targets we",
+      "journal": "Food science & nutrition",
+      "doi": "10.1002/fsn3.72709",
+      "pmid": "43169384",
+      "first_author": "He CY",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Ffsn3.72709",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Ffsn3.72709"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43169384/"
+        }
+      ],
+      "summary": "This study screened 106 medicinal and edible homologous materials using network pharmacology and the GraphBAN model to identify bioactive compounds with multi-target potential against Alzheimer's disease. Jujubogenin was identified as a compound that modulates butyrylcholinesterase (BChE) activity and was shown to exert neuroprotective effects in APP/PS1 mouse models of AD.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "network-analysis",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "d2a7d4aca8e8",
+      "title": "A Multicomputational Approach for Discovery of Dengue Virus Therapeutics From Lemongrass (Cymbopogon citratus) Phytochemicals Using Density Functional Theory, Molecular Docking, Molecular Dynamics, Absorption, Distribution, Metabolism, Excretion, and Toxicity, and Principal Component Analysis Approaches.",
+      "abstract": "Dengue fever remains a major health burden in tropical regions and still lacks safe, affordable antiviral drugs, creating a need for new small-molecule leads from natural sources such as lemongrass essential oil. To identify promising anti-dengue candidates, this study used a structure-based in silico workflow to evaluate phytochemicals from lemongrass as potential inhibitors of the dengue virus NS2B-NS3 protease and envelope protein. Thirty-one reported constituents of lemongrass oil were curated, geometry-optimized using density functional theory, and characterized by electronic descriptors,",
+      "journal": "ChemistryOpen",
+      "doi": "10.1002/open.70362",
+      "pmid": "43162104",
+      "first_author": "Al-Dahmoshi HOM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fopen.70362",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fopen.70362"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162104/"
+        }
+      ],
+      "summary": "This study used an in silico workflow—combining density functional theory, molecular docking, molecular dynamics, ADMET profiling, and principal component analysis—to screen 31 lemongrass essential oil phytochemicals as potential inhibitors of two dengue virus targets, the NS2B-NS3 protease and the envelope protein. The work aims to identify natural small-molecule leads for dengue antiviral development, though the abstract does not report which compounds were ultimately prioritized or their predicted activities.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "0eede91f2fc8",
+      "title": "Structural and Computational Insights Into Five-Membered Carbocycles Targeting CDK.",
+      "abstract": "Two five-membered carbocyclic compounds (4a and 4b), incorporating electron-donating methyl (CH3) and electron-withdrawing nitro (NO2) groups, were synthesized and fully characterized using spectroscopic methods and single-crystal X-ray diffraction. Crystallographic and Hirshfeld surface analyses reflected clear differences in geometry of the molecules and intermolecular interactions. Density functional theory (DFT/B3LYP/6-311G) calculations provided frontier orbital energies, global reactivity descriptors, and electrostatic potential maps, highlighting enhanced polarity and reactivity for com",
+      "journal": "ChemistryOpen",
+      "doi": "10.1002/open.70367",
+      "pmid": "43162078",
+      "first_author": "Mumtaz K",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fopen.70367",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fopen.70367"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162078/"
+        }
+      ],
+      "summary": "Two five-membered carbocyclic compounds bearing methyl and nitro substituents were synthesized and characterized by spectroscopy and single-crystal X-ray diffraction. Hirshfeld surface analysis and DFT calculations revealed differences in geometry, intermolecular interactions, and reactivity, with the nitro-substituted compound showing enhanced polarity. The work provides structural and computational insights into these scaffolds as candidates targeting CDK.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "structural-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "a55f570bbf1c",
+      "title": "Single-cell-guided repurposing and homotypic membrane camouflage deliver deferasirox to pathogenic fibroblasts in idiopathic pulmonary fibrosis.",
+      "abstract": "Idiopathic pulmonary fibrosis (IPF) is progressive and fatal, and the approved drugs slow but do not reverse fibrosis. Fibrosis is driven by a small number of pathogenic fibroblast subpopulations, yet no therapy has been designed against these cells specifically. Here a drug was retrieved from the transcriptional signature of these cells and was then delivered back to them. Two public human IPF single-cell datasets were reanalyzed and pathogenic fibroblast subpopulations were defined. Their signatures were submitted to the L2S2 platform for drug repurposing, and deferasirox (DFX), an approved ",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103885",
+      "pmid": "43156473",
+      "first_author": "Cheng Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103885",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103885"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156473/"
+        }
+      ],
+      "summary": "The authors reanalyzed two public human IPF single-cell datasets to define pathogenic fibroblast subpopulations, then used their transcriptional signatures in the L2S2 drug-repurposing platform to identify deferasirox (DFX), an approved iron chelator, as a candidate. They then delivered DFX back to these cells using homotypic membrane camouflage, aiming at a fibroblast-subpopulation-specific therapy for idiopathic pulmonary fibrosis.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "drug-discovery",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "5b86a0ee1972",
+      "title": "Pan-viral disease mechanisms unveil the sweet spot for therapeutic intervention.",
+      "abstract": "The recent COVID-19 pandemic highlighted the need for antiviral treatments. To help find them, new methods are needed to uncover human proteins that are key to many viral diseases and, hence, to repurpose drugs targeting them. In our previous work, we discovered that 'common neighbour' (CN) genes that directly connect viral interactors (VIs) and differentially expressed genes (DEGs) in the human interactome are key to COVID-19 mechanisms and promising targets for drug repurposing. Here, we extend our methodology to 13 viruses and find 322 CN genes shared across viruses, revealing pan-viral dis",
+      "journal": "Journal of the Royal Society, Interface",
+      "doi": "10.1098/rsif.2025.1275",
+      "pmid": "43154583",
+      "first_author": "Zambrana C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1098%2Frsif.2025.1275",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1098%2Frsif.2025.1275"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43154583/"
+        }
+      ],
+      "summary": "The authors extend their 'common neighbour' (CN) gene methodology—identifying human genes that bridge viral interactors and differentially expressed genes in the human interactome—from COVID-19 to 13 viruses, finding 322 CN genes shared across viruses. These shared genes reveal pan-viral disease mechanisms and are proposed as promising targets for drug repurposing.",
+      "significance": "Medium",
+      "tags": [
+        "network-analysis",
+        "systems-biology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ad916ccb6531",
+      "title": "Metabolomics-Based UPLC‒qTOF‒MS/MS Analysis, Bioactivity and In Silico Assessments of Leaf Extracts From Three Mimusops Species: A Comparative Approach.",
+      "abstract": "Mimusops is a genus of around 40 edible plants, some of which are known for their nutritional value and diverse bioactivities. The current study aimed to compare the chemical metabolic profile and biological activities of two largely unstudied species, (M. obovata and M. caffra) and to compare these with the most studied species M. elengi. Q-TOF-LC-MS-based metabolic profiling facilitated tentative identification of 34 phytochemicals, with relative abundances varying between species. The M. obovata extract contained the highest levels of total flavonoids and total phenolics (98.3 mg gallic aci",
+      "journal": "Analytical science advances",
+      "doi": "10.1002/ansa.70118",
+      "pmid": "43151783",
+      "first_author": "Gamal El-Din MI",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fansa.70118",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fansa.70118"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151783/"
+        }
+      ],
+      "summary": "This study used UPLC-qTOF-MS/MS metabolomics to tentatively identify 34 phytochemicals across leaf extracts of three Mimusops species, comparing two poorly studied species (M. obovata and M. caffra) with the well-studied M. elengi. Relative abundances of metabolites varied by species, with M. obovata showing the highest total flavonoid and phenolic content, alongside bioactivity and in silico assessments.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "plants",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "48950b52a712",
+      "title": "PIWI-Interacting RNAs as an Emerging, Machine-Learning-Driven Therapeutic Target Class in Cancer.",
+      "abstract": "PIWI-interacting RNAs (piRNAs), the largest class of small non-coding RNAs, associate with PIWI-clade Argonaute proteins to silence transposable elements and regulate gene expression, yet their translation into cancer therapeutics has lagged behind that of microRNAs and other oncogenic RNA classes. This review synthesizes evidence of piRNA and PIWI protein dysregulation across at least 15 human cancer types, detailing recurrent mechanisms, including DNA methylation-based silencing, oncogenic protein complex stabilization, and direct repression of mRNA targets. To test two assumptions underlyin",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310839",
+      "pmid": "43176276",
+      "first_author": "Abdullah SR",
+      "pub_date": "2026-11-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310839",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310839"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176276/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that PIWI-interacting RNAs (piRNAs) and PIWI proteins are dysregulated across at least 15 human cancer types, via mechanisms including DNA methylation-based silencing, oncogenic protein complex stabilization, and direct mRNA repression. It frames piRNAs as an emerging therapeutic target class and discusses machine-learning-driven approaches, though the abstract is truncated and does not report specific results.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d2f15dcfc296",
+      "title": "Antiplasmodial Activity of Leaf-Derived Compounds from Monanthotaxis littoralis: In Silico and In Vitro Insights.",
+      "abstract": "The emergence of drug-resistant Plasmodium falciparum strains underscores the need for new antimalarial agents. This study evaluated seventeen phytochemicals previously isolated from the leaves of Monanthotaxis littoralis (Annonaceae) using complementary in silico and in vitro approaches. Molecular docking was performed against P. falciparum lactate dehydrogenase (PfLDH; 2A94) and cGMP-dependent protein kinase (PfPKG; 5EZR), followed by drug-likeness, ADMET, molecular dynamics (MD), and MM/GBSA analyses. Glycosylated flavonoids showed the strongest binding affinities toward PfLDH, with kaempfe",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310778",
+      "pmid": "43176220",
+      "first_author": "Nguetse Dongmo AJ",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310778",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310778"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176220/"
+        }
+      ],
+      "summary": "This study screened seventeen phytochemicals previously isolated from Monanthotaxis littoralis leaves against two Plasmodium falciparum drug targets (lactate dehydrogenase and cGMP-dependent protein kinase) using molecular docking, drug-likeness/ADMET prediction, molecular dynamics, and MM/GBSA analyses, complemented by in vitro testing. Glycosylated flavonoids showed the strongest binding affinities toward PfLDH, with kaempferol derivatives highlighted among the top candidates.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "dd62f1e7de6e",
+      "title": "The Use of Boltz-2 AI Prediction, Molecular Docking and Molecular Dynamics to Assess the Binding and Efflux Profiles of Chemotherapeutics and Inhibitors to P-Glycoprotein in the Blood-Brain Barrier Endothelium.",
+      "abstract": "This study compares the predictions of an Artificial Intelligence (AI) co-folding model Boltz-2, the empirical-based AutoDock4 model, and Molecular Dynamics (MD) simulations against the same target P-glycoprotein (P-gp), the multidrug resistance protein-1, which causes drug resistance to chemotherapeutics. Specifically, we consider the binding of a total of 14 compounds: (i) eight P-gp substrates and inhibitors to P-gp and (ii) six tyrosine kinase inhibitors (TKIs) with therapeutic applications towards leukaemia, which also are thought to be affected by P-gp efflux. Boltz-2 placed every ligand",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310700",
+      "pmid": "43176137",
+      "first_author": "Franey BW",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310700",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310700"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176137/"
+        }
+      ],
+      "summary": "This study benchmarks the AI co-folding model Boltz-2 against empirical AutoDock4 docking and molecular dynamics simulations for predicting binding of 14 compounds (eight P-gp substrates/inhibitors and six tyrosine kinase inhibitors) to P-glycoprotein, the multidrug resistance transporter in the blood-brain barrier endothelium. The abstract notes that Boltz-2 placed every ligand, though the full comparative results are truncated. The work assesses binding and efflux profiles relevant to chemotherapeutic drug resistance.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "50b74f6c6506",
+      "title": "Targeting the Vector, Not the Pathogen: Structure-Guided and Computational Discovery of Conjugation Inhibitors.",
+      "abstract": "Antimicrobial resistance is driven less by the emergence of resistance genes than by their dissemination, and conjugative plasmids are the dominant vector of that dissemination in Gram-negative bacteria. Inhibiting conjugation targets transfer rather than growth and is therefore expected to impose weaker selection than conventional antibacterial therapy, although it may still select for less susceptible plasmids or hosts. This review examines the strategy from the standpoint of computational and structure-guided drug design. Three developments make it tractable. Near-atomic structures now exis",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310710",
+      "pmid": "43176153",
+      "first_author": "Saurith-Coronell O",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310710",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310710"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176153/"
+        }
+      ],
+      "summary": "This review examines computational and structure-guided strategies for discovering inhibitors of bacterial conjugation, the process by which plasmids spread antimicrobial resistance genes among Gram-negative bacteria. Rather than killing pathogens, these inhibitors would block plasmid transfer, potentially imposing weaker selective pressure than conventional antibiotics. The authors highlight that near-atomic structural data now make this drug-design approach tractable.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "structural-biology",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "188189b82f27",
+      "title": "Caenorhabditis elegans in Drug Discovery: From High-Throughput Phenotypic Screening to Translational Validation.",
+      "abstract": "Caenorhabditis elegans occupies a distinctive position among non-mammalian models for drug discovery by combining the scalability of in vitro screening with whole-organism phenotypes that capture compound exposure, toxicity, development, metabolism, and behavior. Advances in automated handling, imaging, behavioral tracking, microfluidics, and computational phenotyping have expanded its use from conventional bioassays to high-throughput and high-content screening. This review examines how C. elegans can be integrated into contemporary drug-discovery pipelines, from the screening of complex natu",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234294",
+      "pmid": "43176727",
+      "first_author": "Carrillo-Naranjo O",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234294",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234294"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176727/"
+        }
+      ],
+      "summary": "This review examines how the nematode C. elegans can be integrated into modern drug-discovery pipelines, combining the scalability of in vitro screening with whole-organism phenotypes that capture exposure, toxicity, development, metabolism, and behavior. It highlights advances in automated handling, imaging, behavioral tracking, microfluidics, and computational phenotyping that enable high-throughput and high-content screening, and discusses the path from phenotypic screening of complex natural products to translational validation.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "tool",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "d13c4188f18b",
+      "title": "Exploring Ramipril-Related Compounds in Ovarian Cancer: Insight from Transcriptomic, In Silico, and In Vitro Analyses.",
+      "abstract": "Background/Objectives: Platinum resistance limits treatment efficacy in advanced ovarian cancer. Although angiotensin-converting enzyme (ACE) inhibitors may improve chemotherapy outcomes, the underlying molecular mechanisms remain obscure. Methods: A panel of 51 ramipril-responsive genes was evaluated using transcriptomic and clinical data from The Cancer Genome Atlas (TCGA) ovarian cancer cohort. Differential expression, survival analysis, cross-cohort meta-analysis across three external datasets (GSE26712, GSE9891, GSE30161), pathway enrichment, quantitative structure-activity relationship (",
+      "journal": "Cancers",
+      "doi": "10.3390/cancers18233767",
+      "pmid": "43173817",
+      "first_author": "Gieremek P",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcancers18233767",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcancers18233767"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173817/"
+        }
+      ],
+      "summary": "This study investigates how ramipril, an ACE inhibitor, might affect ovarian cancer by analyzing a panel of 51 ramipril-responsive genes using TCGA transcriptomic and clinical data, external cohort meta-analyses, pathway enrichment, and in silico/in vitro experiments. The work aims to clarify molecular mechanisms linking ACE inhibitors to chemotherapy outcomes and platinum resistance in advanced ovarian cancer.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "304e5684e68f",
+      "title": "Interpretable Machine Learning Model of Receptor Dynamics Reveals AT1R Allostery and a Negative Allosteric Modulator.",
+      "abstract": "Allosteric modulation of G protein-coupled receptors (GPCRs) offers opportunities to control receptor signaling, but connecting receptor dynamics to functionally relevant binding sites remains challenging. We developed an interpretable machine learning Bayesian Network (BN) modeling combined with molecular dynamics simulations to prioritize residues and binding sites for allosteric modulation. By representing each residue through its interaction energy time series, the BN model identifies residues with local and long-range conditional dependencies within receptor ensembles. Applied to the angi",
+      "journal": "Research square",
+      "doi": "10.21203/rs.3.rs-11606425/v1",
+      "pmid": "43134800",
+      "first_author": "Chen H",
+      "pub_date": "2026-11-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21203%2Frs.3.rs-11606425%2Fv1",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21203%2Frs.3.rs-11606425%2Fv1"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134800/"
+        }
+      ],
+      "summary": "The authors developed an interpretable Bayesian Network machine learning approach combined with molecular dynamics simulations to identify residues and binding sites involved in allosteric modulation of GPCRs, using interaction energy time series per residue to capture local and long-range conditional dependencies. Applied to the angiotensin II type 1 receptor (AT1R), the model revealed allosteric dynamics and prioritized a binding site, leading to identification of a negative allosteric modulator.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "structural-biology",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "6898f8d79c7f",
+      "title": "Multimodal Virtual Screening Identifies Candidate Inhibitors of Polyploid Giant Cancer Cells Across Breast Cancer Subtypes.",
+      "abstract": "Polyploid giant cancer cells (PGCCs) are associated with treatment resistance and tumor recurrence yet identifying compounds that selectively suppress these cells remains challenging. Here, we developed a multimodal machine-learning framework to prioritize PGCC-suppressing compounds by integrating chemical fingerprints, drug-induced cellular morphology, transcriptomic perturbation profiles, and biologically informed molecular annotations. Using screening data from four breast cancer cell lines, we systematically evaluated feature selection, drug representations, and ensemble learning strategie",
+      "journal": "bioRxiv : the preprint server for biology",
+      "doi": "10.64898/2026.11.22.767421",
+      "pmid": "43134454",
+      "first_author": "Ye H",
+      "pub_date": "2026-11-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.11.22.767421",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.11.22.767421"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134454/"
+        }
+      ],
+      "summary": "The authors developed a multimodal machine-learning framework that combines chemical fingerprints, drug-induced cellular morphology, transcriptomic perturbation profiles, and biological molecular annotations to prioritize compounds that selectively suppress polyploid giant cancer cells (PGCCs), which are linked to treatment resistance and tumor recurrence. Using screening data from four breast cancer cell lines, they systematically evaluated feature selection, drug representations, and ensemble learning strategies to identify candidate inhibitors across breast cancer subtypes.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "drug-discovery",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "7e8994f4c75d",
+      "title": "AI-Mediated Integration of Omics in COPD-A Framework for Linking Disease Mechanisms to Potential Therapeutic Opportunities.",
+      "abstract": "Chronic obstructive pulmonary disease (COPD) is a heterogeneous condition arising from interactions among genetic susceptibility, environmental exposures, altered cellular responses and progressive lung injury. This complexity limits the ability of conventional clinical measures or any single molecular layer to explain differences in disease development, progression and treatment response. This review examines how artificial intelligence (AI)-mediated integration of selected omics including genomics, epigenomics, transcriptomics, single-cell and spatial omics, proteomics, metabolomics, lipidom",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310637",
+      "pmid": "43176075",
+      "first_author": "Bentaher A",
+      "pub_date": "2026-11-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310637",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310637"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176075/"
+        }
+      ],
+      "summary": "This review examines how artificial intelligence can integrate multiple omics layers—including genomics, epigenomics, transcriptomics, single-cell and spatial omics, proteomics, metabolomics, and lipidomics—to better explain the heterogeneity of COPD. The authors propose a framework for linking disease mechanisms to potential therapeutic opportunities, arguing that no single molecular layer or conventional clinical measure can capture the complexity of COPD development, progression, and treatment response.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "multi-omics",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cbfde51d406d",
+      "title": "A Novel Potential TGF-βR I Inhibitor for Hepatic Fibrosis Therapy Identified from Ganoderma lucidum Triterpenoids: Insights from in Virtual Screening and Biological Validation.",
+      "abstract": "Ganoderma lucidum (Leyss. ex Fr.) Karst, a valuable traditional Chinese medicinal and edible fungus, contains multiple bioactive substances, including triterpenoids, polysaccharides, and sterols. It has been demonstrated that Ganoderma lucidum triterpenoid extracts (GLTs) have therapeutic effects on hepatic fibrosis (HF) induced by different etiologies. However, GLTs possess complex compositions and suboptimal drug-like properties limit further pharmaceutical development. Transforming growth factor-β (TGF-β) signalling is a central regulator of HF progression, primarily mediated through TGF-β ",
+      "journal": "Molecules (Basel, Switzerland)",
+      "doi": "10.3390/molecules31234239",
+      "pmid": "43176677",
+      "first_author": "Luo W",
+      "pub_date": "2026-11-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmolecules31234239",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmolecules31234239"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176677/"
+        }
+      ],
+      "summary": "This study used virtual screening combined with biological validation to identify a novel TGF-β receptor I inhibitor from Ganoderma lucidum triterpenoids as a potential treatment for hepatic fibrosis. The work addresses the complex composition and poor drug-like properties of crude triterpenoid extracts by pinpointing a specific active compound targeting the central TGF-β signaling pathway in fibrosis progression.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e12aae527a36",
+      "title": "Artificial intelligence and interstitial lung diseases: multifaceted implications in clinical practice and research.",
+      "abstract": "Interstitial lung diseases (ILDs) represent a heterogeneous group of pulmonary conditions characterised by progressive interstitial inflammation and fibrosis, imposing a substantial burden of morbidity, mortality, and impaired health-related quality of life. Their diagnosis is inherently challenging, requiring the iterative integration of clinical, functional, radiological, and histopathological data, a process straining the cognitive limits of even the most experienced multidisciplinary team. Artificial intelligence (AI) has emerged as a transformative adjunct across all domains of ILD evalua",
+      "journal": "Breathe (Sheffield, England)",
+      "doi": "10.1183/20734735.0050-2026",
+      "pmid": "43195501",
+      "first_author": "Bizymi N",
+      "pub_date": "2026-10-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1183%2F20734735.0050-2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1183%2F20734735.0050-2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195501/"
+        }
+      ],
+      "summary": "This review examines how artificial intelligence is being applied across the evaluation and management of interstitial lung diseases, a heterogeneous group of fibrotic lung conditions that are difficult to diagnose because they require integrating clinical, functional, radiological, and histopathological data. The authors argue that AI can serve as a transformative adjunct across all domains of ILD assessment, easing the cognitive burden on multidisciplinary teams.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "658f80af3de4",
+      "title": "AI-CADD-Guided Identification of Catechin as a Computationally Prioritized Erythroferrone-Binding Candidate for Alpha-Thalassemia-Associated Iron Overload.",
+      "abstract": "Alpha-thalassemia is complicated by progressive iron overload that arises from ineffective erythropoiesis rather than transfusion alone, because erythroferrone suppresses hepcidin and sustains dietary iron absorption; current chelators remove iron only after deposition, and no small-molecule agent targets this upstream signal. Since human erythroferrone lacks an experimental structure, a deep learning-derived model was constructed, refined, and stereochemically validated, and its highest-ranked pocket was used to screen 31 phytochemicals. That cavity is not reproduced on the independently deri",
+      "journal": "Biochemistry research international",
+      "doi": "10.1155/bri/9306214",
+      "pmid": "43201942",
+      "first_author": "Haider MJ",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fbri%2F9306214",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fbri%2F9306214"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201942/"
+        }
+      ],
+      "summary": "The authors built a deep-learning-predicted structural model of human erythroferrone (which lacks an experimental structure) and used its top-ranked binding pocket to computationally screen 31 phytochemicals, prioritizing catechin as a candidate binder. The work is motivated by alpha-thalassemia-associated iron overload, where erythroferrone suppresses hepcidin and drives iron absorption, and no small molecule currently targets this upstream signal. The abstract notes the screened cavity is not reproduced on an independently derived model, and no experimental binding validation is reported.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "protein-structure",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "hela"
+    },
+    {
+      "id": "2590e831428f",
+      "title": "A review on evolution of entropy-based descriptors in QSPR analysis.",
+      "abstract": "Quantitative structure-property relationship (QSPR) modeling uses molecular descriptors to link chemical structure with physicochemical properties. Among the numerous descriptors developed over the years, entropy-based topological descriptors have attracted increasing attention because they combine graph-theoretical concepts with Shannon's information theory to quantify molecular complexity. This review presents a comprehensive overview of the evolution of these descriptors and their applications in QSPR studies. This study systematically classifies the major descriptor families, including deg",
+      "journal": "Frontiers in chemistry",
+      "doi": "10.3389/fchem.2026.1988802",
+      "pmid": "43201924",
+      "first_author": "Vithiya Priya J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffchem.2026.1988802",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffchem.2026.1988802"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201924/"
+        }
+      ],
+      "summary": "This review surveys the development of entropy-based topological descriptors, which combine graph theory with Shannon's information theory to quantify molecular complexity for QSPR modeling. It systematically classifies the major descriptor families and traces their evolution and applications in linking chemical structure to physicochemical properties.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "methodology",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "95d89d59ef99",
+      "title": "From cancer complexity to therapeutic precision: harnessing AI for next-generation anticancer therapeutics.",
+      "abstract": "The complexity of the tumor microenvironment (TME), dynamic tumor evolution, molecular heterogeneity, and diverse mechanisms of therapeutic resistance pose significant challenges to anticancer drug development and treatment selection. Artificial intelligence (AI) is transforming anticancer drug discovery and therapeutic development by integrating multidimensional biological, chemical, and clinical data to identify actionable targets and support therapeutic decision-making. This manuscript highlights the role of AI in translating cancer complexity into precision treatment, spanning AI-supported",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2034853",
+      "pmid": "43195375",
+      "first_author": "Garg P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2034853",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2034853"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195375/"
+        }
+      ],
+      "summary": "This review article discusses how artificial intelligence is being applied to anticancer drug discovery and therapeutic development, integrating multidimensional biological, chemical, and clinical data to identify actionable targets and support treatment decisions. It emphasizes the challenges posed by tumor microenvironment complexity, tumor evolution, molecular heterogeneity, and therapeutic resistance, and highlights AI's role in translating cancer complexity into precision treatment.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5422ea123308",
+      "title": "Artificial Intelligence in Drug Discovery and Virtual Screening: A Critical Review of the Evolution from Classical Computer-Aided Drug Design to Deep Learning.",
+      "abstract": "Artificial intelligence (AI) has become central to drug discovery, with publications, regulatory guidance, investment, and clinical validation accelerating sharply since 2020.",
+      "journal": "Drug design, development and therapy",
+      "doi": "10.2147/DDDT.S655569",
+      "pmid": "43190142",
+      "first_author": "Tayeb SM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FDDDT.S655569",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FDDDT.S655569"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190142/"
+        }
+      ],
+      "summary": "This critical review traces the evolution of AI in drug discovery and virtual screening, from classical computer-aided drug design to modern deep learning approaches. It notes that publications, regulatory guidance, investment, and clinical validation in this area have accelerated sharply since 2020.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "cf6048702644",
+      "title": "Correction: Computer-aided drug discovery: historical foundations, practical AI tools, and emerging ethical considerations.",
+      "abstract": "[This corrects the article DOI: 10.3389/fphar.2026.1866562.].",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.2054100",
+      "pmid": "43157207",
+      "first_author": "Clarke R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.2054100",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.2054100"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43157207/"
+        }
+      ],
+      "summary": "This is a correction notice for a previously published review article on computer-aided drug discovery, covering its historical foundations, practical AI tools, and emerging ethical considerations. The abstract provides no substantive scientific content beyond identifying the corrected article by its DOI.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "73787b29486f",
+      "title": "Identification of a SASP-related gene signature associated with polyendocrine metabolic ovarian syndrome: an exploratory transcriptomic analysis.",
+      "abstract": "Chronic inflammation and abnormalities of the ovarian microenvironment in polyendocrine metabolic ovarian syndrome (PMOS;formerly polycystic ovary syndrome, PCOS) may involve senescence-associated secretory phenotype (SASP)-related alterations, but their transcriptional characteristics and potential biomarkers have not been systematically characterised. This study aimed to identify PMOS-associated SASP-related gene signatures and explore their discriminative and biological relevance.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1929626",
+      "pmid": "43156526",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1929626",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1929626"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156526/"
+        }
+      ],
+      "summary": "This exploratory transcriptomic study set out to identify senescence-associated secretory phenotype (SASP)-related gene signatures associated with polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS), a condition linked to chronic inflammation and ovarian microenvironment abnormalities. The abstract describes the aim of characterizing these transcriptional features and evaluating their discriminative and biological relevance, but reports no specific results or identified genes.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b12335036724",
+      "title": "A proposed multi-task machine learning strategy for dual-target quorum sensing inhibitor discovery in diabetic foot ulcer biofilms.",
+      "abstract": "Chronic diabetic foot ulcers (DFUs) pose a severe clinical hurdle, largely because of the resilience of polymicrobial biofilms. When Staphylococcus aureus and Pseudomonas aeruginosa occupy the same wound environment, they can form a drug-tolerant biofilm in which context-dependent cooperation, regulated in part by species-specific quorum sensing (QS) systems, contributes to persistence. Single-target treatments do not address the regulatory programmes of both organisms. This perspective proposes, but does not implement a computational strategy that combines machine learning, multi-task virtual",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2025257",
+      "pmid": "43151286",
+      "first_author": "Ali SAM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2025257",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2025257"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151286/"
+        }
+      ],
+      "summary": "This perspective article proposes (without implementing) a computational strategy that combines multi-task machine learning with virtual screening to discover dual-target quorum sensing inhibitors aimed at both Staphylococcus aureus and Pseudomonas aeruginosa in diabetic foot ulcer biofilms. The rationale is that single-target treatments fail to address the regulatory programs of both organisms in polymicrobial biofilms.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "drug-discovery",
+        "microbiome"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "504d3e39d47c",
+      "title": "miR-130b-3p/NR3C2: a novel prognostic biomarker and drug screening target for clear cell renal cell carcinoma.",
+      "abstract": "Clear cell renal cell carcinoma (ccRCC) represents a malignancy with pronounced heterogeneity, and dependable biomarkers for predicting prognosis and therapeutic response are still scarce. MicroRNAs (miRNAs) contribute importantly to the advancement of tumors. Nevertheless, the specific function of miR-130b-3p in ccRCC is still unclear.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.1976138",
+      "pmid": "43141758",
+      "first_author": "Luo G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.1976138",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.1976138"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43141758/"
+        }
+      ],
+      "summary": "This study investigates the role of miR-130b-3p and its target NR3C2 in clear cell renal cell carcinoma, a malignancy with high heterogeneity and few reliable prognostic biomarkers. The authors position the miR-130b-3p/NR3C2 axis as a candidate prognostic biomarker and a target for drug screening in ccRCC.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0e8e44eb574a",
+      "title": "Integrating artificial intelligence and multi-omics with systems and network pharmacology for drug repurposing.",
+      "abstract": "Developing a new medicine can cost two to three billion US dollars over ten to 17 years, and roughly nine of ten compounds entering first-in-human testing never reach regulatory approval. Drug repurposing can reuse existing pharmacological and safety information, although a new indication may require additional toxicology, formulation, dose or pharmacokinetic studies. This narrative review examines how artificial intelligence, computational pharmacology, network and systems pharmacology, multi-omics and polypharmacology inform repurposing hypotheses. We distinguish disease-first, drug-first, p",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1968876",
+      "pmid": "43140479",
+      "first_author": "Kırboğa KK",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1968876",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1968876"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140479/"
+        }
+      ],
+      "summary": "This narrative review surveys how artificial intelligence, computational and network/systems pharmacology, multi-omics, and polypharmacology are combined to generate drug repurposing hypotheses. It frames repurposing as a way to reduce the multi-billion-dollar, decade-plus cost of de novo drug development, while noting that new indications may still require additional toxicology, formulation, dose, or pharmacokinetic work. The review distinguishes disease-first and drug-first repurposing strategies.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "systems-biology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "884a61b922c5",
+      "title": "Integrating ML-QSAR and molecular docking for the discovery of potential anti-Trichomonas compounds within the Brazilian Natural Products DatabaseFIRST REVIEW ROUND - REVIEWERS' COMMENTSREVIEWERS' COMMENTS.",
+      "abstract": "Trichomoniasis, caused by Trichomonas vaginalis, is the most prevalent non-viral sexually transmitted infection worldwide. Metronidazole and tinidazole remain highly effective for most infections, but relying on a single drug class poses a strategic risk, motivating proactive diversification of the antitrichomonal arsenal.",
+      "journal": "Memorias do Instituto Oswaldo Cruz",
+      "doi": "10.1590/0074-02760260138",
+      "pmid": "43202985",
+      "first_author": "Silva ICVD",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1590%2F0074-02760260138",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1590%2F0074-02760260138"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202985/"
+        }
+      ],
+      "summary": "This study integrates machine-learning QSAR modeling with molecular docking to screen the Brazilian Natural Products Database for candidate compounds with activity against Trichomonas vaginalis, the parasite causing trichomoniasis. The work is motivated by the strategic risk of depending on a single drug class (metronidazole/tinidazole) for treatment.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "37c4c272ffcd",
+      "title": "Preclinical evaluation of digoxin in busulfan-induced pulmonary fibrosis with investigation of focal adhesion kinase signaling.",
+      "abstract": "Pulmonary fibrosis (PF) is a chronic, progressive lung disease characterized by excessive extracellular matrix deposition and activation of fibroblast-mediated signaling pathways. Currently, only two drugs are available for the treatment and management of PF: pirfenidone and nintedanib. To date, researchers have studied several signaling pathways in PF, with emerging evidence highlighting focal adhesion kinase (FAK) as a central regulator of fibrogenic processes. FAK governs cellular events including proliferation, migration, adhesion, and survival, and plays a pivotal role in myofibroblast di",
+      "journal": "Frontiers in drug delivery",
+      "doi": "10.3389/fddev.2026.1960037",
+      "pmid": "43194825",
+      "first_author": "Kumari K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffddev.2026.1960037",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffddev.2026.1960037"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43194825/"
+        }
+      ],
+      "summary": "This preclinical study evaluates digoxin as a potential treatment for busulfan-induced pulmonary fibrosis and investigates the involvement of focal adhesion kinase (FAK) signaling. The abstract frames FAK as a central regulator of fibrogenic processes such as fibroblast proliferation, migration, adhesion, and survival, and notes that only pirfenidone and nintedanib are currently available for PF management. The abstract text is truncated, so specific efficacy results are not reported.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4da23e742ec6",
+      "title": "Computational approaches for phytochemical-based antimalarial drug discovery: targeting metabolic enzymes in Plasmodium falciparum.",
+      "abstract": "Malaria is a major mosquito-transmitted infectious disease caused by Plasmodium parasites and remains a major global health challenge especially due to the emergence and spread of resistance to first-line antimalarial therapies including artemisinin-based combination therapies (ACTs). This therapeutic challenge highlights the need for novel chemical scaffolds and more efficient drug-discovery strategies. Phytochemicals are a chemically diverse source of potential antimalarial candidates and computational approaches provide useful tools for their systematic identification and prioritization. Th",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1955371",
+      "pmid": "43189586",
+      "first_author": "Nggada JD",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1955371",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1955371"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189586/"
+        }
+      ],
+      "summary": "This review discusses how computational methods can be used to systematically identify and prioritize plant-derived (phytochemical) compounds as potential antimalarial drugs, focusing on metabolic enzymes in Plasmodium falciparum. It frames this in the context of growing resistance to current first-line artemisinin-based therapies, which creates a need for new chemical scaffolds and more efficient discovery strategies.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "705490a3a88b",
+      "title": "Network toxicology combined with single-cell transcriptomics and immune profiling unravels mechanisms of bisphenol a-driven recurrent pregnancy loss.",
+      "abstract": "Recurrent pregnancy loss (RPL) constitutes a prevalent obstetric complication worldwide, with nearly half of affected cases remaining idiopathic due to undefined etiology; effective early diagnostic biomarkers and targeted therapeutic regimens are still lacking for unexplained RPL. As a pervasive environmental endocrine-disrupting chemical, bisphenol A (BPA) has been epidemiologically validated to elevate RPL susceptibility, whereas its definitive molecular targets and cell-type-specific regulatory cascades governing pathological fetal loss remain incompletely characterized.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364337",
+      "pmid": "43171369",
+      "first_author": "Zhao Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364337",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364337"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171369/"
+        }
+      ],
+      "summary": "This study combines network toxicology with single-cell transcriptomics and immune profiling to investigate how the environmental endocrine disruptor bisphenol A (BPA) may contribute to recurrent pregnancy loss (RPL). The authors frame the work around the gap that nearly half of RPL cases are idiopathic and that BPA's molecular targets and cell-type-specific regulatory cascades in pathological fetal loss remain poorly characterized. The abstract describes the analytical approach rather than reporting specific findings.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ab41146c24d5",
+      "title": "Integrating Polygenic Risk Score and Circulating Proteome to Characterize Causal Pathways of COPD: A Multi Omics Mendelian Randomization Study.",
+      "abstract": "Chronic obstructive pulmonary disease (COPD) is a heterogeneous disease with limited causal insight into the genotype-protein-phenotype cascade. We integrated polygenic risk scores (PRS), proteome-wide association studies (PWAS), and two-step Mendelian randomization (MR) to characterize causal pathways of COPD.",
+      "journal": "International journal of chronic obstructive pulmonary disease",
+      "doi": "10.2147/COPD.S643367",
+      "pmid": "43163389",
+      "first_author": "Peng Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FCOPD.S643367",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FCOPD.S643367"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43163389/"
+        }
+      ],
+      "summary": "This study integrates polygenic risk scores, proteome-wide association studies, and two-step Mendelian randomization to map causal genotype-protein-phenotype pathways in COPD. The approach aims to identify circulating proteins that mediate genetic risk for COPD, offering potential causal insight into disease heterogeneity.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "acf78814f239",
+      "title": "Biological evaluation of Ferulasong A, a sesquiterpenoid from Ferula songarica, in gastric cancer models: multi-omics profiling and exploratory MDM2-focused computational analysis.",
+      "abstract": "Gastric cancer (GC) remains a major global health burden, motivating the investigation of natural product-derived anticancer candidates. Ferulasong A (FA), a daucane-type sesquiterpene isolated from Ferula songarica, previously exhibited preliminary inhibitory activity in HGC-27 GC cells; however, its broader antitumor effects and associated molecular changes remain insufficiently characterized.",
+      "journal": "Frontiers in chemistry",
+      "doi": "10.3389/fchem.2026.2008003",
+      "pmid": "43151119",
+      "first_author": "Peng D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffchem.2026.2008003",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffchem.2026.2008003"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151119/"
+        }
+      ],
+      "summary": "This study characterizes Ferulasong A, a daucane-type sesquiterpene from Ferula songarica, as a potential anticancer agent in gastric cancer models. The authors combine multi-omics profiling with exploratory computational analysis focused on MDM2 to investigate the compound's antitumor effects and associated molecular changes.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "multi-omics",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "05429af4a561",
+      "title": "Computer-Aided Drug Design in Antimalarial Drug Repurposing: Approaches, Opportunities, Challenges, and Successes.",
+      "abstract": "Malaria continuously remains a major global health concern, especially in sub-Saharan Africa, where resistance to existing antimalarial drugs is rising. The rapid emergence of resistance to artemisinin-based combination therapies threatens to erode decades of progress in disease control, underscoring the urgent need for new therapeutic strategies. Conventional drug discovery processes are often slow and costly, making them less feasible in resource-limited settings. Drug repurposing, which focuses on finding new therapeutic uses for existing drugs, offers a viable, promising, and cost-effectiv",
+      "journal": "Bioinformatics and biology insights",
+      "doi": "10.1177/11779322261489961",
+      "pmid": "43146045",
+      "first_author": "Akinwale OL",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F11779322261489961",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F11779322261489961"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146045/"
+        }
+      ],
+      "summary": "This review examines how computer-aided drug design (CADD) approaches are being applied to repurpose existing drugs as antimalarials, motivated by rising resistance to artemisinin-based combination therapies. It surveys the methods, opportunities, challenges, and successes of computational repurposing in this context, arguing that repurposing is a faster and more cost-effective alternative to conventional drug discovery, particularly for resource-limited settings.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}
