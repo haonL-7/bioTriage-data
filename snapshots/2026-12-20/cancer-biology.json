@@ -1,0 +1,1876 @@
+{
+  "channel": "cancer-biology",
+  "generated_at": "2026-12-20T22:13:00.076159",
+  "count": 57,
+  "papers": [
+    {
+      "id": "b5c7631edf4b",
+      "title": "Chimeric antigen receptor macrophages: Basic mechanisms and cutting-edge advances in multidisease therapy.",
+      "abstract": "Chimeric Antigen Receptor Macrophages (CAR-Ms) have emerged as a novel class of engineered innate immune cell-based therapeutics. This approach confers upon macrophages the ability to specifically recognize antigens, thereby enhancing their phagocytosis, antigen presentation, and tumor microenvironment (TME) remodeling. Compared with Chimeric Antigen Receptor T (CAR-T) cells, CAR-Ms exhibit superior infiltration into solid tumors and the capacity to activate adaptive immunity. Early-phase clinical trials suggested that CAR-Ms are associated with a lower incidence of severe cytokine release syn",
+      "journal": "Bioactive materials",
+      "doi": "10.1016/j.bioactmat.2026.09.032",
+      "pmid": "43214676",
+      "first_author": "Li J",
+      "pub_date": "2027-05-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.09.032",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.09.032"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214676/"
+        }
+      ],
+      "summary": "This review describes Chimeric Antigen Receptor Macrophages (CAR-Ms) as an emerging class of engineered innate immune cell therapies that can recognize specific antigens and thereby enhance phagocytosis, antigen presentation, and tumor microenvironment remodeling. It notes that, compared with CAR-T cells, CAR-Ms show better infiltration into solid tumors and can activate adaptive immunity, with early-phase clinical trials suggesting a lower incidence of severe cytokine release syndrome.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b0d5e42615c6",
+      "title": "Reconstructing the colorectal cancer microenvironment through an integrated organoids-macrophages 3D model based on a patient-specific extracellular matrix hydrogel.",
+      "abstract": "Colorectal cancer (CRC) remains a leading cause of cancer-related mortality. Three-dimensional (3D) in-vitro models are crucial to study CRC biology, yet most rely on synthetic/animal-derived matrices that fail to recapitulate human complexity. To address this limitation, patient-derived organoids were combined with a colon-specific hydrogel (CologEM) generated from decellularized human colon tissue.",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103925",
+      "pmid": "43214836",
+      "first_author": "D'Angelo E",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103925",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103925"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214836/"
+        }
+      ],
+      "summary": "This study develops a 3D in-vitro colorectal cancer model by combining patient-derived organoids with CologEM, a colon-specific hydrogel derived from decellularized human colon tissue, to better mimic the human tumor microenvironment. The approach addresses limitations of synthetic and animal-derived matrices that fail to recapitulate human complexity.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "e145ea702108",
+      "title": "Rewiring iron flux in the bone metastatic niche: macrophage-tumor-erythroid crosstalk and therapeutic vulnerabilities.",
+      "abstract": "Bone metastasis develops within a marrow environment that must simultaneously support hematopoiesis and malignant colonization. Recent evidence suggests that iron is not merely abundant in bone marrow but is spatially allocated among competing cellular recipients. A 2025 Cell study identified VCAM1+CD163+CCR3+ erythroblastic-island-like macrophages that are recruited to bone metastases and provide iron to tumor cells through a ferroportin (FPN)-dependent process, while erythroid iron availability and erythropoiesis are impaired. This work supports a mechanistic bridge between marrow iron recyc",
+      "journal": "Journal of bone oncology",
+      "doi": "10.1016/j.jbo.2026.100818",
+      "pmid": "43214568",
+      "first_author": "Zhu M",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbo.2026.100818",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbo.2026.100818"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214568/"
+        }
+      ],
+      "summary": "This review discusses how iron in the bone marrow is spatially allocated among competing cell types during bone metastasis. It highlights a 2025 Cell study showing that VCAM1+CD163+CCR3+ erythroblastic-island-like macrophages are recruited to bone metastases and supply iron to tumor cells via ferroportin (FPN), while erythroid iron availability and erythropoiesis are impaired. The authors frame this as a macrophage-tumor-erythroid crosstalk axis with potential therapeutic vulnerabilities.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "microbiology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4a4f6b915353",
+      "title": "The 12-year crossover from cancer-specific to non-cancer mortality in osteosarcoma survivors.",
+      "abstract": "Osteosarcoma survivors face dual threats from cancer-specific mortality (CSM) and non-cancer mortality (NCM), but the temporal dynamics governing the shift between these competing risks remain uncharacterized.",
+      "journal": "Journal of bone oncology",
+      "doi": "10.1016/j.jbo.2026.100822",
+      "pmid": "43214540",
+      "first_author": "Feng W",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbo.2026.100822",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbo.2026.100822"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214540/"
+        }
+      ],
+      "summary": "This study examines how the competing risks of cancer-specific mortality and non-cancer mortality evolve over time in osteosarcoma survivors, identifying a 12-year crossover point at which non-cancer mortality becomes the dominant threat. The work characterizes the temporal dynamics of this shift, which had not been previously described.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4d489ec146d4",
+      "title": "Piezoelectric precision oncology: A nano-biointerface paradigm from diagnosis to postoperative care.",
+      "abstract": "Piezoelectric materials, which convert mechanical energy into electrical energy and vice versa, offer a versatile platform for precision oncology, encompassing diagnosis, therapy, and postoperative care. In diagnostics, piezoelectric biosensors (e.g., quartz crystal microbalance and surface acoustic wave devices), mechanical force monitors, and acoustic tweezers enable highly sensitive, label-free detection of biomarkers, tissue stiffness, and circulating tumor cells. Therapeutic applications leverage piezocatalysis for the on-demand generation of reactive oxygen species, targeted drug deliver",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118393",
+      "pmid": "43214355",
+      "first_author": "Hua L",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118393",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118393"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214355/"
+        }
+      ],
+      "summary": "This review describes how piezoelectric materials—which convert mechanical energy into electrical energy and vice versa—can be applied across the cancer care continuum, from sensitive label-free biosensing of biomarkers and circulating tumor cells to mechanical-force monitoring and acoustic manipulation. It also highlights therapeutic uses such as piezocatalysis for on-demand generation of reactive oxygen species and targeted drug delivery, extending into postoperative care.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "509a7428f8e8",
+      "title": "Reconstruction of a large oncologic chest wall defect secondary to an aggressive metastatic thyroid carcinoma: A case report.",
+      "abstract": "Metastatic disease can create extensive bone and soft tissue defects, requiring consideration of palliative versus curative treatment. En bloc resection with reconstruction may be an option for selected metastases, particularly in renal cell or thyroid carcinoma. Although differentiated thyroid carcinoma is usually indolent, bone metastases are uncommon (2 to 13%) and chest wall involvement is exceptionally rare. Chest wall reconstruction is challenging because it must restore thoracic stability, preserve pulmonary mechanics, and protect vital organs. Without reliable reconstructive options, s",
+      "journal": "JPRAS open",
+      "doi": "10.1016/j.jpra.2026.11.033",
+      "pmid": "43214652",
+      "first_author": "Lupon E",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jpra.2026.11.033",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jpra.2026.11.033"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214652/"
+        }
+      ],
+      "summary": "This case report describes a patient with an exceptionally rare chest wall metastasis from differentiated thyroid carcinoma, treated with en bloc resection and reconstruction of a large oncologic defect. The authors highlight the reconstructive challenge of restoring thoracic stability, preserving pulmonary mechanics, and protecting vital organs, and discuss palliative versus curative treatment considerations for such metastases.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "58381faad75a",
+      "title": "[Corrigendum] Overexpression of Srcin1 contributes to the growth and metastasis of colorectal cancer.",
+      "abstract": "Following the publication of the above article, an interested reader drew to the Editor's attention that, in Fig. 2C on p. 1559, the protein bands shown in the leftmost four lanes of the GAPDH loading control appeared to be highly similar to the protein bands in the rightmost four lanes of the central GAPDH region, after horizontally flipping the bands. Subsequently, another reader drew to our attention that, in Fig. 4B, the cyclin B blots for the LoVo cell line appeared to be highly similar to the GAPDH blots for the SW1116 cell line, even though the blots represented different proteins and c",
+      "journal": "International journal of oncology",
+      "doi": "10.3892/ijo.2026.5975",
+      "pmid": "43209145",
+      "first_author": "Zhang M",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3892%2Fijo.2026.5975",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3892%2Fijo.2026.5975"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209145/"
+        }
+      ],
+      "summary": "This is a corrigendum notice for a previously published article on Srcin1 overexpression in colorectal cancer, reporting that readers identified apparently duplicated or manipulated protein bands in the GAPDH loading control (Fig. 2C) and in cyclin B/GAPDH blots (Fig. 4B). The notice documents these image integrity concerns rather than presenting new experimental findings.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "proteomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "3fd3785e5653",
+      "title": "When negative is not reassuring: The critical role of radiology-pathology correlation in diagnosing breast implant-associated anaplastic large cell lymphoma.",
+      "abstract": "Breast implant-associated anaplastic large cell lymphoma is a rare T-cell lymphoma associated with textured breast implants that commonly presents as a delayed peri-implant fluid collection or capsular mass. We present a case of a 77-year-old female with a history of left breast cancer treated with mastectomy, adjuvant chemotherapy, and radiation therapy, followed by bilateral subpectoral saline implant reconstruction, who developed left breast swelling and tenderness after a fall. Imaging demonstrated an intact left saline implant with a small-to-moderate peri-implant fluid collection and an ",
+      "journal": "Radiology case reports",
+      "doi": "10.1016/j.radcr.2026.11.032",
+      "pmid": "43214403",
+      "first_author": "Mirkin S",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.032",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.032"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214403/"
+        }
+      ],
+      "summary": "This case report describes a 77-year-old woman with a history of breast cancer and bilateral saline implant reconstruction who developed breast swelling and tenderness after a fall. Imaging showed an intact implant with a peri-implant fluid collection, and the report emphasizes the importance of radiology-pathology correlation in diagnosing breast implant-associated anaplastic large cell lymphoma (BIA-ALCL), a rare T-cell lymphoma linked to textured implants that often presents as delayed peri-implant fluid or a capsular mass.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "31a7710605e8",
+      "title": "Fusarium thoracic spondylodiscitis in an immunocompromised patient: A rare case with imaging-pathologic correlation.",
+      "abstract": "Fungal spondylodiscitis is an uncommon infection that predominantly affects immunocompromised patients. Among fungal pathogens, Fusarium species may cause invasive and disseminated infections; however, spinal involvement remains exceedingly rare. We report a case of Fusarium spondylodiscitis in a 47-year-old man with acute myeloid leukemia who developed progressive lower thoracic back pain during chemotherapy following documented Fusarium fungemia. Radiographs, computed tomography, and magnetic resonance imaging demonstrated involvement of the T10-T11 discovertebral unit, characterized by disc",
+      "journal": "Radiology case reports",
+      "doi": "10.1016/j.radcr.2026.11.045",
+      "pmid": "43214379",
+      "first_author": "Savarese LG",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.045",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.045"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214379/"
+        }
+      ],
+      "summary": "This case report describes a rare instance of Fusarium fungal infection affecting the thoracic spine (spondylodiscitis) in a 47-year-old man with acute myeloid leukemia undergoing chemotherapy, following documented Fusarium fungemia. Imaging via radiographs, CT, and MRI showed involvement of the T10-T11 discovertebral unit, providing imaging-pathologic correlation for this exceedingly uncommon spinal fungal infection.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "f2ba83d713ad",
+      "title": "Liver Fibrosis: Epidemiology, Risk Factors, Pathogenesis, and Therapy.",
+      "abstract": "Liver fibrosis is a dynamic wound-healing response to chronic hepatic injury and the principal substrate of cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. Its global burden is reshaped by viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease. These etiologies differ in initiating lesions but converge on hepatocyte stress, immune activation, hepatic stellate cell (HSC) activation, extracellular matrix (ECM) remodeling, and vascular dysfunction. However, current reviews r",
+      "journal": "MedComm",
+      "doi": "10.1002/mco2.71207",
+      "pmid": "43207800",
+      "first_author": "Xiong C",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fmco2.71207",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fmco2.71207"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207800/"
+        }
+      ],
+      "summary": "This review covers the epidemiology, risk factors, pathogenesis, and therapy of liver fibrosis, a dynamic wound-healing response to chronic hepatic injury that underlies cirrhosis, portal hypertension, liver failure, and hepatocellular carcinoma. It describes how diverse etiologies—viral hepatitis, alcohol-associated liver disease, cholestatic and autoimmune disorders, and metabolic dysfunction-associated steatotic liver disease—converge on shared mechanisms including hepatocyte stress, immune activation, hepatic stellate cell activation, extracellular matrix remodeling, and vascular dysfunction.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "epigenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "04c8f399c344",
+      "title": "Beyond hormones, cholesterol metabolism as a modulator of estrogen receptor-positive luminal breast cancer.",
+      "abstract": "Breast cancer is the most prevalent cancer among women; genetic alterations play a significant role and have garnered attention in current research. Breast cancers are categorized into subtypes based on molecular features, including hormone receptor [estrogen receptor (ER) and progesterone receptor] activation, HER2 gene mutations, and BRCA gene mutations. Mutations in the ARID1A gene are the most common alterations in the switch/sucrose non-fermentable complex in ER-positive (ER+) breast cancer, and AT-rich interaction domain 1A inactivation is a key mechanism driving endocrine resistance. Ta",
+      "journal": "World journal of methodology",
+      "doi": "10.5662/wjm.120850",
+      "pmid": "43214290",
+      "first_author": "Marneri AG",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.5662%2Fwjm.120850",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.5662%2Fwjm.120850"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214290/"
+        }
+      ],
+      "summary": "This review discusses how cholesterol metabolism may modulate estrogen receptor-positive luminal breast cancer, extending beyond the traditional focus on hormones. It highlights molecular subtypes defined by hormone receptor status, HER2 and BRCA mutations, and notes that ARID1A mutations are common in ER+ breast cancer and drive endocrine resistance.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "review",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "490d40ae4819",
+      "title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma.",
+      "abstract": "Clear cell renal cell carcinoma (ccRCC) exhibits intratumoral heterogeneity and therapy resistance, but the transcriptional programs, spatial organization, and clinical relevance of stemness-associated epithelial cells remain unclear.",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103174",
+      "pmid": "43216480",
+      "first_author": "Xu H",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103174",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103174"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216480/"
+        }
+      ],
+      "summary": "This study integrates single-cell RNA sequencing, spatial transcriptomics, and pathomics to characterize stemness-associated malignant epithelial cell states in clear cell renal cell carcinoma. The authors aim to link these transcriptional programs to spatial organization and clinical relevance, with the goal of identifying therapeutic vulnerabilities.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f2fbc3d592cf",
+      "title": "Arecoline induced epigenetic regulation of miR-378a-5p/CPT1A-mediated lipid droplet metabolism in oral squamous cell carcinoma.",
+      "abstract": "Lipid droplets metabolism is closely related to the occurrence and development of oral squamous cell carcinoma (OSCC). Carnitine palmitoyltransferase 1 A (CPT1A), a key enzyme controlling fatty acid oxidation (FAO), plays an important role in cancer development and progression. However, how microRNAs (miRNAs) regulate CPT1A-mediated lipid droplets (LDs) lipolysis remains to be elucidated.",
+      "journal": "Journal of experimental & clinical cancer research : CR",
+      "doi": "10.1186/s13046-026-03896-z",
+      "pmid": "43212589",
+      "first_author": "Fan TY",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13046-026-03896-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13046-026-03896-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212589/"
+        }
+      ],
+      "summary": "This study investigates how the areca nut alkaloid arecoline epigenetically regulates the miR-378a-5p/CPT1A axis to control lipid droplet metabolism in oral squamous cell carcinoma. The work links miRNA-mediated regulation of CPT1A, a key fatty acid oxidation enzyme, to lipid droplet lipolysis and OSCC development. It addresses a previously unclear mechanism by which miRNAs modulate CPT1A-driven lipid metabolism in this cancer context.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "epigenomics",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eb2048650ae8",
+      "title": "Engineering mRNA therapeutics to overcome multilayered tumor immune evasion.",
+      "abstract": "Tumor immune evasion is sustained by five interconnected barriers: antigenic escape and heterogeneity, defective antigen processing and presentation, T cell dysfunction, an immunosuppressive tumor microenvironment, and spatial immune exclusion. These barriers are further shaped by ongoing tumor evolution, which contributes to therapeutic resistance over time. Because multiple barriers often coexist, therapies targeting individual pathways may produce incomplete or transient responses. mRNA therapeutics offer a programmable platform for addressing these barriers through antigen encoding, transi",
+      "journal": "Journal of experimental & clinical cancer research : CR",
+      "doi": "10.1186/s13046-026-03898-x",
+      "pmid": "43212557",
+      "first_author": "Wen J",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13046-026-03898-x",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13046-026-03898-x"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212557/"
+        }
+      ],
+      "summary": "This review frames tumor immune evasion as five interconnected barriers—antigenic escape, defective antigen presentation, T cell dysfunction, immunosuppressive microenvironments, and spatial immune exclusion—that are further shaped by ongoing tumor evolution. It argues that mRNA therapeutics provide a programmable platform capable of addressing multiple barriers simultaneously through antigen encoding and other engineering strategies, rather than targeting single pathways.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6443a57dcbe1",
+      "title": "Engineered nanobodies target endogenous digitalis-like substances to enhance antitumour immunity and inhibit metastasis in mice.",
+      "abstract": "Epidemiological investigations have associated the clinical application of digoxin with an elevated risk of malignancy. To understand why, we discover that in immunocompetent models, digoxin at low, safe doses facilitates tumor metastasis by acting as an inducer of multiple inhibitory immune checkpoints. Among them, the PD-1/PD-L1 axis plays a pivotal role. Digoxin coordinates PD-L1 production from mRNA to protein in cancer cells through various mechanisms. Notably, in the pursuit of digoxin's mechanisms, we unexpectedly observe that endogenous digoxin (ED) levels are significantly upregulated",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-80072-z",
+      "pmid": "43212288",
+      "first_author": "Xu C",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-80072-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-80072-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212288/"
+        }
+      ],
+      "summary": "This study finds that low, safe doses of digoxin promote tumor metastasis in immunocompetent mouse models by inducing multiple inhibitory immune checkpoints, with the PD-1/PD-L1 axis playing a central role, and digoxin boosts PD-L1 production in cancer cells from mRNA to protein. The authors also unexpectedly observe that endogenous digoxin-like substance levels are significantly upregulated, and engineered nanobodies targeting these endogenous substances enhance antitumor immunity and inhibit metastasis in mice.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "595f1f63e589",
+      "title": "Nucleolar remodeling in colorectal cancer metastasis revealed by quantitative proteomics.",
+      "abstract": "The nucleolus, a key regulator of ribosome biogenesis, has emerged as a crucial player in cancer progression. Its dysregulation is linked to increased proliferation, microenvironmental stress adaptation, and oncogene-driven ribosomal activity. In colorectal cancer (CRC), aberrant nucleolar function correlates with tumor aggressiveness, chemoresistance, and poor prognosis. To shed light onto the dysregulation of nucleolus-associated proteins, we applied label-free quantitative proteomics using the Orbitrap Astral mass spectrometer and two established CRC cell models of metastasis: the KM12 syst",
+      "journal": "Molecular & cellular proteomics : MCP",
+      "doi": "10.1016/j.mcpro.2026.101732",
+      "pmid": "43212015",
+      "first_author": "Carral-Ibarra E",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mcpro.2026.101732",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mcpro.2026.101732"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212015/"
+        }
+      ],
+      "summary": "This study applies label-free quantitative proteomics on an Orbitrap Astral mass spectrometer to characterize nucleolus-associated protein dysregulation in two established colorectal cancer cell models of metastasis. The work links aberrant nucleolar function to tumor aggressiveness, chemoresistance, and poor prognosis in CRC, providing a proteomic view of nucleolar remodeling during metastasis.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "86a3f4fa84b3",
+      "title": "TEAD inhibition reprograms alveolar macrophages and drives cytotoxic immunity to suppress breast cancer lung metastasis.",
+      "abstract": "Metastatic outgrowth is driven by tumor cell-intrinsic programs and the host immune microenvironment. Although TEA domain (TEAD) transcription factors are established regulators of tumor biology, their role in metastatic immunity is still evolving. Here, pharmacologic TEAD inhibition selectively suppresses lung metastases in syngeneic triple-negative breast cancer (TNBC) models without altering primary tumor growth. Single-cell and functional profiling reveal modulation of immune cell crosstalk, particularly within tissue-resident alveolar macrophages (AlvMacs). TEAD inhibition intrinsically r",
+      "journal": "Cell reports. Medicine",
+      "doi": "10.1016/j.xcrm.2026.103227",
+      "pmid": "43211641",
+      "first_author": "Rahhal R",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103227",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103227"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211641/"
+        }
+      ],
+      "summary": "Pharmacologic TEAD inhibition selectively suppressed lung metastases in syngeneic triple-negative breast cancer models without affecting primary tumor growth. Single-cell and functional profiling showed that the treatment modulated immune cell crosstalk, particularly within tissue-resident alveolar macrophages, and intrinsically reprogrammed these cells to drive cytotoxic immunity against metastatic outgrowth.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "single-cell"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "90b43008563a",
+      "title": "A case of metastatic adenoid cystic carcinoma of the bulbourethral gland treated with SBRT combined with immunotherapy: A case report.",
+      "abstract": "Bulbourethral gland adenoid cystic carcinoma (ACC-BUG) is a rare pelvic tumor with vague early symptoms and no standard treatments for metastatic disease. Because metastatic ACC-BUG is exceptionally rare, evidence guiding systemic and local treatment is limited. The role of combining stereotactic body radiotherapy (SBRT) with immunotherapy in metastatic ACC-BUG remains uncertain, and relevant clinical data are lacking. We describe the clinical course, response, and safety observations of sequential induction chemotherapy, SBRT, and maintenance PD-1 blockade in a patient with metastatic ACC-BUG",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051948",
+      "pmid": "43210634",
+      "first_author": "Wang Z",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051948",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051948"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210634/"
+        }
+      ],
+      "summary": "This case report describes a patient with metastatic adenoid cystic carcinoma of the bulbourethral gland, an exceptionally rare pelvic tumor, treated with sequential induction chemotherapy, stereotactic body radiotherapy (SBRT), and maintenance PD-1 blockade. The report presents clinical course, treatment response, and safety observations for this combined SBRT-plus-immunotherapy approach, addressing a gap where no standard treatment or clinical data exist for metastatic disease.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7671a5bfab7b",
+      "title": "Persistent part-Solid ground-glass nodule leading to the diagnosis of minimally invasive lung adenocarcinoma in a patient with long-standing adult-onset still's disease: A case report and literature review.",
+      "abstract": "Adult-onset Still's disease (AOSD) is a systemic auto inflammatory disorder diagnosed after exclusion of infection, malignancy, and other inflammatory diseases. During long-term follow-up, this diagnostic framework may complicate interpretation of a new focal pulmonary abnormality.",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051898",
+      "pmid": "43210601",
+      "first_author": "Yang G",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051898",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051898"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210601/"
+        }
+      ],
+      "summary": "This case report describes a patient with long-standing adult-onset Still's disease who developed a persistent part-solid ground-glass nodule that led to a diagnosis of minimally invasive lung adenocarcinoma. It highlights how the exclusion-based diagnostic framework for AOSD can complicate the interpretation of new focal pulmonary abnormalities during long-term follow-up.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f1985e8d2cf7",
+      "title": "Identifying Glycolysis-Lactylation-Related Prognostic Genes in Glioblastoma via Multi-Omics Study.",
+      "abstract": "To investigate the roles of glycolysis- and lactylation-related genes in the prognosis and immune microenvironment regulation of glioblastoma (GBM) and to establish a multi-omics-based prognostic model for risk stratification and individualized treatment.",
+      "journal": "Annals of clinical and translational neurology",
+      "doi": "10.1002/acn3.70599",
+      "pmid": "43209321",
+      "first_author": "Cheng H",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Facn3.70599",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Facn3.70599"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209321/"
+        }
+      ],
+      "summary": "This study investigates glycolysis- and lactylation-related genes in glioblastoma to understand their roles in prognosis and immune microenvironment regulation. The authors aim to build a multi-omics-based prognostic model for risk stratification and individualized treatment of GBM patients.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "multi-omics",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e2488b248bab",
+      "title": "Drug-induced hyperglycemia associated with immune checkpoint, PI3K, and ALK inhibitors: A comparative case series and literature review.",
+      "abstract": "Immune checkpoint inhibitors (ICIs), phosphatidylinositol 3-kinase inhibitors (PI3Kis), and anaplastic lymphoma kinase inhibitors (ALKis) are widely used in cancer therapy but can cause metabolic adverse effects, particularly hyperglycemia. Because these three drug classes act on different molecular targets, the hyperglycemia they produce differs in mechanism, clinical presentation, and reversibility, and these differences are easily overlooked in routine practice. To characterize and compare the drug-specific patterns of hyperglycemia induced by ICIs, PI3Kis, and ALKis.",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051956",
+      "pmid": "43210646",
+      "first_author": "Liu D",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051956",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051956"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210646/"
+        }
+      ],
+      "summary": "This comparative case series and literature review characterizes hyperglycemia caused by three cancer drug classes—immune checkpoint inhibitors, PI3K inhibitors, and ALK inhibitors—noting that each produces distinct mechanisms, clinical presentations, and reversibility patterns. The authors emphasize that these drug-specific differences are easily overlooked in routine clinical practice.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "drug-discovery",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8a7c50431767",
+      "title": "Multimodal imaging and intraoperative mammography in the management of synchronous bilateral breast cancer: A case report.",
+      "abstract": "The occurrence of simultaneous bilateral breast cancer, manifesting as a palpable mass on one side and occult calcification on the other, is an exceptionally rare phenomenon. Such cases frequently result in diagnostic errors, including missed diagnoses and misdiagnoses, resulting in the need for a second surgery. This, in turn, poses a significant challenge for clinicians in terms of diagnosis and treatment. This article delineates the diagnostic process and treatment modalities employed in a case of simultaneous bilateral breast cancer, with the objective of offering treatment recommendations",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051939",
+      "pmid": "43210608",
+      "first_author": "Cheng S",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051939",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051939"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210608/"
+        }
+      ],
+      "summary": "This case report describes a rare case of synchronous bilateral breast cancer presenting as a palpable mass on one side and occult calcification on the other. It outlines the diagnostic workup and treatment approach, highlighting how multimodal imaging and intraoperative mammography helped avoid missed diagnoses and the need for a second surgery.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bb68eb01107b",
+      "title": "Synchronous diffuse large B-cell lymphoma and acute myeloid leukemia: Diagnostic contributions and limitations of 18F-FDG PET/CT : A case report.",
+      "abstract": "Diffuse large B-cell lymphoma (DLBCL) and acute myeloid leukemia (AML) are hematologic malignancies of different lineages. Their synchronous occurrence at initial diagnosis is extremely rare. By fully presenting the diagnostic and treatment course of this patient, especially the positron emission tomography/computed tomography imaging findings, this case provides important information for exploring the diagnostic and therapeutic strategies for their synchronous occurrence.",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051904",
+      "pmid": "43210604",
+      "first_author": "He C",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051904",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051904"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210604/"
+        }
+      ],
+      "summary": "This case report describes a rare synchronous presentation of diffuse large B-cell lymphoma and acute myeloid leukemia at initial diagnosis, detailing the diagnostic and treatment course. It highlights the contributions and limitations of 18F-FDG PET/CT imaging in evaluating this unusual dual malignancy.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3c9367954140",
+      "title": "NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma.",
+      "abstract": "The efficacy of immune checkpoint inhibitors in hepatocellular carcinoma (HCC) is limited by complex resistance mechanisms. How metabolic pathways, particularly the urea cycle, contribute to immunotherapy failure remains elusive.",
+      "journal": "Journal for immunotherapy of cancer",
+      "doi": "10.1136/jitc-2026-015936",
+      "pmid": "43206075",
+      "first_author": "Gao X",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjitc-2026-015936",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjitc-2026-015936"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206075/"
+        }
+      ],
+      "summary": "This study investigates how metabolic pathways, particularly the urea cycle, contribute to resistance against PD-1 blockade immunotherapy in hepatocellular carcinoma. The title indicates that a NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression, driving immunotherapy resistance. The abstract frames the work as addressing the poorly understood link between urea cycle metabolism and immune checkpoint inhibitor failure in HCC.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "902b0b0979c8",
+      "title": "Development of a Staining-Based Electrophoretic Mobility Shift Assay for Analyzing Pbx1, DNA, and HoxA9 Interactions.",
+      "abstract": "Transcription factors (TFs) are master regulators of gene expression that control a wide range of cellular functions, including embryonic development, signaling pathways, immune response, and differentiation. Tight regulation of gene expression is crucial during all stages of life, and changes in the TF function can lead to developmental abnormalities, diseases such as cancer, or resistance to treatment. Therefore, TFs are a promising class of drug targets, and the techniques that would contribute to the development of TF modulators are critical. The electrophoretic mobility shift assay (EMSA)",
+      "journal": "ACS omega",
+      "doi": "10.1021/acsomega.6c06454",
+      "pmid": "43208307",
+      "first_author": "Rai K",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsomega.6c06454",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsomega.6c06454"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208307/"
+        }
+      ],
+      "summary": "This paper describes the development of a staining-based electrophoretic mobility shift assay (EMSA) for studying interactions among the transcription factor Pbx1, DNA, and HoxA9. The method aims to provide a practical technique for analyzing transcription factor-DNA-protein complexes, which could support the development of transcription factor modulators as drug targets.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1afc3d842a4c",
+      "title": "Challenges of conducting a randomized bone-directed therapy trial in metastatic urothelial carcinoma: Lessons from DENIM.",
+      "abstract": "Bone metastases (BM) in metastatic urothelial carcinoma (mUC) are associated with substantial morbidity and poor outcomes, but prospective evidence for bone-targeted therapy is limited. We evaluated whether adding denosumab to first-line platinum-based chemotherapy suppresses bone turnover and explored skeletal, survival, and safety outcomes.",
+      "journal": "Canadian Urological Association journal = Journal de l'Association des urologues du Canada",
+      "doi": "10.5489/cuaj.10046",
+      "pmid": "43209789",
+      "first_author": "Gramolini S",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.5489%2Fcuaj.10046",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.5489%2Fcuaj.10046"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209789/"
+        }
+      ],
+      "summary": "The DENIM trial evaluated whether adding denosumab to first-line platinum-based chemotherapy in metastatic urothelial carcinoma with bone metastases could suppress bone turnover and improve skeletal, survival, and safety outcomes. The abstract reports on the challenges of conducting this randomized bone-directed therapy trial and the lessons learned from it.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1e46f8dda123",
+      "title": "ERK-mediated NAT10 T218 phosphorylation reprograms the ac4C epitranscriptome and drives anaplastic thyroid carcinoma via IGF2BP3-dependent IRES translation.",
+      "abstract": "Anaplastic thyroid carcinoma (ATC) is the most lethal thyroid malignancy, with constitutive MAPK activation as a central driver. Whether MAPK signaling directly reprograms the RNA modification machinery to execute its oncogenic program remains unknown.",
+      "journal": "Neoplasia (New York, N.Y.)",
+      "doi": "10.1016/j.neo.2026.101432",
+      "pmid": "43204974",
+      "first_author": "Zhang D",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.neo.2026.101432",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.neo.2026.101432"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204974/"
+        }
+      ],
+      "summary": "This study investigates whether constitutive MAPK signaling in anaplastic thyroid carcinoma directly reprograms the RNA modification machinery to drive oncogenesis. The title indicates that ERK-mediated phosphorylation of NAT10 at T218 alters the ac4C epitranscriptome and promotes ATC through IGF2BP3-dependent IRES translation. The abstract itself only frames the open question, so the specific findings are conveyed by the title rather than reported results.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "epigenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "18895af75078",
+      "title": "Engineering advanced nanomedicines to overcome the cancer-associated fibroblast barrier: strategic design and emerging trends.",
+      "abstract": "The cancer-associated fibroblast (CAF) barrier, a dense fibrotic stroma composed of abundant CAF and excessive extracellular matrix (ECM), is a representative feature of the desmoplastic tumor microenvironment (TME). The CAF barrier prevents drug delivery to tumor cells and promotes resistance to cancer therapy, thereby contributing to ineffective treatment. Therefore, overcoming the CAF barrier is a primary challenge in enhancing drug delivery to tumor sites. This need has driven extensive research and the development of therapies targeting the CAF barrier, particularly in nanomedicine. In th",
+      "journal": "Asian journal of pharmaceutical sciences",
+      "doi": "10.1016/j.ajps.2026.101230",
+      "pmid": "43214777",
+      "first_author": "Wang J",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ajps.2026.101230",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ajps.2026.101230"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214777/"
+        }
+      ],
+      "summary": "This review examines how the cancer-associated fibroblast (CAF) barrier—a dense fibrotic stroma of CAFs and excess extracellular matrix—impedes drug delivery and drives therapy resistance in desmoplastic tumors. It surveys nanomedicine strategies designed to overcome this barrier and highlights emerging trends in strategic design of such therapies.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4372de848244",
+      "title": "Radiobiology beyond tumor cell killing: tumor microenvironmental and immune determinants of radiotherapy response in esophageal cancer.",
+      "abstract": "Esophageal cancer remains highly lethal despite advances in multimodality treatment. Radiotherapy is used across curative, organ-preserving, and palliative settings, yet responses remain heterogeneous and cannot be explained by radiation dose alone. This narrative review summarizes radiobiological mechanisms that shape radiotherapy response in esophageal cancer, moving from conventional concepts of DNA damage and fractionation toward tumor microenvironmental adaptation and immune modulation. Tumor-cell survival may be supported by DNA repair, survival signaling, metabolic adaptation, and pheno",
+      "journal": "ESMO gastrointestinal oncology",
+      "doi": "10.1016/j.esmogo.2026.100455",
+      "pmid": "43214712",
+      "first_author": "Thijssen VLJL",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100455",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100455"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214712/"
+        }
+      ],
+      "summary": "This narrative review examines radiobiological mechanisms beyond direct tumor cell killing that shape radiotherapy response in esophageal cancer, including DNA repair, survival signaling, metabolic adaptation, and tumor microenvironmental and immune modulation. It argues that heterogeneous responses to radiotherapy cannot be explained by radiation dose alone and highlights these non-cell-autonomous determinants as key factors in treatment outcome.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "6e07fbacec47",
+      "title": "The overlooked host axis: biological sex, metabolic dysfunction and antitumor immunity in esophagogastric cancer.",
+      "abstract": "Upper gastrointestinal cancers remain a major cause of cancer-related deaths because of frequent diagnosis at advanced stages, biological heterogeneity and limited durable benefit from systemic therapies. Esophageal adenocarcinoma, esophagealgastric junction cancer and gastric adenocarcinoma also display pronounced sex differences in incidence and clinicopathological characteristics. Clinical evidence also indicates sex-related differences in chemotherapy tolerability, whereas recent analyses of immune checkpoint inhibitor trials have not consistently demonstrated a sex-by-treatment interactio",
+      "journal": "ESMO gastrointestinal oncology",
+      "doi": "10.1016/j.esmogo.2026.100449",
+      "pmid": "43214658",
+      "first_author": "Thieme R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100449",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100449"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214658/"
+        }
+      ],
+      "summary": "This review examines how biological sex and metabolic dysfunction interact to shape antitumor immunity in esophagogastric cancers, which show pronounced sex differences in incidence and clinicopathological features. It notes that clinical evidence indicates sex-related differences in chemotherapy tolerability, while analyses of immune checkpoint inhibitor trials have not consistently shown a sex-by-treatment interaction. The authors highlight this host axis as an overlooked factor in upper gastrointestinal cancer biology and treatment response.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fc70d67d9bdc",
+      "title": "Breaking the cold barrier: immunotherapy strategies in MSS/pMMR colon cancer.",
+      "abstract": "Immune checkpoint inhibitors (ICIs) have transformed the treatment landscape of colorectal cancer (CRC); however, their clinical benefits remain largely confined to a small subset of tumors with microsatellite instability-high status. Patients with microsatellite stable/proficient mismatch repair (MSS/pMMR) CRC derive minimal benefit from ICI monotherapy, reflecting a combination of intrinsic factors such as low tumor mutation burden and a profoundly immunosuppressive tumor microenvironment (TME) enriched by myeloid-driven immunesuppressive cells, leading to immune exclusion and resistance mec",
+      "journal": "ESMO gastrointestinal oncology",
+      "doi": "10.1016/j.esmogo.2026.100451",
+      "pmid": "43214635",
+      "first_author": "Karaoğlan BB",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100451",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100451"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214635/"
+        }
+      ],
+      "summary": "This review examines why immune checkpoint inhibitors fail in microsatellite stable/proficient mismatch repair (MSS/pMMR) colon cancer, attributing resistance to low tumor mutation burden and an immunosuppressive tumor microenvironment dominated by myeloid-derived suppressive cells that cause immune exclusion. It outlines immunotherapy strategies aimed at overcoming this 'cold' tumor barrier.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "816693be84c1",
+      "title": "More drugs for long duration in early-stage cancers: have they translated to improved cures?",
+      "abstract": "Systemic therapies are increasingly being introduced in the curative setting, where only a subset of patients derive benefit, while all are exposed to treatment-related toxicity and burden. We characterized the landscape of US Food and Drug Administration (FDA) approvals for curative-intent systemic treatment of adult solid tumors from 2006 to 2025 and separately evaluated trends in treatment duration and magnitude of benefit.",
+      "journal": "EClinicalMedicine",
+      "doi": "10.1016/j.eclinm.2026.104391",
+      "pmid": "43214361",
+      "first_author": "Teuwen LA",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.eclinm.2026.104391",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.eclinm.2026.104391"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214361/"
+        }
+      ],
+      "summary": "This study characterizes FDA approvals for curative-intent systemic therapies in adult solid tumors from 2006 to 2025, examining trends in treatment duration and magnitude of benefit. It highlights that systemic therapies are increasingly used in curative settings where only a subset of patients benefit while all face toxicity and burden.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0c1ccd6ed3fb",
+      "title": "Anatomic Presentation Strongly Influences Local Control in Myxoid Liposarcoma.",
+      "abstract": "Anatomic barriers often influence the feasibility of surgical resection and prognosis in extremity soft-tissue sarcoma. This study evaluated the association between anatomic presentation and oncologic outcomes in myxoid liposarcoma (MLS).",
+      "journal": "Clinics in orthopedic surgery",
+      "doi": "10.4055/cios26132",
+      "pmid": "43214066",
+      "first_author": "Kim S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4055%2Fcios26132",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4055%2Fcios26132"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214066/"
+        }
+      ],
+      "summary": "This study examines how the anatomic location and presentation of myxoid liposarcoma (MLS) relate to oncologic outcomes, particularly local control. The authors frame the work around the idea that anatomic barriers affect surgical resectability and prognosis in extremity soft-tissue sarcoma, and evaluate this association specifically in MLS.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5a07ce9ac7ab",
+      "title": "Successful Diagnosis of a Peripheral Pulmonary Lesion as Late-Onset Lung Metastasis From Breast Cancer Using a Thin Convex-Probe Endobronchial Ultrasound Bronchoscope (BF-UCP190F): A Case Report.",
+      "abstract": "Radial endobronchial ultrasound (R-EBUS)-guided transbronchial biopsy (TBB) is widely used for peripheral pulmonary lesions. However, its diagnostic yield decreases when R-EBUS demonstrates an 'adjacent to' position. The BF-UCP190F is a thin convex-probe EBUS (CP-EBUS) bronchoscope designed to improve access to segmental and subsegmental bronchi. We report a 58-year-old woman with a history of breast cancer who presented with a pulmonary nodule adjacent to the left B10b bronchus. R-EBUS showed an 'adjacent to' position, and forceps biopsy yielded only bronchial epithelium. A conventional CP-EB",
+      "journal": "Respirology case reports",
+      "doi": "10.1002/rcr2.70861",
+      "pmid": "43213815",
+      "first_author": "Saito S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Frcr2.70861",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Frcr2.70861"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213815/"
+        }
+      ],
+      "summary": "This case report describes a 58-year-old woman with a history of breast cancer whose peripheral pulmonary nodule, located adjacent to the left B10b bronchus, could not be diagnosed by radial EBUS-guided forceps biopsy (which yielded only bronchial epithelium). Using the thin convex-probe EBUS bronchoscope BF-UCP190F, designed for improved access to segmental and subsegmental bronchi, clinicians successfully diagnosed the lesion as late-onset lung metastasis from breast cancer.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "78b253ee31f8",
+      "title": "Explainable Machine Learning With SHAP Analysis: Biomarker Discovery for Indolent Lesion Characterization in Subcentimeter Lung Adenocarcinoma and Cross-Validation.",
+      "abstract": "Lung adenocarcinoma, particularly presenting as subcentimeter nodules, represents a significant diagnostic hurdle in clinical oncology due to the challenge of distinguishing between indolent forms such as adenocarcinoma in situ (AIS) and minimally invasive adenocarcinoma (MIA) and their invasive adenocarcinoma (IAC), a distinction failure that can result in either overtreatment or delayed intervention. This study aimed to address the critical need for improved diagnostic methods through the development and validation of a machine learning model to identify imaging biomarkers for characterizing",
+      "journal": "Cancer medicine",
+      "doi": "10.1002/cam4.72557",
+      "pmid": "43210941",
+      "first_author": "Xiang C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcam4.72557",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcam4.72557"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210941/"
+        }
+      ],
+      "summary": "This study develops and cross-validates a machine learning model with SHAP-based explainability to identify imaging biomarkers that distinguish indolent subcentimeter lung adenocarcinoma (AIS/MIA) from invasive adenocarcinoma (IAC). The goal is to reduce overtreatment or delayed intervention in a diagnostically challenging clinical setting.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "38e70db9b9a9",
+      "title": "Regulating Epithelial-Mesenchymal Transition and Cancer Metastasis: The Multifaceted Role of Emodin.",
+      "abstract": "Emodin is a naturally occurring anthraquinone and has been of great interest as a multi-target anticancer agent with potential anti-metastatic effects. There is a growing body of evidence that emodin inhibits the progression of cancer by regulating essential events of epithelial-mesenchymal transition (EMT) and extracellular matrix remodeling. It suppresses matrix metalloproteinases and other associated proteolytic enzymes, thus hindering tumor invasion and metastatic spread. Emodin also suppresses key EMT-related transcription factors, such as Snail, Slug and Twist resulting in lower expressi",
+      "journal": "Cell biochemistry and function",
+      "doi": "10.1002/cbf.70347",
+      "pmid": "43208930",
+      "first_author": "Das S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbf.70347",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbf.70347"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208930/"
+        }
+      ],
+      "summary": "This review summarizes evidence that emodin, a natural anthraquinone, exerts anti-metastatic effects in cancer by inhibiting epithelial-mesenchymal transition (EMT) and extracellular matrix remodeling. Specifically, emodin suppresses matrix metalloproteinases and other proteolytic enzymes and downregulates key EMT transcription factors such as Snail, Slug, and Twist, thereby hindering tumor invasion and metastatic spread.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9a446d26b74e",
+      "title": "Metastatic Breast Carcinoma Presenting as Pubic Skin Ulceration.",
+      "abstract": "Cutaneous metastasis from breast cancer is a rare manifestation of advanced disease, typically presenting as nodules or erythematous lesions on the chest wall. We report the case of a 75-year-old Malaysian-Chinese woman who presented with a 3-year history of a nonhealing ulcerated pubic lesion initially suspected to be a primary skin malignancy, later confirmed as metastatic invasive ductal carcinoma (no special type) from the right breast. Systemic staging with positron emission tomography-computed tomography demonstrated no fluorodeoxyglucose-avid distant metastasis beyond the pubic site. Th",
+      "journal": "Plastic and reconstructive surgery. Global open",
+      "doi": "10.1097/GOX.0000000000008328",
+      "pmid": "43208676",
+      "first_author": "Chai DZX",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FGOX.0000000000008328",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FGOX.0000000000008328"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208676/"
+        }
+      ],
+      "summary": "This case report describes a 75-year-old woman whose nonhealing pubic skin ulcer, initially suspected to be a primary skin cancer, was confirmed to be cutaneous metastasis from an invasive ductal carcinoma of the right breast. Staging with PET-CT showed no other FDG-avid distant metastases beyond the pubic site. The report highlights an unusual presentation of metastatic breast cancer and the diagnostic challenge of distinguishing cutaneous metastasis from primary skin malignancy.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eae76ca383b8",
+      "title": "Paraneoplastic Immune-Mediated Thrombotic Thrombocytopenic Purpura Presenting as Acute Ischemic Stroke in a Patient With Occult Breast Cancer: A Case Report.",
+      "abstract": "Immune-mediated thrombotic thrombocytopenic purpura (iTTP) should be considered in patients presenting with acute ischemic stroke, thrombocytopenia, and microangiopathic hemolytic anemia. When disease control is inadequate or exacerbations occur despite standard therapy, evaluation for occult malignancy may be warranted. This case highlights a potential paraneoplastic association between iTTP and breast cancer.",
+      "journal": "Clinical case reports",
+      "doi": "10.1002/ccr3.74147",
+      "pmid": "43208591",
+      "first_author": "Mirzania M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fccr3.74147",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fccr3.74147"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208591/"
+        }
+      ],
+      "summary": "This case report describes a patient who presented with acute ischemic stroke and was diagnosed with immune-mediated thrombotic thrombocytopenic purpura (iTTP), later found to have occult breast cancer. The authors suggest that iTTP should be considered in patients with stroke, thrombocytopenia, and microangiopathic hemolytic anemia, and that evaluation for occult malignancy may be warranted when standard therapy fails to control the disease.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9a48f2e6432d",
+      "title": "Immunohistochemical and gene-expression profiling of viral E5 and E7 and host p53 and Rb1 in naturally occurring bovine cutaneous papillomatosis.",
+      "abstract": "Bovine papillomavirus causes cutaneous papillomas and fibropapillomas in cattle. Although viral E5 and E7 oncoproteins are implicated in cellular transformation, their expression patterns and relationships with host p53 and retinoblastoma protein (Rb1) in naturally occurring bovine lesions remain insufficiently characterized. This study aimed to investigate the histopathological features, immunohistochemical expression, and gene expression profiles of viral oncogenes and host tumor suppressors in bovine cutaneous papillomatosis.",
+      "journal": "Veterinary world",
+      "doi": "10.14202/vetworld.2026.5350-5366",
+      "pmid": "43208807",
+      "first_author": "Al Katy SHM",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.14202%2Fvetworld.2026.5350-5366",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.14202%2Fvetworld.2026.5350-5366"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208807/"
+        }
+      ],
+      "summary": "This study characterizes naturally occurring bovine cutaneous papillomatosis by examining histopathology, immunohistochemical expression, and gene expression of viral oncogenes E5 and E7 alongside host tumor suppressors p53 and Rb1. The work aims to clarify how these viral and host factors relate to cellular transformation in real-world cattle lesions, addressing a gap in characterization of naturally occurring disease.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cacb8d9f65db",
+      "title": "Celastrol as a Potential Adjunct to Doxorubicin Therapy: Cardioprotection, Antitumor Activity, and Nanoscale Co-Delivery Strategies.",
+      "abstract": "Doxorubicin (DOX) is a highly effective chemotherapeutic agent whose clinical application is severely limited by dose-dependent cardiotoxicity. Celastrol (CEL), a bioactive triterpenoid derived from the traditional Chinese medicinal plant Tripterygium wilfordii, has attracted considerable interest for its potential anticancer and cardioprotective properties. This review critically examines the therapeutic potential of CEL in DOX-based cancer therapy, with a focus on its cardioprotective mechanisms, antitumor activities, and emerging nanoscale co-delivery strategies. Although direct evidence of",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S657676",
+      "pmid": "43214709",
+      "first_author": "Guo W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S657676",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S657676"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214709/"
+        }
+      ],
+      "summary": "This review examines celastrol, a plant-derived triterpenoid, as a potential adjunct to doxorubicin chemotherapy, focusing on its reported cardioprotective and anticancer properties. It also surveys emerging nanoscale co-delivery strategies designed to combine the two agents. The abstract notes that direct evidence supporting the combination is limited.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8cc3214bd514",
+      "title": "Giant Cell Tumor of Bone of the Distal Radius in a Nonagenarian Mimicking Skeletal Metastasis: A Case Report.",
+      "abstract": "Giant cell tumor of bone (GCTB) is a locally aggressive primary bone tumor that typically arises in young adults (peak incidence, 20-45 years) and is uncommon beyond the sixth decade; the distal radius is its third most common site. Its characteristic radiographic phenotype is a solitary, expansile, purely lytic, subarticular meta-epiphyseal lesion with cortical thinning. In patients with known malignancy, a destructive lytic bone lesion is frequently presumed to represent metastasis, even when the imaging features of the lesion itself are more characteristic of a primary bone tumor.",
+      "journal": "Geriatric orthopaedic surgery & rehabilitation",
+      "doi": "10.1177/21514593261510880",
+      "pmid": "43214076",
+      "first_author": "Donnelley CA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F21514593261510880",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F21514593261510880"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214076/"
+        }
+      ],
+      "summary": "This case report describes a giant cell tumor of bone (GCTB) arising in the distal radius of a nonagenarian, an age group in which this tumor is exceedingly rare given its typical peak incidence of 20-45 years. The lesion's destructive lytic appearance was initially suggestive of skeletal metastasis in a patient with known malignancy, but its imaging features were more consistent with a primary bone tumor. The report highlights the diagnostic pitfall of presuming metastatic disease in older patients with lytic bone lesions.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "09681cef62fb",
+      "title": "Precision gene-edited platforms for next-generation cell therapies: overcoming functional barriers and advancing industrial quality control.",
+      "abstract": "Precision genome editing now allows therapeutic cells to be modified at multiple defined genomic sites. While viral-mediated random insertion and conventional double-strand-break (DSB)-reliant nucleases delivered early breakthroughs, next-generation therapeutics increasingly demand defined genomic architectures. New non-viral large-cargo integration tools and orthogonal base-editing systems support complex, multi-locus engineering while avoiding DSB-associated chromosomal abnormalities. Together, these methods allow investigators to engineer therapeutic cell functions rather than modify indivi",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2017449",
+      "pmid": "43213850",
+      "first_author": "Li J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2017449",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2017449"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213850/"
+        }
+      ],
+      "summary": "This review describes how precision genome-editing tools—including non-viral large-cargo integration systems and orthogonal base editors—enable multi-locus engineering of therapeutic cells while avoiding double-strand-break-associated chromosomal abnormalities. It argues that next-generation cell therapies require defined genomic architectures rather than random viral insertion, and discusses functional barriers and industrial quality-control considerations for these platforms.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4d38bf3763de",
+      "title": "Recurrent Squamous Cell Carcinoma Involving the Dental Implant Site Managed by Carbon-Ion Radiotherapy Combined With Nimotuzumab: A Case Report.",
+      "abstract": "Oral squamous cell carcinoma (OSCC) presents significant clinical challenges due to its aggressive nature and high recurrence rate. This difficulty is particularly pronounced when the tumor invades the peri-implant region, where the complex local microenvironment further complicates therapeutic management. This study reports a case of recurrent OSCC with peri-implant invasion and evaluates the clinical implementation and outcomes of carbon-ion radiotherapy combined with nimotuzumab.",
+      "journal": "Case reports in dentistry",
+      "doi": "10.1155/crid/7375637",
+      "pmid": "43214611",
+      "first_author": "Abudureheman K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fcrid%2F7375637",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fcrid%2F7375637"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214611/"
+        }
+      ],
+      "summary": "This case report describes a patient with recurrent oral squamous cell carcinoma invading the region around a dental implant, treated with carbon-ion radiotherapy combined with the EGFR-targeting antibody nimotuzumab. The authors evaluate the clinical implementation and outcomes of this combined approach in this challenging peri-implant setting.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "668cea8c20eb",
+      "title": "Management of Steroid-Resistant Immune-Related Colitis Requiring Prolonged Interruption of Definitive Chemoradiotherapy for Cervical Cancer: A Case Report.",
+      "abstract": "Concurrent chemoradiotherapy (CCRT) with cisplatin plus pembrolizumab is emerging as a new standard treatment for locally advanced cervical cancer. However, management of immune-related adverse events (irAEs) during CCRT remains challenging. We report a case of steroid-resistant irAE colitis that developed during CCRT with pembrolizumab.",
+      "journal": "Case reports in oncological medicine",
+      "doi": "10.1155/crom/3974980",
+      "pmid": "43214222",
+      "first_author": "Nonokawa Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fcrom%2F3974980",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fcrom%2F3974980"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214222/"
+        }
+      ],
+      "summary": "This case report describes a patient with locally advanced cervical cancer who developed steroid-resistant immune-related colitis while receiving concurrent chemoradiotherapy with cisplatin plus pembrolizumab. The colitis required prolonged interruption of definitive chemoradiotherapy, highlighting the management challenges of immune-related adverse events during this emerging treatment regimen.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "60040f9c2992",
+      "title": "Adverse-event reporting signal of tretinoin and arsenic trioxide in acute promyelocytic leukemia: a FAERS database analysis.",
+      "abstract": "Tretinoin (ATRA) and arsenic trioxide (ATO) are cornerstones of differentiation therapy for acute promyelocytic leukemia (APL), but their real-world adverse event (AE) profiles have not been systematically compared in a large pharmacovigilance database.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1935589",
+      "pmid": "43213950",
+      "first_author": "Yang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1935589",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1935589"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213950/"
+        }
+      ],
+      "summary": "This study analyzes the FAERS pharmacovigilance database to systematically compare real-world adverse event reporting signals for tretinoin (ATRA) and arsenic trioxide (ATO), the two cornerstone differentiation therapies for acute promyelocytic leukemia. The abstract frames the work as a large-scale comparison of AE profiles that had not previously been systematically characterized in a pharmacovigilance database.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "drug-discovery",
+        "database"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ebdd104f3b28",
+      "title": "Epidermal growth factor receptor-targeted antibody therapy induces preclinical antitumor activity against esophageal squamous cell carcinoma cells.",
+      "abstract": "Esophageal squamous cell carcinoma (ESCC) is an aggressive malignancy associated with poor clinical outcomes and limited responses to conventional therapies. Epidermal growth factor receptor (EGFR), frequently elevated in ESCC, promotes tumor-cell proliferation, survival, migration, and progression. Although cetuximab, an anti-EGFR monoclonal antibody, inhibits EGFR signaling, its limited single-agent efficacy highlights the need for combination strategies. This research investigated cetuximab combined with cisplatin and examined the association between EGFR expression and treatment response.",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1994729",
+      "pmid": "43213887",
+      "first_author": "Huang C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1994729",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1994729"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213887/"
+        }
+      ],
+      "summary": "This preclinical study investigated cetuximab, an anti-EGFR monoclonal antibody, combined with cisplatin against esophageal squamous cell carcinoma (ESCC) cells, and examined how EGFR expression relates to treatment response. The work addresses the limited single-agent efficacy of cetuximab by testing a combination strategy in ESCC, a malignancy with poor outcomes and few effective therapies.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b7e4cabbaeb7",
+      "title": "Hepatitis B virus reactivation and hepatic toxicity following intensity-modulated radiotherapy combined with immune checkpoint inhibitor-based systemic therapy in patients with hepatitis B virus-related hepatocellular carcinoma.",
+      "abstract": "To investigate hepatitis B virus (HBV) reactivation and radiation-induced hepatic toxicity (RIHT) of HBV-related hepatocellular carcinoma (HCC) patients following intensity-modulated radiotherapy (IMRT) combined with immune checkpoint inhibitor (ICI)-based systemic therapy.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1960456",
+      "pmid": "43213831",
+      "first_author": "Chen L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1960456",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1960456"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213831/"
+        }
+      ],
+      "summary": "This study investigates the risk of hepatitis B virus (HBV) reactivation and radiation-induced hepatic toxicity in patients with HBV-related hepatocellular carcinoma who receive intensity-modulated radiotherapy combined with immune checkpoint inhibitor-based systemic therapy. The abstract states the clinical question but does not report results or conclusions.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "be37355d0c8c",
+      "title": "Comparative effectiveness of glucagon-like peptide-1 receptor agonists and sodium-glucose transporter 2 inhibitors in the treatment of metabolic dysfunction-associated steatotic liver disease: a systematic review.",
+      "abstract": "While glucagon-like peptide-1 receptor agonists (GLP-1RA) and sodium-glucose cotransporter-2 inhibitors (SGLT2i) are widely prescribed for type 2 diabetes, their comparative effectiveness in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) remains poorly characterized.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1940741",
+      "pmid": "43213724",
+      "first_author": "Gu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.1940741",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.1940741"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213724/"
+        }
+      ],
+      "summary": "This systematic review compares the effectiveness of GLP-1 receptor agonists and SGLT2 inhibitors in treating metabolic dysfunction-associated steatotic liver disease (MASLD). The abstract notes that although both drug classes are widely prescribed for type 2 diabetes, their comparative effectiveness in MASLD patients remains poorly characterized, motivating the review.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "7f89731d756c",
+      "title": "Long non-coding RNAs in head and neck squamous cell carcinoma: immune escape, biomarkers and immunotherapeutic strategies.",
+      "abstract": "Genomic alterations and immune activity provide complementary information about response to immune checkpoint blockade in head and neck squamous cell carcinoma (HNSCC). Long non-coding RNAs (lncRNAs) regulate antigen presentation, inhibitory ligands and communication between tumor, stromal and immune cells, making them potential biomarkers and targets at this interface. This Mini Review examines how these mechanisms inform the study of immunotherapy response and resistance within the genomic and cellular diversity of HNSCC. HIF1A-AS2 promotes autophagic degradation of major histocompatibility ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2026024",
+      "pmid": "43208285",
+      "first_author": "Li J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2026024",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2026024"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208285/"
+        }
+      ],
+      "summary": "This mini review examines how long non-coding RNAs (lncRNAs) regulate antigen presentation, inhibitory ligands, and tumor-stromal-immune cell communication in head and neck squamous cell carcinoma (HNSCC), positioning them as potential biomarkers and therapeutic targets at the immune checkpoint blockade interface. It discusses how these mechanisms inform immunotherapy response and resistance within the genomic and cellular diversity of HNSCC, including examples such as HIF1A-AS2 promoting autophagic degradation of major histocompatibility complex components.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "581d555f528d",
+      "title": "Intratumoral microbiome in bladder urothelial carcinoma: current evidence and clinical prospects.",
+      "abstract": "Bladder urothelial carcinoma (BUC) is one of the most common malignancies of the genitourinary system. The tumor microenvironment (TME) is a complex ecosystem, and accumulating evidence indicates that the intratumoral microbiota, as an indispensable component of the TME, plays a critical role in BUC tumorigenesis and progression, TME remodeling, and therapeutic responses. This review systematically summarizes recent advances in intratumoral microbiome (ITM) research of BUC. In terms of microbial composition, specific taxa across multiple phyla-including Proteobacteria, Firmicutes, Actinobacter",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2004856",
+      "pmid": "43208093",
+      "first_author": "Fan Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2004856",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2004856"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208093/"
+        }
+      ],
+      "summary": "This review summarizes current evidence on the intratumoral microbiome in bladder urothelial carcinoma, highlighting that microbial taxa spanning multiple phyla (including Proteobacteria, Firmicutes, and Actinobacteria) are present within the tumor microenvironment and appear to influence tumorigenesis, progression, microenvironment remodeling, and therapeutic response. It also discusses clinical prospects for leveraging the intratumoral microbiome in bladder cancer.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a932b6cbd592",
+      "title": "Explosive Growth of a Left Adrenal Metastasis After Hepatectomy Following Conversion Therapy for Stage IIIb Hepatocellular Carcinoma: A Case Report.",
+      "abstract": "Extrahepatic metastases from hepatocellular carcinoma (HCC) most commonly involve the lungs, lymph nodes, and bones, whereas adrenal metastases are relatively uncommon. The clinical phenomenon of explosive, short-term growth of an adrenal metastatic lesion following resection of the intrahepatic primary tumor is exceedingly rare. We herein report the case of a 39-year-old man with HCC who presented with a giant right hepatic tumor (130 × 111 mm) accompanied by multiple intrahepatic metastases and paracaval lymph node metastasis (China Liver Cancer Staging [CNLC] stage IIIb). After treatment wi",
+      "journal": "Journal of hepatocellular carcinoma",
+      "doi": "10.2147/JHC.S659827",
+      "pmid": "43208080",
+      "first_author": "Li J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJHC.S659827",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJHC.S659827"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208080/"
+        }
+      ],
+      "summary": "This case report describes a 39-year-old man with stage IIIb hepatocellular carcinoma (a large primary liver tumor with intrahepatic and lymph node metastases) who, after conversion therapy and hepatectomy, developed an adrenal metastasis that grew explosively over a short period. Adrenal metastases from HCC are uncommon, and such rapid post-resection growth of an adrenal lesion is exceedingly rare.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9ded25628fc6",
+      "title": "CA9-Targeting Peptide-Modified Lipid Nanoparticles for Precise Delivery of siCDKL3 and Treatment of Clear Cell Renal Cell Carcinoma.",
+      "abstract": "The high invasiveness and therapy resistance of clear cell renal cell carcinoma (ccRCC) necessitate novel precision strategies. This study aimed to elucidate the expression characteristics, prognostic value, and oncogenic mechanisms of cyclin-dependent kinase-like 3 (CDKL3) in ccRCC, and to develop a CA9-targeted nanoparticle delivery system for the precise silencing of CDKL3.",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S635222",
+      "pmid": "43208056",
+      "first_author": "Wang Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S635222",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S635222"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208056/"
+        }
+      ],
+      "summary": "This study investigates the expression, prognostic value, and oncogenic role of CDKL3 in clear cell renal cell carcinoma (ccRCC), and develops a CA9-targeting peptide-modified lipid nanoparticle system to deliver siCDKL3 for precise gene silencing. The work proposes a targeted nanomedicine strategy aimed at overcoming the invasiveness and therapy resistance of ccRCC.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "69ecb4984d8f",
+      "title": "Additional Transarterial Therapy with Continued Targeted Therapy Plus Immunotherapy versus Switching to Second-Line Systemic Therapy After Progression on First-Line Targeted Therapy Plus Immunotherapy in Hepatocellular Carcinoma.",
+      "abstract": "The optimal treatment after progression on first-line targeted therapy plus immunotherapy for hepatocellular carcinoma (HCC) remains uncertain. This study compared the efficacy and safety of additional transarterial therapy with continued targeted therapy plus immunotherapy (TTC) vs switching to second-line systemic therapy (STS).",
+      "journal": "Journal of hepatocellular carcinoma",
+      "doi": "10.2147/JHC.S659160",
+      "pmid": "43208046",
+      "first_author": "Zhang W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJHC.S659160",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJHC.S659160"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208046/"
+        }
+      ],
+      "summary": "This study compares two treatment strategies for hepatocellular carcinoma patients whose disease progressed after first-line targeted therapy plus immunotherapy: adding transarterial therapy while continuing the original targeted therapy and immunotherapy, versus switching to second-line systemic therapy. The abstract states the comparison of efficacy and safety between these approaches, though no results are reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "901fd0d19085",
+      "title": "Editorial: Checkpoint immunotherapy: reshaping the landscape of gastrointestinal cancer treatment, volume III.",
+      "abstract": "",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2050241",
+      "pmid": "43207905",
+      "first_author": "Liatsou E",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2050241",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2050241"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207905/"
+        }
+      ],
+      "summary": "This is an editorial introducing a research topic volume on checkpoint immunotherapy for gastrointestinal cancers. It provides no original data or findings in the abstract, serving instead to frame the collection of articles on reshaping GI cancer treatment.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "51bf023156e7",
+      "title": "CYC1 is a recurrence-associated regulator of ferroptosis resistance in hepatocellular carcinoma: an integrative multi-omics and functional study.",
+      "abstract": "Hepatocellular carcinoma (HCC) recurrence remains a major obstacle to long-term survival, and ferroptosis resistance may promote tumor-cell persistence. We aimed to identify recurrence-associated ferroptosis regulators and assess their functional roles in HCC.",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2013120",
+      "pmid": "43207812",
+      "first_author": "Zhang F",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2013120",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2013120"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207812/"
+        }
+      ],
+      "summary": "This study aims to identify ferroptosis-related regulators associated with hepatocellular carcinoma recurrence using an integrative multi-omics and functional approach. The authors highlight CYC1 as a recurrence-associated regulator of ferroptosis resistance in HCC, though the abstract reports only the study's objective and framing rather than specific results.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "multi-omics",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "072bf29b38c0",
+      "title": "Chidamide plus R-GemOx versus R-GemOx in chidamide-naive patients with first-relapsed MYC/BCL2 double-expressor diffuse large B-cell lymphoma.",
+      "abstract": "MYC/BCL2 double-expressor diffuse large B-cell lymphoma (DEL) is associated with adverse outcomes, but comparative evidence for chidamide-containing therapy at first relapse remains limited.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2024193",
+      "pmid": "43207679",
+      "first_author": "Liu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2024193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2024193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207679/"
+        }
+      ],
+      "summary": "This study compares chidamide plus R-GemOx against R-GemOx alone in chidamide-naive patients experiencing first relapse of MYC/BCL2 double-expressor diffuse large B-cell lymphoma. The abstract notes that DEL is linked to poor outcomes and that comparative evidence for chidamide-containing regimens at first relapse is limited, framing the need for this comparison.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fa170e61f9b0",
+      "title": "Prehabilitation for people with lymphoma undergoing systemic anti-cancer therapy: a scoping review protocol.",
+      "abstract": "Prehabilitation is increasingly recognised as a valuable approach to optimise individuals' readiness prior to cancer treatment; however, its application in lymphoma remains poorly defined. A comprehensive understanding of how prehabilitation has been implemented for people living with lymphoma undergoing systemic anti-cancer therapy (SACT) is needed to identify evidence gaps and inform future research and service development.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0342367",
+      "pmid": "43204645",
+      "first_author": "Mathieson E",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0342367",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0342367"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204645/"
+        }
+      ],
+      "summary": "This is a scoping review protocol that aims to map how prehabilitation—interventions to optimize patient readiness before cancer treatment—has been implemented for people with lymphoma undergoing systemic anti-cancer therapy. The protocol seeks to identify evidence gaps and inform future research and service development in this poorly defined area.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    }
+  ]
+}

@@ -1,0 +1,1821 @@
+{
+  "channel": "immunology-host-microbe",
+  "generated_at": "2026-12-20T22:09:39.414232",
+  "count": 55,
+  "papers": [
+    {
+      "id": "87069487a583",
+      "title": "From central sensitization to metabolic-gut interactions: evolving perspectives on fibromyalgia mechanisms.",
+      "abstract": "Fibromyalgia is a chronic pain disorder characterized by widespread pain, fatigue, and multiple somatic symptoms. Despite its prevalence, its pathophysiology remains incompletely understood, and current pharmacological and nonpharmacological treatments mainly provide symptomatic benefit. This narrative review synthesizes clinical and preclinical studies identified through literature searches conducted up to June 2026. The review is organized in 2 parts. The first part provides a narrative overview of established and emerging mechanisms, including central sensitization, altered pain modulation,",
+      "journal": "Pain reports",
+      "doi": "10.1097/PR9.0000000000001523",
+      "pmid": "43208687",
+      "first_author": "Bruyère A",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FPR9.0000000000001523",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FPR9.0000000000001523"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208687/"
+        }
+      ],
+      "summary": "This narrative review synthesizes clinical and preclinical evidence on fibromyalgia mechanisms, organized into two parts. The first part covers established and emerging mechanisms including central sensitization and altered pain modulation, with the abstract also indicating a focus on metabolic-gut interactions. The review notes that pathophysiology remains incompletely understood and current treatments are mainly symptomatic.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "neuroscience",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "d35281e121c8",
+      "title": "Cross-sectional imaging spectrum and sonographic pitfalls of primary gastrointestinal B-cell lymphomas presenting as pediatric ileoileal intussusception: A case report.",
+      "abstract": "Acute intestinal intussusception in adolescent patients is uncommon and predominantly driven by an underlying pathological lead point. We present the case of a 14-year-old male who presented with a 4-day history of subacute of localized lower abdominal pain accompanied by low-grade small bowel obstruction. Abdominal ultrasonography demonstrated a concentric ring mass with preserved intramural vascularity on Color Doppler interrogation. Contrast-enhanced computed tomography confirmed an atypical ileoileal intussusception precipitated by a 4.5 × 3.2 cm eccentric soft-tissue lead mass exhibiting ",
+      "journal": "Radiology case reports",
+      "doi": "10.1016/j.radcr.2026.11.048",
+      "pmid": "43214385",
+      "first_author": "Toçilla B",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.048",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.048"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214385/"
+        }
+      ],
+      "summary": "This case report describes a 14-year-old male with subacute lower abdominal pain and small bowel obstruction caused by an ileoileal intussusception, which was found to be precipitated by a 4.5 × 3.2 cm eccentric soft-tissue lead mass. Ultrasound showed a concentric ring mass with preserved intramural vascularity, and contrast-enhanced CT confirmed the atypical intussusception, highlighting imaging features and sonographic pitfalls of primary gastrointestinal B-cell lymphomas presenting this way in pediatric patients.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "f68f56831cc0",
+      "title": "Glimepiride Increases cGAS-STING Sensitivity and Improves Antiviral Immunity Without Excessive Inflammation.",
+      "abstract": "Host-directed antivirals may provide broad protection, but excessive innate immune activation can cause harmful inflammation. We investigated whether glimepiride (GM), an approved oral sulfonylurea, enhances antiviral defense through the cGAS-STING pathway while limiting inflammatory responses. Using biochemical and genetic approaches together with transcriptomic and chromatin-accessibility analyses, we evaluated its activity in cell lines, primary human immune cells, and mouse models. GM directly bound human cGAS, enhanced cGAMP production, and activated STING-TBK1-type I interferon signaling",
+      "journal": "MedComm",
+      "doi": "10.1002/mco2.71206",
+      "pmid": "43207889",
+      "first_author": "Zhao Y",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fmco2.71206",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fmco2.71206"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207889/"
+        }
+      ],
+      "summary": "The study shows that glimepiride, an approved oral diabetes drug, directly binds human cGAS and boosts cGAMP production, thereby activating STING-TBK1-type I interferon signaling. This enhances antiviral immunity in cell lines, primary human immune cells, and mouse models without causing excessive inflammation, suggesting a host-directed antiviral strategy.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "drug-discovery",
+        "transcriptomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "6353ecaa4cf5",
+      "title": "Bidirectional roles of gut bacteria in colorectal cancer: mechanisms and therapeutic applications.",
+      "abstract": "Colorectal cancer (CRC) is the third most common malignant tumor in the world and poses a major threat to health. A prominent feature of CRC is its close association with gut microbiota, especially bacteria. Increasing evidence shows that gut bacteria disorder is not only a consequence of CRC, but also a key factor in its occurrence, development, and drug resistance. Some harmful bacteria induce tumors by sending inflammatory signals, evading the immune system, and damaging DNA. On the other hand, probiotics can enhance the epithelial barrier, improve immune surveillance, and use metabolites t",
+      "journal": "Gut microbes",
+      "doi": "10.1080/19490976.2026.2778847",
+      "pmid": "43209520",
+      "first_author": "Du Z",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19490976.2026.2778847",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19490976.2026.2778847"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209520/"
+        }
+      ],
+      "summary": "This review examines the bidirectional relationship between gut bacteria and colorectal cancer, noting that microbial dysbiosis is both a consequence of CRC and a driver of tumor initiation, progression, and drug resistance. It describes how harmful bacteria promote tumors through inflammatory signaling, immune evasion, and DNA damage, while probiotics may protect via epithelial barrier enhancement, immune surveillance, and metabolite production. The authors discuss mechanisms and potential therapeutic applications of targeting gut bacteria in CRC.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5801b63e23d2",
+      "title": "The pioneering gut microbiota acquired via different delivery modes in neonates shapes distinct immune and metabolic environments.",
+      "abstract": "Cesarean section (CS) delivery is increasingly common worldwide and is associated with an increased risk of inflammatory and metabolic diseases, hypothesized to be driven by differences in the microbiota acquired at birth compared to vaginally delivered (VD) infants. How delivery mode-associated differences in initial colonizers influence early-life immune education and metabolic development is poorly understood. Here, we report that germ-free mice colonized at weaning with transitional stool from VD neonates displayed increased numbers of various myeloid cells at barrier tissues. Conversely, ",
+      "journal": "Gut microbes",
+      "doi": "10.1080/19490976.2026.2778845",
+      "pmid": "43203136",
+      "first_author": "Namasivayam S",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19490976.2026.2778845",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19490976.2026.2778845"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203136/"
+        }
+      ],
+      "summary": "This study used germ-free mice colonized at weaning with transitional stool from vaginally delivered (VD) versus cesarean-delivered neonates to test how delivery mode-associated pioneer microbiota shape early-life immune and metabolic development. Mice receiving VD neonatal stool showed increased numbers of various myeloid cells at barrier tissues, suggesting that the initial colonizers acquired at birth influence immune education.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "metagenomics"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "germ-free"
+    },
+    {
+      "id": "22f7a614c410",
+      "title": "Prebiotic GOS supplementation supports immunity and improves perceived sleep quality in female team sport athletes.",
+      "abstract": "Dietary prebiotics have previously been shown to be effective at reducing the duration of upper respiratory (UR) symptom episodes, increasing salivary immunoglobulin A (IgA) secretion rate and reducing gastrointestinal (GI) symptom incidence and severity in male athletes. However, the effects of prebiotic supplementation in female athletes are less well studied. This study aimed to assess the effect of eight weeks of daily prebiotic Bimuno® galactooligosaccharide (GOS) supplementation on the health and wellbeing of elite and highly trained female team sport athletes during a competitive season",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "doi": "10.1080/15502783.2026.2780122",
+      "pmid": "43216098",
+      "first_author": "Abbott SJ",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15502783.2026.2780122",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15502783.2026.2780122"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216098/"
+        }
+      ],
+      "summary": "This study examined whether eight weeks of daily prebiotic galactooligosaccharide (GOS) supplementation affects health and wellbeing in elite and highly trained female team sport athletes during a competitive season. The title indicates that GOS supplementation supported immunity and improved perceived sleep quality in this population, extending prior prebiotic findings from male athletes to female athletes.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b0ab424e33d3",
+      "title": "Selective and transient IL-27 elevation in acute hepatitis B.",
+      "abstract": "Hepatocyte priming of HBV-specific CD8+ T cells contributes to their dysfunction during chronic HBV (CHB) infection. Unlike CHB, acute hepatitis B (AHB) is characterized by robust, functional HBV-specific T cell responses. In mice, a liver-intrinsic circuit in which antigen-specific CD4+ T cells license Kupffer cells (KCs) to produce IL-27 is essential for rescuing dysfunctional CD8+ T cells, but whether it operates in humans remains unknown. We determined whether serum IL-27 is detectable during human AHB and whether it distinguishes AHB from hepatic flares occurring without functional HBV-sp",
+      "journal": "JHEP reports : innovation in hepatology",
+      "doi": "10.1016/j.jhepr.2026.102138",
+      "pmid": "43216768",
+      "first_author": "Binayke A",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jhepr.2026.102138",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jhepr.2026.102138"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216768/"
+        }
+      ],
+      "summary": "This study investigated whether serum IL-27, a cytokine shown in mice to rescue dysfunctional HBV-specific CD8+ T cells via a liver-intrinsic circuit, is detectable in humans during acute hepatitis B (AHB). The authors examined whether IL-27 levels distinguish AHB from hepatic flares occurring without functional HBV-specific T cell responses, addressing whether the mouse circuit operates in human infection.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "a580b1edbb32",
+      "title": "The Bidirectional Liver-Lung Axis in MASLD and Respiratory Comorbidities.",
+      "abstract": "The lung and liver are interconnected organs communicating through coordinated immune, metabolic, vascular, and microbial networks to maintain systemic homeostasis. Disruption of this bidirectional axis amplifies inflammation and metabolic dysfunction, contributing to disease progression in metabolic dysfunction-associated steatotic liver disease (MASLD) and respiratory comorbidities. Beyond circulating cytokines and chemokines, emerging evidence implicates that hepatokines, adipokines, lipid mediators, and microbial metabolites altering immune-cell trafficking, epithelial and endothelial func",
+      "journal": "Seminars in liver disease",
+      "doi": "10.1055/a-3022-8544",
+      "pmid": "43211678",
+      "first_author": "Dey I",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1055%2Fa-3022-8544",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1055%2Fa-3022-8544"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211678/"
+        }
+      ],
+      "summary": "This review describes the bidirectional communication between the liver and lungs through immune, metabolic, vascular, and microbial networks, and how disruption of this axis amplifies inflammation and metabolic dysfunction. It highlights emerging roles for hepatokines, adipokines, lipid mediators, and microbial metabolites in altering immune-cell trafficking and epithelial/endothelial function, contributing to MASLD progression and respiratory comorbidities.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "immunology",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "80739299bd15",
+      "title": "Targeting intestinal Fusobacterium nucleatum potentiates anti-PD-1 therapy with limited microbiome disruption.",
+      "abstract": "Reducing disease-associated microbiome members while preserving broader microbial communities remains challenging. Here, we show that membrane-associated biophysical differences can be exploited to identify peptides with preferential activity against Fusobacterium, including Fusobacterium nucleatum, a colorectal cancer-associated pathobiont linked to impaired responses to immune checkpoint blockade. Comparative lipidomics and cryo-electron tomography reveal enrichment of ether-linked phosphatidylethanolamine (PE-O) and plasmalogen lysophosphatidylethanolamine (LPE-P) lipid classes and increase",
+      "journal": "Cell reports. Medicine",
+      "doi": "10.1016/j.xcrm.2026.103231",
+      "pmid": "43211642",
+      "first_author": "Chou S",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103231",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103231"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211642/"
+        }
+      ],
+      "summary": "The authors exploit membrane-associated biophysical differences to identify peptides that preferentially target Fusobacterium, including the colorectal cancer-associated pathobiont F. nucleatum, which is linked to poor responses to immune checkpoint blockade. Comparative lipidomics and cryo-electron tomography reveal that Fusobacterium membranes are enriched in ether-linked phosphatidylethanolamine (PE-O) and plasmalogen lysophosphatidylethanolamine (LPE-P) lipid classes. Targeting this bacterium with these peptides potentiates anti-PD-1 therapy while causing limited disruption to the broader microbiome.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "30b9526cd88a",
+      "title": "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome.",
+      "abstract": "Dysregulated inflammatory responses have been implicated in Febrile infection-related epilepsy syndrome (FIRES), and interleukin (IL)-1 blockade has shown clinical benefit in many patients. Activation of the nucleotide-binding oligomerization domain, leucine-rich repeat and pyrin domain-containing protein 3 (NLRP3) inflammasome promotes IL-1β maturation and secretion. We investigated whether innate immune cells from patients with FIRES show heightened responsiveness to lipopolysaccharide (LPS) stimulation or inflammasome activation in the post-acute stage of FIRES.",
+      "journal": "Epilepsia open",
+      "doi": "10.1002/epi4.70398",
+      "pmid": "43210992",
+      "first_author": "Haanpää A",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fepi4.70398",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fepi4.70398"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210992/"
+        }
+      ],
+      "summary": "This study investigated whether innate immune cells from patients with febrile infection-related epilepsy syndrome (FIRES) show heightened inflammatory responsiveness during the post-acute phase, focusing on LPS stimulation and NLRP3 inflammasome activation that drives IL-1β maturation. The work examines cytokine profiles and inflammasome function in a condition where IL-1 blockade has shown clinical benefit, aiming to clarify the underlying innate immune dysregulation.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "clinical",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bb68eb01107b",
+      "title": "Synchronous diffuse large B-cell lymphoma and acute myeloid leukemia: Diagnostic contributions and limitations of 18F-FDG PET/CT : A case report.",
+      "abstract": "Diffuse large B-cell lymphoma (DLBCL) and acute myeloid leukemia (AML) are hematologic malignancies of different lineages. Their synchronous occurrence at initial diagnosis is extremely rare. By fully presenting the diagnostic and treatment course of this patient, especially the positron emission tomography/computed tomography imaging findings, this case provides important information for exploring the diagnostic and therapeutic strategies for their synchronous occurrence.",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051904",
+      "pmid": "43210604",
+      "first_author": "He C",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051904",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051904"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210604/"
+        }
+      ],
+      "summary": "This case report describes a patient with the extremely rare synchronous occurrence of diffuse large B-cell lymphoma and acute myeloid leukemia at initial diagnosis. It presents the full diagnostic and treatment course, emphasizing the contributions and limitations of 18F-FDG PET/CT imaging in evaluating this dual malignancy.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8e032a0ce595",
+      "title": "Dectin-1 mediates macrophage response in vitro but is negligible in vivo in defense against Candida parapsilosis.",
+      "abstract": "Fungal infections are increasing globally, with Candida species emerging as dominant pathogens. The recent rise of fluconazole-, echinocandin-, and multidrug-resistant Candida parapsilosis isolates highlights the need for targeted research on this species. While knowledge on anti-fungal responses is expanding, understanding how C. parapsilosis is recognized by pattern-recognition receptors, as key mediators of pathogen elimination, remains limited. Previous studies linked the C-type lectin receptor Dectin-1 to host responses against this species. However, evidence supporting this association r",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03840-26",
+      "pmid": "43209372",
+      "first_author": "Csonka K",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03840-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03840-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209372/"
+        }
+      ],
+      "summary": "This study examines whether the C-type lectin receptor Dectin-1 mediates host defense against the emerging fungal pathogen Candida parapsilosis. The authors find that Dectin-1 contributes to macrophage responses in vitro, but its role appears negligible in vivo during defense against this species. The work challenges prior assumptions linking Dectin-1 to anti-C. parapsilosis immunity and highlights the need for targeted research on this drug-resistant pathogen.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "6d1a9b7aafbe",
+      "title": "Cirrhosis-associated immune dysfunction reflects impaired intestinal CD8αβ⁺ IEL compartmentalization.",
+      "abstract": "Bacterial infections drive decompensation and mortality in cirrhosis, yet the mechanisms underlying cirrhosis-associated immune dysfunction remain unclear. Current models invoke adaptive immune exhaustion, whereas intestinal intraepithelial lymphocytes (IELs), which mediate epithelial surveillance and microbial containment, remain unexplored. We combined spectral flow cytometry of paired duodenal biopsies and blood, plasma proteomics, immunofluorescence, and single-cell RNA sequencing in healthy volunteers and patients with compensated or decompensated cirrhosis. The healthy duodenal epitheliu",
+      "journal": "EMBO molecular medicine",
+      "doi": "10.1038/s44321-026-00572-9",
+      "pmid": "43206529",
+      "first_author": "Akkaya C",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs44321-026-00572-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs44321-026-00572-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206529/"
+        }
+      ],
+      "summary": "This study investigates why patients with cirrhosis are vulnerable to bacterial infections by examining intestinal intraepithelial lymphocytes (IELs), which normally patrol the gut lining and contain microbes. Using paired duodenal biopsies and blood from healthy volunteers and patients with compensated or decompensated cirrhosis, the authors combined spectral flow cytometry, plasma proteomics, immunofluorescence, and single-cell RNA sequencing to characterize the intestinal immune compartment. The findings point to impaired compartmentalization of CD8αβ⁺ IELs as a feature of cirrhosis-associated immune dysfunction.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "single-cell",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4c35b0662c6a",
+      "title": "Literature review: Severe Cutaneous Adverse Reactions (SCARs) in Dermatology: Clinical Features, Causative Agents, and Management.",
+      "abstract": "Severe cutaneous adverse reactions (SCARs) are rare, drug-induced, T cell-mediated hypersensitivity syndromes comprising Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), drug reaction with eosinophilia and systemic symptoms (DRESS) and acute generalised exanthematous pustulosis (AGEP). All cause widespread skin and mucosal disease with systemic features. Mortality ranges from 20-30% in SJS/TEN and 1-10% in DRESS; AGEP is usually less severe but is occasionally fatal. This review summarises current understanding of SCAR immunopathogenesis, pharmacogenomics, clinical phenotypes,",
+      "journal": "Clinical medicine (London, England)",
+      "doi": "10.1016/j.clinme.2026.100690",
+      "pmid": "43205841",
+      "first_author": "Gafoor M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.clinme.2026.100690",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.clinme.2026.100690"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205841/"
+        }
+      ],
+      "summary": "This review summarizes current understanding of severe cutaneous adverse reactions (SCARs), a group of rare, drug-induced, T cell-mediated hypersensitivity syndromes including SJS, TEN, DRESS, and AGEP. It covers their immunopathogenesis, pharmacogenomics, clinical phenotypes, and management, noting mortality of 20-30% in SJS/TEN and 1-10% in DRESS.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d38eb868818d",
+      "title": "An efficient Degron-CRISPR combination system for rapid generation of MVA vaccine vectors.",
+      "abstract": "Modified vaccinia Ankara (MVA) is a highly attenuated and well-characterized poxvirus vector that is widely used to develop recombinant vaccines for infectious diseases and cancer. MVA vaccine vectors are usually generated by infection/transfection method, in which a transfer plasmid allows insertion of an antigen sequence of interest through homologous recombination. However, this procedure can be labor-intensive and time-consuming and usually requires several rounds of plaque isolation to derive viral recombinants. Here, we describe a novel system based on Degron-mediated protein degradation",
+      "journal": "Molecular therapy. Oncology",
+      "doi": "10.1016/j.omton.2026.201396",
+      "pmid": "43214570",
+      "first_author": "Wussow F",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.omton.2026.201396",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.omton.2026.201396"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214570/"
+        }
+      ],
+      "summary": "The authors describe a new system combining degron-mediated protein degradation with CRISPR to rapidly generate modified vaccinia Ankara (MVA) vaccine vectors, addressing the labor-intensive and time-consuming nature of the standard infection/transfection homologous recombination method that typically requires multiple rounds of plaque isolation. The approach aims to streamline the derivation of viral recombinants for infectious disease and cancer vaccine development.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "recombinant"
+    },
+    {
+      "id": "a1ac7d6d7f41",
+      "title": "Restricted MHC-II membrane localization in Mycobacterium tuberculosis-infected M2-like macrophages limits CD4+ T cell activation.",
+      "abstract": "Recognition of infected macrophages by CD4 + T cells is essential to immune protection against Mycobacterium tuberculosis (Mtb), the causative agent of tuberculosis. However, not all infected macrophage subsets successfully elicit T cell activation. We recently discovered that M2-like macrophages fail to efficiently activate memory CD4 + T cells when infected with Mtb, yet are successful when loaded with peptides, γ-irradiated bacteria, or Mtb whole cell lysate. Since the mechanisms underlying CD4 + T cell evasion by infected M2-like macrophages remain underexplored, we sought to determine the",
+      "journal": "PLoS pathogens",
+      "doi": "10.1371/journal.ppat.1014858",
+      "pmid": "43204637",
+      "first_author": "Sandhu AK",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.ppat.1014858",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.ppat.1014858"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204637/"
+        }
+      ],
+      "summary": "This study investigates why M2-like macrophages infected with live Mycobacterium tuberculosis fail to activate memory CD4+ T cells, even though they can present exogenous peptides, γ-irradiated bacteria, or whole-cell lysate. The findings point to restricted MHC-II localization at the membrane in infected M2-like macrophages as a mechanism limiting CD4+ T cell activation, suggesting a bacterial evasion strategy.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7b2fdc11ae78",
+      "title": "Malaria cytokine-induced memory-like NK cell differentiation enhances antibody-dependent function and enables therapeutic targeting.",
+      "abstract": "Protective immune mechanisms against erythrocytic Plasmodium infection remain incompletely defined. Natural killer (NK) cells restrict parasite growth in the presence of antibodies in vitro, and memory-like NK cell populations correlate with reduced symptoms and parasitemia. Memory-like NK cells lose Fc receptor γ chain (FcRγ) expression; however, FcRγ loss does not enhance function. Here, we define a malaria-differentiated phenotype for memory-like NK cells that have heightened antibody-dependent NK cell function. These NK cells lose the inhibitory receptor sialic acid-binding immunoglobulin-",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118490",
+      "pmid": "43204217",
+      "first_author": "Dick JK",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118490",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118490"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204217/"
+        }
+      ],
+      "summary": "This study identifies a malaria-differentiated memory-like NK cell phenotype that exhibits enhanced antibody-dependent function against Plasmodium-infected red blood cells. These cells lose the inhibitory receptor sialic acid-binding immunoglobulin-like lectin (Siglec) and show heightened antibody-dependent activity, suggesting a mechanism by which memory-like NK cells contribute to protection against malaria. The findings point to a potential therapeutic target for boosting antibody-dependent NK cell responses in malaria.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "20a7014ecf65",
+      "title": "Sodium new houttuyfonate exerts dual antifungal and immunomodulatory effects against Cryptococcus neoformans through multiple modes of action.",
+      "abstract": "The high morbidity and mortality associated with pulmonary cryptococcosis and cryptococcal meningitis underscore the urgent need for effective therapeutic agents. Drug repurposing is a promising strategy for developing new treatments for Cryptococcus neoformans infections. Here, we evaluated the antifungal efficacy and immunomodulatory effects of sodium new houttuyfonate (SNH) in vitro and in vivo. In vitro investigations confirmed that SNH significantly inhibited planktonic growth and biofilm formation, reduced key virulence factors (capsule, melanin, and urease), induced cell-wall and membra",
+      "journal": "Virulence",
+      "doi": "10.1080/21505594.2026.2780376",
+      "pmid": "43203110",
+      "first_author": "Xin C",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F21505594.2026.2780376",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F21505594.2026.2780376"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203110/"
+        }
+      ],
+      "summary": "This study evaluates sodium new houttuyfonate (SNH), a repurposed compound, as a treatment for Cryptococcus neoformans infections. In vitro, SNH inhibited planktonic growth and biofilm formation and reduced key virulence factors including capsule, melanin, and urease, while also showing immunomodulatory effects. The abstract indicates both antifungal and immunomodulatory activity in vitro and in vivo, though the abstract text is truncated.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "immunology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "6ee499a807aa",
+      "title": "Individual and combined effects of a fig-extract-mediated selenium preparation and a yeast-bacterial probiotic on growth performance, antioxidant defense, immunity, and cecal bacterial counts in broilers.",
+      "abstract": "This study evaluated the individual and combined effects of selenium nanoparticles (SeNPs) conjugated fig extract (SeNPs-FFE) and a yeast-bacterial probiotic mixture (YBM) on growth performance, blood biochemical and lipid profiles, antioxidant status, immune responses, antioxidant-related gene expression, cecal microbiota, carcass traits, and meat quality in broiler chickens. A total of 240 one-day-old Ross 308 chicks were randomly assigned to 4 treatments, with 5 replicates of 12 birds each, for 31 d. The experimental groups were a control diet, SeNPs-FFE at 1.0 mL/kg diet, YBM at 1.0 mL/kg ",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108266",
+      "pmid": "43216393",
+      "first_author": "Qattan SYA",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108266",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108266"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216393/"
+        }
+      ],
+      "summary": "This study tested selenium nanoparticles conjugated with fig extract (SeNPs-FFE) and a yeast-bacterial probiotic mixture (YBM), alone and in combination, in 240 broiler chickens over 31 days. The authors assessed growth performance, blood biochemistry and lipid profiles, antioxidant status, immune responses, antioxidant-related gene expression, cecal microbiota, carcass traits, and meat quality across four dietary treatments. The abstract provided is truncated, so the specific outcomes and direction of effects are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "04689a94623a",
+      "title": "Maternal perinatal epigallocatechin gallate supports calf gut barrier development.",
+      "abstract": "The perinatal period exposes dairy cows to metabolic, oxidative, and inflammatory stress that may affect neonatal intestinal development through maternal-dependent pathways. Whether plant polyphenols coordinate maternal rumen microbiota, systemic and milk metabolism, and offspring gut maturation remains unclear. We supplemented multiparous Holstein cows with epigallocatechin gallate (EGCG) from late gestation through early lactation and integrated maternal phenotypes, rumen metagenomics, and rumen fluid, serum, and colostrum metabolomics with calf intestinal outcomes. EGCG supplementation was ",
+      "journal": "iMetaOmics",
+      "doi": "10.1002/imo2.70166",
+      "pmid": "43208138",
+      "first_author": "Wang D",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fimo2.70166",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fimo2.70166"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208138/"
+        }
+      ],
+      "summary": "This study supplemented multiparous Holstein cows with the green tea polyphenol epigallocatechin gallate (EGCG) from late gestation through early lactation and integrated maternal phenotypes, rumen metagenomics, and metabolomics of rumen fluid, serum, and colostrum with calf intestinal outcomes. The work examines whether maternal EGCG can coordinate rumen microbiota, systemic and milk metabolism, and offspring gut maturation during the stressful perinatal period. The abstract is truncated, so the specific direction and magnitude of the reported effects are not available.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "metabolomics",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ade276fe7908",
+      "title": "Cysteine-Based Amino Acid Mimetics as First-in-Class Antitubercular Agents: Discovery, SAR, and Identification of a Lead Compound with Intracellular Activity.",
+      "abstract": "Tuberculosis (TB), caused byMycobacterium tuberculosis (Mtb), remains a leading global infectious disease killer, and the emergence of drug-resistant strains underscores the urgent need for new antitubercular agents with novel mechanisms of action. Herein, we report the discovery of cysteine-based amino acid mimetics as a first-in-class scaffold with anti-Mtb activity, identified through bioisosteric replacement of a previously reported 1,2,4-triazole-3-thiol series. Systematic structure-activity relationship (SAR) studies across the eastern, western, and amino acid core regions of the scaffol",
+      "journal": "ACS bio & med chem Au",
+      "doi": "10.1021/acsbiomedchemau.6c00128",
+      "pmid": "43214499",
+      "first_author": "Berida T",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsbiomedchemau.6c00128",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsbiomedchemau.6c00128"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214499/"
+        }
+      ],
+      "summary": "This paper reports the discovery of cysteine-based amino acid mimetics as a first-in-class scaffold with activity against Mycobacterium tuberculosis, developed via bioisosteric replacement of a previously reported 1,2,4-triazole-3-thiol series. Systematic SAR studies across the eastern, western, and amino acid core regions identified a lead compound with intracellular anti-Mtb activity.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "05ad92fcc9af",
+      "title": "Poststreptococcal Renal Limited Vasculitis.",
+      "abstract": "Acute poststreptococcal glomerulonephritis (APSGN) is a well-recognized immune complex-mediated nephritis following streptococcal infection. However, anti-neutrophilic cytoplasmic antibody (ANCA)-associated vasculitis can rarely mimic or coexist with post-streptococcal renal disease, posing a diagnostic challenge given their overlapping presentations but divergent management strategies. A 23-year-old male farmer with a history of hypertension, hyperlipidemia, vitiligo, and occupational paraquat exposure presented with hematuria 8 weeks after a streptococcal infection treated with doxycycline. ",
+      "journal": "Annals of African medicine",
+      "doi": "10.4103/aam.aam_1203_26",
+      "pmid": "43207349",
+      "first_author": "Sachithanandam SV",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4103%2Faam.aam_1203_26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4103%2Faam.aam_1203_26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207349/"
+        }
+      ],
+      "summary": "This case report describes a 23-year-old man who developed hematuria eight weeks after a treated streptococcal infection, highlighting the diagnostic difficulty of distinguishing poststreptococcal glomerulonephritis from ANCA-associated vasculitis, which can mimic or coexist with it. The report emphasizes that these conditions have overlapping presentations but require divergent management strategies.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0743bb11dba9",
+      "title": "A bivalent Salmonella nanovaccine and a probiotic combination elicits enhanced immune response and protection against Salmonella Typhimurium in broilers.",
+      "abstract": "Salmonella Typhimurium (ST) is a major foodborne zoonotic pathogen in poultry, prevalent globally. The rising crisis of antimicrobial resistance and ineffective vaccination measures necessitates the development of a novel immunoprophylactic strategy. This study investigated the efficacy of a combination of an orally administered bivalent nanovaccine and a probiotic in reducing ST colonization in broilers. The nanovaccine had S. Enteritidis and ST-derived outer membrane proteins (OMP) and flagella proteins (FLA) entrapped in mannose-conjugated chitosan nanoparticles. Birds were assigned to five",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108236",
+      "pmid": "43211500",
+      "first_author": "Akinola SA",
+      "pub_date": "2026-12-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108236",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108236"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211500/"
+        }
+      ],
+      "summary": "This study tested an orally administered bivalent nanovaccine—containing Salmonella Enteritidis and Typhimurium outer membrane and flagella proteins encapsulated in mannose-conjugated chitosan nanoparticles—combined with a probiotic to reduce Salmonella Typhimurium colonization in broilers. The combination was evaluated for enhanced immune response and protection against ST in birds assigned to five groups. The abstract is truncated, so specific efficacy outcomes are not reported here.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "immunology",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "69f22b248ad4",
+      "title": "Varying taxonomic composition of the intestinal microbiome of pediatric patients with severe immune cytopenias with or without inborn errors of immunity in comparison to healthy children and adolescents.",
+      "abstract": "Severe (auto-)immune cytopenias (SIC), including autoimmune hemolytic anemia (AIHA), Evans syndrome (ES), and chronic immune thrombocytopenia (ITP), occur in children with or without known inborn errors of immunity (IEI). Intestinal microbiome composition and metabolic activity may influence immune tolerance.",
+      "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+      "doi": "10.1111/pai.70611",
+      "pmid": "43206372",
+      "first_author": "Aldover KS",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fpai.70611",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fpai.70611"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206372/"
+        }
+      ],
+      "summary": "This study compares the intestinal microbiome composition of pediatric patients with severe immune cytopenias, with or without inborn errors of immunity, against healthy children and adolescents. The authors report varying taxonomic composition across these groups, suggesting that microbiome differences may relate to immune tolerance in these conditions.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "578c87bcb142",
+      "title": "Impact of ovalbumin-induced sensitization/anaphylactic shock and gut microbiome dynamics in Wistar rats.",
+      "abstract": "The temporal relationship between the immune‑cell activation of allergic inflammation and the corresponding shift in the host-associated microbiome remains elusive. We investigated the dynamics of the mycobiome-bacteriome profile, mast cells and eosinophils during ovalbumin (OVA)-induced sensitization and anaphylactic shock in Wistar rats. The earliest response among the studied tissues was the appearance of mast cells and eosinophils in the lung. The mycobiome during sensitization was dominated by Kazachstania, Trichosporon, and Candida, with a shift to Aspergillus, Penicillium and Wallemia d",
+      "journal": "Virulence",
+      "doi": "10.1080/21505594.2026.2771631",
+      "pmid": "43202653",
+      "first_author": "Noor A",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F21505594.2026.2771631",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F21505594.2026.2771631"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202653/"
+        }
+      ],
+      "summary": "This study tracked immune-cell activation and gut microbiome dynamics during ovalbumin-induced sensitization and anaphylactic shock in Wistar rats. The earliest immune response was the appearance of mast cells and eosinophils in the lung, while the mycobiome shifted from dominance by Kazachstania, Trichosporon, and Candida during sensitization toward Aspergillus, Penicillium, and Wallemia. The work links allergic inflammation timing to corresponding shifts in the host-associated mycobiome and bacteriome.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "metagenomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "9ae632ce6007",
+      "title": "Chessboard microneedles mediate nitric oxide delivery and cuproptosis induction to promote wound healing in drug-resistant bacterial infections.",
+      "abstract": "The healing of infected wounds is critically impeded by bacterial infection and persistent inflammation. To address this issue, we designed a novel spatiotemporally responsive, cascading spacer chessboard microneedle system (ZCSO@SNAP CBMNs). These microneedles feature alternating compartments composed of degradable hyaluronic acid loaded with ZnxCuyO@Se (ZCSO) nanoenzymes and soluble polyvinyl alcohol loaded with the nitric oxide donor S-nitroso-N-acetylpenicillamine (SNAP). Upon dissolution in the wound microenvironment, the released Cu2+ catalyzes the localized and sustained generation of N",
+      "journal": "Asian journal of pharmaceutical sciences",
+      "doi": "10.1016/j.ajps.2026.101228",
+      "pmid": "43214848",
+      "first_author": "Li T",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ajps.2026.101228",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ajps.2026.101228"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214848/"
+        }
+      ],
+      "summary": "The authors designed a chessboard-style microneedle patch with alternating compartments: one releasing ZnxCuyO@Se nanoenzymes and another releasing the nitric oxide donor SNAP. In the wound microenvironment, released Cu2+ catalyzes sustained local nitric oxide generation, and the system is proposed to combine nitric oxide delivery with cuproptosis induction to combat drug-resistant bacterial infections and promote wound healing. The abstract is truncated, so quantitative efficacy results are not reported here.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d5549126ace6",
+      "title": "A Case Suggestive of Chronic Active Epstein-Barr Virus Disease With Behçet's Syndrome-Like Manifestations.",
+      "abstract": "Chronic active Epstein-Barr virus infection (CAEBV) is marked by persistent systemic inflammation and clonal proliferation of Epstein-Barr virus (EBV)-infected T cells or natural killer (NK) cells. When CAEBV primarily presents with mucocutaneous lesions, its clinical features can closely overlap with those of Behçet's syndrome (BS), complicating the differential diagnosis.",
+      "journal": "Immunity, inflammation and disease",
+      "doi": "10.1002/iid3.70577",
+      "pmid": "43209752",
+      "first_author": "Qian J",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fiid3.70577",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fiid3.70577"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209752/"
+        }
+      ],
+      "summary": "This case report describes a patient with chronic active Epstein-Barr virus disease whose mucocutaneous manifestations closely resembled Behçet's syndrome, highlighting the diagnostic overlap between the two conditions. The authors emphasize that CAEBV should be considered in the differential diagnosis when Behçet's-like lesions are present, given the risk of misdiagnosis.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "23fe7d4acf37",
+      "title": "Neonatal imprints: How early infection and microbial exposure differentially shape CD4+ and CD8+ T cell compartments.",
+      "abstract": "Accumulating evidence indicates that the immune system does not develop in a linear fashion along an axis of maturity from fetal life to adulthood. Instead, recent data suggest that distinct developmental layers of immune cells are generated during different windows of development. Our group and others have shown that the T cell compartment develops in layers, and that T cells generated early in life persist into adulthood and exhibit distinct roles during infection. However, an important and unanswered question is how environmental factors (infection, microbial exposure) impact the developmen",
+      "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+      "doi": "10.1093/jimmun/vkag329",
+      "pmid": "43207208",
+      "first_author": "Reynaldi A",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fjimmun%2Fvkag329",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fjimmun%2Fvkag329"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207208/"
+        }
+      ],
+      "summary": "This review discusses evidence that the T cell compartment develops in distinct developmental layers, with T cells generated early in life persisting into adulthood and playing unique roles during infection. It examines how early-life environmental factors such as infection and microbial exposure differentially shape CD4+ and CD8+ T cell compartments, challenging the view of immune development as a linear maturation process.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "development",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a96fd7c8924f",
+      "title": "Paired bulk and single-cell RNA sequencing reveals monocytes dominate the acute peripheral response following inoculation of pigs with Salmonella enterica serovar Typhimurium.",
+      "abstract": "Salmonella enterica serovar Typhimurium persists in intestinal and lymphoid tissues of pigs without overt disease, presenting a food safety risk. To resolve early immune responses associated with initial colonization that may provide insight on persistence, we integrated whole blood (WB) bulk RNA sequencing with single-cell RNA sequencing (scRNA-seq) of peripheral blood mononuclear cells (PBMCs) collected from Salmonella-inoculated pigs. WB transcriptomes showed a strong response at 2 d post-inoculation (DPI) relative to controls, expressing genes enriched for myeloid activation, innate immune",
+      "journal": "ImmunoHorizons",
+      "doi": "10.1093/immhor/vlag060",
+      "pmid": "43207198",
+      "first_author": "Loving CL",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fimmhor%2Fvlag060",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fimmhor%2Fvlag060"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207198/"
+        }
+      ],
+      "summary": "This study combined whole-blood bulk RNA sequencing with single-cell RNA sequencing of PBMCs from pigs inoculated with Salmonella Typhimurium to resolve early immune responses to colonization. Whole-blood transcriptomes showed a strong response at 2 days post-inoculation, with genes enriched for myeloid activation and innate immunity, and the single-cell data revealed that monocytes dominate the acute peripheral response.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b3e26ee597d5",
+      "title": "Diet-Oral Microbiome-Metabolite Interactions in Periodontal Health and Disease: Mechanisms, Evidence and Therapeutic Perspectives.",
+      "abstract": "The relationship between nutrition and periodontal health is increasingly understood as a dynamic interaction involving dietary substrates, the oral microbiome, microbial metabolites and host inflammatory responses. This narrative review examines the emerging evidence linking these components, addressing the need for a metabolite-centred framework integrating dietary influences with periodontal homeostasis. It explores how dietary carbohydrates, fibre, nitrate, polyphenols, proteins and amino acids influence microbial metabolic pathways within the oral ecosystem and how their metabolic product",
+      "journal": "International journal of dentistry",
+      "doi": "10.1155/ijod/6363153",
+      "pmid": "43213986",
+      "first_author": "David K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fijod%2F6363153",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fijod%2F6363153"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213986/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on how dietary components—carbohydrates, fibre, nitrate, polyphenols, proteins, and amino acids—shape oral microbial metabolic pathways and their metabolites, which in turn influence host inflammatory responses and periodontal health or disease. The authors propose a metabolite-centred framework that integrates diet, the oral microbiome, and host immunity to better understand periodontal homeostasis and identify therapeutic opportunities.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "891657979f2c",
+      "title": "Exploratory gut mycobiome taxonomic signals and co-abundance network patterns in immune checkpoint inhibitor-treated non-small cell lung cancer.",
+      "abstract": "The gut mycobiome is an underexplored component of the gut-lung axis that may relate to immune checkpoint inhibitor (ICI) outcomes in non-small cell lung cancer (NSCLC). We profiled baseline gut fungal communities in ICI-treated advanced NSCLC and tested associations with clinicopathological variables, treatment exposures, and outcomes.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2001050",
+      "pmid": "43213924",
+      "first_author": "Somodi C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2001050",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2001050"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213924/"
+        }
+      ],
+      "summary": "This exploratory study profiled baseline gut fungal communities in patients with advanced non-small cell lung cancer receiving immune checkpoint inhibitors, testing associations with clinical variables, treatment exposures, and outcomes. The work highlights the gut mycobiome as an underexplored component of the gut-lung axis potentially relevant to immunotherapy response.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "68222059c293",
+      "title": "Intrauterine vaccination induces systemic humoral immunity despite the absence of organized uterine MALT.",
+      "abstract": "Mucosal immune induction is classically associated with organized mucosa-associated lymphoid tissue (MALT). However, the uterus lacks defined MALT structures despite evidence that intrauterine vaccination can elicit systemic humoral immunity. Here, we investigated antigen localization, cell-associated antigen fluorescence, lymph-node distribution, and systemic antibody responses following intrauterine immunization in mice. Fluorescently labeled ovalbumin antigen (AF647-OVA) remained detectable in the uterine region and was subsequently detected in association with the epithelial compartment. A",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1891979",
+      "pmid": "43213866",
+      "first_author": "Magloire DA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1891979",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1891979"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213866/"
+        }
+      ],
+      "summary": "This study examines how intrauterine vaccination in mice can generate systemic antibody responses even though the uterus lacks organized mucosa-associated lymphoid tissue (MALT). Using fluorescently labeled ovalbumin, the authors tracked antigen localization in the uterine region and its association with the epithelial compartment, along with lymph-node distribution and systemic antibody responses.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "vaccination",
+        "mouse-model"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "ec1528d06bfa",
+      "title": "Short-term exposure to bedding from pet store mice induced microbial diversity without altering bone mass.",
+      "abstract": "The gut-bone axis is a known regulator of bone mass. Existing research focuses on germ-free and specific-pathogen free (SPF) mouse models, which harbor no or limited microbial diversity, respectively. Mice with natural microbial exposures (NME), characterized by a wide array of commensal and/or pathogenic microbes, offer a useful model to investigate the gut-bone axis. Here, we set out to investigate the effect of short-term NME on bone homeostasis. Male and female C57BL/6J mice were assigned to SPF or NME conditions from 4 to 10 weeks of age. NME mice were exposed to the bedding of pet store ",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1944507",
+      "pmid": "43213776",
+      "first_author": "Little-Letsinger SE",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1944507",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1944507"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213776/"
+        }
+      ],
+      "summary": "This study tested whether short-term exposure of laboratory mice to pet store bedding—a model of natural microbial exposure—affects bone homeostasis. Male and female C57BL/6J mice were housed under specific-pathogen-free or natural microbial exposure conditions from 4 to 10 weeks of age. The exposure increased microbial diversity but did not alter bone mass.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "germ-free"
+    },
+    {
+      "id": "581d555f528d",
+      "title": "Intratumoral microbiome in bladder urothelial carcinoma: current evidence and clinical prospects.",
+      "abstract": "Bladder urothelial carcinoma (BUC) is one of the most common malignancies of the genitourinary system. The tumor microenvironment (TME) is a complex ecosystem, and accumulating evidence indicates that the intratumoral microbiota, as an indispensable component of the TME, plays a critical role in BUC tumorigenesis and progression, TME remodeling, and therapeutic responses. This review systematically summarizes recent advances in intratumoral microbiome (ITM) research of BUC. In terms of microbial composition, specific taxa across multiple phyla-including Proteobacteria, Firmicutes, Actinobacter",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2004856",
+      "pmid": "43208093",
+      "first_author": "Fan Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2004856",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2004856"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208093/"
+        }
+      ],
+      "summary": "This review summarizes current evidence on the intratumoral microbiome in bladder urothelial carcinoma, highlighting that microbial taxa from multiple phyla (including Proteobacteria, Firmicutes, and Actinobacteria) are present within the tumor microenvironment. It discusses the proposed roles of these intratumoral microbes in tumorigenesis, tumor progression, microenvironment remodeling, and responses to therapy, along with clinical prospects for microbiome-based approaches.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c4119dd2d64c",
+      "title": "Development of an EV71 virus mRNA-LNP nasal mucosal vaccine.",
+      "abstract": "Enterovirus 71 (EV71) is one of the major causative agents of hand, foot, and mouth disease. EV71 infection can cause severe neurological complications and even death in children, hence posing a persistent threat to global public health. Although the existing inactivated vaccines can partially alleviate the disease burden, they generally elicit limited mucosal immune responses at the primary sites of viral entry, highlighting the need for alternative vaccination strategies. Messenger RNA (mRNA) vaccines have emerged as promising candidates for the prevention of EV71 infection, owing to their a",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1916844",
+      "pmid": "43207839",
+      "first_author": "Zhang H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1916844",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1916844"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207839/"
+        }
+      ],
+      "summary": "This study reports the development of an mRNA-lipid nanoparticle (LNP) nasal mucosal vaccine against enterovirus 71 (EV71), a major cause of hand, foot, and mouth disease with severe neurological complications in children. The approach targets the limited mucosal immune responses elicited by existing inactivated vaccines at the primary sites of viral entry. The abstract is truncated, so specific immunogenicity or efficacy results are not reported.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ad92dd5bc9e5",
+      "title": "Ancient diversification of teleost Fc Receptor-like genes in bony vertebrates.",
+      "abstract": "The growing diversity of immunoglobulin classes throughout vertebrate evolution has been linked to the specialization of isotypes for specific effector functions. Teleost fish possess only three immunoglobulins-IgM, IgD, and IgT-and do not display the extensive class diversification seen in mammals, yet they still utilize a broad range of effector mechanisms. To investigate the receptor landscape potentially associated with antibody effector functions, we examined immunoglobulin-binding receptors in rainbow trout (Oncorhynchus mykiss), focusing on Fc receptor and Fc receptor-like genes and the",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1977972",
+      "pmid": "43207704",
+      "first_author": "Kyslík J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1977972",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1977972"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207704/"
+        }
+      ],
+      "summary": "This study examines immunoglobulin-binding receptors, particularly Fc receptor and Fc receptor-like genes, in rainbow trout to understand how teleost fish achieve diverse antibody effector functions despite having only three immunoglobulin classes (IgM, IgD, IgT). The findings point to an ancient diversification of Fc receptor-like genes in bony vertebrates, suggesting these receptors may underlie effector diversity in fish.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "evolution",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5e5724585b20",
+      "title": "Microbiota-host interactions along the gut-liver axis: a narrative review of context-dependent responses in liver disease.",
+      "abstract": "The liver maintains systemic metabolic and immune homeostasis and is continuously exposed to gut-derived signals through the portal circulation. Through this connection, gut microbiota exert context-dependent effects on liver health and disease, shaped by tissue exposure, target cells and disease stage. This review integrates evidence on intestinal barriers, microbial products and metabolites, and hepatic responses, linking these mechanisms to potential therapeutic strategies. Disruption of the gut-liver axis is implicated in several liver diseases. In metabolic dysfunction-associated steatoti",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2006450",
+      "pmid": "43201926",
+      "first_author": "Li X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2006450",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2006450"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201926/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on how gut microbiota influence liver health and disease through the gut-liver axis, emphasizing that microbial effects are context-dependent and shaped by tissue exposure, target cells, and disease stage. It integrates findings on intestinal barriers, microbial products and metabolites, and hepatic immune and metabolic responses, and links these mechanisms to potential therapeutic strategies for liver diseases such as metabolic dysfunction-associated steatotic liver disease.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "review",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "c1d2fb07001e",
+      "title": "Multifactorial drivers of gastric carcinogenesis: from Helicobacter pylori infection and genetic susceptibility to precision therapy.",
+      "abstract": "Gastric cancer results from interactions among infectious agents, host genetic susceptibility, and environmental and lifestyle exposures. Helicobacter pylori (H. pylori) infection remains a central preventable risk factor, while strain-specific virulence, host immune and genetic characteristics, and mucosal conditions contribute to marked heterogeneity in disease development. This review integrates these risk factors with inflammatory injury, DNA damage and repair, epigenetic remodeling, and tumor microenvironment changes. The Epstein-Barr virus (EBV)-positive, microsatellite instability (MSI)",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1910350",
+      "pmid": "43201894",
+      "first_author": "Guo H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1910350",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1910350"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201894/"
+        }
+      ],
+      "summary": "This review integrates the multifactorial drivers of gastric carcinogenesis, including Helicobacter pylori infection, host genetic susceptibility, and environmental and lifestyle exposures. It connects these risk factors to inflammatory injury, DNA damage and repair, epigenetic remodeling, and tumor microenvironment changes, while also addressing EBV-positive and microsatellite instability subtypes in the context of precision therapy.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "325d8446cca1",
+      "title": "Rethinking the pathophysiology of gastrointestinal involvement in systemic sclerosis: from sequential dogma to an integrated, multihit model of parallel processes.",
+      "abstract": "The gastrointestinal (GI) tract is the most frequently affected internal organ system in systemic sclerosis (SSc), contributing substantially to morbidity and mortality, yet no disease-modifying therapy exists. For three decades, GI pathogenesis has been framed as a largely sequential process in which neural dysfunction, possibly secondary to microvascular injury, is followed by smooth muscle atrophy and ultimately irreversible fibrosis. This paradigm remains incompletely validated and does not account for the heterogeneity of GI involvement seen in clinical and pathological studies. Post-mort",
+      "journal": "Journal of scleroderma and related disorders",
+      "doi": "10.1136/jsrd-2026-000037",
+      "pmid": "43201865",
+      "first_author": "Bertin L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjsrd-2026-000037",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjsrd-2026-000037"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201865/"
+        }
+      ],
+      "summary": "This paper critiques the long-standing sequential model of gastrointestinal involvement in systemic sclerosis—where neural dysfunction precedes smooth muscle atrophy and fibrosis—arguing it is incompletely validated and fails to explain clinical and pathological heterogeneity. The authors propose an integrated, multihit model in which multiple parallel processes contribute to GI pathogenesis, and note that no disease-modifying therapy currently exists.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "clinical",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8875f9c5ef4f",
+      "title": "Navigating the inflammatory network of Behçet's disease: from pathogenic insights to precision targeted therapies.",
+      "abstract": "Behçet's disease (BD) is a chronic multisystem inflammatory disorder characterised by recurrent mucocutaneous, ocular, vascular, neurological, articular, and gastrointestinal manifestations. Conventional immunosuppressive therapy remains important, but cumulative toxicity, relapse, and incomplete responses in refractory or major-organ disease have increased interest in more targeted therapeutic strategies.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1908375",
+      "pmid": "43201765",
+      "first_author": "Tuerheng J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1908375",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1908375"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201765/"
+        }
+      ],
+      "summary": "This review examines the inflammatory network underlying Behçet's disease, a chronic multisystem inflammatory disorder affecting mucocutaneous, ocular, vascular, neurological, articular, and gastrointestinal systems. It highlights the limitations of conventional immunosuppressive therapy—including cumulative toxicity, relapse, and incomplete responses in refractory or major-organ disease—and discusses the growing interest in precision targeted therapeutic strategies.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f89be361beb5",
+      "title": "Protozoan colonization remodels gut-lung immune crosstalk: dual immunomodulatory effects on the pathogenesis of pulmonary inflammatory diseases.",
+      "abstract": "Circulating bioactive metabolites mediate bidirectional immune crosstalk along the gut-lung axis. While existing reviews have predominantly emphasized the role of gut bacteria in this crosstalk, intestinal protozoa, although important gastrointestinal eukaryotes, have received little attention in this topic. On the basis of parasite lifestyle, intestinal pathology and pulmonary immunomodulation, this review classifies protozoa-driven gut-lung immune phenotypes: invasive zoonotic protozoa that cause gut barrier disruption and pro-inflammatory lung injury, and commensal Tritrichomonas musculis t",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1987111",
+      "pmid": "43201751",
+      "first_author": "Zhang C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1987111",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1987111"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201751/"
+        }
+      ],
+      "summary": "This review argues that intestinal protozoa, largely overlooked compared to gut bacteria, shape immune crosstalk along the gut-lung axis and thereby influence pulmonary inflammatory disease. The authors classify protozoa-driven gut-lung immune phenotypes into two groups: invasive zoonotic protozoa that disrupt the gut barrier and promote pro-inflammatory lung injury, and commensal species such as Tritrichomonas musculis that exert immunomodulatory effects. The review highlights circulating bioactive metabolites as mediators of this bidirectional communication.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fd10fa216769",
+      "title": "A review of Solanum nigrum L. polysaccharides: extraction, structural characteristics, pharmacological activities, structure-activity relationships, and biomedical potential.",
+      "abstract": "Solanum nigrum L. (S. nigrum) is a medicinal plant widely distributed across temperate, subtropical, and tropical regions, with a long history of use in traditional medicine across different cultures. As bioactive macromolecules in S. nigrum, polysaccharides have attracted increasing attention due to their diverse pharmacological activities. Studies have shown that S. nigrum polysaccharides exhibit antitumor, immunomodulatory, and prebiotic activities, among which antitumor and immunomodulatory activities have been most extensively investigated. Anti-inflammatory activity has also been reporte",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.2040728",
+      "pmid": "43201650",
+      "first_author": "Wang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.2040728",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.2040728"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201650/"
+        }
+      ],
+      "summary": "This review summarizes the extraction methods, structural characteristics, and pharmacological activities of polysaccharides from the medicinal plant Solanum nigrum L. The authors highlight antitumor, immunomodulatory, prebiotic, and anti-inflammatory activities, with antitumor and immunomodulatory effects being the most extensively studied. The review also discusses structure-activity relationships and biomedical potential of these polysaccharides.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d84dfaa74d07",
+      "title": "Carrier-Free Self-Assembled Curcumin/Proanthocyanidin Nanoplatform for Hyaluronic Acid/CD44-Mediated Immune Microenvironment Remodeling and Gut Microbiota Regulation in DSS-Induced Colitis in Mice.",
+      "abstract": "Ulcerative colitis (UC) is characterized by intestinal immune dysregulation, oxidative stress, and gut microbiota dysbiosis. Developing multifunctional nanotherapeutics capable of simultaneously addressing these pathological processes remains challenging. Herein, we developed a carrier-free, hyaluronic acid (HA)-functionalized curcumin/proanthocyanidin nanoplatform (Cur-PAs@HA NPs) for targeted treatment of UC.",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S650540",
+      "pmid": "43201636",
+      "first_author": "Wang Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S650540",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S650540"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201636/"
+        }
+      ],
+      "summary": "The authors report a carrier-free, hyaluronic acid-functionalized nanoparticle co-assembled from curcumin and proanthocyanidin (Cur-PAs@HA NPs) designed to target CD44-expressing cells in ulcerative colitis. The platform is proposed to simultaneously remodel the intestinal immune microenvironment, reduce oxidative stress, and regulate gut microbiota in a DSS-induced mouse colitis model.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "microbiome",
+        "immunology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "2f309358ce5a",
+      "title": "Identification of gut microbiota-associated molecular signatures in sepsis-associated acute respiratory distress syndrome through integrative transcriptomics and machine learning.",
+      "abstract": "Sepsis-associated Acute Respiratory Distress Syndrome (ARDS) is characterized by profound immune and metabolic disturbances, yet the molecular connections between microbial metabolites and host responses remain poorly defined. This study sought to identify microbiota-associated host signatures associated with sepsis-associated ARDS and to examine their reproducibility across independent datasets and through RT-qPCR verification. Day-0 whole-blood expression profiles from GSE32707 were analyzed as the discovery dataset, whereas GSE66890 served as an external validation cohort. Differential expr",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2013619",
+      "pmid": "43201634",
+      "first_author": "Wu W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2013619",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2013619"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201634/"
+        }
+      ],
+      "summary": "This study integrated whole-blood transcriptomic data from sepsis-associated ARDS patients with gut microbiota-associated metabolite information to identify host molecular signatures linked to microbial metabolites. Using machine learning on a discovery dataset (GSE32707) with external validation in GSE66890 and RT-qPCR confirmation, the authors identified candidate microbiota-associated host gene signatures. The work highlights reproducible molecular connections between microbial metabolites and host immune/metabolic responses in sepsis-associated ARDS.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "microbiome",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "dacb6bcb991d",
+      "title": "Targeting the oral-gut microbiota-immune axis in inflammatory bowel disease: probiotics, prebiotics, synbiotics, and postbiotics.",
+      "abstract": "Inflammatory bowel disease (IBD) is characterized by chronic intestinal inflammation arising from complex interactions among host susceptibility, environmental exposures, microbial communities, and dysregulated immune responses. Increasing evidence indicates that these interactions extend beyond the intestine and involve the oral cavity as part of a bidirectional oral-gut microbiota-immune axis. Oral dysbiosis, periodontal inflammation, swallowing of oral microorganisms, and altered mucosal immunity may contribute to intestinal microbial and inflammatory disturbances, while intestinal inflamma",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1983283",
+      "pmid": "43201508",
+      "first_author": "Špiljak B",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1983283",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1983283"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201508/"
+        }
+      ],
+      "summary": "This review examines evidence that inflammatory bowel disease involves a bidirectional oral-gut microbiota-immune axis, in which oral dysbiosis, periodontal inflammation, and swallowed oral microbes may contribute to intestinal microbial and inflammatory disturbances. It discusses targeting this axis with probiotics, prebiotics, synbiotics, and postbiotics as therapeutic strategies.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1e6de600d8fb",
+      "title": "Immunoregulatory Copper-Loaded Broccoli-Derived Carbon Dots for Inflammatory Bowel Disease Therapy by Restoring Mitochondrial Homeostasis and Remodeling Gut Microbiota.",
+      "abstract": "The preliminary bioinformatics analysis indicated that mitochondrial homeostasis imbalance and immune dysregulation were critically involved in inflammatory bowel disease (IBD) pathogenesis, providing theoretical support for IBD targeted intervention. Herein, a novel type of immunoregulatory copper-loaded natural carbon dots (CC@SS31) was developed for the synergistic enhanced IBD therapy. CC@SS31 were designed as fresh broccoli-derived carbon dots followed by ultrasmall copper loading and mitochondrial targeting peptide (SS31) modification. They exhibited an obvious reactive oxygen species sc",
+      "journal": "Research (Washington, D.C.)",
+      "doi": "10.34133/research.1499",
+      "pmid": "43201498",
+      "first_author": "Huang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fresearch.1499",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fresearch.1499"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201498/"
+        }
+      ],
+      "summary": "The authors developed broccoli-derived carbon dots loaded with ultrasmall copper and modified with a mitochondrial-targeting peptide (CC@SS31) as a nanotherapeutic for inflammatory bowel disease. The nanoparticles were designed to scavenge reactive oxygen species, restore mitochondrial homeostasis, and remodel the gut microbiota, guided by bioinformatics analysis implicating mitochondrial imbalance and immune dysregulation in IBD pathogenesis.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c272c65dd05f",
+      "title": "Regenerative Checkpoint Failure in Diabetic Fracture Healing: Therapeutic Targets, Drug Repurposing, and Stage-Matched Delivery Strategies.",
+      "abstract": "Diabetes can delay fracture repair despite improved systemic glycemia.",
+      "journal": "Drug design, development and therapy",
+      "doi": "10.2147/DDDT.S650842",
+      "pmid": "43214681",
+      "first_author": "Wang T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FDDDT.S650842",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FDDDT.S650842"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214681/"
+        }
+      ],
+      "summary": "This paper reviews evidence that diabetic fracture healing can remain impaired even when systemic blood glucose is well controlled, pointing to a failure of regenerative checkpoints in the repair process. It discusses therapeutic targets, drug repurposing opportunities, and delivery strategies matched to specific stages of healing. The abstract provides only this framing and does not report specific findings or data.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c62af3d6bd37",
+      "title": "Molecular Regulation and Delivery Strategy of Stem Cells for Intrauterine Adhesion Therapy: From Mechanistic Insights to Clinical Translation.",
+      "abstract": "Intrauterine adhesions (IUAs) arise from endometrial injury accompanied by persistent inflammation. The core pathological mechanism is widely attributed to sustained dysregulation of the immune microenvironment and endometrial stromal homeostasis: Injury-triggered aberrant macrophage polarization drives excessive fibrosis, forming a self-perpetuating vicious cycle. Clinically, IUA presents with menstrual disorders, recurrent miscarriage, adverse pregnancy outcomes, and even irreversible lifelong infertility. Currently, transcervical resection of adhesions is still the first-line clinical treat",
+      "journal": "Biomaterials research",
+      "doi": "10.34133/bmr.0453",
+      "pmid": "43213997",
+      "first_author": "Xu X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fbmr.0453",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fbmr.0453"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213997/"
+        }
+      ],
+      "summary": "This review examines the molecular mechanisms underlying intrauterine adhesions (IUAs), focusing on how injury-triggered aberrant macrophage polarization and immune microenvironment dysregulation drive endometrial fibrosis and stromal homeostasis loss. It then surveys stem cell-based therapeutic strategies, including molecular regulation approaches and delivery systems, and discusses the path toward clinical translation for a condition that causes menstrual disorders, recurrent miscarriage, and infertility.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "immunology",
+        "clinical",
+        "stem-cells"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2bb82208867c",
+      "title": "Obacunone Alleviates E. coli-Induced Acute Pyelonephritis by Reprogramming Macrophage Polarization and Potentiating Antibiotic Therapy.",
+      "abstract": "Acute pyelonephritis (AP) is a severe upper urinary tract infection, predominantly caused by uropathogenic Escherichia coli (E. coli), in which rising antibiotic resistance and dysregulated host immune responses complicate treatment. Bai-Feng Decoction (BFD), an empirical formula used clinically for AP, contains obacunone, a compound with reported antibacterial and immunomodulatory properties. This study examined whether obacunone alleviates AP through both direct antibacterial activity and modulation of macrophage polarization.",
+      "journal": "Infection and drug resistance",
+      "doi": "10.2147/IDR.S659877",
+      "pmid": "43208081",
+      "first_author": "Chen M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIDR.S659877",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIDR.S659877"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208081/"
+        }
+      ],
+      "summary": "This study investigates whether obacunone, a compound found in the traditional Bai-Feng Decoction, can treat acute pyelonephritis caused by E. coli by acting both as an antibacterial agent and by shifting macrophage polarization toward a protective immune state. The work frames obacunone as a potential adjunct that could enhance antibiotic therapy against drug-resistant urinary tract infections.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "immunology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a7775b8107e5",
+      "title": "Remodeling fibroblast-myeloid associations in Crohn's disease fistula tissue: a multimodal reanalysis.",
+      "abstract": "Fibroblast and myeloid programs have been described in Crohn's disease (CD) fistulas, but their spatial association may reflect mixed-cell expression and shared tissue structure.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1979481",
+      "pmid": "43207902",
+      "first_author": "Wang C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1979481",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1979481"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207902/"
+        }
+      ],
+      "summary": "This paper presents a multimodal reanalysis of Crohn's disease fistula tissue to examine whether previously reported associations between fibroblast and myeloid cell programs reflect genuine spatial co-localization or are artifacts of mixed-cell expression and shared tissue structure. The work addresses a key interpretive caveat in spatial transcriptomics of fibrotic inflammatory tissue.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "072bf29b38c0",
+      "title": "Chidamide plus R-GemOx versus R-GemOx in chidamide-naive patients with first-relapsed MYC/BCL2 double-expressor diffuse large B-cell lymphoma.",
+      "abstract": "MYC/BCL2 double-expressor diffuse large B-cell lymphoma (DEL) is associated with adverse outcomes, but comparative evidence for chidamide-containing therapy at first relapse remains limited.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2024193",
+      "pmid": "43207679",
+      "first_author": "Liu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2024193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2024193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207679/"
+        }
+      ],
+      "summary": "This study compares chidamide plus R-GemOx against R-GemOx alone in chidamide-naive patients experiencing first relapse of MYC/BCL2 double-expressor diffuse large B-cell lymphoma. The abstract notes that DEL is linked to poor outcomes and that comparative evidence for chidamide-containing regimens at first relapse is limited, framing the rationale for the comparison.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ee0f8d5c36b7",
+      "title": "B cell repertoire analysis in a southern African population: implications for developing germline-targeting HIV immunogens.",
+      "abstract": "Variations in the human antibody repertoire influence humoral immune responses to infection and vaccination yet remain understudied in African populations. This gap is particularly relevant for HIV germline-targeting vaccine strategies that may depend on the availability and stability of specific naive B cell precursors.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1995891",
+      "pmid": "43207672",
+      "first_author": "Magura J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1995891",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1995891"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207672/"
+        }
+      ],
+      "summary": "This study analyzes the B cell antibody repertoire in a southern African population to assess the availability and stability of naive B cell precursors relevant to HIV germline-targeting vaccine strategies. The authors highlight that human antibody repertoire variation remains understudied in African populations, a gap with direct implications for designing HIV immunogens that depend on specific precursor B cells.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "population-genetics",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "762b999f538a",
+      "title": "Beyond Treg engineering: a regulatory ecosystem framework for endogenous and adoptive Treg stability.",
+      "abstract": "Regulatory T cells (Tregs) are central to immune tolerance, yet their phenotype, suppressive function, persistence, and therapeutic performance are shaped by both cell-intrinsic programs and signals encountered within disease-specific tissue environments. Inflammatory, metabolic, stromal, and tissue-specific influences on Treg biology are therefore well established; however, their presence alone does not establish that the microenvironment is a functionally limiting determinant of regulatory failure. Moreover, environmental effects are not uniformly detrimental: depending on disease and tissue",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1969938",
+      "pmid": "43201172",
+      "first_author": "Subramaniyan P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1969938",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1969938"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201172/"
+        }
+      ],
+      "summary": "This review argues that Treg stability and therapeutic performance depend not only on cell-intrinsic engineering but on an ecosystem of inflammatory, metabolic, stromal, and tissue-specific signals within disease environments. The authors caution that the mere presence of such microenvironmental influences does not prove they are functionally limiting determinants of regulatory failure, and note that environmental effects are not uniformly detrimental across diseases and tissues.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e6aa233631d1",
+      "title": "The research landscape of sepsis-associated gastrointestinal dysmotility: a multi-database bibliometric analysis.",
+      "abstract": "Research on sepsis-associated gastrointestinal motility spans clinical and experimental settings and addresses nutrient delivery and feeding tolerance. This study aimed to describe research activity, collaboration, and the main subjects examined in this literature.",
+      "journal": "Frontiers in nutrition",
+      "doi": "10.3389/fnut.2026.2005036",
+      "pmid": "43201087",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnut.2026.2005036",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnut.2026.2005036"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201087/"
+        }
+      ],
+      "summary": "This bibliometric analysis maps the research landscape of sepsis-associated gastrointestinal dysmotility across multiple databases, focusing on clinical and experimental studies related to nutrient delivery and feeding tolerance. It describes research activity, collaboration patterns, and the main subjects examined in this literature.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f2274352f6e2",
+      "title": "Heterogeneous immune response patterns after glucocorticoid therapy are associated with in-hospital poor response in connective tissue disease: a retrospective cohort study.",
+      "abstract": "To evaluate short-term immune, inflammatory, and oxygenation changes after glucocorticoid therapy in hospitalized patients with connective tissue disease (CTD) and related disorders, and to explore whether immune-response patterns showed an exploratory association with a study-specific in-hospital poor-response endpoint.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1969166",
+      "pmid": "43201068",
+      "first_author": "Li G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.1969166",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.1969166"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201068/"
+        }
+      ],
+      "summary": "This retrospective cohort study evaluated short-term immune, inflammatory, and oxygenation changes following glucocorticoid therapy in hospitalized patients with connective tissue disease and related disorders. The authors explored whether heterogeneous immune-response patterns were associated with a study-specific in-hospital poor-response endpoint. The abstract does not report specific findings or effect sizes.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    }
+  ]
+}
