@@ -1,0 +1,994 @@
+{
+  "channel": "microbiology-infectious-disease",
+  "generated_at": "2026-12-22T23:47:24.978869",
+  "count": 30,
+  "papers": [
+    {
+      "id": "97d06b794929",
+      "title": "H5N1 virus 2025: Epidemiology, transmission, clinical features, pathogenesis, treatment, prevention, and vaccine development progress.",
+      "abstract": "Influenza A(H5N1) is a subtype of the influenza A virus. High pathogenicity avian influenza (HPAI) A(H5N1) viruses, responsible for major outbreaks since 1996, are descendants of the A/goose/Guangdong/1/96 (Gs/GD) lineage. From a One Health perspective, the highly pathogenic H5N1 avian influenza virus of the Gs/GD lineage continues to circulate among wild birds and poultry and repeatedly spills over to mammalian hosts, including humans, posing a threat to animal health, poultry production, food security, and public health. By the end of 2025, the WHO had recorded a cumulative total of 993 conf",
+      "journal": "One health (Amsterdam, Netherlands)",
+      "doi": "10.1016/j.onehlt.2026.101683",
+      "pmid": "43219626",
+      "first_author": "Huang XC",
+      "pub_date": "2027-06-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.onehlt.2026.101683",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.onehlt.2026.101683"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219626/"
+        }
+      ],
+      "summary": "This review synthesizes current knowledge on highly pathogenic avian influenza A(H5N1) viruses of the Gs/GD lineage, which have caused major outbreaks since 1996 and continue to circulate in wild birds and poultry while repeatedly spilling over into mammals, including humans. It covers epidemiology, transmission, clinical features, pathogenesis, treatment, prevention, and vaccine development progress from a One Health perspective, noting that WHO had recorded a cumulative total of 993 human cases by the end of 2025. The authors frame the virus as a continuing threat to animal health, poultry production, food security, and public health.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "77c80739eb81",
+      "title": "Heterogeneity identification and dynamic prediction of cumulative percentage change from baseline hepatitis B surface antigen during treatment in chronic hepatitis B virus infection: a dual-center cohort study in China.",
+      "abstract": "The dynamic prediction of cumulative percentage change from baseline hepatitis B surface antigen (HBsAg) and the identification of patients with heterogeneous treatment responses are critical for individualizing antiviral therapy in chronic hepatitis B virus (HBV) infection. This study aimed to develop robust prediction models for these issues. A real-world cohort of 353 patients from two Chinese tertiary hospitals was analyzed. Latent growth mixture model (LGMM) was applied to identify heterogeneous trajectory groups, with model selection based on three goodness-of-fit indices and two classif",
+      "journal": "Infectious Disease Modelling",
+      "doi": "10.1016/j.idm.2026.11.014",
+      "pmid": "43219522",
+      "first_author": "Hua S",
+      "pub_date": "2027-06-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.idm.2026.11.014",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.idm.2026.11.014"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219522/"
+        }
+      ],
+      "summary": "This dual-center Chinese cohort study of 353 chronic hepatitis B patients used latent growth mixture modeling to identify distinct subgroups with heterogeneous HBsAg decline trajectories during antiviral treatment. The authors then developed models for dynamically predicting cumulative percentage change in HBsAg from baseline, aiming to support individualized therapy decisions.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "methodology",
+        "machine-learning"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "317178ed8959",
+      "title": "Pneumocephalus in neonatal bacterial meningitis: A rare case diagnosed by radiography and mastoid window ultrasonography.",
+      "abstract": "Neonatal meningitis is a critical infection associated with substantial morbidity and mortality, while pneumocephalus secondary to meningitis is an exceptionally rare complication that is usually diagnosed by computed tomography (CT) or magnetic resonance imaging (MRI). A 7-day-old male neonate presented with lethargy, poor feeding, and marked jaundice. Laboratory evaluation revealed severe sepsis and hyperammonemia, prompting evaluation for an underlying metabolic disorder, while cerebrospinal fluid analysis confirmed bacterial meningitis. Conventional cranial ultrasonography through the ante",
+      "journal": "Radiology case reports",
+      "doi": "10.1016/j.radcr.2026.11.058",
+      "pmid": "43219623",
+      "first_author": "Zahedpasha R",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.058",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.radcr.2026.11.058"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219623/"
+        }
+      ],
+      "summary": "This case report describes a 7-day-old neonate with bacterial meningitis who developed pneumocephalus, an exceptionally rare complication. The diagnosis was made using radiography and mastoid window ultrasonography rather than the usual CT or MRI, highlighting an alternative imaging approach in a neonatal intensive care setting.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a6e9ab993ff4",
+      "title": "Self-assembled berberine-quercetin nanoparticles-incorporated pH-responsive hydrogel promotes diabetic wound healing by regulating macrophage polarization.",
+      "abstract": "Therapeutic management of diabetic wounds is substantially hindered by the combined effects of sustained inflammation, oxidative imbalance, and bacterial infection susceptibility. Berberine (BBR) and quercetin (QUE) exhibit potent dual-function antioxidant and inflammation-modulatory attributes; however, poor hydrosolubility and limited bioavailability have hindered their translation to diabetic wound therapy. To overcome these obstacles, we engineered DSPE-PEG2000-stabilized, self-assembled BBR-QUE nanoparticles (BQDP) to modulate the diabetic wound microenvironment through complementary mech",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103919",
+      "pmid": "43219761",
+      "first_author": "Lei P",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103919",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103919"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219761/"
+        }
+      ],
+      "summary": "The authors developed self-assembled berberine-quercetin nanoparticles (BQDP) stabilized with DSPE-PEG2000 and incorporated them into a pH-responsive hydrogel to treat diabetic wounds. The system is designed to overcome the poor solubility and bioavailability of the two natural compounds, aiming to reduce inflammation, oxidative imbalance, and bacterial infection while promoting macrophage polarization toward a healing phenotype.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ae468ccf28b5",
+      "title": "Zinc-sodium lignosulfonate metal-phenolic nanoparticles for the treatment of infectious keratitis by MRSA eradication and inflammation alleviation.",
+      "abstract": "Methicillin-resistant Staphylococcus aureus (MRSA)-induced keratitis remains a formidable clinical challenge, where persistent biofilms and excessive host inflammation synergistically compromise corneal integrity. Herein, we report zinc-sodium lignosulfonate metal-phenolic nanoparticles (ZS MPNs) formed by one-pot coordinating zinc ions with sodium lignosulfonate (SLS). ZS MPNs integrate the bioadhesive and radical-scavenging properties of SLS with the potent antimicrobial activity of zinc ions. ZS MPNs achieve adhesion-mediated MRSA eradication and biofilm collapse, with transcriptomic analys",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103920",
+      "pmid": "43219485",
+      "first_author": "Li Y",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103920",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103920"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219485/"
+        }
+      ],
+      "summary": "This paper reports zinc-sodium lignosulfonate metal-phenolic nanoparticles (ZS MPNs), formed by coordinating zinc ions with sodium lignosulfonate, as a treatment for MRSA-induced keratitis. The nanoparticles combine bioadhesive and radical-scavenging properties with zinc's antimicrobial activity to achieve adhesion-mediated MRSA eradication, biofilm collapse, and inflammation alleviation.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "48329bcc5f73",
+      "title": "Species-specific transcriptional scaling enables hepatitis B virus cccDNA formation in mouse hepatic cells.",
+      "abstract": "Hepatitis B virus (HBV) covalently closed circular DNA (cccDNA) sustains chronic infection. We investigated determinants of cccDNA formation in mouse hepatic cells and species-specific regulation of this process.",
+      "journal": "JHEP reports : innovation in hepatology",
+      "doi": "10.1016/j.jhepr.2026.102141",
+      "pmid": "43223398",
+      "first_author": "Zhao K",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jhepr.2026.102141",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jhepr.2026.102141"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223398/"
+        }
+      ],
+      "summary": "This study investigates what determines whether hepatitis B virus can form its persistent covalently closed circular DNA (cccDNA) in mouse liver cells, and how this process is regulated differently across species. The abstract indicates a focus on species-specific transcriptional scaling as a determinant of cccDNA formation, though specific findings are not detailed in the provided text.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "6168f9f1afdb",
+      "title": "tTherapeutic effects of a low-toxicity Lycosin-II analog against MDR Staphylococcus aureus-induced sepsis and disseminated intravascular coagulation.",
+      "abstract": "Sepsis, a disease characterized by a dysregulated immune response, is often accompanied by disseminated intravascular coagulation (DIC) and is associated with a high mortality rate. The increased prevalence of multidrug-resistant (MDR) bacteria has limited the therapeutic efficacy of existing antibiotics, highlighting the need for alternative therapeutics. Lycosin-II (Lyc-II) exhibits potent broad-spectrum antibacterial activity; however, its high toxicity limits its clinical applications. Therefore, it is necessary to develop analog peptides that retain Lyc-II antibacterial activity while red",
+      "journal": "Journal of advanced research",
+      "doi": "10.1016/j.jare.2026.12.017",
+      "pmid": "43223395",
+      "first_author": "Oh JH",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jare.2026.12.017",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jare.2026.12.017"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223395/"
+        }
+      ],
+      "summary": "This study develops a low-toxicity analog of the antimicrobial peptide Lycosin-II that retains its antibacterial activity against multidrug-resistant Staphylococcus aureus. The analog was evaluated for therapeutic effects against MDR S. aureus-induced sepsis and disseminated intravascular coagulation, addressing the need for alternatives to existing antibiotics limited by resistance.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "00142204d31b",
+      "title": "Ciprofloxacin and levofloxacin confer antiviral activity against arboviruses via enhancing RNAi.",
+      "abstract": "RNA interference (RNAi) is a conserved defense against viruses that also operates in mammals, and small molecules that enhance this pathway could be repurposed as broad-spectrum antivirals. The fluoroquinolone antibiotic enoxacin is a known enhancer of RNAi with reported antiviral activity, but it is no longer in clinical use in several countries. We therefore asked whether other marketed fluoroquinolones retain RNAi-dependent antiviral activity. Using Semliki Forest virus (SFV), an alphavirus that is sensitive to RNAi, as the screening virus, we identified five compounds that inhibited viral ",
+      "journal": "Virologica Sinica",
+      "doi": "10.1016/j.virs.2026.12.004",
+      "pmid": "43223234",
+      "first_author": "Zhang X",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.virs.2026.12.004",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.virs.2026.12.004"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223234/"
+        }
+      ],
+      "summary": "The study screened marketed fluoroquinolone antibiotics for RNAi-enhancing antiviral activity using Semliki Forest virus as a model, identifying five active compounds including ciprofloxacin and levofloxacin. These drugs inhibited viral replication in an RNAi-dependent manner, suggesting they could be repurposed as broad-spectrum antivirals against arboviruses.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "67d726e699b7",
+      "title": "From epidemic to endemic: Longitudinal surveillance of congenital Zika Syndrome in Brazil.",
+      "abstract": "Zika virus (ZIKV) emerged in Brazil in 2015, causing an unprecedented epidemic of Congenital Zika Syndrome (CZS). A decade later, longitudinal analyses evaluating temporal trends and subnational heterogeneity in CZS burden remain limited. Using publicly available data from SINAN/DATASUS (ZIKV notifications, 2016-2023) and the RESP-Microcephaly registry (SVS/Ministry of Health, updated July 2024; microcephaly cases, 2015-2023), we conducted a descriptive ecological analysis of ZIKV infection and CZS in Brazil. Of 279,503 notified ZIKV cases, 213,350 occurred in 2016, followed by a 91.75% declin",
+      "journal": "PLoS neglected tropical diseases",
+      "doi": "10.1371/journal.pntd.0014552",
+      "pmid": "43222432",
+      "first_author": "Oliveira Ferreira R",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pntd.0014552",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pntd.0014552"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222432/"
+        }
+      ],
+      "summary": "This ecological analysis of Brazilian national surveillance data (SINAN/DATASUS and the RESP-Microcephaly registry) tracks Zika virus notifications from 2016–2023 and congenital Zika syndrome cases from 2015–2023. Of 279,503 notified ZIKV cases, 213,350 occurred in 2016, followed by a 91.75% decline, documenting the transition from epidemic to endemic transmission. The study highlights temporal trends and subnational heterogeneity in CZS burden a decade after the 2015 epidemic.",
+      "significance": "Medium",
+      "tags": [
+        "population-genetics",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "registry"
+    },
+    {
+      "id": "5207a246c52e",
+      "title": "Virus-like particle capture reveals role of host 14-3-3ζ and CAP2 during Shigella flexneri entry.",
+      "abstract": "Shigella spp. are intracellular bacterial pathogens that enter mammalian host cells following plasma membrane insertion and assembly of a type 3 secretion system (T3SS) translocon. The assembled T3SS translocon triggers signaling cascades that include modulation of cytoskeletal dynamics. These signaling events enable bacterial docking to the translocon and delivery of effectors into the cytoplasm and result in bacterial uptake via large membrane ruffles. To better understand translocon insertion-induced host processes, we adapted a method to capture in virus-like particles (VLP) host proteins ",
+      "journal": "PLoS pathogens",
+      "doi": "10.1371/journal.ppat.1014866",
+      "pmid": "43222423",
+      "first_author": "Gil-Marqués ML",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.ppat.1014866",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.ppat.1014866"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222423/"
+        }
+      ],
+      "summary": "The authors adapted a virus-like particle (VLP) capture method to identify host proteins recruited during Shigella flexneri T3SS translocon insertion into the plasma membrane. They found that host 14-3-3ζ and CAP2 are involved in the signaling and cytoskeletal events that enable bacterial entry. This reveals specific host factors that contribute to Shigella uptake.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "host-pathogen"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "813983b654c3",
+      "title": "Pseudomonas aeruginosa strains evolve increased growth and invasiveness by altering fluxes through the glyoxylate shunt.",
+      "abstract": "Adaptive evolution is a powerful bacterial strategy to thrive and survive under challenging conditions. In this study, we demonstrate how Pseudomonas aeruginosa strains gain fitness advantages by rewiring carbon fluxes within central carbon metabolism, resulting in accelerated growth and heightened bacterial invasiveness, albeit at the cost of increased antibiotic susceptibility. Specifically, a single point mutation in puuE, encoding allantoinase, leads to the accumulation of allantoin and triggers the activation of genes involved in the glycerate pathway and purine degradation via uric acid.",
+      "journal": "PLoS pathogens",
+      "doi": "10.1371/journal.ppat.1014864",
+      "pmid": "43222413",
+      "first_author": "Grekov I",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.ppat.1014864",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.ppat.1014864"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222413/"
+        }
+      ],
+      "summary": "This study shows that Pseudomonas aeruginosa can gain a fitness advantage through a single point mutation in puuE (allantoinase), which causes allantoin accumulation and activates the glycerate pathway and purine degradation via uric acid. These metabolic rewiring events alter carbon fluxes through the glyoxylate shunt, leading to faster growth and increased bacterial invasiveness, but also greater susceptibility to antibiotics.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "metabolomics",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "393e8693aaf2",
+      "title": "Infection outcome is determined by reciprocal effects of D. melanogaster AMP-mediated immunity and S. marcescens anti-AMP counter-defenses.",
+      "abstract": "Bacterial infections typically initiate with a small number of cells that breach a host epithelial barrier. The severity of the ensuing infection depends on the immunological capacity of the host to restrict pathogen proliferation and the pathogen ability to evade or resist host immunological control. Rapid immune control is often mediated by antimicrobial peptides (AMPs) that are constitutively present or induced by the host in response to infection. However, the precise mode of AMP-mediated control and the bacterial mechanisms for overcoming AMP-based immunity in vivo are not well establishe",
+      "journal": "PLoS pathogens",
+      "doi": "10.1371/journal.ppat.1014863",
+      "pmid": "43222398",
+      "first_author": "Lazzaro BP",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.ppat.1014863",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.ppat.1014863"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222398/"
+        }
+      ],
+      "summary": "This study examines how the outcome of Serratia marcescens infection in Drosophila melanogaster depends on the interplay between host antimicrobial peptide (AMP) immunity and bacterial counter-defenses against AMPs. The authors investigate the precise mode of AMP-mediated pathogen control and the bacterial mechanisms that overcome AMP-based immunity in vivo, showing that infection severity is determined by reciprocal host-pathogen interactions.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "host-pathogen"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "6658206a486b",
+      "title": "Protocol for isolating bacterial RNA-binding proteins from infected macrophages using RNA-interactome capture.",
+      "abstract": "Bacterial virulence is determined by the delivery of effector proteins into the host cell. Here, we describe the isolation of effector proteins from Legionella pneumophila interacting with host mRNA during infection using RNA-interactome capture (RIC). We outline the steps to crosslink RNA-protein complexes within infected cells and precipitate host mRNA using hybridization techniques. We then describe the identification of bacterial effectors by mass spectrometry and proteomics. This protocol can be applied to study mRNA interactions using any bacterial pathogen. For complete details on the u",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105058",
+      "pmid": "43222291",
+      "first_author": "McCaffrey K",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105058",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105058"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222291/"
+        }
+      ],
+      "summary": "This protocol describes a method for isolating bacterial effector proteins from Legionella pneumophila that interact with host mRNA during macrophage infection, using RNA-interactome capture (RIC). The approach involves crosslinking RNA-protein complexes in infected cells, hybridizing and precipitating host mRNA, and identifying bound bacterial effectors via mass spectrometry and proteomics. The protocol is presented as adaptable to studying mRNA interactions for any bacterial pathogen.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "652b757096b8",
+      "title": "Rapid assembly and rescue of ORF5-variant porcine reproductive and respiratory syndrome virus using a circular polymerase extension reaction.",
+      "abstract": "Porcine reproductive and respiratory syndrome virus (PRRSV) continues to cause substantial economic losses in the global swine industry. Reverse genetics is an essential tool for defining viral determinants and evaluating vaccine candidates; however, conventional plasmid-based systems are often hampered by viral genome instability and laborious bacterial cloning steps. To overcome these challenges, we established a streamlined Escherichia coli-free reverse genetics platform for PRRSV based on circular polymerase extension reaction (CPER). A recombinant PRRSV was successfully rescued following ",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02670-26",
+      "pmid": "43220763",
+      "first_author": "Lee S",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02670-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02670-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220763/"
+        }
+      ],
+      "summary": "The authors developed an E. coli-free reverse genetics platform for porcine reproductive and respiratory syndrome virus (PRRSV) using circular polymerase extension reaction (CPER), avoiding the genome instability and laborious bacterial cloning of conventional plasmid-based systems. A recombinant PRRSV was successfully rescued with this approach, enabling rapid assembly and rescue of ORF5-variant viruses.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "synthetic-biology",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "porcine"
+    },
+    {
+      "id": "772010a53673",
+      "title": "Streamlined method for gene deletions in Aggregatibacter actinomycetemcomitans.",
+      "abstract": "Aggregatibacter actinomycetemcomitans is a capnophilic, facultatively anaerobic, gram-negative bacillus primarily associated with Stage III Grade C periodontitis (formerly classified as localized aggressive periodontitis). The pathogenicity of A. actinomycetemcomitans is driven by several key virulence factors, such as leukotoxin and lipopolysaccharide; however, many other determinants remain poorly characterized, limiting our understanding of pathogenicity and the corresponding host immune responses. Furthermore, functional genomic studies have been hindered by the lack of robust genetic tool",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02820-26",
+      "pmid": "43220467",
+      "first_author": "Mathimaran A",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02820-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02820-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220467/"
+        }
+      ],
+      "summary": "This paper presents a streamlined method for generating gene deletions in Aggregatibacter actinomycetemcomitans, a bacterium linked to aggressive periodontitis. The approach addresses the lack of robust genetic tools that has limited functional genomic studies of this pathogen's virulence factors.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "CRISPR"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "de449bbced3f",
+      "title": "Hypothiocyanite-mediated killing of Pseudomonas aeruginosa is tempered by bacterial glutathione.",
+      "abstract": "Pseudomonas aeruginosa is a major opportunistic pathogen responsible for chronic respiratory infections in patients with cystic fibrosis (CF) and non-CF bronchiectasis (NCFBE). Rising multidrug resistance severely limits conventional antibiotic efficacy, highlighting the need for alternative therapies. We evaluated the susceptibility of P. aeruginosa clinical isolates, reference strains, and multidrug-resistant strains to hypothiocyanite (HOSCN), a naturally occurring antimicrobial oxidant produced by the peroxidase-thiocyanate-hydrogen peroxide system. HOSCN exhibited potent, dose-dependent b",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03069-26",
+      "pmid": "43220464",
+      "first_author": "Gokanapudi N",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03069-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03069-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220464/"
+        }
+      ],
+      "summary": "This study tested whether hypothiocyanite (HOSCN), a naturally occurring antimicrobial oxidant, can kill clinical, reference, and multidrug-resistant strains of Pseudomonas aeruginosa, a pathogen causing chronic lung infections in cystic fibrosis and bronchiectasis patients. HOSCN showed potent, dose-dependent killing, but the authors found that bacterial glutathione tempers this activity, suggesting a bacterial defense mechanism that limits the oxidant's effectiveness.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bf49b111862e",
+      "title": "TRPA1 modulates early inflammatory responses and immune cell recruitment during pneumococcal upper airway infection.",
+      "abstract": "Streptococcus pneumoniae colonizes the upper airway and can trigger local inflammation as well as invasive disease. Transient receptor potential ankyrin 1 (TRPA1) is an irritant-sensitive ion channel expressed in airway sensory pathways and associated cells, but its contribution to pneumococcal upper airway infection remains unclear. Wild-type (WT) and TRPA1 knockout (KO) mice were intranasally infected with S. pneumoniae serotype 6A strain P2431. Survival, bacterial burdens in nasal lavage fluid, blood, and brain tissue, histopathological lung injury, inflammatory gene expression, and neutrop",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02314-26",
+      "pmid": "43220448",
+      "first_author": "Kawabata K",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02314-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02314-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220448/"
+        }
+      ],
+      "summary": "This study used TRPA1 knockout and wild-type mice intranasally infected with Streptococcus pneumoniae to examine the ion channel's role in upper airway infection. The abstract indicates that TRPA1 modulates early inflammatory responses and immune cell recruitment during pneumococcal infection, though specific quantitative outcomes are not fully reported in the provided text.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "knockout"
+    },
+    {
+      "id": "f830f393ed46",
+      "title": "A 72-Year-Old Male Land Surveyor With Chronic Recurrent Fever, Orchiepididymitis, Nasal Ulcers, and Skin Rash Due to Brucellosis (Undulant Fever).",
+      "abstract": "BACKGROUND Brucellosis is a globally prevalent zoonosis caused by bacteria of the genus Brucella. It poses a persistent clinical challenge due to its propensity for chronicity, high relapse rates, and substantial underreporting. This report describes the case of a 72-year-old male land surveyor with Hashimoto's thyroiditis, a history of acute myocardial infarction, and type 2 diabetes mellitus who presented with chronic recurrent fever, orchiepididymitis, nasal ulcers, and skin rash due to brucellosis (undulant fever). CASE REPORT A 72-year-old male land surveyor with a decade-long history of ",
+      "journal": "The American journal of case reports",
+      "doi": "10.12659/AJCR.954208",
+      "pmid": "43219065",
+      "first_author": "Alves LF",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.12659%2FAJCR.954208",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.12659%2FAJCR.954208"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219065/"
+        }
+      ],
+      "summary": "This case report describes a 72-year-old male land surveyor with chronic recurrent fever, orchiepididymitis, nasal ulcers, and skin rash diagnosed with brucellosis (undulant fever), a globally prevalent zoonotic infection known for chronicity and high relapse rates. The report highlights the clinical challenge of diagnosing this underreported disease in a patient with multiple comorbidities including Hashimoto's thyroiditis, prior myocardial infarction, and type 2 diabetes.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cec236983d84",
+      "title": "Thermoregulation network governing virulence of the human fungal pathogen Cryptococcus neoformans.",
+      "abstract": "Cryptococcus neoformans is an environmental fungal pathogen that causes meningoencephalitis in humans, requiring thermal adaptation to human body temperature. We employed several orthogonal complementary approaches to elucidate molecular mechanisms of calcineurin signaling, which is essential for thermotolerance of many fungal species, thereby delineating the underlying thermoregulatory network. First, genetic suppressors for loss of calcineurin activity identified mutations in the kinase Yak1 as the primary suppression mechanism. Second, the development and utilization of the proximity labeli",
+      "journal": "The EMBO journal",
+      "doi": "10.1038/s44318-026-01002-9",
+      "pmid": "43218632",
+      "first_author": "Yadav V",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs44318-026-01002-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs44318-026-01002-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218632/"
+        }
+      ],
+      "summary": "This study investigates how the human fungal pathogen Cryptococcus neoformans adapts to body temperature, a requirement for causing meningoencephalitis, by dissecting calcineurin signaling. Using genetic suppressor screens and proximity labeling, the authors identify the kinase Yak1 as a primary suppressor of calcineurin loss and map out a broader thermoregulatory network governing virulence.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "systems-biology",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "de9803984c42",
+      "title": "Exploratory study of salivary alanine aminotransferase activity before and after nonsurgical periodontal therapy in individuals with human immunodeficiency virus infection.",
+      "abstract": "This study assessed salivary alanine aminotransferase (ALT), aspartate aminotransferase (AST), and alkaline phosphatase (ALP) activities before and 30 days after nonsurgical periodontal therapy (NSPT) in adult periodontitis patients with human immunodeficiency virus (HIV) who were receiving combined antiretroviral therapy (cART) and adult periodontitis patients without HIV.",
+      "journal": "Journal of oral science",
+      "doi": "10.2334/josnusd.26-0290",
+      "pmid": "43218113",
+      "first_author": "Espírito GR",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2334%2Fjosnusd.26-0290",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2334%2Fjosnusd.26-0290"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218113/"
+        }
+      ],
+      "summary": "This exploratory study measured salivary ALT, AST, and ALP enzyme activities in adults with periodontitis, comparing HIV-positive individuals on combined antiretroviral therapy to HIV-negative individuals, before and 30 days after nonsurgical periodontal therapy. The abstract describes the study design and biomarkers assessed but does not report the findings.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiome",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e8f42d8b0f6f",
+      "title": "Epidemiology of Venezuelan haemorrhagic fever in Barinas state, Venezuela.",
+      "abstract": "Venezuelan haemorrhagic fever (VHF), caused by Guanarito virus (GTOV), is a zoonotic disease endemic to the western plains of Venezuela. Despite decades of recognition, its epidemiology and clinical profile remain poorly characterised.",
+      "journal": "PLoS neglected tropical diseases",
+      "doi": "10.1371/journal.pntd.0014899",
+      "pmid": "43222382",
+      "first_author": "García MM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pntd.0014899",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pntd.0014899"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222382/"
+        }
+      ],
+      "summary": "This paper characterises the epidemiology and clinical profile of Venezuelan haemorrhagic fever, a zoonotic disease caused by Guanarito virus and endemic to the western plains of Venezuela. Despite decades of recognition, the disease remains poorly characterised, and this study addresses that gap.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "population-genetics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "76033105cd1e",
+      "title": "Characterization of an N-terminally extended membrane-bound ferritin A of Burkholderia multivorans.",
+      "abstract": "Membrane-bound ferritin A (MbfA) is found in many members of the Alphaproteobacteria but is also found in Burkholderia multivorans (a Betaproteobacteria species), an opportunistic pathogen frequently associated with pulmonary infections of people with cystic fibrosis. MbfA proteins consist of an N-terminal peroxide reductase (erythrin) domain and a C-terminal membrane-embedded 'vacuolar iron transporter' domain, but the annotated description of the MbfA ORF in the deposited sequence of B. multivorans ATCC 17616 (GCF_000010545.1) is truncated at the N-terminus and is of uncertain functional sig",
+      "journal": "Microbiology (Reading, England)",
+      "doi": "10.1099/mic.0.001821",
+      "pmid": "43222247",
+      "first_author": "Aly WSM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fmic.0.001821",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fmic.0.001821"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222247/"
+        }
+      ],
+      "summary": "This study characterizes a membrane-bound ferritin A (MbfA) protein in Burkholderia multivorans, an opportunistic pathogen linked to cystic fibrosis lung infections. The authors note that the annotated MbfA open reading frame in the deposited B. multivorans ATCC 17616 genome sequence is truncated at the N-terminus, leaving its functional significance uncertain, and they investigate an N-terminally extended form of the protein.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "protein-structure"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "056a021b64eb",
+      "title": "From thermal barrier to dynamic driver: Thermotolerance in fungal pathogenesis.",
+      "abstract": "Mammalian endothermy functions as a critical thermal barrier limiting fungal disease; merely ~300 among millions of environmental fungi infect humans, with systemic infection rarely occurring at normal body temperature. This defensive barrier is eroding due to shrinking host-environment temperature gradients and a growing immunocompromised population. Temperature governs fungal pathogenesis via four interconnected dimensions: as an ecological force shaping environmental fungal communities (as observed in urban heat islands), with Candida auris as the key, contested example; as a developmental ",
+      "journal": "Virulence",
+      "doi": "10.1080/21505594.2026.2780457",
+      "pmid": "43217772",
+      "first_author": "Meng Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F21505594.2026.2780457",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F21505594.2026.2780457"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217772/"
+        }
+      ],
+      "summary": "This review argues that mammalian endothermy, long a thermal barrier restricting fungal infection to roughly 300 of millions of environmental fungi, is eroding as host-environment temperature gradients shrink and immunocompromised populations grow. It frames temperature as a dynamic driver of fungal pathogenesis across four interconnected dimensions, including its ecological role in shaping environmental fungal communities (e.g., urban heat islands) and the contested case of Candida auris.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "review",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c3ac4ebcb6e3",
+      "title": "Real-world outcomes of close monitoring and antiviral prophylaxis in patients with resolved hepatitis B virus infection undergoing moderate-risk immunosuppressive therapy: Retrospective study.",
+      "abstract": "ObjectiveThe optimal management of patients with resolved hepatitis B virus infection (HBsAg-negative/anti-HBc-positive) receiving moderate-risk immunosuppressive therapy remains controversial. International guidelines provide varying recommendations regarding the use of antiviral prophylaxis versus close monitoring. This study aimed to evaluate the real-world outcomes of close monitoring and prophylactic antiviral therapy, as well as the direct antiviral drug costs associated with prophylactic treatment.MethodsThis retrospective single-center study included 150 adults with HBsAg-negative/anti",
+      "journal": "The Journal of international medical research",
+      "doi": "10.1177/03000605261518746",
+      "pmid": "43217674",
+      "first_author": "Ersan G",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F03000605261518746",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F03000605261518746"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217674/"
+        }
+      ],
+      "summary": "This retrospective single-center study examined 150 adults with resolved hepatitis B infection (HBsAg-negative/anti-HBc-positive) receiving moderate-risk immunosuppressive therapy, comparing outcomes of close monitoring versus prophylactic antiviral therapy and assessing direct antiviral drug costs. The study addresses a controversial area where international guidelines offer varying recommendations on prophylaxis versus monitoring.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "11c513c2960b",
+      "title": "The tobacco hornworm as a novel host for the study of bacterial virulence.",
+      "abstract": "The tobacco hornworm moth (Manduca sexta) is evaluated as a model of bacterial virulence and host-pathogen dynamics. Infections of Pseudomonas aeruginosa were established by injection of 5th-instar larvae, and multiple assays of virulence were evaluated. Infected larvae exhibited dose-dependent mortality, reduced weight, melanization, behavioral changes, and altered frass constitution. Even low-dose infections that were not fatal exhibited impaired weight gain, but individual weight trajectories revealed considerable heterogeneity among worms given the same dose. Twice-daily antibiotic treatme",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0347447",
+      "pmid": "43222434",
+      "first_author": "Spencer EK",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0347447",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0347447"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222434/"
+        }
+      ],
+      "summary": "This study evaluates the tobacco hornworm (Manduca sexta) as a model host for studying bacterial virulence, using Pseudomonas aeruginosa infections in fifth-instar larvae. Infected larvae showed dose-dependent mortality, reduced weight, melanization, behavioral changes, and altered frass composition, with even non-fatal low doses impairing weight gain and considerable individual variability among worms given the same dose. The abstract also mentions twice-daily antibiotic treatment, though the description is truncated.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "363de522b33c",
+      "title": "Multiple approaches to reveal the antibiofilm and wound protection activities of Piper betle L. essential oil against Methicillin-resistant Staphylococcus aureus.",
+      "abstract": "Methicillin-resistant Staphylococcus aureus biofilms contribute to persistent wound infections and delayed healing, highlighting the need for alternative antimicrobial agents. The present study aimed to investigate the antibacterial, antibiofilm, and wound-healing activities of essential oil hydrodistilled from Piper betle L. leaves using in vitro, in vivo, and in silico approaches. Betel essential oil exhibited antibacterial activity against a clinical MRSA isolate, with a minimum inhibitory concentration (MIC) of 10.2 mg/mL. At the MIC value, it inhibited more than 70% of biofilm formation a",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0345193",
+      "pmid": "43222353",
+      "first_author": "Nguyen LTT",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0345193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0345193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222353/"
+        }
+      ],
+      "summary": "This study evaluates essential oil from Piper betle leaves against a clinical MRSA isolate, showing antibacterial activity with an MIC of 10.2 mg/mL and over 70% inhibition of biofilm formation at that concentration. The authors combine in vitro, in vivo, and in silico approaches to assess antibiofilm and wound-healing potential.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "eacfad546e60",
+      "title": "High prevalence of herpes simplex virus type 2 (HSV-2) among young adults in an HIV cohort study in Maputo city, Mozambique.",
+      "abstract": "Herpes simplex virus type 2 (HSV-2) is a common infection worldwide and a major cause of genital ulcer disease. HSV-2 infection is associated with an increased risk of HIV transmission and other STIs. We assessed the prevalence of HSV-2 among young adults in an HIV incidence cohort study in Maputo city, Mozambique.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364697",
+      "pmid": "43222352",
+      "first_author": "Mutombene M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364697",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364697"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222352/"
+        }
+      ],
+      "summary": "This study assessed the prevalence of herpes simplex virus type 2 (HSV-2) among young adults enrolled in an HIV incidence cohort in Maputo, Mozambique. The authors report a high prevalence of HSV-2 in this population, noting its relevance given the association between HSV-2 and increased risk of HIV transmission and other sexually transmitted infections.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "population-genetics",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "fba4839f6555",
+      "title": "Factors associated with multidrug-resistant organisms among clinical isolates in a county-level tertiary hospital in China: a retrospective cross-sectional study.",
+      "abstract": "We aimed to investigate the distribution of common bacteria isolated from acounty-level tertiary hospitalin Fuyang, Anhui Province, and analyze the factors associated with multidrug-resistant organism (MDRO)-positive isolates. This study provides evidence for the rational use of antimicrobials, which may help reduce the risk of MDRO in county-level hospitals.",
+      "journal": "PeerJ",
+      "doi": "10.7717/peerj.22074",
+      "pmid": "43219511",
+      "first_author": "Han L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7717%2Fpeerj.22074",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7717%2Fpeerj.22074"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219511/"
+        }
+      ],
+      "summary": "This retrospective cross-sectional study examined the distribution of common bacterial isolates from a county-level tertiary hospital in Fuyang, Anhui Province, China, and analyzed factors associated with multidrug-resistant organism (MDRO)-positive isolates. The authors frame the work as evidence to support rational antimicrobial use and help reduce MDRO risk in county-level hospitals.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "5c38d168cbde",
+      "title": "Increased frequency and severity of orthopaedic group-A streptococcal infections post-COVID-19: an Australian tertiary hospital retrospective study.",
+      "abstract": "Background: Group-A Streptococcus (GAS) is a significant cause of invasive musculoskeletal infection. Following the COVID-19 pandemic, international reports suggested an increased incidence of invasive GAS, related to altered host immunity and pathogen virulence. This study assessed changes in the incidence, anatomical distribution, management, and outcomes of GAS orthopaedic infections before and after the pandemic and compared these with non-GAS infections. Methods: A retrospective cohort study was conducted on orthopaedic admissions to a tertiary centre prior to the COVID-19 pandemic in 201",
+      "journal": "Journal of bone and joint infection",
+      "doi": "10.5194/jbji-11-819-2026",
+      "pmid": "43219379",
+      "first_author": "O'Donnell T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.5194%2Fjbji-11-819-2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.5194%2Fjbji-11-819-2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219379/"
+        }
+      ],
+      "summary": "This retrospective cohort study at an Australian tertiary hospital examined whether the incidence, anatomical distribution, management, and outcomes of orthopaedic group-A streptococcal (GAS) infections changed after the COVID-19 pandemic compared with before it, and compared these with non-GAS infections. The abstract reports that international data suggested increased invasive GAS incidence post-pandemic, linked to altered host immunity and pathogen virulence, but the specific findings of this study are not reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "3e9a19dd772f",
+      "title": "Copper-Based Nanomaterials as Dual-Function Platforms for Oral Infection Control and Tissue Repair: A Narrative Review.",
+      "abstract": "Biofilm-driven oral infections remain highly prevalent, and current interventions often fail to eliminate structured polymicrobial biofilms and do not restore the tissues they destroy. Copper-based nanomaterials (CuNMs) have been proposed as dual-function candidates that combine antibacterial and antibiofilm activity with immunomodulatory, angiogenic, and osteogenic effects relevant to tissue repair. Their antimicrobial action is associated mainly with copper-ion release, membrane disruption, and redox-driven reactive oxygen species generation. In the oral cavity, however, salivary clearance, ",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S661277",
+      "pmid": "43217550",
+      "first_author": "Zhang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S661277",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S661277"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217550/"
+        }
+      ],
+      "summary": "This narrative review examines copper-based nanomaterials (CuNMs) as dual-function platforms for treating oral biofilm infections while simultaneously promoting tissue repair. The authors describe how CuNMs exert antibacterial and antibiofilm effects primarily through copper-ion release, membrane disruption, and reactive oxygen species generation, alongside immunomodulatory, angiogenic, and osteogenic properties. The review also notes that the oral environment, including salivary clearance, poses challenges to their clinical translation.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    }
+  ]
+}

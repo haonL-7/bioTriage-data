@@ -1,0 +1,990 @@
+{
+  "channel": "physiology-metabolism",
+  "generated_at": "2026-12-22T23:48:12.060312",
+  "count": 30,
+  "papers": [
+    {
+      "id": "a40c03341544",
+      "title": "Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa.",
+      "abstract": "Spinosad production by Saccharopolyspora spinosa is constrained by the complex balance among cellular growth, morphological differentiation, precursor supply, and secondary metabolism. Although the ppGpp-mediated stringent response globally regulates cellular resource allocation, its engineering potential in S. spinosa remains unclear. Here, nitrogen limitation induced ppGpp accumulation and upregulated genes associated with spinosad biosynthesis, indicating the involvement of the stringent response in spinosad production. To establish a chassis suitable for dynamic regulation, atmospheric and",
+      "journal": "Synthetic and systems biotechnology",
+      "doi": "10.1016/j.synbio.2026.11.010",
+      "pmid": "43214827",
+      "first_author": "Dai Z",
+      "pub_date": "2027-06-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.010",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.010"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214827/"
+        }
+      ],
+      "summary": "This study shows that nitrogen limitation triggers ppGpp accumulation and upregulates spinosad biosynthesis genes in Saccharopolyspora spinosa, linking the stringent response to spinosad production. The authors then engineer a dynamic stringent-response chassis to decouple growth from production, enabling spinosad overproduction.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a29143936443",
+      "title": "Paradoxical bradycardia during hemorrhagic shock caused by Grade V mesenteric injury after blunt abdominal trauma: A case report.",
+      "abstract": "Paradoxical bradycardia is an uncommon physiological response during hemorrhagic shock and may complicate assessment of bleeding severity in trauma patients.",
+      "journal": "Trauma case reports",
+      "doi": "10.1016/j.tcr.2026.101505",
+      "pmid": "43219679",
+      "first_author": "Yamada M",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tcr.2026.101505",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tcr.2026.101505"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219679/"
+        }
+      ],
+      "summary": "This case report describes a patient with Grade V mesenteric injury from blunt abdominal trauma who developed paradoxical bradycardia during hemorrhagic shock, an uncommon physiological response. The authors highlight that this atypical presentation may complicate the assessment of bleeding severity in trauma patients.",
+      "significance": "Low",
+      "tags": [
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e145ea702108",
+      "title": "Rewiring iron flux in the bone metastatic niche: macrophage-tumor-erythroid crosstalk and therapeutic vulnerabilities.",
+      "abstract": "Bone metastasis develops within a marrow environment that must simultaneously support hematopoiesis and malignant colonization. Recent evidence suggests that iron is not merely abundant in bone marrow but is spatially allocated among competing cellular recipients. A 2025 Cell study identified VCAM1+CD163+CCR3+ erythroblastic-island-like macrophages that are recruited to bone metastases and provide iron to tumor cells through a ferroportin (FPN)-dependent process, while erythroid iron availability and erythropoiesis are impaired. This work supports a mechanistic bridge between marrow iron recyc",
+      "journal": "Journal of bone oncology",
+      "doi": "10.1016/j.jbo.2026.100818",
+      "pmid": "43214568",
+      "first_author": "Zhu M",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbo.2026.100818",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbo.2026.100818"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214568/"
+        }
+      ],
+      "summary": "This review discusses how iron in the bone marrow is spatially allocated among competing cell types during bone metastasis. It highlights a 2025 Cell study identifying VCAM1+CD163+CCR3+ erythroblastic-island-like macrophages that are recruited to bone metastases and supply iron to tumor cells via ferroportin, while impairing erythroid iron availability and erythropoiesis. The work frames this macrophage-tumor-erythroid crosstalk as a potential therapeutic vulnerability.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "832cbb4f3f78",
+      "title": "Impact of mechanical preprocessing on baby spinach phytochemicals and gut microbial metabolism: an integrated in vitro digestion, microbiome, and metabolomics study.",
+      "abstract": "This study investigated how mechanical preprocessing affects baby spinach phytochemicals, gastrointestinal digestion, and gut microbial metabolism. Chopped and pureed spinach were freeze-dried, ground, and subjected to simulated gastrointestinal digestion and anaerobic colonic fermentation using fecal inocula from three independent donors. Before digestion, pureed spinach exhibited 39.1% and 30.5% lower total phenolic and flavonoid contents, respectively, than chopped spinach. In pureed spinach, apparent phenolic recovery increased from 18.2% to 34.3% between the gastric and intestinal phases,",
+      "journal": "Food chemistry: X",
+      "doi": "10.1016/j.fochx.2026.104949",
+      "pmid": "43214149",
+      "first_author": "Ali A",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.fochx.2026.104949",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.fochx.2026.104949"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214149/"
+        }
+      ],
+      "summary": "This study examined how mechanical preprocessing (chopping versus pureeing) of baby spinach affects its phytochemical content, simulated gastrointestinal digestion, and gut microbial fermentation. Pureed spinach had substantially lower total phenolics and flavonoids before digestion than chopped spinach, but showed increased apparent phenolic recovery during digestion. The work integrates in vitro digestion, microbiome fermentation, and metabolomics to assess preprocessing effects on gut microbial metabolism.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiome",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "6d1e6b3d4ef1",
+      "title": "Exposure-informed ergogenic caffeine dosing for endurance cycling: a physiologically based pharmacokinetic analysis of exercise-relevant physiological covariates, feeding status and race dosing strategies.",
+      "abstract": "Caffeine is widely used as an ergogenic aid in endurance cycling, yet current recommendations are based primarily on administered dose rather than achieved systemic exposure. Physiologically based pharmacokinetic (PBPK) modelling may help determine how dose, feeding status, gastrointestinal physiology, sex, and CYP1A2 variability influence plasma caffeine concentrations under cycling-relevant conditions.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "doi": "10.1080/15502783.2026.2780124",
+      "pmid": "43218260",
+      "first_author": "Rowland A",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15502783.2026.2780124",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15502783.2026.2780124"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218260/"
+        }
+      ],
+      "summary": "This paper uses physiologically based pharmacokinetic (PBPK) modelling to examine how factors such as feeding status, gastrointestinal physiology, sex, and CYP1A2 variability affect plasma caffeine concentrations during endurance cycling. The authors argue that current caffeine recommendations rely on administered dose rather than achieved systemic exposure, and propose exposure-informed dosing strategies for races.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "methodology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6cc9e4d048d9",
+      "title": "Two faces of the same coin: chemodiversity, biosynthesis, and the dual roles of 17-hydroxygeranyllinalool diterpene glycosides in plant self-protection and herbivore defense.",
+      "abstract": "17-hydroxygeranyllinalool diterpene glycosides (17-HGL-DTGs) constitute a structurally diverse class of acyclic diterpenoids found across several Solanaceae lineages and implicated in ecological interactions. 17-HGL-DTGs described in the Nicotiana, Capsicum and Lycium genera, derive from geranylgeranyl diphosphate via geranyllinalool synthase and CYP736A-mediated hydroxylation, followed by extensive glycosylation and malonylation. Mechanistic insights into this biosynthetic pathway, derived predominantly from studies in Nicotiana, together with advances in mass spectrometry-based metabolomics,",
+      "journal": "Molecules and cells",
+      "doi": "10.1016/j.mocell.2026.100430",
+      "pmid": "43223354",
+      "first_author": "Bourenane-Vieira J",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mocell.2026.100430",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mocell.2026.100430"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223354/"
+        }
+      ],
+      "summary": "This review covers the structural diversity and biosynthesis of 17-hydroxygeranyllinalool diterpene glycosides (17-HGL-DTGs), acyclic diterpenoids found across Solanaceae lineages including Nicotiana, Capsicum, and Lycium. It describes the pathway from geranylgeranyl diphosphate via geranyllinalool synthase and CYP736A-mediated hydroxylation, followed by glycosylation and malonylation, and discusses their dual ecological roles in plant self-protection and herbivore defense.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "plants",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8c86dfe650af",
+      "title": "Metabofon infers tumor metabolomes from transcriptomic signatures to map oncogenic vulnerabilities.",
+      "abstract": "Metabolomics provides a direct functional readout of tumor physiology but lags behind other omics in enabling disease monitoring and prognostication. This limitation stems from the scarcity of large-scale metabolomic datasets and the technical challenges of measuring chemically diverse metabolites with widely varying abundancies. To address this, we developed Metabofon, a machine learning framework that predicts metabolite levels from gene expression across multiple cancer types, and implemented it as a user-friendly web platform. Using this approach, we reconstructed the metabolic landscape o",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118517",
+      "pmid": "43222286",
+      "first_author": "Karalis T",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118517",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118517"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222286/"
+        }
+      ],
+      "summary": "Metabofon is a machine learning framework that predicts metabolite levels from gene expression data across multiple cancer types, addressing the scarcity of large-scale metabolomic datasets. The authors implemented it as a user-friendly web platform and used it to reconstruct the metabolic landscape of tumors and map oncogenic vulnerabilities.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "transcriptomics",
+        "machine-learning",
+        "cancer",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "6e423772f7a2",
+      "title": "Mutant FUS increases m6A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease characterized by progressive motor neuron loss. Alterations in stress granule (SG) dynamics are observed in ALS models involving the RNA-binding proteins FUS and reflect mutant FUS toxicity. We previously showed that m6A levels are elevated in FUS-associated ALS cellular models and that METTL3 inhibition restores physiological m⁶A levels and rescues aberrant SG phenotypes. We now extend these findings in vivo, showing that partial reduction of Drosophila Mettl3 ameliorates locomotor deficits and neuromuscular junction abnormali",
+      "journal": "EMBO reports",
+      "doi": "10.1038/s44319-026-01056-0",
+      "pmid": "43216903",
+      "first_author": "Di Timoteo G",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs44319-026-01056-0",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs44319-026-01056-0"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/"
+        }
+      ],
+      "summary": "This study shows that mutant FUS raises m6A RNA modification levels by repressing the demethylase ALKBH5, and that normalizing these m6A levels reduces ALS pathology in vivo. In a Drosophila model, partial reduction of Mettl3 (the m6A writer) improved locomotor deficits and neuromuscular junction abnormalities. The work extends prior cellular findings to an in vivo setting, linking FUS toxicity to m6A dysregulation.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "1d0062cfe878",
+      "title": "Multimodal muscle MRI reveals complementary biomarkers of disease progression and severity in primary mitochondrial myopathies.",
+      "abstract": "Primary mitochondrial myopathies (PMMs) are genetically heterogeneous, slowly progressive muscle disorders. Development of disease-modifying therapies has been hindered by the lack of sensitive biomarkers capturing disease progression and treatment response.",
+      "journal": "Journal of neurology, neurosurgery, and psychiatry",
+      "doi": "10.1136/jnnp-2026-339837",
+      "pmid": "43216812",
+      "first_author": "Pizzamiglio C",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjnnp-2026-339837",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjnnp-2026-339837"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216812/"
+        }
+      ],
+      "summary": "This study uses multimodal muscle MRI to identify imaging biomarkers that capture disease progression and severity in primary mitochondrial myopathies (PMMs), a genetically heterogeneous group of slowly progressive muscle disorders. The authors frame these complementary biomarkers as a way to address the lack of sensitive outcome measures that has hindered development of disease-modifying therapies. The abstract does not report specific imaging findings or quantitative results.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "methodology",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "59e031d0dfc0",
+      "title": "Combined application of silicon and acetic acid alleviates drought stress in maize: insights from physiology, transcriptomics, and phytohormone profiling.",
+      "abstract": "Drought is a major limiting factor for plant growth and crop productivity. Evaluating the effects of drought-mitigating agents and identifying effective formulations have long been important research priorities in improving crop resilience.",
+      "journal": "Journal of advanced research",
+      "doi": "10.1016/j.jare.2026.12.012",
+      "pmid": "43216655",
+      "first_author": "Zhao Y",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jare.2026.12.012",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jare.2026.12.012"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216655/"
+        }
+      ],
+      "summary": "This study examines how combined application of silicon and acetic acid mitigates drought stress in maize, integrating physiological measurements with transcriptomic and phytohormone profiling. The abstract frames drought as a major constraint on crop productivity and positions the work as an evaluation of drought-mitigating agents and formulations to improve crop resilience.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "transcriptomics",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bfb44ef8385d",
+      "title": "Mapping inter-metabolite relationships in the human brain using multi-site, multi-modal magnetic resonance spectroscopy.",
+      "abstract": "Technological advances in magnetic resonance spectroscopy, particularly at ultra-high field strengths, now allow for the reliable quantification of an increasing number of brain metabolites. However, most studies still analyse isolated metabolite levels or hand-selected metabolite ratios, overlooking the complex interconnections that govern neurometabolic homeostasis. In this work, we map the covariation structure and relative abundance of twelve metabolites in the human brain of 54 individuals and validate this architecture across four additional datasets comprising 78 humans and 7 rats, samp",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-79898-4",
+      "pmid": "43212298",
+      "first_author": "Leenings R",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-79898-4",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-79898-4"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212298/"
+        }
+      ],
+      "summary": "This study maps how twelve brain metabolites co-vary with one another in the human brain using multi-site, multi-modal magnetic resonance spectroscopy, analyzing 54 individuals and validating the architecture across four additional datasets (78 humans and 7 rats). Rather than examining metabolites in isolation or as hand-picked ratios, the work characterizes the broader covariation structure and relative abundance of neurometabolites, revealing interconnected patterns that govern neurometabolic homeostasis.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "0198c7186ffa",
+      "title": "Why the Skin? A Physiological Reappraisal of Cutaneous Signs in Circulatory Shock.",
+      "abstract": "Cutaneous signs such as mottling, cooling, and delayed capillary refill time (CRT) are widely used to detect shock and monitor resuscitation. However, the physiological mechanisms underlying the relevance of the skin in shock remain incompletely clarified.",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "doi": "10.1016/j.accpm.2026.102033",
+      "pmid": "43211982",
+      "first_author": "Magnin M",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.accpm.2026.102033",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.accpm.2026.102033"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211982/"
+        }
+      ],
+      "summary": "This paper reappraises the physiological mechanisms that explain why cutaneous signs such as mottling, skin cooling, and delayed capillary refill time are clinically useful for detecting circulatory shock and monitoring resuscitation. The authors note that these widely used bedside signs remain incompletely understood mechanistically, and the work aims to clarify the physiological basis of the skin's relevance in shock.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "68985c0aeb3b",
+      "title": "UV-C irradiation induces dose- and time-dependent physiological and defense responses in forest-nursery grown Pinus pinaster seedlings.",
+      "abstract": "Under increasingly strict European agrochemical regulations, sustainable forestry production requires non-chemical strategies to produce resilient plants. Ultraviolet-C (UV-C) radiation, widely recognized for its germicidal activity, may also act as a non-chemical elicitor of plant defense. However, its effects in conifers remain poorly explored. This study assessed dose- and time-dependent responses of two-month-old Pinus pinaster seedlings, the most produced conifer in Portuguese nurseries. Seedlings were exposed to doses ranging from 200 to 4000 J m-2. Physiological, biochemical, and molecu",
+      "journal": "Plant physiology and biochemistry : PPB",
+      "doi": "10.1016/j.plaphy.2026.112089",
+      "pmid": "43216441",
+      "first_author": "Santos B",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.plaphy.2026.112089",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.plaphy.2026.112089"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216441/"
+        }
+      ],
+      "summary": "This study tested how UV-C radiation doses (200–4000 J m-2) affect two-month-old Pinus pinaster seedlings, the most-produced conifer in Portuguese nurseries, as a potential non-chemical defense elicitor. The authors report dose- and time-dependent physiological, biochemical, and molecular responses, though the abstract is truncated before specific results are given.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "718a44f171e1",
+      "title": "AMP Deaminase‑2 Activators and Regulators Underpinning Cellular Function in Human Fructose and Nucleotide Metabolism.",
+      "abstract": "AMP deaminase (AMPD) plays an integral role in fructose metabolism via its regulation by ATP, GTP, and phosphate (Pi). The fructose catabolic pathway consumes ATP, producing ADP, which is further metabolized to AMP, triggering a cascade of reactions initiated by AMPD. This degradative pathway results in the final product uric acid, which is associated with metabolic acidosis, mitochondrial dysfunction, and gout. Understanding the regulation of the human liver AMPD isozyme (hAMPD2-2) under physiological conditions and under fructose consumption conditions will enable the design of targeted ther",
+      "journal": "ACS bio & med chem Au",
+      "doi": "10.1021/acsbiomedchemau.6c00167",
+      "pmid": "43214582",
+      "first_author": "Rebelo AM",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsbiomedchemau.6c00167",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsbiomedchemau.6c00167"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214582/"
+        }
+      ],
+      "summary": "This paper examines how AMP deaminase (AMPD), specifically the human liver isozyme hAMPD2-2, is regulated by ATP, GTP, and phosphate during fructose metabolism, where ATP consumption leads to AMP accumulation and a cascade ending in uric acid production. The authors characterize activators and regulators of hAMPD2-2 under physiological and fructose-consuming conditions to inform the design of targeted therapeutics for conditions linked to uric acid, such as gout and metabolic acidosis.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ebed7b586198",
+      "title": "CSF diagnostics in psychiatry: from CSF biology to emerging diagnostic methods.",
+      "abstract": "Cerebrospinal fluid (CSF) forms a dynamic interface between the central nervous system and the peripheral immune system, thus providing direct insight into neuroimmune processes. CSF analysis is an essential diagnostic tool to detect inflammatory, autoimmune, infectious, and neurodegenerative processes that may underlie neuropsychiatric syndromes. Differences in inflammatory and metabolic CSF composition can help to identify psychiatric syndromes with a specific immune, inflammatory, or metabolic aetiology. Recent methodological advances including expansion of immunological biomarkers, detecti",
+      "journal": "EBioMedicine",
+      "doi": "10.1016/j.ebiom.2026.106590",
+      "pmid": "43212183",
+      "first_author": "Bechter K",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106590",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106590"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212183/"
+        }
+      ],
+      "summary": "This review describes how cerebrospinal fluid (CSF) analysis can detect inflammatory, autoimmune, infectious, and neurodegenerative processes underlying neuropsychiatric syndromes. It highlights that differences in inflammatory and metabolic CSF composition may help identify psychiatric syndromes with specific immune, inflammatory, or metabolic causes, and notes recent methodological advances in immunological biomarkers and detection.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "29b314a08815",
+      "title": "ULK1-linked mitophagy promotes extreme cardiac resilience to hypoxic stress.",
+      "abstract": "Oxygen deprivation induces severe mitochondrial and redox stress that rapidly compromises cardiac function in most mammals, yet the blind mole-rats (BMRs) retain extraordinary tolerance to hypoxia. Here, we integrated in vivo physiology, multi-omics profiling, mitochondrial functional analyses, and genome editing approaches to define the mechanisms underlying this resilience. During acute 0% O2 exposure, BMRs exhibited markedly prolonged survival relative to mice. In the heart, this tolerance was associated with coordinated metabolic remodeling and intrinsic mitochondrial adaptations character",
+      "journal": "Redox biology",
+      "doi": "10.1016/j.redox.2026.104525",
+      "pmid": "43211512",
+      "first_author": "Yalcin D",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.redox.2026.104525",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.redox.2026.104525"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211512/"
+        }
+      ],
+      "summary": "This study shows that blind mole-rats survive acute anoxia far longer than mice, and that this cardiac resilience is tied to coordinated metabolic remodeling and intrinsic mitochondrial adaptations. Using physiology, multi-omics, mitochondrial functional assays, and genome editing, the authors identify ULK1-linked mitophagy as a key mechanism promoting tolerance to hypoxic stress in the heart.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "mitochondria",
+        "evolution"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "69fb190692bd",
+      "title": "De novo transcriptome analysis reveals contrasting transcriptomic responses to heat and cold stress in Chironomus sancticaroli (Diptera: Chironomidae) larvae.",
+      "abstract": "Rising global temperatures and increasing thermal variability pose significant challenges to aquatic insects, as water temperatures affect oxygen availability, metabolic demand, and physiological performance. Chironomid larvae inhabit aquatic environments across diverse climatic conditions, making them a useful system for investigating molecular responses to thermal stress. However, whether acute exposure to extreme heat and cold elicits distinct transcriptional pathways remains poorly understood. In this study, we compared the transcriptomic responses of Chironomus sancticaroli larvae exposed",
+      "journal": "Comparative biochemistry and physiology. Part D, Genomics & proteomics",
+      "doi": "10.1016/j.cbd.2026.102103",
+      "pmid": "43216556",
+      "first_author": "Valencia-Marin BS",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cbd.2026.102103",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cbd.2026.102103"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216556/"
+        }
+      ],
+      "summary": "This study used de novo transcriptome analysis to compare how Chironomus sancticaroli larvae respond transcriptionally to acute heat versus cold stress. The authors report contrasting transcriptomic responses between the two thermal extremes, highlighting distinct pathways activated under heat and cold exposure in this aquatic insect.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "evolution",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e3d42043f636",
+      "title": "Age-specific plasma metabolic shifts linked to body weight in Ross 708 broilers.",
+      "abstract": "The current study aimed to identify plasma metabolic profiles that characterize different growth stages in broiler chickens. A total of 480 male Ross 708 broilers were allocated to 24 pens and fed a three-phase diet. To compare metabolic changes between the two ages, plasma samples were collected from one broiler per pen on days (d) 14 and 42 (n = 24). Untargeted GC-TOF-MS metabolomic analysis was conducted. Principal component analysis (PCA; R2X = 0.691, P = 0.005) and partial least squares-discriminant analysis (PLS-DA; R2Y = 0.978, Q2 = 0.941, P = 0.001) showed a distinct separation between",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108250",
+      "pmid": "43211503",
+      "first_author": "Goo D",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108250",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108250"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211503/"
+        }
+      ],
+      "summary": "This study profiled plasma metabolites in male Ross 708 broilers at days 14 and 42 using untargeted GC-TOF-MS metabolomics to characterize metabolic changes across growth stages. Multivariate analyses (PCA and PLS-DA) showed clear separation of plasma metabolic profiles between the two ages, indicating age-specific metabolic shifts linked to body weight.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ce78814f73c3",
+      "title": "Phytogenic feed additive containing microencapsulated essential oils and paprika oleoresin improves growth performance and modulates inflammatory and oxidative stress biomarkers in broilers exposed to reused poultry litter suspension.",
+      "abstract": "Phytogenic feed additives containing essential oils and plant-derived bioactive compounds may contribute to the maintenance of productive performance and physiological homeostasis in broiler chickens exposed to sanitary challenges. This study evaluated the effects of dietary inclusion of microencapsulated essential oils associated with paprika oleoresin on growth performance and serum biochemical, inflammatory, immunological, and oxidative stress biomarkers in broiler chickens. A total of 480 one-day-old female Cobb 500 broilers were distributed in a completely randomized design with two dieta",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108244",
+      "pmid": "43223074",
+      "first_author": "Bourckhardt LEH",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108244",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108244"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223074/"
+        }
+      ],
+      "summary": "This study tested whether a phytogenic feed additive combining microencapsulated essential oils and paprika oleoresin improves growth and physiological status in broiler chickens raised under a sanitary challenge (reused poultry litter suspension). The additive was evaluated for effects on growth performance and serum biochemical, inflammatory, immunological, and oxidative stress biomarkers in 480 female Cobb 500 broilers. The abstract is truncated, so specific numerical outcomes are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "93e24611ec66",
+      "title": "Age-Related Dysregulation of Enteroendocrine Cell Homeostasis and α-Synuclein Expression in the Killifish Nothobranchius furzeri.",
+      "abstract": "Enteroendocrine cells (EECs) are key components of the microbiota-gut-brain axis. Equipped with a broad repertoire of receptors, they sense changes in the intestinal microenvironment and convey signals through paracrine, endocrine and neuronal pathways. EECs also express pre- and postsynaptic proteins and possess axon-like basal processes that contact afferent nerves. Given these neuron-like features, EECs have been proposed as potential sites of age-related α-synuclein dysregulation. Here, we investigated whether ageing is accompanied by altered EECs homeostasis and α-synuclein expression in ",
+      "journal": "Aging cell",
+      "doi": "10.1111/acel.70902",
+      "pmid": "43223846",
+      "first_author": "Borgonovo J",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Facel.70902",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Facel.70902"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223846/"
+        }
+      ],
+      "summary": "This study examines whether aging alters enteroendocrine cell (EEC) homeostasis and α-synuclein expression in the short-lived killifish Nothobranchius furzeri, motivated by EECs' neuron-like features and their role in the microbiota-gut-brain axis. The abstract is truncated, so specific findings on age-related EEC changes and α-synuclein dysregulation are not fully reported.",
+      "significance": "Low",
+      "tags": [
+        "aging",
+        "microbiome",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2af5f6d58659",
+      "title": "Synergistic effects of tRNA modification defects in Escherichia coli K-12.",
+      "abstract": "tRNAs are essential components of the translation machinery and carry numerous post-transcriptional modifications that contribute to decoding accuracy, efficiency and cellular fitness. In Escherichia coli K-12, all tRNA modification pathways have been identified, yet the functional interactions between these pathways remain largely unexplored. Here, we systematically analyse genetic interactions between 29 nonessential tRNA modification genes using a pairwise synthetic lethal screen based on P1 transduction. Most combinations of tRNA modification gene deletions are tolerated during growth in r",
+      "journal": "Microbiology (Reading, England)",
+      "doi": "10.1099/mic.0.001818",
+      "pmid": "43222297",
+      "first_author": "Bacusmo JM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fmic.0.001818",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fmic.0.001818"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222297/"
+        }
+      ],
+      "summary": "This study systematically screened pairwise genetic interactions among 29 nonessential tRNA modification genes in E. coli K-12 using a P1 transduction-based synthetic lethal screen. Most double-deletion combinations were tolerated during growth, but the screen revealed synergistic effects between certain modification defects, indicating functional interactions between tRNA modification pathways that were previously unexplored.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d879cd864abe",
+      "title": "Hypocretin system as a bridge between wakefulness and reproduction in narcolepsy: Evidence from a narrative review.",
+      "abstract": "The hypocretin (orexin) system comprises hypothalamic neurons, their neuropeptides, and receptors involved in maintaining wakefulness, stabilizing sleep-wake transitions, and modulating metabolic and motivated behaviors. The selective loss of hypocretin-producing neurons is a defining neuropathological feature of narcolepsy type 1. This condition is traditionally characterized by excessive daytime sleepiness and rapid eye movement (REM) sleep instability, yet hypocretin deficiency may have broader neuroendocrine, metabolic, and reproductive consequences. Preclinical findings indicate that hypo",
+      "journal": "Journal of neuroendocrinology",
+      "doi": "10.1111/jne.70373",
+      "pmid": "43218052",
+      "first_author": "Carvalho RK",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fjne.70373",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fjne.70373"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218052/"
+        }
+      ],
+      "summary": "This narrative review examines evidence that the hypocretin (orexin) system, whose neuron loss defines narcolepsy type 1, may link wakefulness regulation to reproductive and neuroendocrine function. The authors synthesize preclinical findings suggesting hypocretin deficiency has broader consequences beyond sleepiness and REM sleep instability, including potential effects on reproduction.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "f2d348f6749d",
+      "title": "Targeting the mitochondrial axis: new horizons for cancer immunotherapy.",
+      "abstract": "Mitochondria are central to cellular energy production, metabolic regulation, and signal transduction. Their structural plasticity, governed by mitochondrial dynamics, enables cells to adapt to fluctuating physiological and pathological demands. In cancer, mitochondria orchestrate processes fundamental to tumor growth, immune evasion, and therapy resistance, particularly within hypoxic tumor microenvironments. Emerging evidence reveals that mitochondrial dynamics, metabolism, and immune regulation are tightly interconnected, positioning mitochondria as pivotal modulators of both tumor immunity",
+      "journal": "Asian journal of pharmaceutical sciences",
+      "doi": "10.1016/j.ajps.2026.101223",
+      "pmid": "43214807",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ajps.2026.101223",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ajps.2026.101223"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214807/"
+        }
+      ],
+      "summary": "This review article argues that mitochondria are central regulators of tumor growth, immune evasion, and therapy resistance, particularly in hypoxic tumor microenvironments. It highlights the tight interconnection between mitochondrial dynamics, metabolism, and immune regulation, positioning mitochondria as promising targets for cancer immunotherapy.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a0923bf2c5c0",
+      "title": "Epidemiological and Clinical Characteristics of Children With Mushroom Poisoning in Yunnan Province and Risk Factors for Severe Outcomes- A Retrospective Study From 2014 to 2025.",
+      "abstract": "Poisonous mushroom poisoning is a common and highly fatal foodborne disease in Southwest China. Due to age-dependent physiological differences in toxin metabolism, children require specific clinical attention. However, studies in pediatric patients are still scarce. We aimed to provide insights for early intervention and treatment, focusing on reducing mortality. This study was conducted at a tertiary pediatric hospital from 2014 to 2025, including hospitalized children with mushroom poisoning. Epidemiological and clinical characteristics, laboratory parameters, therapy methods and follow-up w",
+      "journal": "Food science & nutrition",
+      "doi": "10.1002/fsn3.72679",
+      "pmid": "43214022",
+      "first_author": "Wang Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Ffsn3.72679",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Ffsn3.72679"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214022/"
+        }
+      ],
+      "summary": "This retrospective study from a tertiary pediatric hospital in Yunnan Province (2014–2025) characterizes the epidemiology, clinical features, laboratory parameters, and treatments of hospitalized children with mushroom poisoning. It aims to identify risk factors for severe outcomes to guide early intervention and reduce mortality in this understudied pediatric population.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "fcc38f701636",
+      "title": "Associating behaviour, physiology and individual traits during multiple management periods in relation to affective state in pigs.",
+      "abstract": "Assessing affective states in pigs requires an integrated approach across management periods, as affect can be modulated by physiology, environment, life stage, and individual traits. We examined relationships between putative positive behaviours (play, social nosing, enrichment exploration), multisystem biomarkers (immunological, metabolic, stress, monoaminergic), and individual traits (back-test coping style, suckling position) in enriched (EH) and conventionally housed (CH) pigs. We hypothesised that low-challenge contexts associate with behavioural-physiological alignment (positive engagem",
+      "journal": "Animal : an international journal of animal bioscience",
+      "doi": "10.1016/j.animal.2026.102039",
+      "pmid": "43211536",
+      "first_author": "Witjes VL",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.animal.2026.102039",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.animal.2026.102039"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211536/"
+        }
+      ],
+      "summary": "This study examined how putative positive behaviours (play, social nosing, enrichment exploration) relate to multisystem biomarkers (immunological, metabolic, stress, monoaminergic) and individual traits (coping style, suckling position) in pigs housed in enriched versus conventional conditions across multiple management periods. The authors hypothesised that low-challenge contexts would show behavioural-physiological alignment indicative of positive affective engagement. The abstract is truncated, so specific findings and conclusions are not reported.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0a02875b931f",
+      "title": "Differential effects of blue and red light on growth, metabolism, and transcriptomic regulation in Ophiocordyceps sinensis.",
+      "abstract": "Light is an important environmental signal regulating fungal growth, development, and metabolism. However, the effects of specific light qualities on Ophiocordyceps sinensis mycelia remain poorly understood. In this study, O. sinensis mycelia were exposed to blue light at 465 nm and red light at 660 nm under different illuminance levels, with cultures maintained in darkness serving as the control. Morphological, physiological, biochemical, and transcriptomic analyses were performed to investigate the regulatory effects of blue and red light on mycelial growth and adaptive responses. The result",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0363697",
+      "pmid": "43222437",
+      "first_author": "Wang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0363697",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0363697"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222437/"
+        }
+      ],
+      "summary": "This study examined how blue (465 nm) and red (660 nm) light at varying illuminance levels affect the growth, physiology, biochemistry, and gene expression of Ophiocordyceps sinensis mycelia compared with dark-grown controls. Morphological, physiological, biochemical, and transcriptomic analyses were used to characterize light-quality-dependent regulatory effects on mycelial growth and adaptive responses.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "096aebb01361",
+      "title": "Sleep fragmentation maps distinct NREM requirements for REM latency and recurrence: a wave-model framework.",
+      "abstract": "Rapid eye movement (REM) sleep latency is clinically important, but its physiological basis remains unresolved. The Wave Model of Sleep Dynamics predicts that the sleep wavepacket must complete a major non-REM (NREM) trajectory before reaching a REM-permissive sleep-wake interaction region; after first REM, interrupted sleep may remain near this region, allowing recurrence after a compact local NREM package. We tested these predictions using 160 30-min sleep opportunities during a 48-h 30:60 sleep:wake protocol (n = 5), compared with 105 8-h baseline nights (n = 15). Despite accumulating sleep",
+      "journal": "Sleep advances : a journal of the Sleep Research Society",
+      "doi": "10.1093/sleepadvances/zpag136",
+      "pmid": "43219399",
+      "first_author": "Zhdanova IV",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fsleepadvances%2Fzpag136",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fsleepadvances%2Fzpag136"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219399/"
+        }
+      ],
+      "summary": "This study tests predictions from the Wave Model of Sleep Dynamics about REM sleep timing using a 48-hour sleep fragmentation protocol (n=5) compared with baseline 8-hour nights (n=15). The model predicts that first REM latency requires completion of a major NREM trajectory, while subsequent REM episodes can recur after only a compact local NREM package. The findings map distinct NREM requirements for initial REM latency versus REM recurrence under fragmented sleep conditions.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "61dc6bc64306",
+      "title": "Nutritional management of sepsis-associated acute gastrointestinal injury: From hemodynamic stabilization to feeding escalation.",
+      "abstract": "Sepsis-associated acute gastrointestinal injury (SA-AGI) complicates nutritional therapy because metabolic demand increases while intestinal perfusion, motility, and feeding tolerance may be impaired. This narrative review synthesizes evidence around the sequence of nutritional decisions rather than a fixed feeding timetable. Enteral nutrition (EN) can begin as shock resolves and perfusion stabilizes, but initiation and escalation toward energy and protein targets require separate assessments. Suspected gastrointestinal hypoperfusion or ischemia warrants urgent reassessment of feeding safety, ",
+      "journal": "Therapeutic advances in gastroenterology",
+      "doi": "10.1177/17562848261504285",
+      "pmid": "43214059",
+      "first_author": "Zhao Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F17562848261504285",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F17562848261504285"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214059/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on the sequence of nutritional decisions in sepsis-associated acute gastrointestinal injury (SA-AGI), emphasizing that enteral nutrition can begin as shock resolves and perfusion stabilizes, but initiation and escalation toward energy and protein targets require separate assessments. It also notes that suspected gastrointestinal hypoperfusion or ischemia warrants urgent reassessment of feeding safety. The review frames nutritional management as a sequence of decisions rather than a fixed feeding timetable.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "add97ebf26ff",
+      "title": "Early biochemical hypocalcemia after oncologic total thyroidectomy: associations with parathyroid excision, baseline mineral status, and exploratory inflammatory-nutritional markers.",
+      "abstract": "Early postoperative hypocalcemia after oncologic total thyroidectomy reflects interacting anatomical, surgical, and physiological determinants. We evaluated the relative contributions of direct parathyroid tissue loss, baseline mineral-homeostasis variables, operative burden, and exploratory inflammatory-nutritional markers.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1963724",
+      "pmid": "43213795",
+      "first_author": "Gunes G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1963724",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1963724"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213795/"
+        }
+      ],
+      "summary": "This study examines early biochemical hypocalcemia after oncologic total thyroidectomy, evaluating how direct parathyroid tissue loss, baseline mineral-homeostasis variables, operative burden, and exploratory inflammatory-nutritional markers contribute to the condition. The work frames postoperative hypocalcemia as the result of interacting anatomical, surgical, and physiological determinants.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "ca60a53c7cda",
+      "title": "Temperature-dependent remodeling of the excretory-secretory metabolome of Anisakis pegreffii third-stage larvae.",
+      "abstract": "Temperature is a major environmental factor influencing the physiology and metabolic activity of parasitic nematodes. Anisakis pegreffii is a marine zoonotic parasite of public health relevance whose third-stage larvae (L3) are exposed to varying thermal conditions during their life cycle, potentially affecting their behaviour and interactions with host tissues. However, the impact of temperature on the excretory-secretory (ES) metabolome of Anisakis larvae remains poorly understood.",
+      "journal": "Frontiers in molecular biosciences",
+      "doi": "10.3389/fmolb.2026.1999532",
+      "pmid": "43213781",
+      "first_author": "Fanelli G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmolb.2026.1999532",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmolb.2026.1999532"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213781/"
+        }
+      ],
+      "summary": "This study examines how temperature affects the excretory-secretory metabolome of Anisakis pegreffii third-stage larvae, a marine zoonotic parasite. The abstract frames the question of whether thermal conditions during the parasite's life cycle alter its metabolic output and host interactions, but no specific findings are reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

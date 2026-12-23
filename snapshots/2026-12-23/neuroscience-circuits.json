@@ -1,0 +1,993 @@
+{
+  "channel": "neuroscience-circuits",
+  "generated_at": "2026-12-22T23:43:38.368454",
+  "count": 30,
+  "papers": [
+    {
+      "id": "c412c7a7c0e3",
+      "title": "Reconciling dynamics and information: the case from olfaction.",
+      "abstract": "Recent advances in neuroscience have rediscovered emergent dynamics and mass action, spelled out decades ago by Walter J. Freeman III. These \"new\" and older discoveries seem to stand opposed to an information-centered and representational picture of neural function that treats brains as information processors. I attempt here to reconcile the two views, casting the information metaphor as an interpretation born from the representational questions we ask as neuroscientists but based in methods useful for describing neural activity. What appears to be representational information can also be desc",
+      "journal": "Cognitive neurodynamics",
+      "doi": "10.1007/s11571-026-10629-7",
+      "pmid": "43207868",
+      "first_author": "Kay LM",
+      "pub_date": "2027-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1007%2Fs11571-026-10629-7",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1007%2Fs11571-026-10629-7"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207868/"
+        }
+      ],
+      "summary": "This theoretical paper argues that the apparent conflict between dynamical, emergent views of neural function (following Walter Freeman) and information-centered, representational views of the brain can be reconciled. The author proposes that the information metaphor is an interpretation arising from the representational questions neuroscientists ask, rather than a fundamental property of neural activity, and that what looks like representational information can also be described in dynamical terms, using olfaction as the case study.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fd1f8ecd7a1a",
+      "title": "Spinal cord mimetic Agrin-matrix remodeling enhances synaptogenesis and hypoxia resistance in iPSC-derived neural organoids.",
+      "abstract": "Spinal cord organoids (SCOs) derived from induced pluripotent stem cells (iPSCs) hold considerable promise as directly observable three-dimensional models for dissecting spinal cord neural states across diverse physiological and injury-relevant contexts. However, achieving efficient differentiation into defined neuronal subtypes along with functional synaptic maturation remains a challenge. Decellularized optic nerve (DON) scaffolds retain central nervous system extracellular matrix properties and possess aligned, channel-like topography. Herein, we engineered a spinal cord-mimetic matrix by i",
+      "journal": "Bioactive materials",
+      "doi": "10.1016/j.bioactmat.2026.12.002",
+      "pmid": "43214697",
+      "first_author": "Chen A",
+      "pub_date": "2027-05-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.12.002",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.12.002"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214697/"
+        }
+      ],
+      "summary": "This study engineers a spinal cord-mimetic extracellular matrix scaffold by combining decellularized optic nerve (DON) scaffolds with Agrin, aiming to improve differentiation, synaptic maturation, and hypoxia resistance in iPSC-derived spinal cord organoids. The aligned, channel-like topography of DON retains CNS ECM properties, and Agrin-matrix remodeling is reported to enhance synaptogenesis and hypoxia resistance in the organoids.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "88ce79434dff",
+      "title": "One-year AAV1-mediated PI3Kδ overexpression in adult rat cortex is stable, does not cause tumors, glial reactivity, or systemic effects.",
+      "abstract": "The experimental use of adeno-associated virus (AAV)-mediated gene therapy has become common in efforts to develop treatments against neurodegenerative diseases or to promote CNS recovery after trauma. Mature CNS neurons are incapable of sufficiently regenerating their axons following spinal cord injury (SCI). This is largely due to developmental changes in epigenetic control suppressing axon growth transcriptomic profile, in favor of synapse function support. Recently, manipulating the PI3K/Akt/mTOR pathway through PI3Kδ overexpression in cortical neurons enhanced axonal regeneration, which w",
+      "journal": "Molecular therapy. Nucleic acids",
+      "doi": "10.1016/j.omtn.2026.103198",
+      "pmid": "43217455",
+      "first_author": "Knight L",
+      "pub_date": "2027-03-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.omtn.2026.103198",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.omtn.2026.103198"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217455/"
+        }
+      ],
+      "summary": "This study evaluated the long-term safety of using an AAV1 vector to overexpress PI3Kδ in the adult rat cortex for one year. The treatment remained stable and did not cause tumors, glial reactivity, or systemic side effects, supporting its potential as a safe gene therapy approach for promoting axon regeneration after CNS injury.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "neuroscience",
+        "synthetic-biology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "bb12e4dca99f",
+      "title": "β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+      "abstract": "β-Methylamino-l-alanine (BMAA) is a non-proteinogenic amino acid produced by various cyanobacteria and diatoms and has been widely detected in aquatic food webs. Chronic exposure to BMAA has been implicated in the etiology of neurodegenerative diseases such as Alzheimer's disease (AD) and amyotrophic lateral sclerosis (ALS). Although BMAA-induced neurotoxicity has been widely reported, the biological effects at low concentrations remain insufficiently understood. In the present study, low concentrations of BMAA (10-1000 nM) did not affect the proliferation or survival of human neurons and neur",
+      "journal": "Biochemistry and biophysics reports",
+      "doi": "10.1016/j.bbrep.2026.102925",
+      "pmid": "43214514",
+      "first_author": "Hirano K",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102925",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102925"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214514/"
+        }
+      ],
+      "summary": "Low concentrations of the cyanobacterial toxin BMAA (10-1000 nM) did not kill human neurons or impair their proliferation, but instead induced a 'pre-senescent' state in the cells. The plant-derived compound Withanone was able to attenuate this BMAA-induced pre-senescent phenotype.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "aging",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2aeebc99d74a",
+      "title": "Characterization of lateral septal calbindin neurons regarding maternal involvement.",
+      "abstract": "The ventral subdivision of the lateral septum (LSv) is a forebrain region implicated in maternal behavior, yet the contributing neuronal populations remain poorly defined. We identify inhibitory calbindin-expressing neurons within the LSv as a major pup-activated neuronal population with distinctive electrophysiological properties. Circuit mapping revealed that a substantial proportion of LSv calbindin-positive neurons project to the medial preoptic area, a central regulator of maternal behavior. We further show that LSvCb+ neurons receive synaptic input from parathyroid hormone 2 (PTH2)-expre",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118323",
+      "pmid": "43217400",
+      "first_author": "Szendi V",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118323",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118323"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217400/"
+        }
+      ],
+      "summary": "This study identifies inhibitory calbindin-expressing neurons in the ventral lateral septum (LSv) as a major population activated by pups, with distinct electrophysiological properties. Circuit mapping shows many of these neurons project to the medial preoptic area, a key regulator of maternal behavior, and receive synaptic input from PTH2-expressing neurons. These findings help define the neuronal populations underlying maternal behavior in the LSv.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8947cd5eac2a",
+      "title": "Intrahippocampal transplantation of CHIR-induced neural stem cells alleviates unpredictable stress-induced behavioral abnormalities in rats.",
+      "abstract": "Major depressive disorder (MDD) presents with neuroplasticity impairment, neuroinflammation and limited drug response. While hPSC-derived NSCs hold regenerative promise, scalable preparation methods and their antidepressant effects remain poorly defined. This work established a simplified CHIR99021 single-induction protocol to generate NSCs from hESCs, and validated their therapeutic efficacy in a stress-induced model of depression.",
+      "journal": "Neurobiology of stress",
+      "doi": "10.1016/j.ynstr.2026.100867",
+      "pmid": "43217388",
+      "first_author": "Meng Q",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ynstr.2026.100867",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ynstr.2026.100867"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217388/"
+        }
+      ],
+      "summary": "The authors developed a simplified single-induction protocol using CHIR99021 to generate neural stem cells from human embryonic stem cells, then transplanted these cells into the hippocampus of rats subjected to unpredictable stress. The transplanted NSCs alleviated stress-induced behavioral abnormalities, suggesting a potential regenerative approach for depression.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "synthetic-biology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "79ea3efa776a",
+      "title": "Neural representations supporting reuse of abstract structural knowledge in humans.",
+      "abstract": "A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential 'building blocks' is reflected in neural representations that could support inference and generalization. Behavioral results were consis",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.107162",
+      "pmid": "43222303",
+      "first_author": "Luettgau L",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.107162",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.107162"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222303/"
+        }
+      ],
+      "summary": "This study used a sequence-learning task based on graph factorization with simultaneous magnetoencephalography to test whether humans reuse abstract 'building blocks' from past experience in a way reflected in neural representations. The authors ask whether such reuse supports inference and generalization in complex, everyday-like dynamics rather than isolated sequential processes. Behavioral results were reported as consistent with this account, though the abstract is truncated.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a70dffabe3d6",
+      "title": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
+      "abstract": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children. However, concern remains that exposure during vulnerable stages of brain development can contribute to subsequent neurocognitive and behavioural impairment. Interpreting human evidence is difficult because anaesthetic exposure is rarely isolated and is closely intertwined with surgery, underlying illness, and perioperative physiological disturbances. This narrative review integrates current human evidence, experimental animal studies, and emerging human-relevant mod",
+      "journal": "British journal of anaesthesia",
+      "doi": "10.1016/j.bja.2026.08.103",
+      "pmid": "43212210",
+      "first_author": "Pant T",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bja.2026.08.103",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bja.2026.08.103"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212210/"
+        }
+      ],
+      "summary": "This narrative review synthesizes human epidemiological evidence, animal studies, and emerging human-relevant cerebral organoid models to examine whether paediatric general anaesthesia exposure during vulnerable brain development contributes to later neurocognitive and behavioural impairment. It highlights the difficulty of isolating anaesthetic effects from surgery, underlying illness, and perioperative physiological disturbances, and discusses mechanistic frameworks alongside organoid-based approaches for studying developmental neurotoxicity.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "c9eb3c547096",
+      "title": "Divergent roles of orexin and dynorphin in modulating VTA dopamine projections to the BLA after morphine exposure.",
+      "abstract": "Opioid use disorder is associated with persistent alterations in mesolimbic dopamine (DA) circuits, but the circuit- and neuromodulatory mechanisms driving this plasticity remain unclear. Lateral hypothalamic orexin/dynorphin (LHox/dyn) neurons provide dense input to the ventral tegmental area (VTA), where orexin and dynorphin exert opposing actions via orexin 1 receptor (Ox1R) and κ-opioid (KOR) receptors, respectively. Here, we investigated how opioid dependence alters the selective contributions of optically driven LHox/dyn release on the firing of VTADA neurons that project to the basolate",
+      "journal": "Biological psychiatry",
+      "doi": "10.1016/j.biopsych.2026.12.005",
+      "pmid": "43211819",
+      "first_author": "Mohammadkhani A",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.biopsych.2026.12.005",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.biopsych.2026.12.005"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43211819/"
+        }
+      ],
+      "summary": "This study examines how opioid dependence changes the opposing neuromodulatory actions of orexin and dynorphin released from lateral hypothalamic neurons onto ventral tegmental area dopamine neurons projecting to the basolateral amygdala. The authors use optogenetic stimulation of LH orexin/dynorphin inputs to assess their selective effects on VTA dopamine neuron firing after morphine exposure.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c82603855ef5",
+      "title": "D-LSNAR: A deep learning framework for automated whole-brain single-neuron reconstruction and multiscale morphological analysis.",
+      "abstract": "Understanding the organizational principles of neural circuits requires quantitative mapping of neuronal morphology and connectivity across the whole brain. However, the rapid growth of petabyte-scale, submicron-resolution imaging datasets has outpaced existing semi-automated reconstruction tools, which remain labor-intensive and prone to subjective errors. Here, we present deep learning-based large-scale neuron automatic reconstruction (D-LSNAR), a fully automated framework for reconstructing continuous morphologies of individual neurons from whole-brain fluorescence microscopy images for mul",
+      "journal": "Science advances",
+      "doi": "10.1126/sciadv.aeh9050",
+      "pmid": "43210894",
+      "first_author": "Chen R",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1126%2Fsciadv.aeh9050",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1126%2Fsciadv.aeh9050"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210894/"
+        }
+      ],
+      "summary": "The authors present D-LSNAR, a fully automated deep learning framework for reconstructing the continuous morphology of individual neurons from whole-brain fluorescence microscopy images. It is designed to handle petabyte-scale, submicron-resolution datasets that overwhelm existing semi-automated tools, and it also supports multiscale morphological analysis.",
+      "significance": "High",
+      "tags": [
+        "neuroscience",
+        "deep-learning",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "136df982e18d",
+      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex.",
+      "abstract": "Sensory processing in the cortex reflects both adaptation to external stimuli and changes in internal state. To investigate how these processes interact in layer 2/3 of mouse V1, we combined calcium imaging, optogenetics, and circuit modeling. We find that locomotion preferentially increases the responses of pyramidal cells (PCs) that sensitize during visual stimulation compared to those that depress. A model explains this differential modulation through: (i) variations in the strength of parvalbumin (PV) interneuron and somatostatin (SST) interneuron connectivity to individual PCs, (ii) broad",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.110088",
+      "pmid": "43209086",
+      "first_author": "Hinojosa AJ",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.110088",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.110088"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209086/"
+        }
+      ],
+      "summary": "Using calcium imaging, optogenetics, and circuit modeling in mouse primary visual cortex layer 2/3, the authors show that locomotion preferentially boosts the responses of pyramidal cells that sensitize during visual stimulation over those that depress. A circuit model attributes this differential modulation to cell-specific differences in parvalbumin and somatostatin interneuron connectivity to individual pyramidal cells.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "systems-biology",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "314260e7618f",
+      "title": "Spinal cord neural coding signatures of sensation in freely moving mice.",
+      "abstract": "The spinal cord is critical for integrating peripheral information during sensory-guided motor behaviors, yet understanding its function in freely behaving animals has been hindered by technical limitations. Previous studies relied on anesthetized preparations, which fail to capture the full complexity of sensorimotor processing. A method enabling long-term, high-resolution imaging of spinal cord neurons in awake, unrestrained mice is critically needed to advance knowledge of sensory coding and neuropathic pain mechanisms.",
+      "journal": "The journal of headache and pain",
+      "doi": "10.1186/s10194-026-02483-z",
+      "pmid": "43206692",
+      "first_author": "Ju F",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs10194-026-02483-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs10194-026-02483-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206692/"
+        }
+      ],
+      "summary": "This paper addresses the technical gap in studying spinal cord function during natural behavior by enabling long-term, high-resolution imaging of spinal cord neurons in awake, freely moving mice. The authors argue that prior reliance on anesthetized preparations has limited understanding of sensory coding and neuropathic pain mechanisms, and present this approach as a needed advance for capturing sensorimotor processing in behaving animals.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "cf0f02bcaf73",
+      "title": "Quantitative Neuropeptidomics Reveals Thermal Acclimation-Induced Remodeling of Peptidergic Signaling in the American Lobster Homarus americanus.",
+      "abstract": "Global warming and rising ocean temperatures pose significant challenges to marine ecosystems and crustacean populations. As an ectothermic species, the American lobster (Homarus americanus) relies on physiological and neurochemical mechanisms to maintain homeostasis under changing environmental conditions. To investigate the role of neuropeptides in neuronal plasticity and systemic adaptation to temperature fluctuations, we employed a quantitative mass spectrometry-based peptidomics approach to characterize key neuropeptides in four neural tissues following thermal acclimation at 4 °C (cold),",
+      "journal": "Journal of proteome research",
+      "doi": "10.1021/acs.jproteome.6c00628",
+      "pmid": "43206380",
+      "first_author": "Tran VNH",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jproteome.6c00628",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jproteome.6c00628"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206380/"
+        }
+      ],
+      "summary": "This study used quantitative mass spectrometry-based peptidomics to characterize neuropeptides across four neural tissues of the American lobster after thermal acclimation at 4 °C. The work reveals that cold acclimation induces remodeling of peptidergic signaling, pointing to neuropeptides as mediators of neuronal plasticity and systemic adaptation to temperature change in an ectothermic crustacean.",
+      "significance": "Low",
+      "tags": [
+        "proteomics",
+        "neuroscience",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "aa631827f4b4",
+      "title": "iTBS promotes neurological recovery and synaptic remodeling after cerebral ischemia/reperfusion injury in rats: involvement of the DRD2-cAMP/PKA-HSF1/CRYAB signaling axis.",
+      "abstract": "Cerebral ischemia/reperfusion injury (CIRI) leads to synaptic loss and neurological impairment after stroke. Intermittent theta-burst stimulation (iTBS) induces long-term potentiation (LTP) plasticity and facilitates neural remodeling. However, efficacy differences among iTBS regimens and their underlying molecular mechanisms remain unclear, limiting the clinical translation of iTBS.",
+      "journal": "Experimental neurology",
+      "doi": "10.1016/j.expneurol.2026.116158",
+      "pmid": "43205630",
+      "first_author": "Chen X",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.expneurol.2026.116158",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.expneurol.2026.116158"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205630/"
+        }
+      ],
+      "summary": "This study investigates how intermittent theta-burst stimulation (iTBS) promotes neurological recovery and synaptic remodeling after cerebral ischemia/reperfusion injury in rats, comparing different iTBS regimens. The authors implicate a DRD2-cAMP/PKA-HSF1/CRYAB signaling axis in mediating these effects, though the abstract does not report specific quantitative outcomes.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "8d9e115c826f",
+      "title": "Histone post-translational modifications as convergent regulators of cognitive dysfunction across brain disorders.",
+      "abstract": "Cognitive dysfunction is a shared feature across brain disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, schizophrenia, major depressive disorder, and traumatic brain injury. Despite distinct etiologies and trajectories, these conditions share abnormalities, including impaired synaptic plasticity, disrupted excitation-inhibition balance, neuroinflammatory and metabolic dysregulation, and loss of neuronal structural integrity. How disease-specific insults converge on these shared cognitive phenotypes remains incompletely understood. Histone post-translational modification",
+      "journal": "Pharmacological research",
+      "doi": "10.1016/j.phrs.2026.109844",
+      "pmid": "43205519",
+      "first_author": "Liu X",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.phrs.2026.109844",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.phrs.2026.109844"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205519/"
+        }
+      ],
+      "summary": "This review examines how histone post-translational modifications act as convergent regulators of cognitive dysfunction across diverse brain disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, schizophrenia, major depressive disorder, and traumatic brain injury. It highlights that despite distinct etiologies, these conditions share abnormalities such as impaired synaptic plasticity, disrupted excitation-inhibition balance, neuroinflammation, metabolic dysregulation, and loss of neuronal structural integrity, with histone modifications proposed as a common mechanistic link.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8c5504254874",
+      "title": "Balancing inhibition and sparsity for stable, accurate cerebellar learning.",
+      "abstract": "Spatiotemporal coding in cerebellar granule cells is widely viewed as central to learning, yet experiments and theory disagree on whether effective coding is \"dense\" or \"sparse.\" The computational value of sparsity may depend on how new sensorimotor mappings are acquired while older ones are retained. We developed a cerebellar circuit model in which Golgi-cell inhibition onto granule cells can be continuously shifted between feedforward inhibition (FFI) and feedback inhibition (FBI). Using a trajectory-based trace-learning task and controlled analyses of granule-layer activity structure, we fo",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015023",
+      "pmid": "43204617",
+      "first_author": "Yu L",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015023",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015023"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204617/"
+        }
+      ],
+      "summary": "The authors built a cerebellar circuit model in which Golgi-cell inhibition onto granule cells can be shifted between feedforward and feedback modes, and tested how this balance affects learning of new sensorimotor mappings while retaining old ones. Their analyses of granule-layer activity structure suggest that the computational value of sparse versus dense coding depends on how new mappings are acquired without overwriting prior ones.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "systems-biology",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "f4131b06907b",
+      "title": "Evaluating caregiver-child neural synchrony using ambulatory near-infrared spectroscopy in the home: Best practices and implications for developmental affective neuroscience.",
+      "abstract": "Hyperscanning, the simultaneous recording of neural activity from two individuals, enables the study of biobehavioral synchrony in caregiver-child dyads, a process central to the development of children's emotional self-regulation. Near-infrared spectroscopy (NIRS) hyperscanning is particularly well-suited for developmental research because it allows dyadic neural activity to be captured during naturalistic social interactions. However, laboratory-based NIRS protocols restrict ecological validity relative to recordings conducted during caregiver-child interactions in the home. In contrast, amb",
+      "journal": "Developmental cognitive neuroscience",
+      "doi": "10.1016/j.dcn.2026.101877",
+      "pmid": "43222932",
+      "first_author": "Morgan JK",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dcn.2026.101877",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dcn.2026.101877"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222932/"
+        }
+      ],
+      "summary": "This paper discusses best practices for using ambulatory near-infrared spectroscopy (NIRS) hyperscanning to measure caregiver-child neural synchrony during naturalistic interactions in the home, rather than in restrictive laboratory settings. It argues that home-based recordings improve ecological validity for studying biobehavioral synchrony, which is central to children's emotional self-regulation, and outlines methodological considerations and implications for developmental affective neuroscience.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e021368a95f4",
+      "title": "G3DCT: An interpretable spatial grid-based framework with temporal convolution-transformer for EEG artifact identification.",
+      "abstract": "Electroencephalography (EEG) serves as a fundamental tool in modern neurology, cognitive neuroscience, and brain-computer interfaces, but its practical application is often compromised by artifacts. Physiological artifacts are particularly intractable due to overlapping spectral features with neural signals, hindering reliable EEG interpretation. In this work, we propose Grid-based 3D Convolution-Transformer (G3DCT), an interpretable deep learning framework for EEG artifact identification. Methodologically, the framework embeds multi-channel EEG signals into fixed grids to leverage the spatial",
+      "journal": "NeuroImage",
+      "doi": "10.1016/j.neuroimage.2026.122390",
+      "pmid": "43198804",
+      "first_author": "He A",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.neuroimage.2026.122390",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.neuroimage.2026.122390"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198804/"
+        }
+      ],
+      "summary": "The authors propose G3DCT, an interpretable deep learning framework that identifies artifacts in multi-channel EEG recordings by embedding signals into fixed spatial grids and combining 3D convolution with a transformer for temporal modeling. The approach targets physiological artifacts, which are hard to separate from neural signals because their spectral features overlap. The abstract emphasizes interpretability and spatial-temporal modeling as the framework's key methodological contributions.",
+      "significance": "Medium",
+      "tags": [
+        "deep-learning",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "01df2183ec87",
+      "title": "Enriched environment engages VTA-brainstem dopaminergic circuitry to enhance long-term recognition memory.",
+      "abstract": "The environment is a critical factor that influences cognitive functions in humans and animals. It is well established that an enriched environment (EE) enhances memory function. However, the brain circuits underlying such an environmental effect remain unclear. Here, we identified the projection from ventral tegmental area (VTA) dopaminergic neurons to the dorsal vagal complex (DVC) as a key circuit. Using activity-dependent labeling and intersectional viral tracing in mice, we found that the VTA-DVC dopaminergic neurons were selectively activated by EE experience. Using an object recognition",
+      "journal": "Molecules and cells",
+      "doi": "10.1016/j.mocell.2026.100429",
+      "pmid": "43198741",
+      "first_author": "Choi JW",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mocell.2026.100429",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mocell.2026.100429"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198741/"
+        }
+      ],
+      "summary": "This study identifies a specific brain circuit—dopaminergic neurons projecting from the ventral tegmental area (VTA) to the dorsal vagal complex (DVC)—that is selectively activated by an enriched environment in mice. Using activity-dependent labeling and intersectional viral tracing, the authors show this VTA-DVC pathway is engaged by enriched environment experience and contributes to enhanced long-term recognition memory.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "circuit-mapping",
+        "memory"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "7b1410c5faee",
+      "title": "Acute alcohol disrupts hippocampal cross-frequency theta-phase gamma-amplitude coupling in mice.",
+      "abstract": "Acute alcohol consumption impairs cognitive function through multiple interacting effects on excitatory and inhibitory neurotransmission, synaptic plasticity and hippocampal network activity. Although the effects of alcohol on NMDA receptor function, GABAergic signaling, and synaptic plasticity are well documented, the extent to which acute alcohol alters the coordinated oscillatory dynamics that support hippocampal information processing remains incompletely understood. In particular, theta-gamma phase-amplitude coupling provides a mechanism for coordinating neuronal activity across temporal ",
+      "journal": "Behavioural brain research",
+      "doi": "10.1016/j.bbr.2026.116624",
+      "pmid": "43198676",
+      "first_author": "Hassan Z",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bbr.2026.116624",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bbr.2026.116624"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198676/"
+        }
+      ],
+      "summary": "This study examines how acute alcohol exposure affects theta-gamma phase-amplitude coupling in the mouse hippocampus, a mechanism that coordinates neuronal activity across temporal scales to support information processing. The authors frame the work around alcohol's known effects on NMDA receptor function, GABAergic signaling, and synaptic plasticity, noting that the impact on coordinated oscillatory dynamics remains incompletely understood.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "epigenomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "6b6cc456382a",
+      "title": "Uncovering the basis of human connectome complexity: The role of neuronal morphology.",
+      "abstract": "Comparative studies have established differences between the electrophysiology and anatomy of human and rodent cortical circuits. A consistent finding is that human neuronal morphologies display more elaborate neurite shapes than those of rodents, a feature that cannot be accounted for merely by their larger size according to recent findings. Here, we study the impact of these neurite shapes on the structure of synaptic connectivity in their local microcircuitry. Our approach is based on the idea that axonal and dendritic geometries constrain the locations of afferent and efferent synaptic con",
+      "journal": "Science advances",
+      "doi": "10.1126/sciadv.aef9853",
+      "pmid": "43197859",
+      "first_author": "Barros-Zulaica N",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1126%2Fsciadv.aef9853",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1126%2Fsciadv.aef9853"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197859/"
+        }
+      ],
+      "summary": "This study investigates how the more elaborate neurite shapes of human cortical neurons, compared to rodent neurons, shape the structure of synaptic connectivity within local microcircuits. Using a geometry-based approach, the authors show that axonal and dendritic morphology constrains where afferent and efferent synapses can form, helping explain the complexity of the human connectome beyond simple scaling with brain size.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "structural-biology",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5f0d20c62f4f",
+      "title": "Tie2-Directed Conditional Knockdown of Glut1 Mitigates Early Neuro-Glial Pathophysiology in the Diabetic Retina.",
+      "abstract": "Prior studies have demonstrated that both systemic and neural retina-specific reduction of Glut1 protected against early diabetic retinopathy (DR); however, reduction of Glut1 in the RPE did not facilitate the same effects. Because Glut1 is also expressed in the retinal endothelium, we sought to determine whether limiting glucose transport through the inner retinal vasculature is sufficient to protect against diabetes-induced retinal dysfunction and early hallmarks of neuro-glial pathology.",
+      "journal": "Investigative ophthalmology & visual science",
+      "doi": "10.1167/iovs.67.14.34",
+      "pmid": "43210190",
+      "first_author": "Priyadershi A",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1167%2Fiovs.67.14.34",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1167%2Fiovs.67.14.34"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43210190/"
+        }
+      ],
+      "summary": "This study uses a Tie2-directed conditional knockdown of the glucose transporter Glut1 to test whether limiting glucose transport specifically in the retinal endothelium protects against early diabetic retinopathy. Building on prior findings that systemic and neural retina-specific Glut1 reduction was protective while RPE-specific reduction was not, the authors investigate whether endothelial glucose transport alone is sufficient to prevent diabetes-induced retinal dysfunction and early neuro-glial pathology.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "57922c437a82",
+      "title": "A gatekeeper of iron homeostasis: ceruloplasmin links copper trafficking to cellular iron distribution.",
+      "abstract": "Iron homeostasis is not simply a matter of controlling how much iron is present. Iron must reach the cells that need it, remain in forms that can be safely used or stored, and avoid accumulating in redox-active forms that can damage tissue. Ceruloplasmin (CP) is a multicopper ferroxidase that helps maintain this balance by coupling copper availability with cellular iron export and redox control. Copper incorporation converts apo-CP into active holo-CP, which oxidizes Fe2+ released through ferroportin (FPN) to Fe3+, supporting continued iron export and extracellular iron transfer while limiting",
+      "journal": "Research square",
+      "doi": "10.21203/rs.3.rs-11245422/v1",
+      "pmid": "43200869",
+      "first_author": "Tsou WL",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21203%2Frs.3.rs-11245422%2Fv1",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21203%2Frs.3.rs-11245422%2Fv1"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200869/"
+        }
+      ],
+      "summary": "This paper reviews how ceruloplasmin (CP), a copper-dependent ferroxidase, acts as a gatekeeper of iron homeostasis by linking copper availability to cellular iron export. Copper incorporation converts inactive apo-CP into active holo-CP, which oxidizes Fe2+ released via ferroportin to Fe3+, sustaining iron export and extracellular iron transfer while limiting redox-active iron. The work frames iron balance as a question of distribution and safe handling, not just total iron quantity.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "be3fc58ee4ea",
+      "title": "Distinct Auditory Thalamocortical Pathologies Underlie Emerging Neurophysiological Dysfunction in a Cln3 Mouse Model of Batten Disease.",
+      "abstract": "CLN3 disease, the most common neuronal ceroid lipofuscinosis, is a neurodegenerative lysosomal storage disorder characterized by progressive cognitive and language impairment. We previously identified abnormalities in auditory duration mismatch negativity, an electroencephalographic measure of auditory deviance detection, in patients with CLN3 disease and Cln3-/- mice. However, their circuit-level pathological substrates remain unclear. Here, we combined longitudinal auditory neurophysiology with quantitative immunohistochemical mapping of lysosomal storage accumulation in Cln3-/- mice, using ",
+      "journal": "The European journal of neuroscience",
+      "doi": "10.1111/ejn.70785",
+      "pmid": "43207301",
+      "first_author": "Ding Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fejn.70785",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fejn.70785"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207301/"
+        }
+      ],
+      "summary": "This study investigates the circuit-level basis of auditory dysfunction in a Cln3-/- mouse model of CLN3 (Batten) disease, combining longitudinal auditory neurophysiology with quantitative immunohistochemical mapping of lysosomal storage accumulation. The work aims to identify distinct thalamocortical pathologies underlying emerging neurophysiological dysfunction, building on prior findings of abnormal auditory duration mismatch negativity in patients and mice.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "a524a48b0759",
+      "title": "From Sensation to Emotion: Chemosensory Pathways and the Hidden Biology of Social Behavior.",
+      "abstract": "Mainstream emotion theory rests on three pillars, cognitive appraisal, neural affect programs, and social construction, while treating chemosensation as peripheral background machinery. This review challenges that hierarchy. We ask whether chemosensory systems are not merely inputs to emotion but a foundational, largely autonomous channel through which social and affective life is organized.",
+      "journal": "Brain and behavior",
+      "doi": "10.1002/brb3.72039",
+      "pmid": "43202649",
+      "first_author": "Kukuia KKE",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fbrb3.72039",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fbrb3.72039"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202649/"
+        }
+      ],
+      "summary": "This review challenges mainstream emotion theories that treat chemosensation as peripheral, arguing instead that chemosensory systems may be a foundational and largely autonomous channel organizing social and affective life. It reframes chemosensation as central to emotion rather than merely an input to it.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "review",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b1fe7b5b5cd2",
+      "title": "Neurophysiological Changes During Cast Immobilization: Realigning Rehabilitation Strategies With Brain Plasticity.",
+      "abstract": "Strict upper-limb immobilization by a cast induces rapid neurophysiological changes in neurologically intact individuals, including reduced cortical excitability and altered interhemispheric inhibition. These changes occur in the absence of neurologic injury and may influence subsequent rehabilitation. This Special Communication synthesizes evidence from functional magnetic resonance imaging, electroencephalography, and transcranial magnetic stimulation studies to characterize these immobilization-specific mechanisms and examines whether current neurorehabilitation strategies relying on mental",
+      "journal": "Archives of rehabilitation research and clinical translation",
+      "doi": "10.1016/j.arrct.2026.100677",
+      "pmid": "43201535",
+      "first_author": "Nguyễn MV",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.arrct.2026.100677",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.arrct.2026.100677"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201535/"
+        }
+      ],
+      "summary": "This Special Communication synthesizes fMRI, EEG, and transcranial magnetic stimulation evidence showing that strict upper-limb cast immobilization in neurologically intact people rapidly reduces cortical excitability and alters interhemispheric inhibition, even without neurologic injury. It argues these immobilization-induced neurophysiological changes may affect subsequent rehabilitation and examines whether current neurorehabilitation strategies relying on mental practice align with this brain plasticity.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6b6005654731",
+      "title": "Semi-Automated Platform for Circadian Monitoring of Mixed Neural Cultures Reveals Predominant Induction of Glucocorticoid-Dependent Clock in Astrocytes.",
+      "abstract": "Circadian clocks govern brain physiology and metabolism, yet resolving the identity of cell-specific mechanisms of clock dynamics remains a challenge. We established a semi-automated live-cell imaging platform for monitoring circadian dynamics in vitro with cellular resolution using genetically encoded fluorescent reporters. We validated the system in primary mouse astrocytes and characterized clock dynamics induced by glucocorticoid receptor (GR) or cAMP/CREB activation. Further, we compared the dependence of induced oscillations on the duration of stimulation and culture conditions. Finally,",
+      "journal": "Journal of neurochemistry",
+      "doi": "10.1111/jnc.70598",
+      "pmid": "43200575",
+      "first_author": "Göver T",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fjnc.70598",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fjnc.70598"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200575/"
+        }
+      ],
+      "summary": "The authors developed a semi-automated live-cell imaging platform that tracks circadian clock dynamics in mixed neural cultures at cellular resolution using genetically encoded fluorescent reporters. Validated in primary mouse astrocytes, the system revealed that glucocorticoid receptor or cAMP/CREB activation induces clock oscillations, with the glucocorticoid-dependent clock predominating in astrocytes. The platform also enabled comparison of oscillation dependence on stimulation duration and culture conditions.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "d21bf4319937",
+      "title": "The neuronal circuit architecture of mouse brains.",
+      "abstract": "Understanding how the connectivity of tens of billions of brain cells gives rise to cognition, emotion and behaviour remains a central goal of neuroscience. The laboratory mouse serves as a key model organism, owing to extensive past studies and optimal balance between phylogenetic proximity to humans and accessible brain size. Here we provide an integrative summary of the neuronal circuit mapping work of the Brain Initiative Cell Census Network, comprising a highly comprehensive set of data and analyses of mouse brain circuitry. Expanding on a previous pilot effort by this consortium limited ",
+      "journal": "Nature",
+      "doi": "10.1038/s41586-026-11381-y",
+      "pmid": "43199644",
+      "first_author": "Mitra PP",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41586-026-11381-y",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41586-026-11381-y"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199644/"
+        }
+      ],
+      "summary": "This paper presents an integrative summary of the Brain Initiative Cell Census Network's comprehensive neuronal circuit mapping efforts in the mouse brain, compiling extensive data and analyses of mouse brain circuitry. It builds on a previous pilot effort by the consortium to provide a more complete picture of how brain cells are connected.",
+      "significance": "High",
+      "tags": [
+        "neuroscience",
+        "database",
+        "review"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "cb4d0350e016",
+      "title": "Macroscopical and Topographical Distribution Patterns of Excitatory and Inhibitory Neurons with Calbindin1 Expression.",
+      "abstract": "Calbindin1 (Calb1) marks a dispersed neuronal population that includes both excitatory and inhibitory neurons, but its whole-brain distribution and quantitative composition remain unclear. Here, we used male mice to map the macroscopical and regional topographical distributions of genetically defined Calb1-positive excitatory-lineage (Calb1-E) and inhibitory-lineage (Calb1-I) neurons across the mouse brain and to quantify their proportions across the selected cortical areas. First, we generated a Calb1-Flp knock-in line and used an intersectional Flp/Frt-Cre/LoxP strategy to label Calb1-E and ",
+      "journal": "eNeuro",
+      "doi": "10.1523/ENEURO.0074-26.2026",
+      "pmid": "43199266",
+      "first_author": "Yu H",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1523%2FENEURO.0074-26.2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1523%2FENEURO.0074-26.2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199266/"
+        }
+      ],
+      "summary": "The authors generated a Calb1-Flp knock-in mouse line and used an intersectional Flp/Frt-Cre/LoxP strategy to map the whole-brain macroscopical and regional topographical distributions of genetically defined Calb1-positive excitatory-lineage (Calb1-E) and inhibitory-lineage (Calb1-I) neurons in male mice. They also quantified the proportions of these two populations across selected cortical areas, addressing the previously unclear whole-brain distribution and quantitative composition of Calb1-marked neurons.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "genomics",
+        "tool"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "db64ed923931",
+      "title": "AI for calcium imaging: promise, priors, and the limits of generalization.",
+      "abstract": "Modern calcium imaging can record large neuronal populations over extended periods, but fluorescence is an indirect, noisy, and temporally filtered readout of underlying activity. We review calcium-imaging analysis as a family of coupled, task-specific inverse problems encompassing denoising, motion correction, segmentation, demixing, spike inference, and downstream population analysis. Classical statistical and generative models established the mathematical foundations of these tasks; learned methods provide measurable improvements in selected recording regimes while introducing assumptions i",
+      "journal": "Frontiers in neuroinformatics",
+      "doi": "10.3389/fninf.2026.1908790",
+      "pmid": "43201770",
+      "first_author": "Ortiz A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffninf.2026.1908790",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffninf.2026.1908790"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201770/"
+        }
+      ],
+      "summary": "This review frames calcium-imaging analysis as a set of coupled, task-specific inverse problems—denoising, motion correction, segmentation, demixing, spike inference, and population analysis—and surveys how classical statistical/generative models and newer learned methods address them. It notes that learned approaches yield measurable gains in some recording regimes but introduce assumptions that limit generalization, emphasizing the role of priors and the boundaries of current AI methods.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}
