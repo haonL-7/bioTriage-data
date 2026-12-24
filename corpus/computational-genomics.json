@@ -2,6 +2,31 @@
  "domain": "computational-genomics",
  "documents": [
   {
+   "id": "protocolforsinglecellrnasequencinganalysisofplacentalfetalliverimmuneinteraction",
+   "domain": "computational-genomics",
+   "source": "channel",
+   "title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
+   "abstract": "Maternal obesity disrupts fetal immune system development. Here, we present a computational protocol to predict placental-fetal liver immune interactions in mouse maternal obesity using single-cell RNA sequencing. We detail data preprocessing, quality control, clustering, and cell-type annotation. We then classify maternal and fetal placental macrophages via machine learning, integrate cross-tissue datasets, and model intercellular communication using CellChat. For complete details on the use and execution of this protocol, please refer to Kou et al.1.",
+   "authors": "Kou Z",
+   "tags": [
+    "single-cell",
+    "transcriptomics",
+    "methodology"
+   ],
+   "journal": "STAR protocols",
+   "doi": "10.1016/j.xpro.2026.105034",
+   "pmid": "43227087",
+   "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034",
+   "evidence_level": "",
+   "significance": "Low",
+   "confidence": "L2",
+   "confidence_cue": "mouse",
+   "year": 2026,
+   "ingested_at": "2026-12-21",
+   "pool": "hot",
+   "quality": 67
+  },
+  {
    "id": "histraderidentifiesnucleosomefreeregionswithinchipbasedprofilingofhistoneposttra",
    "domain": "computational-genomics",
    "source": "channel",
@@ -77,31 +102,6 @@
    "quality": 80
   },
   {
-   "id": "protocolforsystematicsummarizationandvisualizationofextensivegwasresultsacrossdi",
-   "domain": "computational-genomics",
-   "source": "channel",
-   "title": "Protocol for systematic summarization and visualization of extensive GWAS results across diverse phenotypes.",
-   "abstract": "This protocol describes a reproducible workflow for consolidating and visualizing hundreds of genome-wide association studies from large human cohorts using GRCh38. It estimates the effective number of phenotypes, extracts study-wide significant variants, annotates genes, groups variants into loci, screens known associations in the GWAS Catalog, and generates a phenotype-stratified Circos plot. Optional curation and literature-review steps prioritize high-confidence candidate novel loci. The workflow accepts PLINK 2 or REGENIE summary statistics and can be adapted to gene-based rare-variant re",
-   "authors": "Li L",
-   "tags": [
-    "genomics",
-    "population-genetics",
-    "methodology"
-   ],
-   "journal": "STAR protocols",
-   "doi": "10.1016/j.xpro.2026.105037",
-   "pmid": "43165415",
-   "url": "https://doi.org/10.1016%2Fj.xpro.2026.105037",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "L1b",
-   "confidence_cue": "cohort",
-   "year": 2026,
-   "ingested_at": "2026-12-18",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
    "id": "harnessinghaplotyperesolvedgenomeassembliestounveilallelicimbalanceinheterozygou",
    "domain": "computational-genomics",
    "source": "channel",
@@ -110,8 +110,8 @@
    "authors": "Tian P",
    "tags": [
     "genomics",
-    "plants",
-    "transcriptomics"
+    "transcriptomics",
+    "plants"
    ],
    "journal": "Plant communications",
    "doi": "10.1016/j.xplc.2026.102262",
@@ -161,6 +161,7 @@
    "tags": [
     "genomics",
     "microbiology",
+    "database",
     "tool"
    ],
    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
@@ -184,8 +185,8 @@
    "abstract": "Short-read, long-read and hybrid assemblies offer different combinations of nucleotide accuracy and structural resolution, but their effects on downstream genomic characterization remain incompletely defined for avian pathogenic Escherichia coli (APEC). We compared the three strategies across 63 APEC isolates and developed an APEC-focused Galaxy workflow integrating identifier-verified Illumina-Oxford Nanopore Technologies read pairing, hybrid assembly, quality assessment, antimicrobial-resistance and virulence-gene detection, multilocus sequence typing and plasmid reconstruction. Sixty isolat",
    "authors": "Laconi A",
    "tags": [
-    "genomics",
     "microbiology",
+    "genomics",
     "methodology"
    ],
    "journal": "Journal of microbiological methods",
@@ -261,7 +262,7 @@
    "tags": [
     "epigenomics",
     "cancer",
-    "genomics"
+    "methylation"
    ],
    "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
    "doi": "10.1016/j.modpat.2026.101130",
@@ -359,8 +360,8 @@
    "abstract": "Acute liver failure (ALF) is a life-threatening clinical syndrome with diverse etiologies, and genetic disorders should be considered in young patients with unexplained liver injury, particularly those presenting with multisystem abnormalities. FOCAD has recently been identified as a gene associated with inherited liver disease; however, reported cases have predominantly involved biallelic loss-of-function variants presenting with early-onset cholestatic liver disease. The contribution of heterozygous missense variants in FOCAD to human liver disease remains unclear.",
    "authors": "Niu B",
    "tags": [
-    "genomics",
     "clinical",
+    "genomics",
     "population-genetics"
    ],
    "journal": "Medicine",
@@ -510,21 +511,21 @@
    "authors": "Nadiedjoa Y",
    "tags": [
     "epigenomics",
-    "review",
-    "development"
+    "development",
+    "review"
    ],
    "journal": "Poultry science",
    "doi": "10.1016/j.psj.2026.108238",
    "pmid": "43171979",
    "url": "https://doi.org/10.1016%2Fj.psj.2026.108238",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
    "confidence": "unknown",
    "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-12-08",
    "pool": "hot",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "casnanoanultracompactcrisprcas12fwithagcrichpamforepigenomeeditingwiththerapeuti",
@@ -593,13 +594,13 @@
    "pmid": "43140275",
    "url": "https://doi.org/10.1016%2Fj.bpj.2026.12.003",
    "evidence_level": "",
-   "significance": "Medium",
+   "significance": "Low",
    "confidence": "L1a",
    "confidence_cue": "molecular dynamics",
    "year": 2026,
    "ingested_at": "2026-12-04",
    "pool": "hot",
-   "quality": 80
+   "quality": 67
   },
   {
    "id": "clinicalandmolecularcharacterizationoftwoiranianboyswithhemophiliaapathogenicf8f",
@@ -636,7 +637,7 @@
    "tags": [
     "genomics",
     "plants",
-    "methodology"
+    "population-genetics"
    ],
    "journal": "The Plant journal : for cell and molecular biology",
    "doi": "10.1111/tpj.71259",
@@ -693,13 +694,13 @@
    "pmid": "43174108",
    "url": "https://doi.org/10.3390%2Fplants15233779",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
    "confidence": "unknown",
    "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "dehiertadanovelalgorithmfordecodingdeeplyhierarchicaltadsusinghicdata",
@@ -710,8 +711,8 @@
    "authors": "Li Z",
    "tags": [
     "genomics",
-    "methodology",
-    "tool"
+    "epigenomics",
+    "methodology"
    ],
    "journal": "PLoS genetics",
    "doi": "10.1371/journal.pgen.1012394",
@@ -762,7 +763,7 @@
     "review",
     "epigenomics",
     "transcriptomics",
-    "drug-discovery"
+    "proteomics"
    ],
    "journal": "Current opinion in chemical biology",
    "doi": "10.1016/j.cbpa.2026.102817",
@@ -811,8 +812,8 @@
    "authors": "Huang Y",
    "tags": [
     "epigenomics",
-    "cancer",
-    "transcriptomics"
+    "transcriptomics",
+    "cancer"
    ],
    "journal": "Epigenetics",
    "doi": "10.1080/15592294.2026.2745292",
@@ -861,8 +862,8 @@
    "authors": "Vroland C",
    "tags": [
     "epigenomics",
-    "methodology",
-    "genomics"
+    "genomics",
+    "methodology"
    ],
    "journal": "NAR genomics and bioinformatics",
    "doi": "10.1093/nargab/lqag119",
@@ -913,8 +914,7 @@
     "single-cell",
     "epigenomics",
     "transcriptomics",
-    "methodology",
-    "tool"
+    "methodology"
    ],
    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
    "doi": "10.1002/advs.77986",
@@ -996,13 +996,13 @@
    "pmid": "42402925",
    "url": "https://doi.org/10.1080%2F15592294.2026.2695477",
    "evidence_level": "",
-   "significance": "Medium",
+   "significance": "Low",
    "confidence": "unknown",
    "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-12-01",
    "pool": "hot",
-   "quality": 80
+   "quality": 67
   },
   {
    "id": "theroleofrloopsmediatedepigeneticregulationingenomestabilitymaintenanceanddiseas",
@@ -1105,80 +1105,54 @@
    "quality": 80
   },
   {
-   "id": "conservedmirnasorchestratetissuespecificgeneexpressionbymodulatinggloopformation",
+   "id": "identificationofanovelcyp2b6variantandmultiplecypgenevariantsiniranianbreastcanc",
    "domain": "computational-genomics",
    "source": "channel",
-   "title": "Conserved miRNAs orchestrate tissue-specific gene expression by modulating G-loop formation during cell division.",
-   "abstract": "The control of tissue specification during development by miRNAs that regulate RNA translation is well established. Here, we focus on the role of miRNAs in modulating lineage- and tissue-specific gene expression. In particular, we identify conserved miRNA-binding sites within G-loops formed within the open chromatin of promoters. We focus on the set of tissue-specific promoter G-quadruplexes (ts-GQs) previously mapped by computational models trained on high-confidence, experimentally validated data. These ts-GQs colocalize with master regulator genes. In this study, we identify a subset of ts-",
-   "authors": "Bashkatov A",
+   "title": "Identification of a Novel CYP2B6 Variant and Multiple CYP Gene Variants in Iranian Breast Cancer Patients with Recurrence Following Tamoxifen Therapy.",
+   "abstract": "Tamoxifen is widely used to treat estrogen receptor-positive breast cancer; however, interindividual variability in its metabolism may influence therapeutic exposure. Although pharmacogenetic research has primarily focused on CYP2D6, variants in other cytochrome P450 (CYP) genes may also contribute to metabolic variability. This study aimed to identify and characterize CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy.",
+   "authors": "Taj Mehrabi Namini P",
    "tags": [
     "genomics",
-    "transcriptomics",
-    "epigenomics"
+    "population-genetics",
+    "cancer"
    ],
-   "journal": "BMC genomics",
-   "doi": "10.1186/s12864-026-13598-7",
-   "pmid": "43193871",
-   "url": "https://doi.org/10.1186%2Fs12864-026-13598-7",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "L1a",
-   "confidence_cue": "computational",
-   "year": 2026,
-   "ingested_at": "2026-11-23",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "multiomicanalysisprioritizesanrloopassociatedgeneprogramwithprominentmicroglials",
-   "domain": "computational-genomics",
-   "source": "channel",
-   "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
-   "abstract": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across specie",
-   "authors": "Jiang ZH",
-   "tags": [
-    "transcriptomics",
-    "epigenomics",
-    "single-cell",
-    "neuroscience"
-   ],
-   "journal": "International journal of molecular sciences",
-   "doi": "10.3390/ijms272310580",
-   "pmid": "43176021",
-   "url": "https://doi.org/10.3390%2Fijms272310580",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "L1b",
-   "confidence_cue": "cohort",
-   "year": 2026,
-   "ingested_at": "2026-11-23",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "firstdraftgenomesequenceofstrainsp0524representinganunclassifieddesulfobaculumre",
-   "domain": "computational-genomics",
-   "source": "channel",
-   "title": "First draft genome sequence of strain SP0524, representing an unclassified Desulfobaculum-related lineage isolated from salt pan sediments of Marakkanam, India.",
-   "abstract": "This article presents the draft genome sequence of Desulfobaculum sp. SP0524, an anaerobic sulfate-reducing bacterium isolated from salt pan sediments of Marakkanam, India. Genomic DNA was sequenced using the Illumina HiSeq platform with paired-end 150-bp reads. The sequencing data were processed for quality control, followed by genome assembly and annotation using established bioinformatics tools. The assembled draft genome comprises 3,904,184 bp distributed across 21 contigs, with a G+C content of 61.54%, an N50 of 1,296,403 bp and an L50 of 2. Genome quality assessment using CheckM indicate",
-   "authors": "Prathaban M",
-   "tags": [
-    "genomics",
-    "microbiology",
-    "database"
-   ],
-   "journal": "Data in brief",
-   "doi": "10.1016/j.dib.2026.113483",
-   "pmid": "43168775",
-   "url": "https://doi.org/10.1016%2Fj.dib.2026.113483",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "doi": "10.2147/PGPM.S628129",
+   "pmid": "43230249",
+   "url": "https://doi.org/10.2147%2FPGPM.S628129",
    "evidence_level": "",
    "significance": "Low",
    "confidence": "unknown",
    "confidence_cue": "",
    "year": 2026,
-   "ingested_at": "2026-08-01",
-   "pool": "warm",
+   "ingested_at": "2026-01-01",
+   "pool": "archive",
    "quality": 67
+  },
+  {
+   "id": "unravelingthepotentialofshortandlongreadsequencingforhumangenomeprofiling",
+   "domain": "computational-genomics",
+   "source": "channel",
+   "title": "Unraveling the potential of short and long read sequencing for human genome profiling.",
+   "abstract": "Short read sequencing technologies have dominated the field of human whole genome sequencing in the past years in terms of cost, throughput, and accuracy. However, thanks to recent technological evolution, long read approaches have become increasingly competitive and complementary to short reads. With the gap in the cost per genome closing slowly between both approaches, long reads might replace short read sequencing in future research and clinical applications. Still, comprehensive evaluation is necessary to conclude on the performance and general advantages of each technology. In this study,",
+   "authors": "Leduc A",
+   "tags": [
+    "genomics",
+    "methodology",
+    "tool"
+   ],
+   "journal": "PloS one",
+   "doi": "10.1371/journal.pone.0363564",
+   "pmid": "43227385",
+   "url": "https://doi.org/10.1371%2Fjournal.pone.0363564",
+   "evidence_level": "",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
+   "year": 2026,
+   "ingested_at": "2026-01-01",
+   "pool": "archive",
+   "quality": 80
   },
   {
    "id": "characterisationofhostcyp450andnat2geneticvariationandtheirrelationshipwithartem",
@@ -1197,13 +1171,13 @@
    "pmid": "43208592",
    "url": "https://doi.org/10.3389%2Ffphar.2026.1942700",
    "evidence_level": "",
-   "significance": "Low",
+   "significance": "Medium",
    "confidence": "unknown",
    "confidence_cue": "",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",
-   "quality": 67
+   "quality": 80
   },
   {
    "id": "outbreakofserratiamarcescenslinkedtoaneonatalintensivecareunitatamexicocityhospi",
@@ -1238,6 +1212,7 @@
    "abstract": "Inherited cardiovascular diseases are clinically and genetically heterogeneous disorders in which rare variants, incomplete penetrance, variable expressivity, polygenic background and environmental influences collectively shape disease manifestation and progression. Although next-generation sequencing has substantially improved the identification of potentially relevant genetic variants, clinical interpretation remains challenging because of the high prevalence of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases. Recent advances",
    "authors": "Provaznik V",
    "tags": [
+    "review",
     "genomics",
     "machine-learning",
     "clinical"
@@ -1356,25 +1331,25 @@
    "quality": 80
   },
   {
-   "id": "integrativebioinformaticsanalysisofmsh3missensemutationsrevealsstructuraldestabi",
+   "id": "artificialintelligenceforreconstructinggeneregulatorynetworksinendometrialcancer",
    "domain": "computational-genomics",
    "source": "channel",
-   "title": "Integrative Bioinformatics Analysis of MSH3 Missense Mutations Reveals Structural Destabilization and Functional Implications in Cancer and Neurodegenerative Disorders.",
-   "abstract": "The MutS Homolog 3 (MSH3) gene encodes a key component of the DNA mismatch repair (MMR) system, essential for maintaining genomic stability. Mutations in MSH3 have been associated with colorectal cancer (CRC), particularly within microsatellite instability and adenomatous polyposis syndromes. Beyond its cancer associations, MSH3 has also been implicated in repeat-expansion disorders, including Huntington's disease. Despite its clinical relevance, the predicted structural effects and potential disease relevance of MSH3 missense mutations remain insufficiently characterized.",
-   "authors": "Buhari N",
+   "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment.",
+   "abstract": "Fertility-preserving treatment of endometrial cancer requires suppression of malignant cells while retaining an endometrium capable of responding to hormones. Why apparently similar tumours differ in progestin response, and why histological remission does not ensure reproductive recovery, remain unresolved regulatory questions. This critical narrative review examines artificial intelligence (AI) and related computational methods in literature published from 2020 through 22 November 2026 on reconstructing and experimentally testing gene regulatory networks relevant to these outcomes. We disting",
+   "authors": "Liang K",
    "tags": [
-    "genomics",
-    "cancer",
-    "protein-structure"
+    "machine-learning",
+    "network-analysis",
+    "cancer"
    ],
-   "journal": "Cancer informatics",
-   "doi": "10.1177/11769351261512016",
-   "pmid": "43169146",
-   "url": "https://doi.org/10.1177%2F11769351261512016",
+   "journal": "Frontiers in genetics",
+   "doi": "10.3389/fgene.2026.2045684",
+   "pmid": "43230323",
+   "url": "https://doi.org/10.3389%2Ffgene.2026.2045684",
    "evidence_level": "",
    "significance": "Low",
    "confidence": "unknown",
-   "confidence_cue": "",
+   "confidence_cue": "review",
    "year": 2026,
    "ingested_at": "2026-01-01",
    "pool": "archive",

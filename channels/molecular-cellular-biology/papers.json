@@ -1,7 +1,7 @@
 {
   "channel": "molecular-cellular-biology",
-  "generated_at": "2026-12-22T23:41:18.202804",
-  "count": 60,
+  "generated_at": "2026-12-24T23:26:41.613126",
+  "count": 59,
   "papers": [
     {
       "id": "2ea8e48f9312",
@@ -26,7 +26,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222643/"
         }
       ],
-      "summary": "This study identifies 86 WRKY transcription factor genes in the weed barnyard grass (Echinochloa crus-galli) and analyzes their evolutionary relationships and stress-responsive expression patterns using genome-wide and transcriptome data. The work provides a foundation for understanding how this stress-tolerant species regulates responses to abiotic stress.",
+      "summary": "This study identifies 86 WRKY transcription factor genes in the weed barnyard grass (Echinochloa crus-galli) and characterizes their evolutionary diversification and stress-responsive expression patterns using genome-wide and transcriptome analyses. The work provides a foundation for understanding stress-tolerance regulatory mechanisms in this highly competitive species.",
       "significance": "Low",
       "tags": [
         "genomics",
@@ -59,7 +59,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219340/"
         }
       ],
-      "summary": "This study compares how hyperthermic stress impairs bioenergetics in intact cells versus isolated mitochondria, aiming to determine whether the cellular matrix alters thermal vulnerability thresholds. The authors frame the work around establishing time-temperature thresholds for mitochondrial dysfunction and linking them to cellular viability.",
+      "summary": "This study compares how hyperthermic stress impairs bioenergetics in intact cells versus isolated mitochondria, aiming to establish time-temperature thresholds for dysfunction. The findings indicate that the cellular matrix modulates hyperthermic vulnerability, affecting both mitochondrial function and overall cellular viability.",
       "significance": "Low",
       "tags": [
         "metabolomics",
@@ -91,7 +91,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219578/"
         }
       ],
-      "summary": "This study tested whether pyruvate and succinate, metabolites that can be elevated in fermented foods and beverages, affect human SGBS preadipocyte differentiation and metabolism. Cells were exposed to these metabolites alone or in combination during differentiation, and the authors assessed lipid accumulation and expression of genes related to adipocyte differentiation and metabolic regulation. The abstract is truncated, so the specific direction and magnitude of the effects are not reported here.",
+      "summary": "This study tested whether pyruvate and succinate, metabolites elevated by fermentation in foods and beverages, affect adipocyte differentiation using human SGBS preadipocytes. Cells were exposed to these metabolites alone or in combination during differentiation, and the authors assessed lipid accumulation and expression of genes related to adipocyte differentiation and metabolic regulation. The abstract is truncated, so the specific direction and magnitude of the effects are not reported here.",
       "significance": "Low",
       "tags": [
         "metabolomics",
@@ -124,146 +124,47 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219486/"
         }
       ],
-      "summary": "This rat study examined whether continuous light exposure disrupts circadian rhythms and affects depression-like behavior and hippocampal BMAL2 (ARNTL2) gene expression. The abstract is truncated, so specific results on behavioral and expression changes are not reported here.",
+      "summary": "This study examined how continuous light exposure disrupts circadian rhythms in rats and affects depression-like behavior and hippocampal BMAL2 gene expression. The abstract describes a design with 20 adult male Wistar rats randomized to control and continuous light exposure groups, but the results are not reported in the provided text.",
       "significance": "Low",
       "tags": [
         "neuroscience",
-        "genomics"
+        "epigenomics"
       ],
       "confidence": "L2",
       "confidence_cue": "rats"
     },
     {
-      "id": "a40c03341544",
-      "title": "Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa.",
-      "abstract": "Spinosad production by Saccharopolyspora spinosa is constrained by the complex balance among cellular growth, morphological differentiation, precursor supply, and secondary metabolism. Although the ppGpp-mediated stringent response globally regulates cellular resource allocation, its engineering potential in S. spinosa remains unclear. Here, nitrogen limitation induced ppGpp accumulation and upregulated genes associated with spinosad biosynthesis, indicating the involvement of the stringent response in spinosad production. To establish a chassis suitable for dynamic regulation, atmospheric and",
-      "journal": "Synthetic and systems biotechnology",
-      "doi": "10.1016/j.synbio.2026.11.010",
-      "pmid": "43214827",
-      "first_author": "Dai Z",
-      "pub_date": "2027-06-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.010",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.010"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214827/"
-        }
-      ],
-      "summary": "This study shows that nitrogen limitation triggers ppGpp accumulation and upregulates spinosad biosynthesis genes in Saccharopolyspora spinosa, implicating the stringent response in spinosad production. The authors engineer dynamic stringent-response regulation to decouple growth from production, enabling overproduction of spinosad.",
-      "significance": "Medium",
-      "tags": [
-        "synthetic-biology",
-        "metabolomics",
-        "microbiology"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "0889846f948a",
-      "title": "DnaA‑dependent regulation of ribonucleotide reductase nrdAB links DNA replication and biofilm development in Pseudomonas aeruginosa.",
-      "abstract": "Pseudomonas aeruginosa is a highly adaptable Gram-negative opportunistic pathogen with a large genome that encodes many virulence factors and enables survival in various environments. Its metabolic flexibility, innate antibiotic resistance, and capacity to form biofilms make it a significant clinical threat, emphasizing the need to discover new molecular targets. DNA synthesis relies on ribonucleotide reductases (RNRs), essential for the de novo production of deoxyribonucleotides. Interestingly, P. aeruginosa encodes all three main RNR classes (Ia, II, and III), indicating a highly flexible an",
-      "journal": "Current research in microbial sciences",
-      "doi": "10.1016/j.crmicr.2026.100688",
-      "pmid": "43214801",
-      "first_author": "Martínez-Mateos Á",
-      "pub_date": "2027-06-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.crmicr.2026.100688",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.crmicr.2026.100688"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214801/"
-        }
-      ],
-      "summary": "This study shows that the master replication initiator DnaA regulates expression of the ribonucleotide reductase operon nrdAB in Pseudomonas aeruginosa, linking DNA replication control to biofilm development. The finding highlights a regulatory connection between deoxyribonucleotide synthesis and biofilm formation in this opportunistic pathogen, suggesting potential new molecular targets.",
-      "significance": "Medium",
-      "tags": [
-        "microbiology",
-        "genomics",
-        "gene-regulation"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "b65eaa014346",
-      "title": "ADSCs/Exos-loaded 3D-printed scaffold promotes tissue repair after spinal cord injury.",
-      "abstract": "Implanting biomaterials containing exosomes (Exos) or adipose-derived mesenchymal stem cells (ADSCs) are sidered a promising strategy for improving neurological recovery after spinal cord injury (SCI). However, clinical translation faces significant challenges. Combining ADSCs and their derived Exos (ADSCs/Exos) may offer a solution to these limitations.",
-      "journal": "Regenerative therapy",
-      "doi": "10.1016/j.reth.2026.101227",
-      "pmid": "43214716",
-      "first_author": "Liu Y",
+      "id": "cb83c800c273",
+      "title": "Dual-targeted nano delivery systems for triple-negative breast cancer therapy: Current research status and remaining challenges.",
+      "abstract": "Triple-negative breast cancer (TNBC) lacks expression of the estrogen receptor, progesterone receptor, and human epidermal growth factor receptor 2, and exhibits pronounced molecular heterogeneity. With further research into TNBC molecular subtyping, the tumor microenvironment, and cellular heterogeneity, a single target is difficult to cover the tumor cell population or to achieve the complete in vivo drug delivery process, and it is also difficult to simultaneously address consecutive delivery barriers such as blood circulation, transvascular transport, tissue penetration, cellular uptake, a",
+      "journal": "International journal of pharmaceutics: X",
+      "doi": "10.1016/j.ijpx.2026.100734",
+      "pmid": "43225563",
+      "first_author": "Yu Z",
       "pub_date": "2027-03-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.reth.2026.101227",
+      "url": "https://doi.org/10.1016%2Fj.ijpx.2026.100734",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.reth.2026.101227"
+          "url": "https://doi.org/10.1016%2Fj.ijpx.2026.100734"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214716/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225563/"
         }
       ],
-      "summary": "This study investigates a 3D-printed scaffold loaded with adipose-derived mesenchymal stem cells (ADSCs) and their exosomes as a combined strategy to promote tissue repair after spinal cord injury. The authors propose that combining ADSCs with their derived exosomes may address challenges limiting clinical translation of exosome- or cell-based biomaterial implants for neurological recovery.",
+      "summary": "This review examines dual-targeted nano delivery systems for triple-negative breast cancer, arguing that because TNBC is molecularly heterogeneous, single-target approaches cannot cover the tumor cell population or overcome sequential delivery barriers such as circulation, transvascular transport, tissue penetration, and cellular uptake. It summarizes the current research status of dual-targeting nanocarriers and outlines remaining challenges.",
       "significance": "Low",
       "tags": [
-        "synthetic-biology",
-        "neuroscience",
-        "clinical"
+        "drug-discovery",
+        "cancer",
+        "review"
       ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "0314ac895aa0",
-      "title": "From photothermal conversion to thermal-dose delivery in periodontitis: Structure-performance relationships, biological effects, and translational barriers.",
-      "abstract": "Most reviews of periodontal photothermal therapy (PTT) are organized by material class or multifunctional effects, but these frameworks do not fully resolve how biomaterial properties and periodontal-pocket conditions determine the thermal dose delivered to diseased tissues. Here, we reframe periodontal PTT as biomaterial-enabled thermal-dose delivery rather than a strategy defined mainly by photothermal conversion efficiency or peak temperature. We integrate material composition, particle structure and aggregation, surface chemistry, carrier architecture, retention, irradiation geometry, and ",
-      "journal": "Materials today. Bio",
-      "doi": "10.1016/j.mtbio.2026.103910",
-      "pmid": "43214817",
-      "first_author": "Dai X",
-      "pub_date": "2027-02-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103910",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103910"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214817/"
-        }
-      ],
-      "summary": "This review reframes periodontal photothermal therapy around the concept of biomaterial-enabled thermal-dose delivery rather than photothermal conversion efficiency or peak temperature alone. It integrates material composition, particle structure and aggregation, surface chemistry, carrier architecture, retention, and irradiation geometry to explain how biomaterial properties and periodontal-pocket conditions determine the thermal dose actually delivered to diseased tissue, and it discusses biological effects and translational barriers.",
-      "significance": "Medium",
-      "tags": [
-        "review",
-        "methodology",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
     },
     {
       "id": "10cc02c718ab",
@@ -288,7 +189,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219727/"
         }
       ],
-      "summary": "This study develops TP@MB, a tumor-microenvironment-responsive nanoplatform that loads a mitochondria-targeting photosensitizer into BSA-stabilized MnO2 nanoparticles. Under acidic, H2O2-rich conditions the platform generates oxygen and releases Mn2+, supporting photodynamic activation, and the authors show that the timing of organelle localization shapes intracellular responses to therapy. The work highlights that nanoformulation can alter a photosensitizer's intrinsic organelle affinity and thus its therapeutic efficacy.",
+      "summary": "This study developed TP@MB, a tumor-microenvironment-responsive nanoplatform that packages a mitochondria-targeting photosensitizer into BSA-stabilized MnO2 nanoparticles. Under acidic, H2O2-rich conditions the platform generates oxygen and releases Mn2+, supporting photodynamic activation, and the authors show that the timing of organelle localization shapes intracellular responses to photodynamic therapy. The work highlights that nanoformulation can alter a photosensitizer's intrinsic organelle affinity and thus its therapeutic efficacy.",
       "significance": "Medium",
       "tags": [
         "drug-discovery",
@@ -299,36 +200,70 @@
       "confidence_cue": ""
     },
     {
-      "id": "ada8e42bf1ad",
-      "title": "Simultaneous bilateral lung retransplantation with liver and kidney transplantation.",
-      "abstract": "We report simultaneous bilateral lung retransplantation with liver and kidney transplantation in a 35-year-old woman with cystic fibrosis, approximately 8 years after her first bilateral lung transplant. She had severe lung allograft dysfunction requiring venovenous extracorporeal membrane oxygenation, cirrhosis with portal-hypertensive complications, and chronic kidney disease with superimposed acute kidney injury. After multidisciplinary evaluation, transplantation proceeded in the order of lungs, liver, and kidney during a single operative session. Venoarterial extracorporeal membrane oxyge",
-      "journal": "JHLT open",
-      "doi": "10.1016/j.jhlto.2026.100750",
-      "pmid": "43201885",
-      "first_author": "Nagano T",
-      "pub_date": "2027-02-01",
+      "id": "b6b479b419c6",
+      "title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer.",
+      "abstract": "Background: Small cell lung cancer (SCLC) is an aggressive malignancy characterized by rapid progression, early metastasis, and molecular heterogeneity. Neuroendocrine (NE) and non-neuroendocrine (non-NE) SCLC subtypes differ in transcriptional programs related to Achaete-scute homolog 1 (ASCL1), Neurogenic differentiation 1 (NEUROD1), POU domain, class 2, transcription factor 3 (POU2F3), and yes-associated protein 1 (YAP1), and susceptibility to regulated cell death. The study aim was to characterize the expression patterns of thioredoxin domain-containing (TXNDC) family members in SCLC and t",
+      "journal": "Oncology research",
+      "doi": "10.32604/or.2026.082591",
+      "pmid": "43225278",
+      "first_author": "Dmitrieva AM",
+      "pub_date": "2027-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.jhlto.2026.100750",
+      "url": "https://doi.org/10.32604%2For.2026.082591",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.jhlto.2026.100750"
+          "url": "https://doi.org/10.32604%2For.2026.082591"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43201885/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225278/"
         }
       ],
-      "summary": "This case report describes a 35-year-old woman with cystic fibrosis who underwent simultaneous bilateral lung retransplantation along with liver and kidney transplantation in a single operative session, about 8 years after her initial bilateral lung transplant. She had severe lung allograft dysfunction requiring venovenous ECMO, cirrhosis with portal-hypertensive complications, and chronic kidney disease with acute kidney injury. The transplants were performed in the order of lungs, liver, and kidney, with venoarterial ECMO support.",
+      "summary": "This study characterizes the expression patterns of thioredoxin domain-containing (TXNDC) family members across small cell lung cancer subtypes, which are defined by ASCL1, NEUROD1, POU2F3, and YAP1 transcriptional programs. The work links TXNDC family expression to SCLC molecular heterogeneity and susceptibility to regulated cell death.",
       "significance": "Low",
       "tags": [
-        "clinical",
-        "methodology"
+        "cancer",
+        "transcriptomics",
+        "clinical"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
+    },
+    {
+      "id": "97022539b9eb",
+      "title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+      "abstract": "MicroRNAs (miRNAs) are small non-coding RNAs that regulate gene expression and participate in developmental processes that are frequently impaired in childhood and adolescent/young adult (AYA) cancers. The aim of this narrative review is to evaluate the biological relevance, diagnostic and prognostic utility, and therapeutic potential of miRNAs across pediatric and AYA malignancies, with particular attention to disease context and age-specific evidence. The original reference set was re-evaluated and targeted PubMed/MEDLINE searches were performed through August 2026, prioritizing pediatric an",
+      "journal": "Oncology research",
+      "doi": "10.32604/or.2026.086255",
+      "pmid": "43225264",
+      "first_author": "Synakiewicz A",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.32604%2For.2026.086255",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.32604%2For.2026.086255"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225264/"
+        }
+      ],
+      "summary": "This narrative review evaluates the biological roles of microRNAs across pediatric and adolescent/young adult (AYA) cancers, focusing on their diagnostic, prognostic, and therapeutic potential. It emphasizes disease context and age-specific evidence, drawing on a re-evaluated reference set and targeted PubMed/MEDLINE searches through August 2026.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
     },
     {
       "id": "fcfe976e1727",
@@ -358,43 +293,43 @@
       "tags": [
         "metabolomics",
         "systems-biology",
-        "cancer"
+        "development"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
     },
     {
-      "id": "d91899a6c0aa",
-      "title": "Molecular characterization of SF3B1 mutation in lung cancer.",
-      "abstract": "Splicing factor 3B subunit 1 (SF3B1), a frequently mutated spliceosome component in numerous types of human cancer, has been implicated in both hematological and solid tumors. These mutations alter RNA splicing and disrupt oncogenic signaling pathways, thereby impacting tumor progression and clinical outcomes. Despite this, the role of SF3B1 mutations in lung cancer remains poorly characterized. The present study focused on the mutational landscape, molecular features and transcriptomic signatures associated with SF3B1 mutations in lung cancer. From a cohort of 17,607 screened lung cancer samp",
-      "journal": "Oncology letters",
-      "doi": "10.3892/ol.2026.15980",
-      "pmid": "43214513",
-      "first_author": "Shan C",
+      "id": "5834d272ce57",
+      "title": "Extracellular Vesicles as Regulators of Immune Checkpoint Networks in Cancer: Beyond PD-L1.",
+      "abstract": "Overcoming primary and acquired resistance remains the biggest challenge for successful immunotherapy. To date, extracellular vesicles (EVs) have been shown to control tumor immune evasion by transferring immune-modulatory molecules between tumor, immune, and stromal cells, and by transmitting immune checkpoint signals beyond their usual cell-to-cell confines. In this review, we focus on how tumor EVs regulate checkpoint networks by directly presenting immune checkpoint proteins and by modulating immune checkpoint expression and immune cell activity. In particular, we focus on the immunosuppre",
+      "journal": "Oncology research",
+      "doi": "10.32604/or.2026.092821",
+      "pmid": "43225297",
+      "first_author": "Delrue C",
       "pub_date": "2027-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.3892%2Fol.2026.15980",
+      "url": "https://doi.org/10.32604%2For.2026.092821",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.3892%2Fol.2026.15980"
+          "url": "https://doi.org/10.32604%2For.2026.092821"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214513/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225297/"
         }
       ],
-      "summary": "This study characterizes the mutational landscape, molecular features, and transcriptomic signatures associated with SF3B1 mutations in lung cancer using a large cohort of 17,607 screened samples. The findings aim to clarify how these spliceosome mutations alter RNA splicing and impact tumor progression and clinical outcomes in lung cancer.",
+      "summary": "This review examines how tumor-derived extracellular vesicles (EVs) regulate immune checkpoint networks in cancer, extending beyond the well-studied PD-L1 axis. It describes how EVs present immune checkpoint proteins directly and modulate checkpoint expression and immune cell activity, thereby contributing to tumor immune evasion and immunotherapy resistance.",
       "significance": "Medium",
       "tags": [
+        "immunology",
         "cancer",
-        "genomics",
-        "transcriptomics"
+        "review"
       ],
-      "confidence": "L1b",
-      "confidence_cue": "cohort"
+      "confidence": "unknown",
+      "confidence_cue": ""
     },
     {
       "id": "3a9f58ff4068",
@@ -419,7 +354,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43215069/"
         }
       ],
-      "summary": "This study investigates liquiritin, a compound derived from licorice, as a potential treatment for renal cell carcinoma, the most common kidney cancer. The authors report that liquiritin suppresses renal cancer cell growth and induces apoptosis (programmed cell death), with effects linked to regulation of the PI3K/Akt/mTOR signaling pathway. The work is motivated by the limited efficacy and side effects of conventional chemotherapy for RCC.",
+      "summary": "This study investigates liquiritin, a natural compound, as a potential treatment for renal cell carcinoma (RCC), the most common kidney cancer. The authors report that liquiritin suppresses RCC cell growth and induces apoptosis, with effects attributed to regulation of the PI3K/Akt/mTOR signaling pathway. The work is motivated by the limited efficacy and side effects of conventional chemotherapy.",
       "significance": "Low",
       "tags": [
         "cancer",
@@ -452,7 +387,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222063/"
         }
       ],
-      "summary": "This study investigates how the micronutrient queuine, a microbial metabolite, affects host biology and colorectal cancer. Transcriptomic analysis of ten tissues from specific pathogen-free and germ-free mice showed that queuine supplementation broadly reprogrammed host gene expression, especially in the colon. The authors further examined queuine's potential role in CRC in the context of Limosilactobacillus reuteri.",
+      "summary": "This study investigates the micronutrient queuine, a microbial metabolite, and its effects on host biology and colorectal cancer. Transcriptomic analysis of tissues from specific pathogen-free and germ-free mice showed that queuine supplementation broadly reprogrammed host gene expression, with the strongest effects in the colon. The work links queuine and the gut bacterium Limosilactobacillus reuteri to inhibition of colorectal cancer, though the abstract is truncated and does not report the full mechanistic details.",
       "significance": "Medium",
       "tags": [
         "microbiome",
@@ -463,37 +398,335 @@
       "confidence_cue": "germ-free"
     },
     {
-      "id": "7850219b7600",
-      "title": "Investigating pancreatic β cell membrane epitopes using unbiased cell-based Fab-phage display.",
-      "abstract": "Plasma membrane proteins are key players in regulating phenotypic and functional changes in cells in response to physiological and pathological conditions. Recombinant Fab antibody-based phage display provides an unbiased affinity selection method for the identification of novel membrane epitopes in their native cellular environment. In this proof-of-concept study, we integrated unbiased cell-based Fab-phage display biopanning with bioinformatics analyses to identify and characterize Fab fragments that selectively bind to pancreatic β cells (MIN6) cultured in a high glucose concentration repli",
-      "journal": "Islets",
-      "doi": "10.1080/19382014.2026.2732527",
-      "pmid": "43202824",
-      "first_author": "Moursli Y",
-      "pub_date": "2026-12-31",
+      "id": "a86265f179b8",
+      "title": "Tetrabromobisphenol A (TBBPA) acts as a membrane-active antibacterial agent.",
+      "abstract": "Antimicrobial resistance (AMR) is a pressing global public health crisis, necessitating novel antimicrobial agents and mechanistic insights. Tetrabromobisphenol A (TBBPA), a widely used brominated flame retardant, exhibits potent activity against gram-positive bacteria, including methicillin-resistant Staphylococcus aureus (MRSA) without detectable resistance; yet its mode of action remains unclear. Using Bacillus subtilis as a model, we investigated TBBPA's antibacterial mechanism via extensive bacterial cytological profiling, fluorescence imaging, and mutant validation. We found that TBBPA c",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.00804-26",
+      "pmid": "43230976",
+      "first_author": "Ji F",
+      "pub_date": "2026-12-23",
       "source": "PubMed",
-      "url": "https://doi.org/10.1080%2F19382014.2026.2732527",
+      "url": "https://doi.org/10.1128%2Fspectrum.00804-26",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1080%2F19382014.2026.2732527"
+          "url": "https://doi.org/10.1128%2Fspectrum.00804-26"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43202824/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230976/"
         }
       ],
-      "summary": "This proof-of-concept study combines unbiased cell-based Fab-phage display biopanning with bioinformatics to identify Fab fragments that selectively bind pancreatic β cells (MIN6) cultured under high glucose conditions. The approach aims to discover novel plasma membrane epitopes in their native cellular environment, demonstrating the utility of this strategy for targeting β cell surface proteins.",
+      "summary": "This study investigates how the flame retardant TBBPA kills gram-positive bacteria, using Bacillus subtilis as a model organism. Through bacterial cytological profiling, fluorescence imaging, and mutant validation, the authors show that TBBPA acts as a membrane-active antibacterial agent. The work offers mechanistic insight into a compound with potent activity against MRSA and no detectable resistance.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "aee4375b413a",
+      "title": "IRTKS promotes Tir membrane insertion for intimate bacterial attachment and subsequent actin pedestal formation.",
+      "abstract": "Foodborne pathogen enterohemorrhagic Escherichia coli (EHEC) disrupts the intestinal brush border and produces Shiga toxins that cause bloody diarrhea and hemolytic uremic syndrome. EHEC injects transmembrane virulence factor Tir into host epithelial cells; upon insertion into the apical membrane, Tir mediates intimate bacterial attachment and drives formation of actin-rich pedestals for colonization. How Tir is inserted into host membranes remains unclear. Here, we investigated the role of apical brush border resident IRTKS, a Tir- and membrane-binding protein, in this process. Using IRTKS ga",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118508",
+      "pmid": "43231579",
+      "first_author": "Burgos-Rivera J",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118508",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118508"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231579/"
+        }
+      ],
+      "summary": "This study investigates how the enterohemorrhagic E. coli (EHEC) virulence factor Tir is inserted into host epithelial cell membranes, a step required for intimate bacterial attachment and actin pedestal formation. The authors examine the role of IRTKS, an apical brush border protein that binds both Tir and membranes, in this insertion process. The abstract is truncated, so the specific findings are not fully reported.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "host-pathogen-interaction",
+        "cell-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "06a0e399c670",
+      "title": "Bile acid metabolism and homeostasis: from signaling to therapy.",
+      "abstract": "Bile acids (BA) function as important signaling molecules. Through an integrated network of nuclear and membrane receptors, BA help regulate metabolic homeostasis, cardiovascular function, inflammatory and immune processes, neuronal function, cell proliferation, and apoptosis. The biological consequences of BA signaling are highly context-dependent and vary with BA pool composition, receptor localization, tissue and disease state, and interactions with the gut microbiota. BA are involved in cardiovascular disorders including ischemic heart disease, atherosclerosis, arrhythmia, and heart failur",
+      "journal": "Signal transduction and targeted therapy",
+      "doi": "10.1038/s41392-026-03144-y",
+      "pmid": "43228752",
+      "first_author": "Di Ciaula A",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41392-026-03144-y",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41392-026-03144-y"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228752/"
+        }
+      ],
+      "summary": "This review describes how bile acids act as signaling molecules through nuclear and membrane receptors to regulate metabolic homeostasis, cardiovascular function, inflammation, immunity, neuronal function, and cell proliferation. It emphasizes that bile acid signaling outcomes are highly context-dependent, varying with bile acid pool composition, receptor localization, tissue and disease state, and gut microbiota interactions, and links bile acids to cardiovascular disorders such as ischemic heart disease, atherosclerosis, arrhythmia, and heart failure.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "microbiome",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5c3a6b1d0750",
+      "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency.",
+      "abstract": "Persistent latent HIV reservoirs constitute a major obstacle to viral eradication, despite advances in HIV treatment. Current latency reversal agents (LRAs) exhibit limited potency and safety, underscoring the need to identify novel compounds capable of targeting latency with improved efficacy. Endophytic fungi, such as Alternaria alternata, produce structurally diverse metabolites shaped by ecological adaptation, representing a promising yet underexplored source of bioactive molecules. Integrating computational approaches provides a cost-effective framework for predicting bioactivity, uncover",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015034",
+      "pmid": "43227204",
+      "first_author": "Anyaneji UJ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227204/"
+        }
+      ],
+      "summary": "This study combines network pharmacology with a transcriptomic meta-analysis to identify metabolites from the endophytic fungus Alternaria alternata and their predicted human host targets that may be relevant to reversing HIV latency. The work proposes a computational, cost-effective framework for prioritizing fungal natural products as candidate latency reversal agents.",
       "significance": "Low",
       "tags": [
-        "proteomics",
-        "methodology",
-        "tool"
+        "network-analysis",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "f328917103bc",
+      "title": "Gene regulatory networks define human airway epithelial cell types and their distinct responses to type I interferon.",
+      "abstract": "The human airway epithelium (HAE) is composed of diverse cell types that coordinate essential functions and host defenses. Among these defenses, interferons (IFNs) are central to activating antiviral programs. At single-cell resolution, we characterized the transcriptomes and accessible chromatin landscapes of HAE cell types, at baseline and following IFNβ stimulation. Analysis of the IFN response identified a shared transcriptional program across HAE cell types, and an expanded set of interferon-responsive genes exhibiting cell type-associated expression patterns. The scRNA-seq and snATAC-seq",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118487",
+      "pmid": "43227081",
+      "first_author": "Bejjani AT",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118487",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118487"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227081/"
+        }
+      ],
+      "summary": "This study profiles the transcriptomes and accessible chromatin landscapes of human airway epithelial cell types at single-cell resolution, both at baseline and after IFNβ stimulation. It identifies a shared interferon-response program across cell types alongside an expanded set of interferon-responsive genes with cell-type-specific expression patterns. The work links gene regulatory networks to the distinct cell types and their differential responses to type I interferon.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "epigenomics",
+        "single-cell"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0c7272c0bb2c",
+      "title": "Preferential formation of NUP98::KDM5A condensates at specific H3K4me3-rich loci drives leukemogenic gene expression.",
+      "abstract": "Chromosomal translocations involving NUP98 generate fusion proteins that alter gene expression programs, yet the fundamental principles governing their gene targeting and condensate behavior remain poorly understood. Using NUP98::KDM5A as a model, we integrate cellular imaging in model human cell lines, in vitro reconstitution, and genomic analyses to dissect how chromatin engagement shapes condensate formation. We find that NUP98::KDM5A forms sub-diffraction-limited, gel-like condensates whose assembly is potentiated by binding to H3K4me3. This interaction creates a quantitative targeting mec",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.111922",
+      "pmid": "43226266",
+      "first_author": "Berrocal A",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.111922",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.111922"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226266/"
+        }
+      ],
+      "summary": "The study shows that the leukemogenic fusion protein NUP98::KDM5A forms gel-like, sub-diffraction-limited condensates whose assembly is enhanced by binding to H3K4me3-marked chromatin. This interaction establishes a quantitative mechanism that preferentially targets the fusion protein to specific H3K4me3-rich genomic loci, driving leukemogenic gene expression programs.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "cancer",
+        "genomics"
       ],
       "confidence": "L1a",
-      "confidence_cue": "recombinant"
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "b21e0bba834b",
+      "title": "Reciprocal ZEB1-FGFR3 regulation controls skeletal development.",
+      "abstract": "Mesenchymal stem cell (MSC) lineage commitment during bone development is orchestrated by specific transcriptional factors, but the molecular drivers remain elusive. Here, we identified the zinc-finger transcription factor ZEB1 as a pivotal regulator of early skeletogenesis in perichondrial stem cells. Conditional deletion of Zeb1 in Prx1+ mesenchymal cells resulted in severe chondrodysplasia, characterized by impaired MSC proliferation and defective chondrogenic capacity, whereas osteogenic function was only minimally affected. Transcriptional profiling of Zeb1-deleted MSCs identified Fgfr3, ",
+      "journal": "JCI insight",
+      "doi": "10.1172/jci.insight.207846",
+      "pmid": "43226129",
+      "first_author": "Zang CZ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2Fjci.insight.207846",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2Fjci.insight.207846"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226129/"
+        }
+      ],
+      "summary": "This study identifies the transcription factor ZEB1 as a key regulator of early skeletal development in perichondrial stem cells. Deleting Zeb1 in Prx1+ mesenchymal cells caused severe chondrodysplasia with impaired MSC proliferation and chondrogenic capacity, while osteogenic function was largely unaffected. Transcriptional profiling linked ZEB1 to FGFR3, revealing a reciprocal regulatory relationship controlling skeletal development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "transcriptomics",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f433a136b9a",
+      "title": "Comment on 'A membrane-disruptive action of VBIT-4 challenges its role as a widely used VDAC1 oligomerization inhibitor'.",
+      "abstract": "In a recent eLife article Ravishankar and colleagues reported that VBIT-4 partitions into lipid bilayers, alter membrane permeability, does not measurably affect VDAC1 clustering or channel properties under the conditions tested, and causes VDAC1-independent cytotoxicity (Ravishankar et al., 2026). They therefore conclude that VBIT-4 acts primarily as a membrane-active compound rather than as an inhibitor of VDAC1 oligomerization. However, their study does not directly test whether VBIT-4 inhibits stress-induced VDAC1 oligomerization in intact cells-the mechanism for which VBIT-4 was developed",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.113529",
+      "pmid": "43227022",
+      "first_author": "Shoshan-Barmatz V",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.113529",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.113529"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227022/"
+        }
+      ],
+      "summary": "This comment critiques a recent eLife study that reported VBIT-4 acts as a membrane-disrupting compound rather than a VDAC1 oligomerization inhibitor. The authors argue that the original study did not directly test whether VBIT-4 inhibits stress-induced VDAC1 oligomerization in intact cells, which is the mechanism for which the compound was developed.",
+      "significance": "Low",
+      "tags": [
+        "structural-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3d9c746b3315",
+      "title": "Hypoxia-inducible factor-1α stabilization activates antimicrobial peptide expression and prevents bacterial lung infections.",
+      "abstract": "The lung epithelium constitutes the first line of defense against respiratory infections. We previously reported that treatment with aerosolized phosphorothioate oligodeoxynucleotides (ODN) protects mice against Pseudomonas pneumonia. Phosphorothioate ODN binds the mitochondrial protein voltage-dependent anion channel 1, blocks mitochondrial nucleotide transition, differentially modulates electron transport chain complex activities, increases mitochondrial membrane potential, and leads to the formation of mitochondrial reactive oxygen species (mtROS). Whether ODN-induced metabolic changes dire",
+      "journal": "JCI insight",
+      "doi": "10.1172/jci.insight.209424",
+      "pmid": "43226125",
+      "first_author": "Wang Y",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2Fjci.insight.209424",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2Fjci.insight.209424"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226125/"
+        }
+      ],
+      "summary": "This study shows that aerosolized phosphorothioate oligodeoxynucleotides (ODN) protect mice against Pseudomonas pneumonia by binding mitochondrial VDAC1, altering electron transport chain activity, and increasing mitochondrial reactive oxygen species. These metabolic changes stabilize hypoxia-inducible factor-1α (HIF-1α), which activates antimicrobial peptide expression in the lung epithelium and prevents bacterial lung infection.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "metabolomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "2f7caa379252",
+      "title": "Programmable MYB Hubs: Engineering Drivers of Plant Adaptability.",
+      "abstract": "MYB transcription factors are master regulators of plant metabolism and development. Emerging evidence now redefines them as central processing hubs that integrate environmental, hormonal, and developmental signals into coherent adaptive responses. Systems-level analyses reveal their topological prominence within gene regulatory networks, while evolutionary studies show that lineage-specific expansions, particularly of the R2R3-MYB subfamily under positive selection, have furnished plants with versatile adaptation toolkits. This integrative capacity is rooted in a modular protein architecture ",
+      "journal": "Plant communications",
+      "doi": "10.1016/j.xplc.2026.102263",
+      "pmid": "43224913",
+      "first_author": "Xiao L",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xplc.2026.102263",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xplc.2026.102263"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224913/"
+        }
+      ],
+      "summary": "This review redefines MYB transcription factors as central processing hubs that integrate environmental, hormonal, and developmental signals into coherent adaptive responses in plants. Systems-level analyses show their topological prominence in gene regulatory networks, and evolutionary studies reveal lineage-specific expansions of the R2R3-MYB subfamily under positive selection that provide versatile adaptation toolkits. This integrative capacity is rooted in a modular protein architecture.",
+      "significance": "Medium",
+      "tags": [
+        "plants",
+        "systems-biology",
+        "network-analysis",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
     },
     {
       "id": "e3f92d415b8d",
@@ -518,7 +751,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222409/"
         }
       ],
-      "summary": "Using CUT&RUN sequencing in patient-derived APC-mutant colorectal cancer organoids, the authors mapped tumor-specific β-catenin binding and identified two groups of direct Wnt target genes, distinguished by H3K4me3 marks. Among these, PTK7 was identified as a direct β-catenin target gene, highlighting a potential novel therapeutic target in mutant APC-driven CRC.",
+      "summary": "Using CUT&RUN sequencing in patient-derived APC-mutant colorectal cancer organoids, the authors mapped tumor-specific β-catenin binding and identified two classes of direct Wnt target genes, distinguished by the presence or absence of H3K4me3 marks. Among these, PTK7 was identified as a direct β-catenin target gene, nominating it as a potential therapeutic target in Wnt-driven CRC.",
       "significance": "Medium",
       "tags": [
         "genomics",
@@ -527,6 +760,138 @@
       ],
       "confidence": "L1a",
       "confidence_cue": "organoids"
+    },
+    {
+      "id": "1014aedf088f",
+      "title": "Protein kinase CK2 (casein kinase-2): structure, mechanism of action, biology, diseases and therapeutic targets.",
+      "abstract": "Casein kinase 2 (CK2) is a constitutively active, ubiquitously expressed serine/threonine kinase that regulates diverse physiological and pathological processes. Unlike conventional kinases, CK2 lacks activation-loop phosphorylation and second-messenger control, and its activity is governed by subunit composition, substrate availability, post-translational modifications, and subcellular localization. These features enable CK2 to phosphorylate hundreds of substrates that control the cell cycle, survival, transcription, metabolism, and DNA repair. Drawing on more than seven decades of research, ",
+      "journal": "Molecular biomedicine",
+      "doi": "10.1186/s43556-026-00705-z",
+      "pmid": "43222164",
+      "first_author": "Hu X",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs43556-026-00705-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs43556-026-00705-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222164/"
+        }
+      ],
+      "summary": "This review synthesizes over seven decades of research on protein kinase CK2, a constitutively active serine/threonine kinase that lacks conventional activation-loop phosphorylation and second-messenger control. It describes how CK2 activity is governed by subunit composition, substrate availability, post-translational modifications, and subcellular localization, enabling it to phosphorylate hundreds of substrates involved in cell cycle, survival, transcription, metabolism, and DNA repair. The review also covers CK2 biology, its roles in disease, and its potential as a therapeutic target.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "structural-biology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bd9e7f909227",
+      "title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
+      "abstract": "Inferring gene regulatory networks (GRNs) is fundamental for elucidating cellular regulatory mechanisms and functional states. Existing approaches often overlook the directional nature of regulatory interactions and have limited ability to capture local structural motifs, constraining their performance in complex cellular contexts.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag951",
+      "pmid": "43221849",
+      "first_author": "Zhou J",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag951",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag951"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43221849/"
+        }
+      ],
+      "summary": "MechaGRN is a mechanism-guided directional graph network designed to infer gene regulatory networks while explicitly modeling the directional nature of regulatory interactions and capturing local structural motifs. The authors argue that existing GRN inference methods overlook directionality and local motif structure, limiting performance in complex cellular contexts.",
+      "significance": "Medium",
+      "tags": [
+        "network-analysis",
+        "genomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c73ad2bfbfae",
+      "title": "Serine restriction activates GCN2-ORP8 signaling to promote peroxisome-lipid droplet contact in liver cancer.",
+      "abstract": "Serine is essential for tumor progression, and its restriction represents a potential therapeutic strategy. Tumor cells adapt to serine restriction through distinct mechanisms. Inter-organelle communication is essential for cell function, as it regulates processes from lipid metabolism to cell death. However, the effect of inter-organelle communication on liver cancer cells adapting to serine restriction has not been well studied. Here, we demonstrate that serine starvation promotes peroxisome (PEX)-lipid droplet (LD) contact formation to enhance peroxisomal fatty acid oxidation, supporting li",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118504",
+      "pmid": "43227082",
+      "first_author": "Feng Y",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118504",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118504"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227082/"
+        }
+      ],
+      "summary": "This study shows that when liver cancer cells are deprived of serine, they activate a GCN2-ORP8 signaling pathway that increases physical contact between peroxisomes and lipid droplets. This enhanced inter-organelle contact boosts peroxisomal fatty acid oxidation, helping the tumor cells survive serine restriction. The findings reveal an adaptive mechanism linking nutrient stress sensing to organelle communication in liver cancer.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "metabolomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f2f6f5366eea",
+      "title": "Epstein-Barr virus driven hematologic malignancies: from molecular pathogenesis to precision therapeutics.",
+      "abstract": "Epstein-Barr virus (EBV), the first human oncogenic virus to be identified, plays a highly heterogeneous and multifaceted role in the evolution of hematologic malignancies. Systematic integration of current evidence indicates that the pathogenic paradigm of EBV has transcended the canonical latent membrane protein-driven model to encompass a multidimensional regulatory landscape involving N6-methyladenosine (m6A) RNA modification, RNA G-quadruplex (rG4) structures, and extensive non-coding RNA networks. These regulatory programs exhibit pronounced lineage- and tissue-specific features across E",
+      "journal": "Biomarker research",
+      "doi": "10.1186/s40364-026-01063-2",
+      "pmid": "43224574",
+      "first_author": "Wang X",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs40364-026-01063-2",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs40364-026-01063-2"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224574/"
+        }
+      ],
+      "summary": "This review synthesizes evidence on how Epstein-Barr virus (EBV) drives hematologic malignancies, arguing that the field has moved beyond the classic latent membrane protein model to a broader regulatory landscape. It highlights roles for m6A RNA modification, RNA G-quadruplex structures, and non-coding RNA networks, noting these programs are lineage- and tissue-specific. The review also covers precision therapeutic implications.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "epigenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
     },
     {
       "id": "5207a246c52e",
@@ -562,37 +927,37 @@
       "confidence_cue": "docking"
     },
     {
-      "id": "cec236983d84",
-      "title": "Thermoregulation network governing virulence of the human fungal pathogen Cryptococcus neoformans.",
-      "abstract": "Cryptococcus neoformans is an environmental fungal pathogen that causes meningoencephalitis in humans, requiring thermal adaptation to human body temperature. We employed several orthogonal complementary approaches to elucidate molecular mechanisms of calcineurin signaling, which is essential for thermotolerance of many fungal species, thereby delineating the underlying thermoregulatory network. First, genetic suppressors for loss of calcineurin activity identified mutations in the kinase Yak1 as the primary suppression mechanism. Second, the development and utilization of the proximity labeli",
-      "journal": "The EMBO journal",
-      "doi": "10.1038/s44318-026-01002-9",
-      "pmid": "43218632",
-      "first_author": "Yadav V",
+      "id": "374ff41a832b",
+      "title": "Spectroscopic Tracking of Drug Resistance in a Clinical Isolate of Candida tropicalis: Cellular Remodeling under Ceragenin Exposure.",
+      "abstract": "The increasing prevalence of antifungal resistance among clinically relevant fungal pathogens highlights the need for novel therapeutics and analytical approaches capable of resolving complex cellular adaptation mechanisms. Here, we integrate Raman and FT-IR spectroscopy with targeted LC-MS/MS analysis of ergosterol to investigate whole-cell responses of a clinical isolate of Candida tropicalis to two structurally related ceragenins, CSA-13 and CSA-131. Although differing only in hydrophobic chain length, the compounds induced markedly different biochemical responses under the tested condition",
+      "journal": "Analytical chemistry",
+      "doi": "10.1021/acs.analchem.6c04701",
+      "pmid": "43217741",
+      "first_author": "Bednarczyk Z",
       "pub_date": "2026-12-20",
       "source": "PubMed",
-      "url": "https://doi.org/10.1038%2Fs44318-026-01002-9",
+      "url": "https://doi.org/10.1021%2Facs.analchem.6c04701",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1038%2Fs44318-026-01002-9"
+          "url": "https://doi.org/10.1021%2Facs.analchem.6c04701"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43218632/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217741/"
         }
       ],
-      "summary": "This study dissects the calcineurin signaling network that enables the human fungal pathogen Cryptococcus neoformans to tolerate human body temperature and cause disease. Using genetic suppressor screens and proximity labeling, the authors identify the kinase Yak1 as a key mediator whose mutation suppresses loss of calcineurin activity, helping map the thermoregulatory network underlying virulence.",
+      "summary": "This study used Raman and FT-IR spectroscopy combined with targeted LC-MS/MS ergosterol analysis to profile whole-cell biochemical responses of a clinical Candida tropicalis isolate exposed to two structurally related ceragenins (CSA-13 and CSA-131). Despite differing only in hydrophobic chain length, the two compounds induced markedly different biochemical responses, revealing distinct cellular remodeling patterns associated with antifungal exposure.",
       "significance": "Medium",
       "tags": [
+        "metabolomics",
         "microbiology",
-        "network-analysis",
         "methodology"
       ],
-      "confidence": "unknown",
-      "confidence_cue": ""
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
     },
     {
       "id": "ce3bff85388a",
@@ -617,7 +982,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43216799/"
         }
       ],
-      "summary": "This narrative review examines corneal edema, a condition where fluid accumulates in the corneal stroma faster than the endothelium can remove it, across diverse causes such as Fuchs endothelial corneal dystrophy, keratitis, surgical trauma, and graft failure. It highlights that while the clinical endpoint is shared, the underlying pathophysiology, imaging signatures, natural history, and management strategies differ by disease category, and notes that corneal edema remains a leading indication for corneal transplantation.",
+      "summary": "This narrative review examines corneal edema, a condition where fluid accumulates in the corneal stroma faster than the endothelium can remove it, across diverse causes such as Fuchs endothelial corneal dystrophy, keratitis, surgical trauma, and graft failure. The authors emphasize that despite a shared clinical endpoint, the underlying pathophysiology, imaging signatures, natural history, and management strategies differ by disease category, and they outline the relevant cellular and biophysical mechanisms.",
       "significance": "Low",
       "tags": [
         "review",
@@ -627,37 +992,70 @@
       "confidence_cue": "review"
     },
     {
-      "id": "4102f8a3617a",
-      "title": "A MaWRKY72-Centred Regulatory Module Coordinates Plant Height and Fusarium Wilt Resistance in Banana.",
-      "abstract": "Balancing plant growth and defence against pathogens is a critical challenge in crop improvement, yet the underlying molecular mechanisms remain largely elusive. Here, we combined genome-wide association analysis with transcriptomic profiling to identify MaWRKY72, a WRKY transcription factor that regulates plant height and Fusarium wilt resistance in banana. Overexpression of MaWRKY72 conferred dwarfism by restricting longitudinal cell elongation in the pseudostem. Transcriptome analysis revealed that MaWRKY72 overexpression was accompanied by the downregulation of cytoskeleton- and microtubul",
-      "journal": "Plant biotechnology journal",
-      "doi": "10.1111/pbi.70810",
-      "pmid": "43212377",
-      "first_author": "Yan L",
+      "id": "6af20c47d739",
+      "title": "VEXAS syndrome: from molecular pathogenesis to an evolving therapeutic landscape.",
+      "abstract": "VEXAS syndrome is an acquired autoinflammatory disease caused by somatic UBA1 mutations in haematopoietic stem cells. Most patients require prolonged glucocorticoid therapy and face substantial morbidity and mortality. Current anti-inflammatory treatments can improve clinical manifestations but have not been shown to reduce the mutant clone. Allogeneic haematopoietic stem cell transplantation can achieve clinical remission and clonal clearance and remains the only potentially curative intervention, making selective depletion of UBA1-mutant haematopoiesis a major unmet need. Mechanistic studies",
+      "journal": "Inflammation and regeneration",
+      "doi": "10.1186/s41232-026-00455-z",
+      "pmid": "43229356",
+      "first_author": "Higashitani K",
       "pub_date": "2026-12-18",
       "source": "PubMed",
-      "url": "https://doi.org/10.1111%2Fpbi.70810",
+      "url": "https://doi.org/10.1186%2Fs41232-026-00455-z",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1111%2Fpbi.70810"
+          "url": "https://doi.org/10.1186%2Fs41232-026-00455-z"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43212377/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229356/"
         }
       ],
-      "summary": "Using genome-wide association analysis combined with transcriptomic profiling, this study identifies MaWRKY72, a WRKY transcription factor that regulates both plant height and Fusarium wilt resistance in banana. Overexpression of MaWRKY72 caused dwarfism by restricting longitudinal cell elongation in the pseudostem, and transcriptome analysis showed accompanying downregulation of cytoskeleton- and microtubule-related genes. The work reveals a regulatory module that coordinates growth and defence, addressing a key trade-off in crop improvement.",
+      "summary": "This review covers VEXAS syndrome, an acquired autoinflammatory disease driven by somatic UBA1 mutations in haematopoietic stem cells, which typically requires prolonged glucocorticoid therapy and carries high morbidity and mortality. It notes that current anti-inflammatory treatments improve symptoms but do not reduce the mutant clone, while allogeneic haematopoietic stem cell transplantation remains the only potentially curative option, highlighting selective depletion of UBA1-mutant haematopoiesis as a major unmet need.",
       "significance": "Medium",
       "tags": [
-        "plants",
-        "transcriptomics",
-        "population-genetics"
+        "clinical",
+        "genomics",
+        "review"
       ],
-      "confidence": "L1b",
-      "confidence_cue": "genome-wide association"
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1b04adb0a932",
+      "title": "PERK-dependent downregulation of TRAIL-R4 shapes unfolded protein response signalling and stress adaptation in cancer cells.",
+      "abstract": "Accumulation of misfolded proteins in the endoplasmic reticulum (ER) activates the unfolded protein response (UPR), an adaptive signalling network that restores proteostasis and determines cell fate under ER-stress. While unresolved ER-stress normally promotes apoptosis, this response is often altered in cancer cells. Although TRAIL receptor 2 (TRAIL-R2) is a well-established mediator of ER stress-induced apoptosis, with TRAIL-R1 potentially also contributing, the regulation and function of the anti-apoptotic receptor TRAIL-R4 during the UPR remain largely unknown.Here, we investigated the reg",
+      "journal": "Cell communication and signaling : CCS",
+      "doi": "10.1186/s12964-026-03450-6",
+      "pmid": "43224425",
+      "first_author": "Hocher F",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12964-026-03450-6",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12964-026-03450-6"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224425/"
+        }
+      ],
+      "summary": "This study examines how the anti-apoptotic TRAIL receptor TRAIL-R4 is regulated during the unfolded protein response (UPR) in cancer cells. The authors report that the ER-stress sensor PERK mediates downregulation of TRAIL-R4, which shapes UPR signalling and stress adaptation. The findings suggest TRAIL-R4 modulation contributes to how cancer cells alter ER-stress-induced apoptosis.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "systems-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
     },
     {
       "id": "4070823e1156",
@@ -682,7 +1080,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211998/"
         }
       ],
-      "summary": "This paper reviews cell-based drug delivery systems, in which cells are genetically modified, surface-engineered, or loaded with payloads for targeted therapy across cancer, cardiovascular disease, anti-infective treatment, and vaccines. Examples include mesenchymal stromal cells loaded with paclitaxel for personalized cancer treatment and red blood cells engineered with contrast agents for clinical diagnostics. The abstract is truncated and does not report specific new findings.",
+      "summary": "This paper reviews cell-based drug delivery systems, in which cells are genetically modified, surface-engineered, or loaded with payloads for targeted therapy across cancer, cardiovascular disease, anti-infective treatment, and vaccines. Examples cited include mesenchymal stromal cells loaded with paclitaxel for personalized cancer treatment and red blood cells engineered with contrast agents for clinical diagnostics. The abstract is truncated and does not report specific new findings.",
       "significance": "Low",
       "tags": [
         "drug-discovery",
@@ -715,11 +1113,11 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211166/"
         }
       ],
-      "summary": "This study engineers analogs of the antimicrobial peptide Buforin-II through proline substitution, terminal segment deletion/substitution, and poly-glycine replacement to probe how sequence changes affect activity. PCA-substituted analogs retained the parent peptide's structure, activity, and intracellular mode of action by preserving the backbone kink needed for cellular transfection, while two C-terminal-containing analogs showed improved activity linked to enhanced charge. The work demonstrates that antimicrobial activity can be retained or improved via sequence modifications that switch or preserve the mode of action.",
+      "summary": "Researchers created analogs of the antimicrobial peptide Buforin-II by modifying its sequence through proline substitution, terminal segment deletion/substitution, and poly-glycine replacement. Analogs with PCA substitutions retained the peptide's structure, activity, and intracellular mode of action by preserving the backbone kink, while two C-terminal-containing analogs showed improved activity due to enhanced charge. The work demonstrates that antimicrobial activity can be retained or improved through sequence modifications that switch or preserve the mode of action.",
       "significance": "Medium",
       "tags": [
         "drug-discovery",
-        "protein-structure",
+        "structural-biology",
         "methodology"
       ],
       "confidence": "unknown",
@@ -748,12 +1146,45 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43210891/"
         }
       ],
-      "summary": "This study shows that peroxisomes form membrane contact sites with the Golgi apparatus in Drosophila insulin-producing cells, and that this peroxisome-Golgi interplay is required for the secretion of insulin-like peptides. The findings link peroxisomal function to neuropeptide/insulin secretion, extending prior observations that impaired peroxisomal metabolism disrupts Golgi-derived dense-core vesicle secretion.",
+      "summary": "This study shows that peroxisomes physically interact with the Golgi apparatus in Drosophila insulin-producing cells, revealing a role for peroxisome-Golgi membrane contact sites in the secretion of insulin-like peptides. The findings link peroxisomal function to neuropeptide secretion, offering insight into how impaired peroxisomal metabolism may contribute to defective insulin release.",
       "significance": "Medium",
       "tags": [
-        "microbiology",
         "cell-biology",
-        "metabolomics"
+        "metabolomics",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bee941db9064",
+      "title": "Spatiotemporal transcriptomic niches of complement pathway and serine protease inhibitor activation in aging and infection.",
+      "abstract": "Aging is a multifactorial and complex physiological process, affecting every organ with characteristic manifestations. Recent reports suggest that severe post-infection syndromes can partially accelerate aging. However, the underlying gene-encoded regulatory interplay, whether being shared or distinct between aging and infection biology is poorly understood.",
+      "journal": "Genome biology",
+      "doi": "10.1186/s13059-026-04385-4",
+      "pmid": "43224467",
+      "first_author": "Kern F",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13059-026-04385-4",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13059-026-04385-4"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224467/"
+        }
+      ],
+      "summary": "This study uses spatiotemporal transcriptomics to map niches of complement pathway and serine protease inhibitor activation during aging and infection, aiming to clarify whether the gene regulatory programs underlying these two processes are shared or distinct. The abstract frames the work around the poorly understood interplay between aging biology and severe post-infection syndromes, which may accelerate aging.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "spatial-omics",
+        "aging"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -781,7 +1212,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223075/"
         }
       ],
-      "summary": "This study examines sex-dimorphic endoplasmic reticulum (ER) stress dynamics during late gonadal development in E18.5 chicken embryos using transcriptomics, TEM, and molecular biology, plus in vitro and in vivo functional models. The findings associate ER stress with ovarian development and the maintenance of female gonadal differentiation.",
+      "summary": "This study examines sex-dimorphic endoplasmic reticulum (ER) stress dynamics during late gonadal development in E18.5 chicken embryos using transcriptomics, electron microscopy, and molecular biology. The authors also built in vitro primary gonadal somatic cell culture and in vivo injection models to test function, finding that ER stress is associated with ovarian development and maintenance of female gonadal differentiation.",
       "significance": "Medium",
       "tags": [
         "transcriptomics",
@@ -790,72 +1221,6 @@
       ],
       "confidence": "L2",
       "confidence_cue": "in vivo"
-    },
-    {
-      "id": "f4f375e6c060",
-      "title": "New insights into signal peptide-dependent secretion dynamics in genome-reduced Bacillus subtilis by absolute proteome quantification - The Tortoise and the Hare.",
-      "abstract": "Bacillus subtilis is widely used for recombinant protein production owing to its extensive genetic toolbox and exceptional secretion capabilities. Genome-reduced derivatives, such as B. subtilis IIG-Bs27-47-24 (midiBacillus, 31.15% genome reduction), have shown promise for recombinant expression of complex proteins, yet the impact of large-scale genome reduction on cellular physiology and protein trafficking remains poorly understood. The present study investigated the proteome-wide adaptations of midiBacillus strains secreting Gaussia princeps luciferase (GLuc; a protein with five disulfide b",
-      "journal": "New biotechnology",
-      "doi": "10.1016/j.nbt.2026.12.006",
-      "pmid": "43205539",
-      "first_author": "Ferrero-Bordera B",
-      "pub_date": "2026-12-17",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.nbt.2026.12.006",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.nbt.2026.12.006"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43205539/"
-        }
-      ],
-      "summary": "This study uses absolute proteome quantification to examine how large-scale genome reduction (31.15% in midiBacillus strains) affects protein trafficking and secretion dynamics in Bacillus subtilis producing Gaussia princeps luciferase. The work reveals proteome-wide adaptations in signal peptide-dependent secretion, comparing secretion behavior between genome-reduced and wild-type strains.",
-      "significance": "Medium",
-      "tags": [
-        "proteomics",
-        "microbiology",
-        "synthetic-biology"
-      ],
-      "confidence": "L1a",
-      "confidence_cue": "recombinant"
-    },
-    {
-      "id": "185e47ac0498",
-      "title": "ER-associated degradation initiates by retrotranslocation from the ER-derived quality control compartment.",
-      "abstract": "Misfolded proteins are eliminated from the endoplasmic reticulum (ER) by ER-associated degradation (ERAD), requiring ER exit and delivery to cytosolic proteasomes via the key retrotranslocation step. Conventional assays detect fully extracted substrates, overlooking early initiation events. Here, we use an Escherichia coli-derived biotin acceptor peptide (BAP)-biotin ligase BirA system to detect ERAD substrates upon cytosolic exposure. Using the model ERAD substrate H2a, we show that cytosolic BirA selectively biotinylates luminal BAP tags during early cytosolic exposure, enabling detection of",
-      "journal": "Cell reports",
-      "doi": "10.1016/j.celrep.2026.118511",
-      "pmid": "43204214",
-      "first_author": "Patel C",
-      "pub_date": "2026-12-17",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118511",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118511"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43204214/"
-        }
-      ],
-      "summary": "This study introduces a biotin ligase-based assay to detect ERAD substrates at the moment they become exposed to the cytosol, rather than only after full extraction. Using the model substrate H2a, the authors show that cytosolic BirA selectively biotinylates luminal BAP tags during early cytosolic exposure, revealing that retrotranslocation initiates from an ER-derived quality control compartment.",
-      "significance": "Medium",
-      "tags": [
-        "methodology",
-        "proteomics",
-        "protein-structure"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
     },
     {
       "id": "66d55d7ecd78",
@@ -880,7 +1245,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43211632/"
         }
       ],
-      "summary": "This study shows that membrane viscosity and the length of membrane-to-cortex attachment (MCA) proteins are key parameters governing the mechanochemical state of the cell periphery. By combining computational modeling, in vitro experiments, and live-cell work, the authors demonstrate that caging or altering these MCA proteins can trigger symmetry breaking in cells. The findings reveal how the physical properties of the membrane-cortex linkage regulate cortical dynamics and cell shape changes.",
+      "summary": "This study combines computational modeling, in vitro, and cellular experiments to show that membrane viscosity and the length of membrane-to-cortex attachment (MCA) proteins are key parameters governing cortical mechanics. Altering these parameters—specifically caging MCA proteins—can trigger symmetry breaking in cells, revealing how the physical properties of the cell periphery regulate shape change and migration.",
       "significance": "High",
       "tags": [
         "systems-biology",
@@ -889,72 +1254,6 @@
       ],
       "confidence": "L1a",
       "confidence_cue": "in vitro"
-    },
-    {
-      "id": "64543d73b43c",
-      "title": "Emodin attenuates ferroptosis-associated injury induced by Fusobacterium necrophorum leukotoxin in bovine interdigital skin: Implications for bovine foot rot.",
-      "abstract": "Bovine foot rot causes destructive lesions of interdigital tissues, but the direct effects of Fusobacterium necrophorum (Fnn) leukotoxin on resident skin cells remain poorly understood.To characterize ferroptosis-associated injury and accompanying mitochondrial alterations induced by a recombinant Fusobacterium necrophorum (Fnn) LktA fragment in bovine interdigital skin fibroblasts and to evaluate the protective effects of emodin in fibroblast and interdigital skin explant models.",
-      "journal": "Animal bioscience",
-      "doi": "10.5713/ab.260887",
-      "pmid": "43207239",
-      "first_author": "Liu M",
-      "pub_date": "2026-12-16",
-      "source": "PubMed",
-      "url": "https://doi.org/10.5713%2Fab.260887",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.5713%2Fab.260887"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43207239/"
-        }
-      ],
-      "summary": "This study characterizes ferroptosis-associated injury and mitochondrial alterations caused by a recombinant Fusobacterium necrophorum leukotoxin (LktA) fragment in bovine interdigital skin fibroblasts, and evaluates whether emodin protects against this damage in fibroblast and skin explant models. The work links leukotoxin exposure to ferroptotic cell death pathways relevant to bovine foot rot pathology.",
-      "significance": "Low",
-      "tags": [
-        "microbiology",
-        "clinical",
-        "methodology"
-      ],
-      "confidence": "L1a",
-      "confidence_cue": "recombinant"
-    },
-    {
-      "id": "8415cd689a59",
-      "title": "Impaired mitochondrial tRNA processing reprograms cellular homeostasis via integrated stress and quality control pathways.",
-      "abstract": "Mitochondrial tRNA processing defects cause human disease, yet how defective RNA maturation disrupts organellar and cellular ho meostasis remains unresolved. Here, we investigate the hypertension-associated homoplasmic m.4401 A > G mutation, which impairs RNase P-dependent mt-tRNA processing and translation. Mutant cybrids exhibit impaired assembly and activity of oxidative phosphorylation complexes I, IV, and V, reduced mitochondrial membrane potential, and elevated reactive oxygen species. These abnormalities accompany mitochondrial fragmentation, increased MFF and FIS1, reduced mitofusins, ",
-      "journal": "Communications biology",
-      "doi": "10.1038/s42003-026-11462-8",
-      "pmid": "43206506",
-      "first_author": "Li X",
-      "pub_date": "2026-12-16",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1038%2Fs42003-026-11462-8",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1038%2Fs42003-026-11462-8"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43206506/"
-        }
-      ],
-      "summary": "This study examines the hypertension-associated homoplasmic m.4401 A>G mitochondrial mutation, which impairs RNase P-dependent mt-tRNA processing and translation. Mutant cybrids show defective assembly and activity of oxidative phosphorylation complexes I, IV, and V, reduced mitochondrial membrane potential, elevated reactive oxygen species, mitochondrial fragmentation, and altered fission/fusion protein levels. The work links defective mitochondrial RNA maturation to reprogrammed cellular homeostasis via integrated stress and quality control pathways.",
-      "significance": "Medium",
-      "tags": [
-        "mitochondria",
-        "transcriptomics",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
     },
     {
       "id": "210e595e5965",
@@ -979,7 +1278,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43223006/"
         }
       ],
-      "summary": "This scoping review examines how functional single-nucleotide variants in the NFE2L2 gene, which encodes the antioxidant-regulating transcription factor NRF2, may influence individual susceptibility to and progression of non-communicable diseases. The authors frame oxidative stress as a shared adverse outcome pathway across NCDs and consider how NFE2L2 variants could alter NRF2 expression and activity.",
+      "summary": "This scoping review examines how functional single-nucleotide variants in the NFE2L2 gene, which encodes the antioxidant transcription factor NRF2, may influence individual susceptibility to and progression of non-communicable diseases. The authors frame oxidative stress as a shared adverse outcome pathway across NCDs and survey evidence linking NFE2L2 variation to altered NRF2 expression and activity.",
       "significance": "Low",
       "tags": [
         "population-genetics",
@@ -990,99 +1289,34 @@
       "confidence_cue": "review"
     },
     {
-      "id": "549df7595ecf",
-      "title": "Astilbin Alleviates Lipotoxicity and Metabolic Dysfunction in Cellular Models: An Integrative In Vitro, FTIR, and Molecular Docking Study.",
-      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is characterized by hepatic lipid accumulation accompanied by oxidative stress, inflammation, and mitochondrial dysfunction. This study investigated astilbin (ASB), a naturally occurring flavonoid, in two complementary but experimentally independent cell-based models: PMA/LPS-stimulated RAW 264.7 macrophages for oxidative and inflammatory responses and palmitic acid (PA)-treated HepG2 cells for lipotoxic and metabolic responses. Lipid accumulation, biochemical spectral alterations, mitochondrial membrane potential, and AMP-activa",
-      "journal": "ACS omega",
-      "doi": "10.1021/acsomega.6c07817",
-      "pmid": "43208487",
-      "first_author": "Kattiyanon S",
-      "pub_date": "2026-12-15",
+      "id": "c93c0691ca4c",
+      "title": "PROPEP6 positively regulates plant regeneration by its active peptide Pep6 in broccoli.",
+      "abstract": "Plant regeneration capacity is essential for genetic transformation, which is restricted by species and genotypes. Broccoli (Brassica oleracea var. italica) is a vegetable crop that is particularly susceptible to this. Therefore, revealing the natural variations in plant regenerative capacity and the potential regeneration mechanisms is of great significance for constructing an efficient broccoli genetic transformation system.",
+      "journal": "BMC plant biology",
+      "doi": "10.1186/s12870-026-10478-w",
+      "pmid": "43228992",
+      "first_author": "Chen S",
+      "pub_date": "2026-12-02",
       "source": "PubMed",
-      "url": "https://doi.org/10.1021%2Facsomega.6c07817",
+      "url": "https://doi.org/10.1186%2Fs12870-026-10478-w",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1021%2Facsomega.6c07817"
+          "url": "https://doi.org/10.1186%2Fs12870-026-10478-w"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43208487/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228992/"
         }
       ],
-      "summary": "This study evaluates the flavonoid astilbin in two separate cell models of metabolic dysfunction-associated steatotic liver disease: LPS-stimulated macrophages (for oxidative/inflammatory responses) and palmitic acid-treated HepG2 cells (for lipotoxic/metabolic responses). The authors combine in vitro assays, FTIR spectroscopy, and molecular docking to assess effects on lipid accumulation, biochemical spectral changes, and mitochondrial membrane potential. The abstract is truncated, so specific quantitative outcomes and conclusions are not fully reported.",
-      "significance": "Low",
-      "tags": [
-        "metabolomics",
-        "drug-discovery",
-        "methodology"
-      ],
-      "confidence": "L1a",
-      "confidence_cue": "in vitro"
-    },
-    {
-      "id": "a8d088c1bb56",
-      "title": "Regenerative outgrowth in tympanosclerotic tympanic membrane tissue: An ex vivo analysis of calcification and local cellular features.",
-      "abstract": "To examine associations of global calcification and local cellular features with regenerative outgrowth in tympanosclerotic tympanic membrane (TM) tissue using an ex vivo model.",
-      "journal": "American journal of otolaryngology",
-      "doi": "10.1016/j.amjoto.2026.105019",
-      "pmid": "43205318",
-      "first_author": "Miwa T",
-      "pub_date": "2026-12-11",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.amjoto.2026.105019",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.amjoto.2026.105019"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43205318/"
-        }
-      ],
-      "summary": "This ex vivo study examines how global calcification and local cellular features relate to regenerative outgrowth in tympanosclerotic tympanic membrane tissue. The abstract reports only the study's aim, without presenting specific findings or results.",
-      "significance": "Low",
-      "tags": [
-        "clinical",
-        "methodology"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "d79ad9710a89",
-      "title": "NAD(P)H:quinone oxidoreductase 1 (NQO1) as a theranostic target in cancer: Integrating therapeutic and diagnostic strategies.",
-      "abstract": "NAD(P)H: quinone oxidoreductase 1 (NQO1): NQO1 is overexpressed in many solid tumors and offers a survival benefit to cancer cells exposed to both oxidative and metabolic stress. NQO1 is a cytosolic homodimeric flavoprotein, which catalyzes two-electron reduction of quinones to hydroquinones, using either NADH or NADPH. The most important amino acids are Tyr126 and Tyr128, which are vital in its enzyme activity. NQO1 is important in antioxidant defense by inhibiting the generation of reactive semiquinones and reactive oxygen species, which helps in the detoxification of xenobiotics. Besides ac",
-      "journal": "Seminars in oncology",
-      "doi": "10.1016/j.seminoncol.2026.152590",
-      "pmid": "43216459",
-      "first_author": "Saad M",
-      "pub_date": "2026-12-04",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.seminoncol.2026.152590",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.seminoncol.2026.152590"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43216459/"
-        }
-      ],
-      "summary": "This review examines NQO1, a cytosolic flavoprotein enzyme overexpressed in many solid tumors that helps cancer cells survive oxidative and metabolic stress by detoxifying quinones and limiting reactive oxygen species. The authors discuss its key catalytic residues (Tyr126, Tyr128) and its potential as a theranostic target, integrating therapeutic and diagnostic strategies against cancer.",
+      "summary": "This study identifies PROPEP6 and its derived active peptide Pep6 as positive regulators of plant regeneration in broccoli, a crop notably recalcitrant to genetic transformation. The work links natural variation in regenerative capacity to this peptide-based mechanism, aiming to inform more efficient transformation systems.",
       "significance": "Medium",
       "tags": [
-        "cancer",
-        "drug-discovery",
-        "review"
+        "plants",
+        "development",
+        "genomics"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -1110,12 +1344,78 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43214578/"
         }
       ],
-      "summary": "This study uses siderophore-fluorophore conjugates to visualize how nonnative siderophore conjugates are transported into and localized within Gram-negative bacteria. The work aims to identify molecular factors governing intracellular localization, which matters for designing siderophore-antibiotic conjugates that deliver drugs to the correct cellular compartment.",
+      "summary": "This study uses fluorescently labeled siderophore conjugates to visualize how these molecules are transported into and localized within Gram-negative bacteria, which have a challenging double-membrane structure. The work aims to identify molecular factors that influence the intracellular distribution of siderophore-antibiotic conjugates, helping to match siderophore localization with antibiotic target sites for improved drug delivery.",
       "significance": "Medium",
       "tags": [
         "microbiology",
         "drug-discovery",
         "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4cc40f89b671",
+      "title": "Physiology and regulation of melanotrophs: The forgotten cells of the pituitary.",
+      "abstract": "Melanotrophs are the pituitary's 'dark horse' cells, unassuming and recently largely overlooked despite orchestrating sustained, slow adaptive responses. Highly plastic and unique in character, melanotrophs are involved in a multitude of physiological processes, which may be species-specific, and are under neural, hormonal, temporal and environmental influence. Despite being extensively studied between the late 1970s and 2000 with close to 1700 publications examining the function of the pituitary intermediate lobe (IL) and resident melanotroph population, research has since been stunted. This ",
+      "journal": "Journal of neuroendocrinology",
+      "doi": "10.1111/jne.70365",
+      "pmid": "43223539",
+      "first_author": "Smith IF",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fjne.70365",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fjne.70365"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223539/"
+        }
+      ],
+      "summary": "This review highlights melanotrophs, the often-overlooked cells of the pituitary intermediate lobe, which orchestrate sustained, slow adaptive physiological responses and are highly plastic and influenced by neural, hormonal, temporal, and environmental factors. Despite extensive study between the late 1970s and 2000, research on these cells has since declined, and the review aims to refocus attention on their physiology and regulation.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "neuroscience",
+        "physiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8053ef6e895c",
+      "title": "CircRNAs in Triple-Negative Breast Cancer: A Comprehensive Review of Biological Roles and Clinical Application Prospects.",
+      "abstract": "Triple-negative breast cancer (TNBC) remains a formidable clinical challenge due to its aggressive nature, high recurrence rates, and the absence of specific molecular targets. Circular RNAs (circRNAs), a class of non-coding RNAs characterized by a covalently closed loop structure and high stability, have been identified as critical dysregulated factors in TNBC pathogenesis. This review provides a comprehensive synthesis of the biological roles and clinical prospects of circRNAs in TNBC. Beyond the classical mechanism of acting as microRNA (miRNAs) sponges, we emphasize the \"non-canonical\" fun",
+      "journal": "Cell biochemistry and function",
+      "doi": "10.1002/cbf.70360",
+      "pmid": "43219330",
+      "first_author": "Li X",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbf.70360",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbf.70360"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219330/"
+        }
+      ],
+      "summary": "This review synthesizes the biological roles and clinical prospects of circular RNAs (circRNAs) in triple-negative breast cancer (TNBC), a subtype lacking specific molecular targets. Beyond the classical miRNA-sponge mechanism, it highlights non-canonical functions of circRNAs in TNBC pathogenesis and discusses their potential clinical applications.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "review"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -1143,7 +1443,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219085/"
         }
       ],
-      "summary": "This study built a four-gene prognostic risk model for hepatitis B virus-associated hepatocellular carcinoma by intersecting differentially expressed genes with interleukin signaling-related genes, then selecting prognostic candidates via univariate Cox regression and machine learning. The model was validated and used to compare two risk groups for pathway enrichment, immune infiltration, and somatic features. The abstract is truncated, so specific genes and performance metrics are not reported.",
+      "summary": "The authors built a four-gene prognostic risk model for hepatitis B virus-associated hepatocellular carcinoma by intersecting differentially expressed genes with interleukin signaling-related genes and selecting prognostic candidates via univariate Cox regression and machine learning. The model was validated on public data, and high- versus low-risk groups were compared for pathway enrichment, immune infiltration, and somatic alterations.",
       "significance": "Low",
       "tags": [
         "cancer",
@@ -1176,7 +1476,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218825/"
         }
       ],
-      "summary": "This study investigates whether evodiamine, a bioactive alkaloid, protects against cerebral ischemia-reperfusion injury and examines the mechanism involved. The authors report that evodiamine's neuroprotective effects are mediated through inhibition of the RAGE/JAK2/STAT3 signaling pathway, a pathway linked to inflammation and neuronal damage.",
+      "summary": "This study investigates whether evodiamine, a bioactive alkaloid, protects the brain against cerebral ischemia-reperfusion injury. The authors propose that evodiamine's neuroprotective effects work by inhibiting the RAGE/JAK2/STAT3 signaling pathway, a mechanism linked to reducing neuronal apoptosis and blood-brain barrier disruption.",
       "significance": "Low",
       "tags": [
         "neuroscience",
@@ -1187,70 +1487,70 @@
       "confidence_cue": ""
     },
     {
-      "id": "29345277485d",
-      "title": "Signatures of Residual Biologic Activity Portending Flares in Patients With Clinically Low-Active Systemic Lupus Erythematosus.",
-      "abstract": "We aimed to identify whole-blood transcript-derived signatures associated with flares in clinically low-active systemic lupus erythematosus (SLE).",
-      "journal": "ACR open rheumatology",
-      "doi": "10.1002/acr2.90197",
-      "pmid": "43218201",
-      "first_author": "Beretta L",
+      "id": "56142e4d357e",
+      "title": "A phase-field model for apoptotic cell death.",
+      "abstract": "The process of programmed cell death, namely apoptosis, is a natural mechanism that regulates healthy tissue, multicellular structures and homeostasis. An improved understanding of apoptosis can significantly enhance our knowledge of biological processes and systems. For instance, pathogens can manipulate the apoptotic process to either evade immune detection or facilitate their spread. Furthermore, of particular clinical interest is the ability of cancer cells to evade apoptosis, hence allowing them to survive and proliferate uncontrollably. Thus, in this work, we propose a phase-field framew",
+      "journal": "Royal Society open science",
+      "doi": "10.1098/rsos.261324",
+      "pmid": "43230394",
+      "first_author": "Vaughan D",
       "pub_date": "2026-12-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.1002%2Facr2.90197",
+      "url": "https://doi.org/10.1098%2Frsos.261324",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1002%2Facr2.90197"
+          "url": "https://doi.org/10.1098%2Frsos.261324"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43218201/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230394/"
         }
       ],
-      "summary": "This study aimed to identify whole-blood transcript-derived signatures associated with flares in patients with clinically low-active systemic lupus erythematosus (SLE). The abstract reports only the study objective, with no results or findings described.",
+      "summary": "The authors propose a phase-field modeling framework to simulate apoptotic cell death, a natural process that regulates tissue health and homeostasis. The abstract notes that better understanding apoptosis could inform knowledge of pathogen manipulation of cell death and cancer cells' ability to evade apoptosis. The abstract is truncated, so specific model results and validation are not reported.",
       "significance": "Low",
       "tags": [
-        "transcriptomics",
-        "clinical",
-        "immunology"
+        "methodology",
+        "systems-biology",
+        "cancer"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
     },
     {
-      "id": "d6ad838271c3",
-      "title": "Musculoskeletal organoids as models of aging-related degeneration: Engineering strategies, pathological recapitulation, and translational horizons.",
-      "abstract": "Aging-associated musculoskeletal disorders, including osteoporosis, osteoarthritis, intervertebral disc degeneration, and sarcopenia, increasingly limit healthspan, yet conventional two-dimensional cultures and many animal models incompletely capture human tissue architecture, mechanobiological regulation, and long-timescale degeneration. Musculoskeletal organoids, as developmentally informed multicellular systems with programmable microenvironments and measurable functional outputs, provide a tractable route to translate molecular perturbations into observable tissue-level trajectories. They ",
-      "journal": "Materials today. Bio",
-      "doi": "10.1016/j.mtbio.2026.103904",
-      "pmid": "43214484",
-      "first_author": "Lou X",
+      "id": "a0599249f845",
+      "title": "Alternative splicing of a TPR domain region affects mitochondrial versus plastid function of the only CLU family protein in Marchantia polymorpha.",
+      "abstract": "In plant cells, the multi-domain proteins FRIENDLY and REC regulate the cellular organization, distribution, and proliferation of mitochondria and plastids, respectively. Both proteins share a similar overall domain architecture and belong to the larger CLUSTERED MITOCHONDRIA (CLU) superfamily. Domains of CLU proteins have been shown to interact with translation-related proteins, tRNA synthetases, and even mRNA, but their exact modes of operation remain cryptic and how organelle specificity of CLU paralogs in plant cells is achieved remains unknown. We characterized the single CLU family prote",
+      "journal": "The Plant journal : for cell and molecular biology",
+      "doi": "10.1111/tpj.71291",
+      "pmid": "43224957",
+      "first_author": "Lozano-Quiles M",
       "pub_date": "2026-12-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103904",
+      "url": "https://doi.org/10.1111%2Ftpj.71291",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103904"
+          "url": "https://doi.org/10.1111%2Ftpj.71291"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43214484/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224957/"
         }
       ],
-      "summary": "This review discusses how musculoskeletal organoids—three-dimensional, multicellular systems with controllable microenvironments—can model aging-related conditions such as osteoporosis, osteoarthritis, intervertebral disc degeneration, and sarcopenia. The authors argue that these organoids overcome limitations of conventional 2D cultures and animal models by better capturing human tissue architecture, mechanobiology, and long-term degeneration, and they outline engineering strategies, pathological recapitulation, and translational prospects.",
+      "summary": "This study characterizes the single CLU family protein in the liverwort Marchantia polymorpha and shows that alternative splicing of a tetratricopeptide repeat (TPR) domain region determines whether the protein functions in mitochondria or plastids. The finding offers insight into how organelle specificity of CLU proteins is achieved, a question previously unresolved despite shared domain architecture among FRIENDLY and REC paralogs.",
       "significance": "Medium",
       "tags": [
-        "review",
-        "aging",
-        "synthetic-biology"
+        "plants",
+        "genomics",
+        "methodology"
       ],
-      "confidence": "L2",
-      "confidence_cue": "animal model"
+      "confidence": "unknown",
+      "confidence_cue": ""
     },
     {
       "id": "76033105cd1e",
@@ -1275,7 +1575,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222247/"
         }
       ],
-      "summary": "This study characterizes a membrane-bound ferritin A (MbfA) protein in Burkholderia multivorans, an opportunistic pathogen linked to cystic fibrosis lung infections, which was previously annotated as N-terminally truncated in the deposited genome sequence. The authors show that MbfA in this Betaproteobacteria species is actually N-terminally extended, containing both a peroxide reductase (erythrin) domain and a membrane-embedded vacuolar iron transporter domain, clarifying its functional significance.",
+      "summary": "This study characterizes MbfA, a membrane-bound ferritin A protein in the opportunistic pathogen Burkholderia multivorans, which combines an N-terminal peroxide reductase (erythrin) domain with a C-terminal vacuolar iron transporter domain. The authors address the fact that the annotated MbfA open reading frame in the deposited B. multivorans ATCC 17616 genome sequence is truncated at the N-terminus, leaving its functional significance uncertain, and characterize an N-terminally extended form of the protein.",
       "significance": "Low",
       "tags": [
         "microbiology",
@@ -1308,7 +1608,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43222243/"
         }
       ],
-      "summary": "This study characterizes phosphatidylserine decarboxylase (Psd) from Vibrio parahaemolyticus, the enzyme responsible for synthesizing phosphatidylethanolamine, the most abundant phospholipid in its membrane. The authors cloned the psd gene, produced and purified recombinant VpPsd, generated a polyclonal antibody, and examined the enzyme's biochemical properties, processing mechanism, and cellular localization.",
+      "summary": "This study characterizes phosphatidylserine decarboxylase (Psd) from Vibrio parahaemolyticus, the enzyme that converts phosphatidylserine to phosphatidylethanolamine, the most abundant phospholipid in the bacterium's membrane. The authors cloned and purified recombinant VpPsd, generated a polyclonal antibody against it, and examined its biochemical properties, processing mechanism, and cellular localization.",
       "significance": "Low",
       "tags": [
         "microbiology",
@@ -1340,12 +1640,12 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43219083/"
         }
       ],
-      "summary": "This review examines cardiotonic steroids, particularly cardenolides, as potential anticancer agents that act by interfering with Na+/K+-ATPase and modulating pathways controlling proliferation, survival, migration, apoptosis, and autophagy. It also discusses how their cardiotoxicity and physicochemical properties—such as solubility, membrane permeability, and cellular accessibility—limit therapeutic development.",
+      "summary": "This review examines cardiotonic steroids, particularly cardenolides, as potential anticancer agents that act by interfering with Na+/K+-ATPase activity and modulating pathways controlling proliferation, survival, migration, apoptosis, and autophagy. It also discusses how cardiotoxicity and physicochemical properties such as solubility and membrane permeability limit their therapeutic development.",
       "significance": "Low",
       "tags": [
+        "review",
         "drug-discovery",
-        "cancer",
-        "review"
+        "cancer"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -1373,45 +1673,12 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43218776/"
         }
       ],
-      "summary": "This review examines the main vaccine strategies developed against Pseudomonas aeruginosa, including lipopolysaccharide-based formulations, outer membrane proteins, flagellar antigens, and alginate-targeted approaches. Despite decades of research, no licensed vaccine exists, reflecting the biological and immunological challenges posed by this opportunistic pathogen, which causes significant morbidity in immunocompromised individuals and cystic fibrosis patients.",
+      "summary": "This review examines the main vaccine strategies pursued against Pseudomonas aeruginosa, including lipopolysaccharide-based formulations, outer membrane proteins, flagellar antigens, and alginate-targeted approaches. Despite decades of investigation, no licensed vaccine exists, reflecting the biological and immunological challenges posed by this opportunistic pathogen, which causes significant morbidity in immunocompromised individuals and cystic fibrosis patients.",
       "significance": "Low",
       "tags": [
         "review",
         "immunology",
         "microbiology"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "5207865312a3",
-      "title": "Recipient Cell Identity Governs Intracellular Transport and Membrane Interactions of Extracellular Vesicles Across Species.",
-      "abstract": "Extracellular vesicles (EVs) function as a natural communication system, enabling transfer of biomolecules between cells. Although EVs are produced by nearly all cell types and have shown promise as therapeutic agents, our understanding of how EVs from different cellular origins recognize recipient cells, are taken up, and are processed intracellularly remains limited. In particular, it remains unclear whether intracellular EV behaviour is primarily governed by EV-intrinsic properties or by the recipient-cell environment. Here, we systematically investigate the relative contributions of EV ori",
-      "journal": "Journal of extracellular vesicles",
-      "doi": "10.1002/jev2.70429",
-      "pmid": "43206324",
-      "first_author": "Brøchner BH",
-      "pub_date": "2026-12-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1002%2Fjev2.70429",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1002%2Fjev2.70429"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43206324/"
-        }
-      ],
-      "summary": "This study systematically examines whether the intracellular behavior of extracellular vesicles (EVs) is determined mainly by the EVs' own properties or by the recipient cell environment. The findings indicate that recipient cell identity governs EV intracellular transport and membrane interactions, and this pattern holds across species.",
-      "significance": "Medium",
-      "tags": [
-        "methodology",
-        "systems-biology",
-        "evolution"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -1443,337 +1710,175 @@
       "significance": "Low",
       "tags": [
         "development",
-        "proteomics"
+        "proteomics",
+        "methodology"
       ],
       "confidence": "L1a",
       "confidence_cue": "in vitro"
     },
     {
-      "id": "a1be7ebd208f",
-      "title": "Nanoplatform-Driven Synergistic Therapy for Sepsis: Focusing on Immunometabolic Remodeling, Cellular Senescence, and Clinical Translation Prospects.",
-      "abstract": "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection and accounts for approximately 11 million deaths annually. Conventional therapy addresses infection and organ support but does not reverse immune paralysis, metabolic exhaustion or defective tissue repair. Two host-centered processes are now recognized as cross-cutting determinants of outcome: immunometabolic reprogramming, in which sustained glycolytic and mitochondrial alterations drive immune-cell exhaustion, and cellular senescence, in which cell-cycle arrest and a senescence-associated secreto",
-      "journal": "International journal of nanomedicine",
-      "doi": "10.2147/IJN.S665999",
-      "pmid": "43217535",
-      "first_author": "Deng S",
+      "id": "68bf39a2a64b",
+      "title": "Divergent transcriptional responses to nanomolar simvastatin in cells with distinct epithelial-mesenchymal profiles.",
+      "abstract": "Simvastatin broadly affects cellular metabolism and signaling, directly modulating cholesterol metabolism while exerting pleiotropic effects on processes such as proliferation and epithelial-mesenchymal transition (EMT). However, most experimental studies have used supraphysiological micromolar concentrations, and transcriptional effects at clinically relevant nanomolar concentrations remain poorly defined. Here, we characterized transcriptional responses to nanomolar simvastatin (1-100 nM) after three days of treatment in two human epithelial-derived cell lines, ARPE-19 and hTERT-RPE-1, using",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0363046",
+      "pmid": "43233232",
+      "first_author": "Hulliger EC",
       "pub_date": "2026-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.2147%2FIJN.S665999",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0363046",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.2147%2FIJN.S665999"
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0363046"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43217535/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233232/"
         }
       ],
-      "summary": "This review examines how nanoplatform-based therapies could address sepsis by targeting two host-centered processes: immunometabolic reprogramming (where sustained glycolytic and mitochondrial changes drive immune-cell exhaustion) and cellular senescence (cell-cycle arrest and senescence-associated secretory phenotypes). The authors frame these as cross-cutting determinants of sepsis outcome that conventional infection control and organ support fail to reverse, and discuss prospects for clinical translation of nanomedicine approaches.",
-      "significance": "Medium",
+      "summary": "This study characterizes transcriptional responses to clinically relevant nanomolar simvastatin (1-100 nM) after three days of treatment in two human epithelial-derived cell lines, ARPE-19 and hTERT-RPE-1, which differ in their epithelial-mesenchymal profiles. The authors report divergent transcriptional responses between the two cell lines, addressing a gap left by prior studies that mostly used supraphysiological micromolar concentrations.",
+      "significance": "Low",
       "tags": [
-        "review",
-        "immunology",
-        "metabolomics",
-        "clinical"
+        "transcriptomics",
+        "drug-discovery",
+        "methodology"
       ],
-      "confidence": "unknown",
-      "confidence_cue": ""
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
     },
     {
-      "id": "85c6f3699bb3",
-      "title": "PI3K/AKT/mTOR Signaling in Acute Pancreatitis: Cell-Specific Mechanisms, Phase-Dependent Effects, and Therapeutic Implications.",
-      "abstract": "Despite substantial experimental evidence implicating phosphoinositide 3-kinase (PI3K), protein kinase B (AKT), and mechanistic target of rapamycin (mTOR) in pancreatic injury and recovery, acute pancreatitis (AP) lacks an established pathway-directed therapy. This critical narrative review examines which molecular targets, cellular compartments, and intervention schedules may allow injury to be limited without compromising repair. Relevant studies were identified through searches of PubMed, Scopus, and Embase, with particular emphasis on genetic and pharmacological perturbations, functional o",
-      "journal": "Biologics : targets & therapy",
-      "doi": "10.2147/BTT.S664357",
-      "pmid": "43217298",
-      "first_author": "Chooklin S",
+      "id": "866b11678cd1",
+      "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study.",
+      "abstract": "This study explored the potential association between diclofenac and renal toxicity pathways implicated in diabetic nephropathy (DN). The integration of network toxicology, transcriptomic analysis, and machine learning suggested that CASP1 (Caspase 1) and CASP8 (Caspase 8) serve as common targets between diclofenac‑associated genes and DN‑related genes. Although CTSB (Cathepsin B) was retained by all three machine-learning algorithms, it showed no significant differential expression and limited diagnostic value when evaluated by expression profiling and individual-gene ROC analyses. Accordingl",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364787",
+      "pmid": "43232896",
+      "first_author": "Ma X",
       "pub_date": "2026-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.2147%2FBTT.S664357",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364787",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.2147%2FBTT.S664357"
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364787"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43217298/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43232896/"
         }
       ],
-      "summary": "This narrative review examines the PI3K/AKT/mTOR signaling pathway in acute pancreatitis, focusing on which molecular targets, cell types, and timing of intervention could limit pancreatic injury without impairing tissue repair. The authors synthesize genetic and pharmacological perturbation studies to highlight cell-specific mechanisms and phase-dependent effects of pathway modulation, noting that no pathway-directed therapy is yet established for acute pancreatitis.",
+      "summary": "This study integrated network toxicology, transcriptomic analysis, and machine learning to identify genes shared between predicted diclofenac targets and diabetic nephropathy (DN)-associated genes. CASP1 and CASP8 emerged as common targets, while CTSB was retained by all three machine-learning algorithms but showed no significant differential expression and limited diagnostic value in expression profiling and ROC analyses.",
+      "significance": "Low",
+      "tags": [
+        "network-analysis",
+        "machine-learning",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "bf183bfe894f",
+      "title": "Fascial Continuity and Meningeal Mechanotransduction in Headache Disorders.",
+      "abstract": "Fascial connections between suboccipital muscles and the cervical dura mater provide an anatomical basis for investigating interactions between connective tissue mechanics and headache. This critical narrative review examines myodural anatomy and biomechanics, meningeal mechanosensitivity, matrix signaling, and cervical findings in headache populations. Six targeted Europe PMC searches restricted to PubMed-indexed records, completed on October 3, 2026, were supplemented by focused identifier retrieval and citation checking. Study selection was purposive, prioritizing primary evidence and findi",
+      "journal": "Journal of pain research",
+      "doi": "10.2147/JPR.S662355",
+      "pmid": "43225610",
+      "first_author": "Gromakovskis V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJPR.S662355",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJPR.S662355"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225610/"
+        }
+      ],
+      "summary": "This critical narrative review examines anatomical and biomechanical evidence linking suboccipital muscle fascia to the cervical dura mater, along with meningeal mechanosensitivity and matrix signaling, as a basis for understanding headache disorders. The authors used six targeted Europe PMC searches plus citation checking to synthesize primary evidence on myodural anatomy, biomechanics, and cervical findings in headache populations. The review frames fascial continuity as a plausible mechanical pathway connecting connective tissue mechanics to headache pathophysiology.",
       "significance": "Low",
       "tags": [
         "review",
-        "systems-biology",
+        "neuroscience",
         "clinical"
       ],
       "confidence": "unknown",
       "confidence_cue": "review"
     },
     {
-      "id": "c62af3d6bd37",
-      "title": "Molecular Regulation and Delivery Strategy of Stem Cells for Intrauterine Adhesion Therapy: From Mechanistic Insights to Clinical Translation.",
-      "abstract": "Intrauterine adhesions (IUAs) arise from endometrial injury accompanied by persistent inflammation. The core pathological mechanism is widely attributed to sustained dysregulation of the immune microenvironment and endometrial stromal homeostasis: Injury-triggered aberrant macrophage polarization drives excessive fibrosis, forming a self-perpetuating vicious cycle. Clinically, IUA presents with menstrual disorders, recurrent miscarriage, adverse pregnancy outcomes, and even irreversible lifelong infertility. Currently, transcervical resection of adhesions is still the first-line clinical treat",
-      "journal": "Biomaterials research",
-      "doi": "10.34133/bmr.0453",
-      "pmid": "43213997",
-      "first_author": "Xu X",
+      "id": "4178cda08852",
+      "title": "Non-coding RNAs at the neuroimmune interface of depression: a critical narrative review of cellular states and translational challenges.",
+      "abstract": "Major depressive disorder (MDD) is clinically and biologically heterogeneous, and neuroimmune dysregulation contributes to disease pathophysiology in a clinically relevant subset of patients. This critical narrative review evaluates evidence strength using a structured PubMed publication interval of 3 September 2016-3 September 2026 and separate appraisal of perturbation, target validation and target-dependent rescue. MDD is the main clinical reference; related syndromes provide contextual evidence. Non-coding RNAs (ncRNAs), including microRNAs (miRNAs), long non-coding RNAs (lncRNAs) and circ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1993966",
+      "pmid": "43225163",
+      "first_author": "Li B",
       "pub_date": "2026-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.34133%2Fbmr.0453",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1993966",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.34133%2Fbmr.0453"
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1993966"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213997/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225163/"
         }
       ],
-      "summary": "This review examines the molecular mechanisms underlying intrauterine adhesions (IUAs), emphasizing how injury-triggered aberrant macrophage polarization and immune microenvironment dysregulation drive endometrial fibrosis in a self-perpetuating cycle. It also discusses stem cell-based therapeutic strategies and delivery approaches for IUA treatment, bridging mechanistic insights with clinical translation efforts.",
-      "significance": "Medium",
+      "summary": "This critical narrative review evaluates evidence on non-coding RNAs (miRNAs, lncRNAs, circRNAs) at the neuroimmune interface in major depressive disorder, using a structured PubMed search window and separate appraisal of perturbation, target validation, and target-dependent rescue. It frames MDD as clinically and biologically heterogeneous, with neuroimmune dysregulation relevant to a subset of patients, and discusses cellular states and translational challenges.",
+      "significance": "Low",
       "tags": [
         "review",
+        "transcriptomics",
         "immunology",
-        "clinical"
+        "neuroscience"
       ],
       "confidence": "unknown",
-      "confidence_cue": ""
+      "confidence_cue": "review"
     },
     {
-      "id": "36fda08e6c74",
-      "title": "HDAC2 promotes malignant phenotypes and is associated with R-loop-associated RNA:DNA hybrid signals and drug response in triple-negative breast cancer.",
-      "abstract": "R-loops are three-stranded nucleic acid structures containing RNA:DNA hybrids that participate in transcriptional regulation and genome stability, but their relationship with aggressive behavior in triple-negative breast cancer remains incompletely understood. We investigated R-loop-associated transcriptional programs in breast cancer and evaluated the functional relevance of histone deacetylase 2 (HDAC2) in triple-negative breast cancer.",
+      "id": "24655645e908",
+      "title": "Transcriptomic analysis of breast tumors identifies the lncRNA ROCR as a regulator of cancer stem cell features.",
+      "abstract": "Breast cancer tumors harbor a subpopulation of cancer stem cells (CSCs) that drive metastasis, treatment resistance, and recurrence. Currently, no therapies specifically target CSCs. These cells are regulated at multiple molecular levels by signaling pathways and molecules that control their self-renewal and differentiation features. In this context, long noncoding RNAs (lncRNAs) have emerged as master regulators of gene expression that modulate key signaling pathways and cellular programs sustaining the stemness phenotype. In this study, we sought lncRNAs not previously implicated in breast c",
       "journal": "Frontiers in cell and developmental biology",
-      "doi": "10.3389/fcell.2026.1978563",
-      "pmid": "43213994",
-      "first_author": "Ma K",
+      "doi": "10.3389/fcell.2026.1965055",
+      "pmid": "43225156",
+      "first_author": "Tellez-Jimenez O",
       "pub_date": "2026-01-01",
       "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffcell.2026.1978563",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1965055",
       "links": [
         {
           "type": "doi",
           "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffcell.2026.1978563"
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1965055"
         },
         {
           "type": "pubmed",
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213994/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225156/"
         }
       ],
-      "summary": "This study investigates R-loop-associated transcriptional programs in breast cancer and evaluates the functional role of HDAC2 in triple-negative breast cancer. The authors report that HDAC2 promotes malignant phenotypes and is associated with R-loop-associated RNA:DNA hybrid signals and drug response.",
-      "significance": "Low",
-      "tags": [
-        "cancer",
-        "transcriptomics",
-        "epigenomics"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "f3c594917942",
-      "title": "Personalizing the decision of Danhong injection in chronic stable angina: a predictive heterogeneity of treatment effect analysis.",
-      "abstract": "Five models, including LASSO, ridge regression, elastic net, causal trees and causal forest were compared in a 7:3 training/test split; the test set was used to select the mode. The best-performing model was then selected for HTE analysis to identify subgroups with the greatest treatment benefit. Descriptive sensitivity analyses were performed using a synthetic sample-size expansion and a within-subgroup bootstrap. Additionally, using whole-transcriptome data obtained from peripheral blood serum samples of 41 patients of DHI group, we compared gene expression profiles between the high-benefit ",
-      "journal": "Frontiers in pharmacology",
-      "doi": "10.3389/fphar.2026.1945632",
-      "pmid": "43213968",
-      "first_author": "Li MZ",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffphar.2026.1945632",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffphar.2026.1945632"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213968/"
-        }
-      ],
-      "summary": "This study compared five statistical and causal-inference models (LASSO, ridge, elastic net, causal trees, causal forest) to predict heterogeneous treatment effects of Danhong injection in chronic stable angina patients, selecting the best-performing model to identify subgroups with the greatest treatment benefit. Sensitivity analyses used synthetic sample-size expansion and within-subgroup bootstrapping, and whole-transcriptome data from 41 treated patients were used to compare gene expression between high-benefit and other subgroups.",
-      "significance": "Low",
-      "tags": [
-        "transcriptomics",
-        "machine-learning",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "04fd350d6536",
-      "title": "Chronic unpredictable mild stress aggravates autoimmune hepatitis by impairing macrophage-associated GLUL-mediated ammonia detoxification.",
-      "abstract": "Epidemiological studies have established an association between depression and poor outcomes in autoimmune hepatitis (AIH), yet the underlying molecular mechanisms remain elusive. This study investigates the potential of chronic unpredictable mild stress (CUMS) to aggravate autoimmune hepatitis by modulating macrophage inflammation via the glucocorticoid pathway.",
-      "journal": "Frontiers in immunology",
-      "doi": "10.3389/fimmu.2026.1986149",
-      "pmid": "43213885",
-      "first_author": "Yang N",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffimmu.2026.1986149",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffimmu.2026.1986149"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213885/"
-        }
-      ],
-      "summary": "This study investigates how chronic unpredictable mild stress (a depression model) worsens autoimmune hepatitis, proposing that stress acts through the glucocorticoid pathway to alter macrophage inflammation and impair GLUL-mediated ammonia detoxification. The abstract frames this as a mechanistic link between depression and poor autoimmune hepatitis outcomes, though specific experimental results are not detailed in the provided text.",
-      "significance": "Low",
-      "tags": [
-        "immunology",
-        "metabolomics",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "c61632b93539",
-      "title": "Rhapontigenin modulates METTL14 to regulate the SIRT1/Nrf2 pathway and ameliorate osteoporosis.",
-      "abstract": "This study aimed to investigate the effects of Rhapontigenin (Rhap) on glucocorticoid-induced osteoporosis (GIOP) and the underlying molecular mechanisms.",
-      "journal": "Frontiers in endocrinology",
-      "doi": "10.3389/fendo.2026.1995235",
-      "pmid": "43213785",
-      "first_author": "Wei X",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffendo.2026.1995235",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffendo.2026.1995235"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213785/"
-        }
-      ],
-      "summary": "This study investigates whether Rhapontigenin (Rhap) can ameliorate glucocorticoid-induced osteoporosis (GIOP) and explores the underlying molecular mechanism. The authors propose that Rhap acts by modulating METTL14 to regulate the SIRT1/Nrf2 pathway. Only the aim is reported in the available abstract, so specific quantitative findings are not described.",
-      "significance": "Low",
-      "tags": [
-        "epigenomics",
-        "drug-discovery",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "883100ea492a",
-      "title": "Rosiglitazone modulates radiation-induced macrophage reprogramming, macrophage-fibroblast matrix contraction and attenuates cutaneous fibrosis.",
-      "abstract": "Macrophages are central regulators of inflammation and tissue repair. Radiation-induced injury is initially driven by cellular damage and recruitment of inflammatory macrophages, followed by a transition toward inflammation-resolving phenotypes. However, improper healing leads to irreversible radiation-induced fibrosis (RIF), which often develops from months to years after exposure. The mechanism by which radiation shapes macrophage plasticity and influences functional interactions with fibroblasts in cutaneous radiation-induced fibrosis remains incompletely understood.",
-      "journal": "Frontiers in immunology",
-      "doi": "10.3389/fimmu.2026.1980827",
-      "pmid": "43213780",
-      "first_author": "Pokhrel S",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffimmu.2026.1980827",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffimmu.2026.1980827"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213780/"
-        }
-      ],
-      "summary": "This study examines how radiation alters macrophage plasticity and their functional interactions with fibroblasts in cutaneous radiation-induced fibrosis, and whether rosiglitazone can modulate these processes. The abstract frames the problem—radiation initially recruits inflammatory macrophages that should transition to resolving phenotypes, but improper healing leads to irreversible fibrosis—without reporting specific results in the provided text.",
-      "significance": "Low",
-      "tags": [
-        "immunology",
-        "clinical",
-        "methodology"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "da2633cfa42b",
-      "title": "BAG6 downregulates RLR-mediated antiviral signaling pathway by enhancing LUBAC-mediated M1-linked ubiquitination of NEMO.",
-      "abstract": "RIG-I-like receptor (RLR) signaling drives antiviral interferon responses but requires negative regulation. BAG6 has previously been shown to restrain RLR signaling by targeting MAVS; whether it acts at additional regulatory nodes remains unclear. Here, we investigate the LUBAC-NEMO axis as an additional BAG6-associated inhibitory module.",
-      "journal": "Frontiers in immunology",
-      "doi": "10.3389/fimmu.2026.2028754",
-      "pmid": "43213739",
-      "first_author": "Kong DP",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffimmu.2026.2028754",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffimmu.2026.2028754"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213739/"
-        }
-      ],
-      "summary": "This study investigates whether BAG6 suppresses RIG-I-like receptor (RLR) antiviral signaling through a second mechanism beyond its known targeting of MAVS, specifically via the LUBAC-NEMO axis. The authors report that BAG6 downregulates RLR-mediated antiviral signaling by enhancing LUBAC-mediated M1-linked ubiquitination of NEMO, identifying an additional inhibitory node in the pathway.",
+      "summary": "This study used transcriptomic analysis of breast tumors to identify the long noncoding RNA ROCR as a regulator of cancer stem cell features. The authors highlight that CSCs drive metastasis, treatment resistance, and recurrence, and that lncRNAs can modulate the signaling pathways sustaining stemness. ROCR is presented as a previously unimplicated lncRNA in this context.",
       "significance": "Medium",
       "tags": [
-        "immunology",
-        "microbiology",
-        "proteomics"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "48c202d66c14",
-      "title": "StbHLH47 impairs drought tolerance and photosynthesis in potato via suppression of light-harvesting complex genes.",
-      "abstract": "bHLH transcription factors are key regulators of plant growth and development. StbHLH47, as a potato transcription factor that negatively regulates both iron-homeostasis genes and drought tolerance, has not yet been reported to participate in regulating photosynthesis.",
-      "journal": "Frontiers in plant science",
-      "doi": "10.3389/fpls.2026.1927305",
-      "pmid": "43213720",
-      "first_author": "Wang P",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffpls.2026.1927305",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffpls.2026.1927305"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43213720/"
-        }
-      ],
-      "summary": "This study reports that the potato transcription factor StbHLH47 negatively regulates drought tolerance and photosynthesis, acting through suppression of light-harvesting complex genes. The abstract notes that StbHLH47 was previously known to negatively regulate iron-homeostasis genes and drought tolerance, but its role in photosynthesis had not been reported.",
-      "significance": "Low",
-      "tags": [
-        "plants",
-        "transcriptomics"
+        "transcriptomics",
+        "cancer",
+        "noncoding-RNA"
       ],
       "confidence": "unknown",
       "confidence_cue": ""
@@ -1801,7 +1906,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43213730/"
         }
       ],
-      "summary": "This study examines how exogenous glycine betaine (GB), an osmolyte that stabilizes proteins under stress, affects potato (Solanum tuberosum L.) physiology and agronomic performance when grown under cadmium-contaminated soil conditions. The authors applied varying GB levels (starting at 0 and 10) to assess its potential as a sustainable strategy for improving crop growth, yield, and quality in Cd-polluted soils. The abstract is truncated, so specific quantitative outcomes are not reported.",
+      "summary": "This study examines whether exogenous glycine betaine (GB), an osmolyte that stabilizes proteins under stress, can mitigate cadmium toxicity in potato (Solanum tuberosum L.) grown in Cd-contaminated soil. The abstract describes applying different GB levels (0, 10, ...) to assess physiological and agronomic responses, though the specific results are not reported in the provided text.",
       "significance": "Low",
       "tags": [
         "plants",
@@ -1834,7 +1939,7 @@
           "url": "https://pubmed.ncbi.nlm.nih.gov/43209730/"
         }
       ],
-      "summary": "This paper reports the identification and evaluation of new triazolopyrimidine-scaffold hit compounds for treating cutaneous leishmaniasis, combining in vitro testing with in silico analysis. The abstract provides only background on the limited treatment options for CL and does not report specific findings, so the actual results cannot be summarized from the available text.",
+      "summary": "The paper reports the identification and evaluation of new triazolopyrimidine-based hit compounds for treating cutaneous leishmaniasis, combining in vitro assays with in silico analysis. The abstract provides only the rationale (limited treatment options for CL) and the general approach, without reporting specific findings or results.",
       "significance": "Low",
       "tags": [
         "drug-discovery",
@@ -1843,136 +1948,6 @@
       ],
       "confidence": "L1a",
       "confidence_cue": "in vitro"
-    },
-    {
-      "id": "53f579c1ca8c",
-      "title": "Structural, Biochemical and Physiological Responses of Escherichia coli K-12 MG1655 to Lead and Cadmium Exposure.",
-      "abstract": "Lead (Pb) and cadmium (Cd) are persistent environmental contaminants that impair microbial physiology and threaten ecosystem health. Understanding bacterial responses to these metals is important for evaluating their potential application in bioremediation. This study investigated the structural, biochemical and physiological responses of Escherichia coli K-12 MG1655 to Pb and Cd using growth assays, Fourier-transform infrared spectroscopy (FTIR), flow cytometry, scanning electron microscopy (SEM), transmission electron microscopy (TEM) and energy-dispersive X-ray spectroscopy (EDS). Both meta",
-      "journal": "Engineering biology",
-      "doi": "10.1049/enb2.70013",
-      "pmid": "43208476",
-      "first_author": "Nnaji ND",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1049%2Fenb2.70013",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1049%2Fenb2.70013"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43208476/"
-        }
-      ],
-      "summary": "This study characterizes how Escherichia coli K-12 MG1655 responds to lead and cadmium exposure using growth assays, FTIR spectroscopy, flow cytometry, and electron microscopy with elemental analysis. The multi-method approach documents structural, biochemical, and physiological changes in the bacteria under metal stress, with the goal of assessing their potential for bioremediation applications.",
-      "significance": "Low",
-      "tags": [
-        "microbiology",
-        "methodology"
-      ],
-      "confidence": "L1a",
-      "confidence_cue": "biochemical"
-    },
-    {
-      "id": "92a6cc7aaa19",
-      "title": "Mannose-Targeted GSH-Responsive Gold Nanorod/Paclitaxel Prodrug Nanocomplexes for Chemo-Photothermal Therapy and Tumor Immune Microenvironment Remodeling in Breast Cancer.",
-      "abstract": "Breast cancer (BC) is an immunologically \"cold\" tumor, and its immunosuppressive tumor microenvironment (TME) severely compromises clinical responses. M2-type tumor-associated macrophages (TAMs) sharpen this suppression, while M1-type TAMs exert antitumor effects. Promoting M2-to-M1 polarization via reactive oxygen species (ROS) is a promising strategy, but high intracellular glutathione (GSH) scavenges ROS and undermines efficacy.",
-      "journal": "International journal of nanomedicine",
-      "doi": "10.2147/IJN.S646017",
-      "pmid": "43208064",
-      "first_author": "Wang Z",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.2147%2FIJN.S646017",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.2147%2FIJN.S646017"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43208064/"
-        }
-      ],
-      "summary": "The authors describe mannose-targeted, glutathione-responsive gold nanorod/paclitaxel prodrug nanocomplexes designed to combine chemo-photothermal therapy with remodeling of the immunosuppressive tumor microenvironment in breast cancer. The rationale is that high intracellular glutathione scavenges reactive oxygen species and limits M2-to-M1 macrophage polarization, so the platform aims to overcome this barrier and promote antitumor immunity.",
-      "significance": "Low",
-      "tags": [
-        "cancer",
-        "drug-discovery",
-        "immunology"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "a55b68e6560a",
-      "title": "Assessing Martian habitability: the effects of perchlorates, γ radiation, and regolith simulant on the black fungus Cryomyces antarcticus.",
-      "abstract": "The habitability of present-day Mars is strongly influenced by the lack of liquid water and by its harsh radiation environment. Under current Martian conditions, transient liquid water may occur at or near the surface in the form of brines. However, the strong oxidizing and chaotropic nature of perchlorates, with the high radiation level and Martian regolith, may pose severe challenges to hypothetical life-forms survival. In this study, we investigated the responses of the Antarctic black fungus Cryomyces antarcticus, a polyextremophilic microorganisms isolated from the McMurdo Dry Valleys to ",
-      "journal": "FEMS microbes",
-      "doi": "10.1093/femsmc/xtag053",
-      "pmid": "43202132",
-      "first_author": "Cassaro A",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.1093%2Ffemsmc%2Fxtag053",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.1093%2Ffemsmc%2Fxtag053"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43202132/"
-        }
-      ],
-      "summary": "This study examined how the polyextremophilic Antarctic black fungus Cryomyces antarcticus responds to simulated Martian conditions, including perchlorates, gamma radiation, and regolith simulant. The work assesses whether this organism could survive the combined stressors relevant to present-day Mars habitability. The abstract is truncated, so specific survival outcomes are not reported here.",
-      "significance": "Low",
-      "tags": [
-        "microbiology",
-        "evolution"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
-    },
-    {
-      "id": "d97e2d9e854a",
-      "title": "The VAPB-PTPIP51 complex at mitochondria-associated endoplasmic reticulum membranes: mechanisms and implications for cardiovascular disease.",
-      "abstract": "Mitochondria-associated endoplasmic reticulum (ER) membranes (MAMs) coordinate interorganelle communication essential for calcium homeostasis, energy metabolism, and cellular stress responses. The vesicle-associated membrane protein-associated protein B-protein tyrosine phosphatase-interacting protein 51 (VAPB-PTPIP51) complex mediates ER-mitochondrial tethering, yet its roles in cardiovascular disease (CVD) remain incompletely understood. This review summarizes its molecular organization and regulation, its roles in calcium transfer, ATP production, lipid homeostasis, autophagy, and apoptosis",
-      "journal": "Frontiers in cardiovascular medicine",
-      "doi": "10.3389/fcvm.2026.2036801",
-      "pmid": "43201509",
-      "first_author": "Lv Y",
-      "pub_date": "2026-01-01",
-      "source": "PubMed",
-      "url": "https://doi.org/10.3389%2Ffcvm.2026.2036801",
-      "links": [
-        {
-          "type": "doi",
-          "label": "DOI",
-          "url": "https://doi.org/10.3389%2Ffcvm.2026.2036801"
-        },
-        {
-          "type": "pubmed",
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43201509/"
-        }
-      ],
-      "summary": "This review summarizes the molecular organization and regulation of the VAPB-PTPIP51 tethering complex at mitochondria-associated ER membranes (MAMs), which mediates ER-mitochondrial contact. It discusses the complex's roles in calcium transfer, ATP production, lipid homeostasis, autophagy, and apoptosis, and outlines its implications for cardiovascular disease.",
-      "significance": "Low",
-      "tags": [
-        "review",
-        "systems-biology",
-        "clinical"
-      ],
-      "confidence": "unknown",
-      "confidence_cue": ""
     }
   ]
 }

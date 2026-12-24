@@ -2,28 +2,53 @@
  "domain": "systems-biology",
  "documents": [
   {
-   "id": "pianoenablesgenerativemodelingofgeneexpressionandscalesmultiomicsintegrationto10",
+   "id": "contextualizingmodelsderivingakineticmodelofcancermetabolismincludinggrowthviast",
    "domain": "systems-biology",
    "source": "channel",
-   "title": "PIANO enables generative modeling of gene expression and scales multi-omics integration to 100 million cells.",
-   "abstract": "Single-cell RNA technologies enable the routine acquisition of transcriptomic atlases. However, these molecular profiles are influenced by overlapping sources of variation. Since these covariates confound comparisons, data integration is the first step in most analyses. Three challenges remain: correcting strong batch effects, scaling to millions of cells, and modeling how covariates influence gene expression. To address these challenges, we developed PIANO, probabilistic inference autoencoder networks for multi-omics, a deep learning framework whose central feature is a generative model of ge",
-   "authors": "Wang N",
+   "title": "Contextualizing models: deriving a kinetic model of cancer metabolism including growth via stoichiometric reduction.",
+   "abstract": "Genome-scale metabolic models (GEMs) offer unprecedented possibilities to study human metabolism, including alterations in cancers. Yet, analyses of GEMs still entail several disadvantages. In particular, constraint-based methods, such as flux balance analysis, are typically restricted to steady-state properties of flux distributions. In contrast, kinetic models based on ordinary differential equations allow to assess regulatory properties and dynamics. While there are increasing efforts to construct large-scale kinetic models, these approaches still remain limited by the availability of kinet",
+   "authors": "Komkova D",
    "tags": [
-    "single-cell",
-    "transcriptomics",
-    "deep-learning",
+    "systems-biology",
+    "cancer",
+    "metabolomics",
     "methodology"
    ],
-   "journal": "Cell reports methods",
-   "doi": "10.1016/j.crmeth.2026.101661",
-   "pmid": "43020064",
-   "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101661",
+   "journal": "NPJ systems biology and applications",
+   "doi": "10.1038/s41540-026-00835-8",
+   "pmid": "43216909",
+   "url": "https://doi.org/10.1038%2Fs41540-026-00835-8",
+   "evidence_level": "",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
+   "year": 2026,
+   "ingested_at": "2026-12-19",
+   "pool": "hot",
+   "quality": 80
+  },
+  {
+   "id": "protocolforthermodynamicanalysisofgenomescalemetabolicmodelsusingdgbygandthermoi",
+   "domain": "systems-biology",
+   "source": "channel",
+   "title": "Protocol for thermodynamic analysis of genome-scale metabolic models using dGbyG and ThermoInfer.",
+   "abstract": "Accurate thermodynamic information can be used to improve the quality of genome-scale metabolic models (GEMs). Here, we present a computational protocol that integrates the dGbyG and ThermoInfer algorithms for thermodynamic analysis of GEMs. We describe steps for setting up the computational environment, implementing a workflow for predicting standard Gibbs free energy changes using dGbyG, and performing thermodynamic flux balance analysis with ThermoInfer to identify thermodynamically inconsistent reactions. We illustrate the workflow using the Yeast9-GEM model as an example. For complete det",
+   "authors": "Zhong J",
+   "tags": [
+    "metabolomics",
+    "systems-biology",
+    "methodology"
+   ],
+   "journal": "STAR protocols",
+   "doi": "10.1016/j.xpro.2026.104977",
+   "pmid": "43063002",
+   "url": "https://doi.org/10.1016%2Fj.xpro.2026.104977",
    "evidence_level": "",
    "significance": "Medium",
    "confidence": "L1a",
-   "confidence_cue": "deep learning",
+   "confidence_cue": "computational",
    "year": 2026,
-   "ingested_at": "2026-12-21",
+   "ingested_at": "2026-12-18",
    "pool": "hot",
    "quality": 80
   },
@@ -35,8 +60,8 @@
    "abstract": "Adult T cell leukemia (ATL), an aggressive malignancy triggered by human T cell leukemia virus-1 (HTLV-1), has a dismal prognosis and limited therapeutic options. Here, we investigate the nuclear export protein XPO1 as a critical driver of ATL proliferation and a promising therapeutic target. We used a systems biology approach, combining multi-omics data from three independent ATL patient cohorts with in vitro functional validation. Our systems analysis revealed that XPO1 expression is significantly elevated and differentially spliced in acute ATL and is central to a pro-proliferative gene mod",
    "authors": "Subramanian K",
    "tags": [
-    "cancer",
     "systems-biology",
+    "cancer",
     "drug-discovery"
    ],
    "journal": "Molecular therapy. Oncology",
@@ -60,8 +85,8 @@
    "abstract": "Resolving how gene regulatory networks (GRNs) change during differentiation remains challenging with single-cell transcriptomic data. To address this, we developed CellProphet, a framework that formulates dynamic GRN reconstruction as an inverse forecasting problem. Its Transformer learns directed transcription factor (TF)-target gene coefficients using temporal and TF-source masks, predicting expression in a forecasting window from a watching window of pseudotime-ordered cells. Applied across successive windows, CellProphet generates time-resolved GRNs and enables in silico perturbation analy",
    "authors": "Peng R",
    "tags": [
-    "single-cell",
     "transcriptomics",
+    "single-cell",
     "network-analysis",
     "machine-learning"
    ],
@@ -105,27 +130,27 @@
    "quality": 80
   },
   {
-   "id": "multiomicsconstrainedkineticmodelsquantifypathwayrewiringandpredictmetabolicvuln",
+   "id": "metabolicnetworkmodelingofheterotrophicbacteriaforoceanbiogeochemistry",
    "domain": "systems-biology",
    "source": "channel",
-   "title": "Multi-omics-constrained kinetic models quantify pathway rewiring and predict metabolic vulnerabilities in BRCA1-deficient ovarian cancer.",
-   "abstract": "Time-resolved, network-wide consequences of cancer metabolic reprogramming remain poorly understood. We built multi-omics-constrained, near-genome-scale kinetic ensembles for isogenic BRCA1 wild-type and BRCA1-mutant ovarian cancer cells. Covering over 2,100 reactions, the ensembles enabled uncertainty-quantified simulations of nutrient, metabolite, and enzyme perturbations. Metabolic control analysis identified 28 enzyme-mediated vulnerabilities; 24 are linked to experimental or approved DrugBank compounds, whereas four lack documented drug associations. Independent DepMap data supported a su",
-   "authors": "Toumpe I",
+   "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry.",
+   "abstract": "Marine heterotrophic bacteria are hidden architects of Earth's biogeochemical cycles. Through their metabolic networks, they route organic carbon toward growth, respiration, or exudation, regenerate nutrients, and regulate oxygen and carbon dioxide concentrations. Yet Earth system models insufficiently represent bacterial metabolism to quantify these effects. We propose a multiscale framework centered on a bidirectional metabolic translator that maps biogeochemical states, dissolved organic matter supply, and environmental conditions to genome-scale metabolic model constraints, then converts p",
+   "authors": "Kim HH",
    "tags": [
-    "metabolomics",
     "systems-biology",
-    "cancer"
+    "metagenomics",
+    "microbiome"
    ],
-   "journal": "Cell systems",
-   "doi": "10.1016/j.cels.2026.101781",
-   "pmid": "43025426",
-   "url": "https://doi.org/10.1016%2Fj.cels.2026.101781",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "doi": "10.1073/pnas.2600085123",
+   "pmid": "43138007",
+   "url": "https://doi.org/10.1073%2Fpnas.2600085123",
    "evidence_level": "",
    "significance": "Medium",
-   "confidence": "L1a",
-   "confidence_cue": "simulat",
+   "confidence": "unknown",
+   "confidence_cue": "",
    "year": 2026,
-   "ingested_at": "2026-12-16",
+   "ingested_at": "2026-12-15",
    "pool": "hot",
    "quality": 80
   },
@@ -139,7 +164,7 @@
    "tags": [
     "single-cell",
     "network-analysis",
-    "methodology"
+    "machine-learning"
    ],
    "journal": "BMC bioinformatics",
    "doi": "10.1186/s12859-026-06764-x",
@@ -189,6 +214,8 @@
    "tags": [
     "transcriptomics",
     "network-analysis",
+    "machine-learning",
+    "plants",
     "review"
    ],
    "journal": "Journal of experimental botany",
@@ -232,31 +259,6 @@
    "quality": 80
   },
   {
-   "id": "rarediseaseresearchinthemultiomicseraandtheneedforinnovativedataintegrationframe",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "Rare disease research in the multi-omics era and the need for innovative data integration frameworks.",
-   "abstract": "The inherent molecular heterogeneity, small cohort sizes and geographically scattered patient populations have made research in rare diseases (RD) challenging in data-driven research and multi-omics. These challenges affect the discovery of robust biological inferences, the design of clinical trials, and therapeutic development which leaves over 95% of RD patients without access to effective treatments. Although Next-Generation Sequencing (NGS) has advanced identification of novel variants and genetic diagnosis, fewer than 40% of cases achieve a definitive diagnosis. Yet genomic data alone doe",
-   "authors": "Guerrero C",
-   "tags": [
-    "genomics",
-    "multi-omics",
-    "clinical"
-   ],
-   "journal": "Orphanet journal of rare diseases",
-   "doi": "10.1186/s13023-026-04724-5",
-   "pmid": "43150354",
-   "url": "https://doi.org/10.1186%2Fs13023-026-04724-5",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "L1b",
-   "confidence_cue": "cohort",
-   "year": 2026,
-   "ingested_at": "2026-12-07",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
    "id": "artificialintelligenceandmachinelearningatthemultiomicsfrontierofplantresilience",
    "domain": "systems-biology",
    "source": "channel",
@@ -265,8 +267,8 @@
    "authors": "Amin N",
    "tags": [
     "machine-learning",
-    "multi-omics",
-    "plants"
+    "plants",
+    "review"
    ],
    "journal": "International journal of molecular sciences",
    "doi": "10.3390/ijms272310947",
@@ -307,6 +309,83 @@
    "quality": 80
   },
   {
+   "id": "fluxsamplingandsensitivityrewiringidentifyδptaassociatedproductionvulnerabilityc",
+   "domain": "systems-biology",
+   "source": "channel",
+   "title": "Flux sampling and sensitivity rewiring identify Δpta-associated production-vulnerability candidates in an engineered Escherichia coli isobutanol model.",
+   "abstract": "Microbial production of highly reduced biochemicals such as isobutanol requires coordinated regulation of carbon flux, redox balance, and energy metabolism, all of which are strongly affected by oxygen availability. Here, we applied an in silico systems-level framework based on the Escherichia coli genome-scale model iJO1366 to investigate production-state robustness in engineered isobutanol-producing strains. Flux balance analysis constrained by experimentally estimated glucose uptake rates established an idealized low-growth, isobutanol-producing baseline with flux routed through the Entner-",
+   "authors": "Noda S",
+   "tags": [
+    "systems-biology",
+    "metabolomics",
+    "methodology",
+    "synthetic-biology"
+   ],
+   "journal": "Metabolic engineering communications",
+   "doi": "10.1016/j.mec.2026.e00288",
+   "pmid": "43182579",
+   "url": "https://doi.org/10.1016%2Fj.mec.2026.e00288",
+   "evidence_level": "",
+   "significance": "Medium",
+   "confidence": "L1a",
+   "confidence_cue": "biochemical",
+   "year": 2026,
+   "ingested_at": "2026-12-01",
+   "pool": "hot",
+   "quality": 80
+  },
+  {
+   "id": "constraintbasedmetabolicmodelingofnannochloropsisoceanicaunderlightacclimationco",
+   "domain": "systems-biology",
+   "source": "channel",
+   "title": "Constraint-based metabolic modeling of Nannochloropsis oceanica under light acclimation conditions.",
+   "abstract": "Oleaginous microalgae, such as Nannochloropsis oceanica, hold strong promise for sustainable lipid bioproduction, but fully realizing this potential requires systems-level insight into their complex metabolism. One of the central challenges in optimizing lipid productivity is the resolution of the highly heterogeneous and incompletely annotated metabolic networks, which respond dynamically to strain-specific traits and cultivation conditions. Here we present iSO1949_N.oceanica, the first genome-scale constraint-based metabolic model (GEM) for this species. Constructed through an orthology-base",
+   "authors": "van Oossanen S",
+   "tags": [
+    "metabolomics",
+    "systems-biology",
+    "plants"
+   ],
+   "journal": "The Plant journal : for cell and molecular biology",
+   "doi": "10.1111/tpj.71275",
+   "pmid": "43168303",
+   "url": "https://doi.org/10.1111%2Ftpj.71275",
+   "evidence_level": "",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
+   "year": 2026,
+   "ingested_at": "2026-12-01",
+   "pool": "hot",
+   "quality": 80
+  },
+  {
+   "id": "thermodynamicmetabolicmodelingofgrowthandbioproductionpotentialoftheacetogenacet",
+   "domain": "systems-biology",
+   "source": "channel",
+   "title": "Thermodynamic metabolic modeling of growth and bioproduction potential of the acetogen Acetobacterium woodii with and without redox cofactor swaps.",
+   "abstract": "Acetogenic bacteria such as Acetobacterium woodii use the Wood-Ljungdahl pathway to convert H2/CO2 and other C1 substrates into acetate and couple it via chemiosmotic energy conservation with ATP synthesis. To coordinate the associated electron flows under tight thermodynamic constraints, acetogens use not only NAD(H) and NAD(P)H but also ferredoxin as a third major redox cofactor. In this work, we systematically explore how cofactor specificity in redox reactions, including potential cofactor swaps, may influence growth and bioproduction. We initially reconstructed and validated a large-scale",
+   "authors": "Bauer J",
+   "tags": [
+    "systems-biology",
+    "metabolomics",
+    "synthetic-biology",
+    "microbiology"
+   ],
+   "journal": "Synthetic and systems biotechnology",
+   "doi": "10.1016/j.synbio.2026.05.007",
+   "pmid": "42325660",
+   "url": "https://doi.org/10.1016%2Fj.synbio.2026.05.007",
+   "evidence_level": "",
+   "significance": "Medium",
+   "confidence": "unknown",
+   "confidence_cue": "",
+   "year": 2026,
+   "ingested_at": "2026-12-01",
+   "pool": "hot",
+   "quality": 80
+  },
+  {
    "id": "avaginalmicrobiomepharmacologyfoundationmodelformicrobiomebaseddrugdevelopmentan",
    "domain": "systems-biology",
    "source": "channel",
@@ -341,7 +420,7 @@
    "tags": [
     "transcriptomics",
     "systems-biology",
-    "cancer"
+    "network-analysis"
    ],
    "journal": "Lung cancer management",
    "doi": "10.1080/17581966.2026.2759968",
@@ -491,9 +570,11 @@
    "abstract": "BackgroundAlzheimer's disease (AD) is a multifactorial neurodegenerative disorder characterized by complex molecular mechanisms. Growing evidence indicates that circadian rhythm disruption contributes to disease progression and interacts with pathogenic pathways. Although multi-omics resources, compound perturbation profiles, and pharmacological bioactivity data are increasingly available, their integrative use for drug repurposing prioritization in AD, particularly with explicit consideration of circadian rhythm, remains limited.ObjectiveThis study aimed to prioritize drug repurposing candida",
    "authors": "Zantis A",
    "tags": [
+    "systems-biology",
     "network-analysis",
     "drug-discovery",
-    "systems-biology"
+    "transcriptomics",
+    "neuroscience"
    ],
    "journal": "Journal of Alzheimer's disease : JAD",
    "doi": "10.1177/13872877261497407",
@@ -518,38 +599,14 @@
    "tags": [
     "multi-omics",
     "network-analysis",
-    "LLM"
+    "LLM",
+    "methodology",
+    "tool"
    ],
    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
    "doi": "10.1002/advs.77774",
    "pmid": "42750316",
    "url": "https://doi.org/10.1002%2Fadvs.77774",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "unknown",
-   "confidence_cue": "",
-   "year": 2026,
-   "ingested_at": "2026-12-01",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "thermodynamicmetabolicmodelingofgrowthandbioproductionpotentialoftheacetogenacet",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "Thermodynamic metabolic modeling of growth and bioproduction potential of the acetogen Acetobacterium woodii with and without redox cofactor swaps.",
-   "abstract": "Acetogenic bacteria such as Acetobacterium woodii use the Wood-Ljungdahl pathway to convert H2/CO2 and other C1 substrates into acetate and couple it via chemiosmotic energy conservation with ATP synthesis. To coordinate the associated electron flows under tight thermodynamic constraints, acetogens use not only NAD(H) and NAD(P)H but also ferredoxin as a third major redox cofactor. In this work, we systematically explore how cofactor specificity in redox reactions, including potential cofactor swaps, may influence growth and bioproduction. We initially reconstructed and validated a large-scale",
-   "authors": "Bauer J",
-   "tags": [
-    "systems-biology",
-    "metabolomics",
-    "synthetic-biology",
-    "microbiology"
-   ],
-   "journal": "Synthetic and systems biotechnology",
-   "doi": "10.1016/j.synbio.2026.05.007",
-   "pmid": "42325660",
-   "url": "https://doi.org/10.1016%2Fj.synbio.2026.05.007",
    "evidence_level": "",
    "significance": "Medium",
    "confidence": "unknown",
@@ -592,8 +649,8 @@
    "abstract": "Gene regulatory networks (GRNs) capture the underlying interactions through which transcription factors (TFs) regulate genes. Based on gene expression data, existing GRN inference approaches generally fall into two categories: graph-based methods, which model the GRN as a whole graph, and pairwise-based methods, which decompose the GRN into individual TF-target gene pairs for modeling. However, each approach exhibits limitations that are precisely the strengths of its counterpart. Graph-based methods tend to overfit due to their reliance on a single training graph, whereas pairwise-based metho",
    "authors": "Li H",
    "tags": [
-    "single-cell",
     "transcriptomics",
+    "single-cell",
     "network-analysis",
     "machine-learning"
    ],
@@ -619,7 +676,6 @@
    "authors": "Wang S",
    "tags": [
     "genomics",
-    "transcriptomics",
     "network-analysis",
     "methodology"
    ],
@@ -645,8 +701,8 @@
    "authors": "Yan X",
    "tags": [
     "synthetic-biology",
-    "review",
-    "metabolomics"
+    "metabolic-engineering",
+    "review"
    ],
    "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
    "doi": "10.13345/j.cjb.260477",
@@ -660,106 +716,6 @@
    "ingested_at": "2026-11-25",
    "pool": "hot",
    "quality": 80
-  },
-  {
-   "id": "improvingsinglecellgeneregulatorynetworkinferencethroughadaptivebiologicalknowle",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "Improving Single-Cell Gene Regulatory Network Inference Through Adaptive Biological Knowledge Fusion.",
-   "abstract": "Gene regulatory network (GRN) inference, a process of reconstructing transcriptional regulatory relationships from experimental data, provides an important means of understanding cellular regulation and discovering previously uncharacterized gene interactions. However, existing methods often rely heavily on gene expression and are challenged by sparse single-cell expression profiles and incomplete regulatory annotations. Here, we present BioFuseGRN, an adaptive biological knowledge fusion framework that integrates heterogeneous biological priors with graph learning for single-cell GRN inferenc",
-   "authors": "Cui W",
-   "tags": [
-    "single-cell",
-    "network-analysis",
-    "machine-learning"
-   ],
-   "journal": "International journal of molecular sciences",
-   "doi": "10.3390/ijms272310567",
-   "pmid": "43176008",
-   "url": "https://doi.org/10.3390%2Fijms272310567",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "unknown",
-   "confidence_cue": "",
-   "year": 2026,
-   "ingested_at": "2026-11-23",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "longitudinaltranscriptomicsanddynamicmodelingofcandidateregulatorynetworksassoci",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans.",
-   "abstract": "Endocrine signals coordinate transcription, but their regulatory organization in humans remains incompletely understood. We integrated longitudinal peripheral blood mononuclear cell transcriptomics, pharmacokinetic modeling, and a curated gene regulatory network in the single-arm VitDPAS vitamin D3 intervention study. Forty-one participants were sampled at seven time points across three successive supplementation cycles. At a false discovery rate (FDR) < 0.05, 70 genes were differentially expressed after the first bolus; none met this threshold after subsequent boluses. Comparisons with the in",
-   "authors": "Ghosh Dastidar R",
-   "tags": [
-    "transcriptomics",
-    "network-analysis",
-    "systems-biology"
-   ],
-   "journal": "Nucleic acids research",
-   "doi": "10.1093/nar/gkag1313",
-   "pmid": "43107797",
-   "url": "https://doi.org/10.1093%2Fnar%2Fgkag1313",
-   "evidence_level": "",
-   "significance": "Medium",
-   "confidence": "unknown",
-   "confidence_cue": "",
-   "year": 2026,
-   "ingested_at": "2026-11-23",
-   "pool": "hot",
-   "quality": 80
-  },
-  {
-   "id": "boolfunceaabooleanevolutionaryapproachforaccurateinferenceofgeneregulatorynetwor",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "BoolFunc-EA: A Boolean-evolutionary approach for accurate inference of gene regulatory networks from time-series gene expression data.",
-   "abstract": "Network inference is the process of discovering genetic information from time-series data. The inference of gene regulatory networks from time-series data represents a significant challenge in bioinformatics. Despite the development of many Boolean network inference methods, most struggle with scalability as they impose restrictions on regulatory genes for each target gene. Other methods suffer from local optimum issues or are unable to compute the exact mutual information between a regulatory gene and its target gene. To resolve these issues, we present a novel method referred to as BoolFunc-",
-   "authors": "Barman S",
-   "tags": [
-    "transcriptomics",
-    "network-analysis",
-    "methodology"
-   ],
-   "journal": "PloS one",
-   "doi": "10.1371/journal.pone.0362956",
-   "pmid": "43071757",
-   "url": "https://doi.org/10.1371%2Fjournal.pone.0362956",
-   "evidence_level": "",
-   "significance": "Low",
-   "confidence": "unknown",
-   "confidence_cue": "",
-   "year": 2026,
-   "ingested_at": "2026-01-01",
-   "pool": "archive",
-   "quality": 67
-  },
-  {
-   "id": "integratedtranscriptomicsandsystemsbiologyrevealcommonmolecularsignaturesandcand",
-   "domain": "systems-biology",
-   "source": "channel",
-   "title": "Integrated Transcriptomics and Systems Biology Reveal Common Molecular Signatures and Candidate Therapeutic Targets Across Diverse Etiological Factors of Breast Cancer.",
-   "abstract": "Breast cancer has many different causes, and the key to finding effective treatments is understanding the disease's heterogeneity. Therefore, the goal of the present study is to identify common molecular signatures and candidate therapeutic targets shared by three distinct etiologic factors involved in breast cancer using an integrated transcriptomics and systems-biology approach.",
-   "authors": "Uzzal Hossain M",
-   "tags": [
-    "transcriptomics",
-    "systems-biology",
-    "cancer"
-   ],
-   "journal": "Cancer informatics",
-   "doi": "10.1177/11769351261512011",
-   "pmid": "43140923",
-   "url": "https://doi.org/10.1177%2F11769351261512011",
-   "evidence_level": "",
-   "significance": "Low",
-   "confidence": "unknown",
-   "confidence_cue": "",
-   "year": 2026,
-   "ingested_at": "2026-01-01",
-   "pool": "archive",
-   "quality": 67
   }
  ]
 }
