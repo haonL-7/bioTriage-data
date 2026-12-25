@@ -1,0 +1,995 @@
+{
+  "channel": "pharmacology-chemical-biology",
+  "generated_at": "2026-12-25T23:27:49.947061",
+  "count": 30,
+  "papers": [
+    {
+      "id": "63f6239934fd",
+      "title": "Bioorthogonal click-and-cleave chemistry at the nanomaterial-tumor interface: in situ assembly, decaging, and neo-receptor engineering.",
+      "abstract": "The biological performance of a nanomedicine depends on where its components travel, when they become reactive, and whether the resulting chemical event produces the intended therapeutic effect, requirements difficult to reconcile in a static formulation, where properties favoring transport can oppose retention and stable encapsulation can impede drug availability. Bioorthogonal chemistry offers a means to change these properties after administration. This review organizes that opportunity around an assemble → activate → tag framework at the nanomaterial-tumor interface: assembly converts disp",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra10915b",
+      "pmid": "43236473",
+      "first_author": "Rabiee N",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra10915b",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra10915b"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236473/"
+        }
+      ],
+      "summary": "This review organizes bioorthogonal click-and-cleave chemistry strategies for nanomedicines around an 'assemble → activate → tag' framework at the tumor interface. It argues that bioorthogonal reactions can alter nanomaterial properties after administration, resolving the tension between transport-favoring and retention-favoring formulation properties and between stable encapsulation and drug availability. The framework covers in situ assembly, decaging, and neo-receptor engineering to produce intended therapeutic effects.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4424377c6896",
+      "title": "A Scratch Assay Protocol for Quantifying Wound Closure Using A549 Alveolar Epithelial Cells.",
+      "abstract": "The pulmonary epithelium plays an important role in maintaining lung integrity and facilitating tissue repair after injury. Type II alveolar epithelial cells in particular serve as progenitor cells capable of migration and proliferation during epithelial repair. Experimental models capable of quantifying epithelial wound closure are therefore essential for investigating the underlying mechanisms of wound healing. In this paper, we present a detailed in vitro scratch assay protocol for quantifying total wound closure in A549 human alveolar epithelial cells. Over time, A549 cells shift from a ty",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060187",
+      "pmid": "43238953",
+      "first_author": "Favre D",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060187",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060187"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238953/"
+        }
+      ],
+      "summary": "This paper presents a detailed in vitro scratch assay protocol for measuring wound closure in A549 human alveolar epithelial cells, which serve as a model for type II alveolar epithelial cell migration and proliferation during lung epithelial repair. The protocol is intended to support investigation of the mechanisms underlying epithelial wound healing.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "a58d9550d616",
+      "title": "p16- and p21-Defined Cell States in Tissue Repair: Functional Heterogeneity and Implications for Targeting Cellular Senescence.",
+      "abstract": "Studies that target p16- or p21-expressing cells report both improved and impaired repair. This narrative review examines that discrepancy in cutaneous wounds and liver injury. In female mice, ablating cells marked by a p21-high reporter accelerated wound closure. In male homozygous p21-ATTAC mice, triggering ablation 3 h before wounding delayed closure. Differences in sex, wound design, reporter coverage, dosing schedule and observation window leave open whether the models target different cells or deplete them at different stages of repair. In a single model of liver injury, ablation of p16-",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242319",
+      "pmid": "43238218",
+      "first_author": "Liu D",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242319",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242319"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238218/"
+        }
+      ],
+      "summary": "This narrative review examines why studies targeting p16- or p21-expressing cells report contradictory outcomes—both improved and impaired tissue repair—in cutaneous wound and liver injury models. It highlights how differences in sex, wound design, reporter coverage, dosing schedule, and observation window may mean the models are targeting different cell populations or depleting them at different stages of repair. The review argues that p16- and p21-defined cell states represent functionally heterogeneous populations with implications for how cellular senescence is targeted therapeutically.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "aging",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "42fd9864d331",
+      "title": "Prospects of SGLT2 Inhibitors in Hypertrophic Cardiomyopathy: Mechanistic Insights and Emerging Clinical Evidence.",
+      "abstract": "Hypertrophic cardiomyopathy (HCM) is the most common inherited cardiomyopathy, primarily caused by pathogenic variants in sarcomeric genes and characterized by substantial clinical heterogeneity. Although pharmacological and septal reduction therapies have made progress in alleviating left ventricular outflow tract obstruction and symptoms, and improving quality of life, effective treatments targeting intrinsic pathological abnormalities, including diastolic dysfunction, coronary microvascular ischemia, myocardial fibrosis, mitochondrial and metabolic abnormalities, and oxidative stress, remai",
+      "journal": "Journal of cardiovascular development and disease",
+      "doi": "10.3390/jcdd13120681",
+      "pmid": "43238426",
+      "first_author": "Wang C",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjcdd13120681",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjcdd13120681"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238426/"
+        }
+      ],
+      "summary": "This review examines the potential role of SGLT2 inhibitors in hypertrophic cardiomyopathy, a common inherited heart condition driven by sarcomeric gene variants. It discusses mechanistic insights into how these drugs might address underlying pathologies such as diastolic dysfunction, microvascular ischemia, fibrosis, and metabolic abnormalities, alongside emerging clinical evidence. The abstract is truncated, so specific clinical findings are not reported.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1b442bf041ee",
+      "title": "Endothelial TET2 Limits Hypertensive Cardiac Remodelling and Independently Regulates EDN1 and CXCL12.",
+      "abstract": "TET2 is an epigenetic regulator implicated in cardiovascular disease, yet its role in endothelial function and cardiac remodelling remains poorly understood. Here, we investigated the role of endothelial TET2 in hypertension-induced cardiac remodelling using inducible endothelial-specific Tet2 knockout mice. Following chronic angiotensin II infusion, endothelial TET2 deficiency resulted in greater cardiomyocyte hypertrophy and interstitial fibrosis despite comparable increases in blood pressure. Transcriptomic profiling identified activation of extracellular matrix pathways in whole hearts and",
+      "journal": "Journal of cardiovascular development and disease",
+      "doi": "10.3390/jcdd13120680",
+      "pmid": "43238425",
+      "first_author": "Sum H",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjcdd13120680",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjcdd13120680"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238425/"
+        }
+      ],
+      "summary": "Using inducible endothelial-specific Tet2 knockout mice, the authors show that loss of endothelial TET2 worsens angiotensin II-induced cardiac remodelling—greater cardiomyocyte hypertrophy and interstitial fibrosis—despite similar blood pressure increases. Transcriptomic profiling revealed activation of extracellular matrix pathways in whole hearts, and TET2 independently regulates EDN1 and CXCL12.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "clinical"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "knockout"
+    },
+    {
+      "id": "018bc3c2ed36",
+      "title": "Tuna Blood Peptides as Value-Added Marine Ingredients: Anti-Fatigue Efficacy and Multi-Target Mechanisms.",
+      "abstract": "Tuna blood peptides (TFBPs), derived from a byproduct of tuna processing, possess a variety of biological activities; however, their anti-fatigue effects and underlying mechanisms of action remain insufficiently explored. This study systematically evaluated the anti-fatigue efficacy of TFBPs in vivo using animal fatigue models, zebrafish and mice. In zebrafish models, TFBP treatment significantly reduced reactive oxygen species (ROS) levels, suggesting effective protection against hypoxia-induced oxidative stress. In mice, TFBP administration prolonged exhaustive swimming time and improved phy",
+      "journal": "Marine drugs",
+      "doi": "10.3390/md24120466",
+      "pmid": "43239062",
+      "first_author": "Yang H",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmd24120466",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmd24120466"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239062/"
+        }
+      ],
+      "summary": "This study evaluates tuna blood peptides (TFBPs), a byproduct of tuna processing, for anti-fatigue effects using zebrafish and mouse models. TFBP treatment reduced reactive oxygen species in zebrafish, indicating protection against hypoxia-induced oxidative stress, and prolonged exhaustive swimming time in mice. The work positions TFBPs as a value-added marine ingredient with multi-target anti-fatigue mechanisms.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "2d77466cc90d",
+      "title": "Diffusion-Controlled Co-Delivery of Chemotherapeutics from Polymeric Nanocarriers for Sustained Cytotoxicity in Colorectal Carcinoma Cells.",
+      "abstract": "The co-administration of chemotherapeutic agents and chemosensitizers in colorectal cancer (CRC) remains a significant pharmacological challenge due to their contrasting physicochemical properties. This study aimed to develop PLGA-based nanoparticles (OVPs) co-encapsulating the hydrophilic platinum-based drug oxaliplatin (OXP) and the hydrophobic P-glycoprotein inhibitor verapamil (VER), and to evaluate their diffusion-controlled release dynamics and in vitro antitumor efficacy. OVPs were synthesized via the double-emulsion method using OXP purified from the OXATU-S source with verified struct",
+      "journal": "Journal of functional biomaterials",
+      "doi": "10.3390/jfb17120667",
+      "pmid": "43238821",
+      "first_author": "Alkanli SS",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjfb17120667",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjfb17120667"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238821/"
+        }
+      ],
+      "summary": "This study developed PLGA-based nanoparticles co-encapsulating the hydrophilic chemotherapeutic oxaliplatin and the hydrophobic P-glycoprotein inhibitor verapamil to overcome their contrasting physicochemical properties in colorectal cancer treatment. The nanoparticles were synthesized via double-emulsion and evaluated for diffusion-controlled release dynamics and in vitro antitumor efficacy against colorectal carcinoma cells.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "aff0e79ec68d",
+      "title": "Updates in the Pharmacological Treatment of Atrial Fibrillation.",
+      "abstract": "Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia, and its management continues to evolve. Recent evidence on early rhythm control, class Ic drugs in stable coronary artery disease (CAD), and cardiorenal and metabolic drugs justifies an update, as existing reviews usually cover a single setting or drug group. This narrative review provides an integrated, clinically oriented synthesis of AF pharmacotherapy to support drug choice in adults. Evidence from 2000 to November 2026 was searched in four databases, prioritizing guidelines and randomized trials. Drug therapy is ",
+      "journal": "Clinics and practice",
+      "doi": "10.3390/clinpract16120238",
+      "pmid": "43238260",
+      "first_author": "Rosu R",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fclinpract16120238",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fclinpract16120238"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238260/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence from 2000 to November 2026 on pharmacological treatment of atrial fibrillation in adults, integrating recent findings on early rhythm control, class Ic antiarrhythmic drugs in stable coronary artery disease, and cardiorenal and metabolic drugs. It aims to provide a clinically oriented guide for drug selection across settings, since existing reviews typically cover only a single drug group or clinical context.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "bc9fe97ab855",
+      "title": "Hydrogels in Breast Cancer: From Mechanistic Models to Perioperative Intervention and Reconstruction.",
+      "abstract": "Hydrogels make extracellular-matrix properties experimentally tractable and can confine bioactive agents within anatomically defined spaces. These capabilities support three-dimensional models of tumour mechanics and drug response, analytical interfaces for low-abundance biomarkers, perioperative local treatment, and regenerative strategies after surgery. This Review organizes the field by biological and clinical problems rather than by the polymer class. We examine studies that separated matrix stiffness from composition, enabled living breast cancer organoid biobanks, advanced topical margin",
+      "journal": "Journal of functional biomaterials",
+      "doi": "10.3390/jfb17120666",
+      "pmid": "43238820",
+      "first_author": "Ji X",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjfb17120666",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjfb17120666"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238820/"
+        }
+      ],
+      "summary": "This review organizes hydrogel applications in breast cancer research by biological and clinical problem rather than polymer type. It covers hydrogels as experimentally tractable extracellular-matrix models for studying tumor mechanics and drug response, as platforms for living breast cancer organoid biobanks and low-abundance biomarker detection, and as perioperative local treatment and post-surgical regeneration strategies.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoid"
+    },
+    {
+      "id": "687fc7ec2611",
+      "title": "Metabolic Consequences of Psychotropic Medication in Women with Lipedema: Clinical Implications, Differential Assessment, and Therapeutic Strategies.",
+      "abstract": "Women with lipedema may experience chronic pain, functional impairment, and psychological distress, sometimes requiring psychotropic medication. Several antidepressants and antipsychotics are associated with clinically meaningful weight gain and metabolic adverse effects. Whether these drugs directly accelerate lipedema-specific adipose tissue pathology, however, is unknown. This narrative review distinguishes established drug-related metabolic effects from clinical observations and testable hypotheses concerning regional lipedema tissue. We summarize mechanisms involving appetite regulation, ",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242254",
+      "pmid": "43238156",
+      "first_author": "Faulhaber J",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242254",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242254"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238156/"
+        }
+      ],
+      "summary": "This narrative review examines how psychotropic medications used by women with lipedema may contribute to weight gain and metabolic adverse effects, while noting that whether these drugs directly worsen lipedema-specific adipose tissue pathology remains unknown. It separates established drug-related metabolic effects from clinical observations and testable hypotheses about regional lipedema tissue, summarizing mechanisms of appetite regulation.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "84b69f42fbc4",
+      "title": "TFEB Modulators in the Regulation of Autophagy and Their Physiological Functions.",
+      "abstract": "Transcription factor EB (TFEB) functions as accentral regulator of the autophagy-lysosomal pathway (ALP), which is essential for maintaining cellular homeostasis by coordinating lysosomal biogenesis, autophagic flux, and the clearance of protein aggregates. Under both basal and stress conditions-including nutrient deprivation, hypoxia, and mitochondrial or lysosomal damage-TFEB's subcellular localization and activity are tightly controlled by upstream signaling pathways, notably mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, as well as by post-translational mo",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242248",
+      "pmid": "43238151",
+      "first_author": "Franco-Juárez B",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242248",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242248"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238151/"
+        }
+      ],
+      "summary": "This review describes transcription factor EB (TFEB) as a central regulator of the autophagy-lysosomal pathway, coordinating lysosomal biogenesis, autophagic flux, and clearance of protein aggregates. It outlines how TFEB's localization and activity are controlled under basal and stress conditions by upstream signaling pathways including mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, as well as post-translational modifications.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "systems-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7575e36e4a91",
+      "title": "Antioxidant Activity and Hemocompatibility of Mimosa pudica L. Decoction: An Experimental Study Complemented by Exploratory In Silico Profiling of Literature-Reported Phytochemicals.",
+      "abstract": "Mimosa pudica L. is a pantropical medicinal herb used in traditional decoctions, but its safety profile remains poorly characterized. In this study, we quantified the major metabolite classes of an aqueous decoction of M. pudica aerial parts, assessed its in vitro antioxidant activity using five cell-free assays, and evaluated its acute hemolytic effect on human erythrocytes. In parallel, we conducted an exploratory in silico profiling of eight literature-reported phytochemicals (not individually quantified in the decoction) to generate hypotheses on ADMET properties, toxicity alerts, and mole",
+      "journal": "Journal of xenobiotics",
+      "doi": "10.3390/jox16080240",
+      "pmid": "43238709",
+      "first_author": "Fong-Lores O",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjox16080240",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjox16080240"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238709/"
+        }
+      ],
+      "summary": "This study quantified major metabolite classes in an aqueous decoction of Mimosa pudica aerial parts, tested its antioxidant capacity across five cell-free assays, and assessed acute hemolytic effects on human erythrocytes. In parallel, the authors performed exploratory in silico profiling of eight literature-reported phytochemicals (not individually quantified in the decoction) to generate hypotheses on ADMET properties and toxicity alerts. The work aims to address the poorly characterized safety profile of this traditionally used medicinal herb.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "651ad07d5e3f",
+      "title": "Integrated Network Pharmacology and Molecular Docking Identify Convergent Melanoma-Associated Targets of Luteolin and Silibinin.",
+      "abstract": "Melanoma is the most aggressive and difficult-to-treat skin cancer. Despite improvements in treatment, patients with melanoma have a poor prognosis and a high recurrence rate. Strong evidence shows that bioactive molecules from plants can effectively prevent and treat melanoma.",
+      "journal": "Diseases (Basel, Switzerland)",
+      "doi": "10.3390/diseases14120478",
+      "pmid": "43237969",
+      "first_author": "Sharma R",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fdiseases14120478",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fdiseases14120478"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237969/"
+        }
+      ],
+      "summary": "This study applies integrated network pharmacology and molecular docking to identify convergent melanoma-associated targets shared by the plant-derived compounds luteolin and silibinin. The abstract frames the work around melanoma's poor prognosis and the potential of plant bioactive molecules for prevention and treatment, but reports no specific targets or findings.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "network-analysis",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "34dd74246a3f",
+      "title": "Characterization of the Field of Effect of Botulinum Neurotoxin Type A Formulations Using SNAP-25 Cleavage Immunodetection and Electromyography in the Mouse Hindlimb.",
+      "abstract": "Botulinum neurotoxin type A (BoNT/A) is an injectable neuromodulator widely used as a safe and effective local treatment in aesthetic medicine. Limited spread beyond the injection site generates a field of effect defining the anatomical region within which the toxin exerts its pharmacological activity. With the increasing availability of commercial BoNT/A preparations with noninterchangeable characteristics, their relative fields of effect remain incompletely characterized. Here, we developed an experimental approach to map BoNT/A activity across mouse hindlimb muscles through immunodetection ",
+      "journal": "Toxins",
+      "doi": "10.3390/toxins18120528",
+      "pmid": "43239440",
+      "first_author": "Schiavone G",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Ftoxins18120528",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Ftoxins18120528"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239440/"
+        }
+      ],
+      "summary": "The authors developed an experimental approach to map the anatomical field of effect of botulinum neurotoxin type A (BoNT/A) formulations in mouse hindlimb muscles, combining SNAP-25 cleavage immunodetection with electromyography. This method allows comparison of the spread and pharmacological activity of different commercial BoNT/A preparations beyond the injection site.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "tool",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "40fabb811887",
+      "title": "Antifungal Stewardship Programs: Rationale, Scope, and a Framework for Integrated Implementation.",
+      "abstract": "Optimizing antifungal use extends beyond prescribing practice. It requires a coordinated clinical and institutional approach that integrates diagnosis, treatment, safety, microbiology, pharmacology, and evaluation. This perspective presents the integrative framework for a series of four multidisciplinary consensus statements on antifungal stewardship programs (AFSPs). The series is organized around four complementary areas: institutional structure and essential capabilities; mycological diagnosis, antifungal susceptibility testing, resistance surveillance, and therapeutic drug monitoring; clin",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120922",
+      "pmid": "43238490",
+      "first_author": "Rivas-Pinedo P",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120922",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120922"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238490/"
+        }
+      ],
+      "summary": "This perspective article outlines an integrated framework for antifungal stewardship programs (AFSPs), arguing that optimizing antifungal use requires coordinated clinical and institutional approaches spanning diagnosis, treatment, safety, microbiology, pharmacology, and evaluation. It introduces a series of four multidisciplinary consensus statements organized around institutional structure and capabilities, mycological diagnosis and resistance surveillance, and related clinical domains.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d1cbaf0c45bc",
+      "title": "Self-Medication and Prophylactic Drug Use Among Recreational and Competitive Athletes: A Cross-Sectional Study.",
+      "abstract": "Medication use among athletes exceeds the general population rates, yet the factors driving these patterns remain poorly characterised, particularly outside peri-competitive windows. This cross-sectional study examined self-reported medication use over a 24-month retrospective recall period in 148 athletes (24.8 ± 5.0 years; 64.2% male) recruited from sport facilities and university settings in the Turin metropolitan area. An anonymous questionnaire assessed sociodemographic and sport activity characteristics, medication prevalence, pharmaceutical classes, self-medication and prophylactic inta",
+      "journal": "Sports (Basel, Switzerland)",
+      "doi": "10.3390/sports14120538",
+      "pmid": "43239273",
+      "first_author": "Maurino E",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fsports14120538",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fsports14120538"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239273/"
+        }
+      ],
+      "summary": "This cross-sectional survey of 148 athletes in the Turin area examined self-reported medication use over a 24-month recall period, focusing on self-medication and prophylactic intake outside competitive windows. The study characterizes sociodemographic and sport-activity factors alongside medication prevalence and pharmaceutical classes, addressing a poorly documented aspect of athlete health behavior.",
+      "significance": "Low",
+      "tags": [
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "661635e977d8",
+      "title": "Beyond Clinical Prediction: Unexplained Tuberculosis Treatment Outcomes Reveal a Need for Molecular Investigation in Rural South Africa.",
+      "abstract": "Background/Objectives: Tuberculosis (TB) treatment outcomes may differ among individuals with similar routinely recorded demographic and clinical characteristics, suggesting limitations in the explanatory scope of programme surveillance data. This study evaluated the capacity of routinely collected demographic, clinical, socioeconomic, and behavioural variables to explain TB treatment outcomes and used identified evidence gaps to define priorities for complementary molecular research. Methods: We conducted a retrospective secondary analysis of anonymised routine TB programme data from 422 adul",
+      "journal": "Infectious disease reports",
+      "doi": "10.3390/idr18060141",
+      "pmid": "43238739",
+      "first_author": "Mkono L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fidr18060141",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fidr18060141"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238739/"
+        }
+      ],
+      "summary": "This retrospective analysis of routine TB programme data from 422 adults in rural South Africa found that routinely collected demographic, clinical, socioeconomic, and behavioural variables have limited ability to explain TB treatment outcomes. The authors use these unexplained outcomes to argue for complementary molecular investigation to identify factors not captured by programme surveillance data.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "population-genetics",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "30977e914629",
+      "title": "Therapeutic Potential of Spirulina: In Vitro and In Silico Insights into Antioxidant, Anti-Inflammatory, Antibacterial, and Anti-Hemolytic Properties of Its Bioactive Phenolic Compounds.",
+      "abstract": "Spirulina (Limnospira platensis, formerly Arthrospira platensis) is a cyanobacterium of growing pharmacological interest due to its rich content of bioactive phenolic compounds, yet its multi-target therapeutic potential remains incompletely characterized. This study evaluated the antioxidant, anti-inflammatory, antihemolytic, and antibacterial activities of a spirulina aqueous extract (SPAE) using 2,2-diphenyl-1-picrylhydrazyl (DPPH), 2,2'-azinobis-(3-ethylbenzothiazoline-6-sulfonic acid) (ABTS), ferric reducing antioxidant power (FRAP), heat-induced protein denaturation, erythrocyte hemolysi",
+      "journal": "Journal of xenobiotics",
+      "doi": "10.3390/jox16080235",
+      "pmid": "43238704",
+      "first_author": "Arrari F",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjox16080235",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjox16080235"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238704/"
+        }
+      ],
+      "summary": "This study assessed a spirulina aqueous extract for antioxidant, anti-inflammatory, anti-hemolytic, and antibacterial activity using standard in vitro assays (DPPH, ABTS, FRAP, protein denaturation, and erythrocyte hemolysis), complemented by in silico analyses of its phenolic compounds. The work aims to characterize the multi-target therapeutic potential of spirulina's bioactive phenolics, though the abstract is truncated and specific quantitative outcomes are not reported.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "40bc865eb082",
+      "title": "Repurposing Drugs for Cancer Cachexia: The Challenge of Demonstrating Clinical Benefit.",
+      "abstract": "Cancer cachexia combines reduced intake, altered metabolism, and progressive tissue wasting, yet pharmacological management commonly relies on drugs approved for other indications. This narrative review integrates clinical trials, guidelines, and selected ClinicalTrials.gov records to evaluate repurposed agents according to appetite, body weight, muscle mass, physical function, and outcomes during anticancer treatment. Low-dose olanzapine has the clearest recent randomized evidence for appetite and weight, but muscle preservation and functional benefit remain uncertain. Megestrol acetate and c",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120741",
+      "pmid": "43238013",
+      "first_author": "Cho JK",
+      "pub_date": "2026-11-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120741",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120741"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238013/"
+        }
+      ],
+      "summary": "This narrative review evaluates drugs repurposed for cancer cachexia, integrating clinical trials, guidelines, and ClinicalTrials.gov records across outcomes such as appetite, body weight, muscle mass, physical function, and anticancer treatment outcomes. Low-dose olanzapine has the clearest recent randomized evidence for improving appetite and weight, though benefits for muscle preservation and physical function remain uncertain, and megestrol acetate is also discussed. The review highlights the difficulty of demonstrating clinical benefit with repurposed agents in this condition.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "85adc1e7e5cf",
+      "title": "From Molecular Targets to Vaccine Response: Pharmacological Mechanisms Modulating Vaccine Immunogenicity During Immunomodulatory Therapy.",
+      "abstract": "Immunomodulatory therapies are increasingly used across diverse clinical settings, creating important challenges for vaccination strategies, particularly in autoimmune and inflammatory diseases, which provide much of the available evidence on treatment-related changes in vaccine immunogenicity. Although impaired vaccine immunogenicity is frequently associated with immunosuppressive treatment, the magnitude and nature of this effect are highly heterogeneous. Importantly, immunomodulatory therapies do not uniformly suppress vaccine-induced immune responses. Rather, their effects are shaped by th",
+      "journal": "Vaccines",
+      "doi": "10.3390/vaccines14121034",
+      "pmid": "43239519",
+      "first_author": "Petrosyan SG",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fvaccines14121034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fvaccines14121034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239519/"
+        }
+      ],
+      "summary": "This review examines how immunomodulatory therapies used in autoimmune and inflammatory diseases affect vaccine-induced immune responses, noting that suppression is heterogeneous rather than uniform. The authors emphasize that the magnitude and nature of treatment-related effects on vaccine immunogenicity vary substantially across therapies and clinical contexts.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "feb223557956",
+      "title": "Drug-Induced Insulin Sensitivity Impairments in HepG2 Cell Line: Potential Involvement of Dysregulated Expression of Tafazzin and Selected Mitophagy Proteins.",
+      "abstract": "Certain therapeutic drugs have been associated with the development of insulin sensitivity impairments. Hence, this study aimed to link insulin sensitivity impairments and dysregulation in tafazzin, mitophagy proteins (LC3 and p62) and the mitochondrial dynamic protein (MFN1) in response to pharmacological agents in liver cells. The selected potential mitotoxicants included tenofovir, rifampicin, clarithromycin and simvastatin.",
+      "journal": "Journal of xenobiotics",
+      "doi": "10.3390/jox16080230",
+      "pmid": "43238699",
+      "first_author": "Kuretu A",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjox16080230",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjox16080230"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238699/"
+        }
+      ],
+      "summary": "This study examined how four drugs (tenofovir, rifampicin, clarithromycin, and simvastatin) affect insulin sensitivity in HepG2 liver cells, linking drug-induced impairments to dysregulated expression of tafazzin, the mitophagy proteins LC3 and p62, and the mitochondrial dynamics protein MFN1. The findings suggest that these pharmacological agents may impair insulin sensitivity through disruption of mitochondrial quality-control and dynamics pathways.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "8bdc84d536c9",
+      "title": "Metabolic and Electrophysiological Remodeling in Cardiac Injury: Emerging Cardioprotective Mechanisms of SGLT2 Inhibitors.",
+      "abstract": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors have become a cornerstone of heart failure therapy, with cardiovascular benefits extending well beyond their glucose-lowering effects. However, the mechanisms underlying these benefits remain incompletely understood, particularly because SGLT2 expression in cardiomyocytes is limited and several cardiovascular effects occur independently of diabetes. Accumulating experimental evidence suggests that SGLT2 inhibitors influence multiple interconnected processes involved in cardiac injury and remodeling, including myocardial energy metabolism, mitoc",
+      "journal": "Journal of cardiovascular development and disease",
+      "doi": "10.3390/jcdd13120628",
+      "pmid": "43238374",
+      "first_author": "Kitasato L",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjcdd13120628",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjcdd13120628"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238374/"
+        }
+      ],
+      "summary": "This review examines how SGLT2 inhibitors protect the heart beyond glucose lowering, focusing on interconnected processes in cardiac injury and remodeling such as myocardial energy metabolism and mitochondrial function. The authors note that SGLT2 expression in cardiomyocytes is limited and that cardiovascular benefits occur independently of diabetes, so the mechanisms remain incompletely understood.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d4b0cdbafbe5",
+      "title": "Targeting post-translational modification networks in diabetic cognitive impairment: molecular mechanisms, pharmacological evidence and translational challenges.",
+      "abstract": "Diabetic cognitive impairment (DCI) is a neurological complication of diabetes characterized by deficits in learning and memory, executive function, attention, and information processing speed. Its pathophysiology involves metabolic dysregulation, brain insulin resistance, neuroinflammation, oxidative stress, mitochondrial dysfunction, blood-brain barrier (BBB) dysfunction, neurovascular unit (NVU) injury, and neurodegeneration-related changes. These processes can disrupt neuronal signaling, protein homeostasis, synaptic plasticity, and cognition. Post-translational modifications (PTMs) provid",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1997428",
+      "pmid": "43236749",
+      "first_author": "Wang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1997428",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1997428"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236749/"
+        }
+      ],
+      "summary": "This review examines how post-translational modifications (PTMs) contribute to diabetic cognitive impairment (DCI), a neurological complication of diabetes marked by deficits in learning, memory, and executive function. It surveys the pathophysiological processes involved—including metabolic dysregulation, brain insulin resistance, neuroinflammation, oxidative stress, mitochondrial dysfunction, and blood-brain barrier injury—and how PTMs disrupt neuronal signaling, protein homeostasis, and synaptic plasticity. The authors also discuss pharmacological evidence and translational challenges for targeting PTM networks in DCI.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "proteomics",
+        "neuroscience",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3fff365bce2f",
+      "title": "GPX4 Expression in Nasal Epithelium is Associated with Type 2 Inflammation, Epithelial Remodeling and Recurrence in CRSwNP.",
+      "abstract": "Chronic rhinosinusitis with nasal polyps (CRSwNP) is a heterogeneous inflammatory disorder with high recurrence rates and limited therapeutic options. Emerging evidence implicates ferroptosis and its key regulator glutathione peroxidase 4 (GPX4) in chronic airway diseases; however, the role of GPX4 in nasal epithelial remodeling and disease recurrence in CRSwNP remains poorly defined.",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S646101",
+      "pmid": "43236682",
+      "first_author": "Yu L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S646101",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S646101"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236682/"
+        }
+      ],
+      "summary": "This study investigates whether GPX4, a key regulator of ferroptosis, is linked to nasal epithelial remodeling and disease recurrence in chronic rhinosinusitis with nasal polyps (CRSwNP). The authors report that GPX4 expression in nasal epithelium is associated with type 2 inflammation, epithelial remodeling, and recurrence of the disease.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "964b5d8a82d0",
+      "title": "The multifaced of genus Calotropis: integrating phytochemistry, traditional medicine, pharmacological activities, ecological resilience, and toxicity for modern drug discovery.",
+      "abstract": "The genus Calotropis (Apocynaceae), encompassing the widely studied species C. procera, C. gigantea, and the lesser-known C. acia, represents a multifaceted group of perennial plants that have captivated researchers across disciplines due to their extraordinary chemical complexity, deep-rooted ethnomedicinal heritage, and remarkable ecological adaptability. Contemporary pharmacological investigations have validated these ethnomedicinal claims, demonstrating potent antimicrobial, antioxidant, anti-inflammatory, anticancer, wound-healing, antidiabetic, antidiarrheal, anthelmintic, anti-ulcer, an",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1935063",
+      "pmid": "43236483",
+      "first_author": "Mohammed HA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1935063",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1935063"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236483/"
+        }
+      ],
+      "summary": "This review synthesizes the phytochemistry, traditional medicinal uses, pharmacological activities, ecological resilience, and toxicity of the plant genus Calotropis (Apocynaceae), covering C. procera, C. gigantea, and the lesser-known C. acia. It highlights how contemporary pharmacological studies have validated ethnomedicinal claims, reporting antimicrobial, antioxidant, anti-inflammatory, anticancer, wound-healing, antidiabetic, and other activities. The authors frame this integrated overview as a foundation for modern drug discovery from the genus.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7222fb82bd6d",
+      "title": "DLL3-directed and emerging antigen-targeted therapies in small cell lung cancer: antigen selection, immune escape and a testable translational framework.",
+      "abstract": "Small cell lung cancer (SCLC) disseminates early, relapses rapidly, and often lacks functional intratumoral T cells. Tarlatamab, a DLL3-directed T-cell engager (TCE), has established randomized survival benefit after platinum-based chemotherapy. Evidence for emerging targets and modalities remains less mature. We evaluate antigen properties, tumor state and immune context across TCEs, antibodies and antibody-drug conjugates (ADCs), including B7-H3, SEZ6, TROP2 and fucosyl-GM1. We distinguish randomized clinical evidence from uncontrolled clinical signals, preclinical mechanisms and hypotheses.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2013612",
+      "pmid": "43236462",
+      "first_author": "Xiong L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2013612",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2013612"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236462/"
+        }
+      ],
+      "summary": "This review evaluates antigen-targeted therapies for small cell lung cancer, focusing on DLL3-directed T-cell engagers like tarlatamab, which has shown randomized survival benefit, alongside emerging targets such as B7-H3, SEZ6, TROP2, and fucosyl-GM1. The authors assess antigen properties, tumor state, and immune context across T-cell engagers, antibodies, and antibody-drug conjugates, while explicitly separating randomized clinical evidence from uncontrolled signals, preclinical mechanisms, and hypotheses. They propose a testable translational framework for antigen selection and immune escape.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "626fa6ae9624",
+      "title": "Nutritional and Environmental Regulation of RNA Landscapes and Epitranscriptomic Modifications in Breast Cancer: Molecular Mechanisms and Translational Potential of Pharmacological and Natural Product Therapeutics.",
+      "abstract": "Breast cancer (BC) remains the most commonly diagnosed malignancy and a leading cause of cancer related mortality among women worldwide that accounting for approximately 2.3 million new cases and 670,000 deaths annually. Various classes of RNAs regulate diverse biological processes involved in BC initiation, progression, proliferation, metastasis, and therapeutic resistance. Simultaneously, environmental as well as nutritional factors significantly influence BC development and outcomes. Emerging evidence indicates that RNA modifications play critical roles in mediating interactions between the",
+      "journal": "International journal of breast cancer",
+      "doi": "10.1155/ijbc/6110782",
+      "pmid": "43236451",
+      "first_author": "Jaman MS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fijbc%2F6110782",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fijbc%2F6110782"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236451/"
+        }
+      ],
+      "summary": "This review examines how nutritional and environmental factors influence RNA modifications (epitranscriptomics) in breast cancer, and how these interactions contribute to tumor initiation, progression, metastasis, and therapy resistance. It also discusses the translational potential of pharmacological and natural product therapeutics targeting these RNA modification pathways.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "epigenomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "769ff2d7197e",
+      "title": "Gut microbial metabolites as sculptors of brain architecture: cellular and regional mechanisms of structural plasticity.",
+      "abstract": "The microbiota-gut-brain axis has emerged as an important regulator of neural development and function, yet its contribution to neuronal architecture remains incompletely understood. Growing evidence suggests that gut microbial metabolites may influence neuronal structural plasticity through metabolic, immune, epigenetic, and neurotrophic pathways. This review critically examines how short-chain fatty acids, tryptophan-derived metabolites, microbiota-modified bile acids, and other microbial-host co-metabolites relate to neurogenesis, dendritic arborization, dendritic-spine morphology, synaptic",
+      "journal": "Frontiers in neuroanatomy",
+      "doi": "10.3389/fnana.2026.2031384",
+      "pmid": "43236359",
+      "first_author": "Bhyri AA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnana.2026.2031384",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnana.2026.2031384"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236359/"
+        }
+      ],
+      "summary": "This review examines how gut microbial metabolites—including short-chain fatty acids, tryptophan-derived metabolites, and microbiota-modified bile acids—may influence neuronal structural plasticity via metabolic, immune, epigenetic, and neurotrophic pathways. It critically synthesizes evidence linking these metabolites to neurogenesis, dendritic arborization, dendritic-spine morphology, and synaptic structure, while noting that the microbiota's contribution to neuronal architecture remains incompletely understood.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "90f70d504376",
+      "title": "Altered serotonin homeostasis and serotonylation capacity are associated with reactive arthritis severity in a tumor necrosis factor receptor 1-deficient murine model.",
+      "abstract": "Serotonin (5-HT) is a bioactive amine synthesized mainly in the gut that regulates immune responses and has been implicated in inflammatory diseases such as rheumatoid arthritis (RA). Nevertheless, its role in other conditions such as reactive arthritis (ReA), a sterile joint inflammation triggered by a preceding mucosal infection, remains poorly explored. In this study, we investigated the contribution of altered 5-HT homeostasis and the post-translational modification serotonylation to the development of ReA.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1927816",
+      "pmid": "43236208",
+      "first_author": "Funes SC",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1927816",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1927816"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236208/"
+        }
+      ],
+      "summary": "This study investigates how altered serotonin (5-HT) homeostasis and serotonin-mediated protein modification (serotonylation) relate to reactive arthritis severity in a mouse model lacking tumor necrosis factor receptor 1. The authors frame 5-HT as a gut-derived immune regulator implicated in inflammatory arthritis, but note its role in reactive arthritis has been poorly explored. The abstract describes the study's aim rather than reporting specific findings.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "6fd9eb1f55cc",
+      "title": "MFG-E8 is reduced in knee osteoarthritis and attenuates pyroptosis and oxidative stress in synovial fibroblast: evidence for Nrf2 involvement.",
+      "abstract": "Osteoarthritis (OA) is a degenerative joint disease in which synovial inflammation contributes to disease progression. Milk fat globule-EGF factor 8 (MFG-E8) has anti-inflammatory and antioxidant effects, but its role in synovial cell pyroptosis during OA remains unclear. This study investigated MFG-E8 expression in knee osteoarthritis (KOA) and its potential role in OA-associated synovial inflammation.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2013989",
+      "pmid": "43236046",
+      "first_author": "Chen J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2013989",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2013989"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236046/"
+        }
+      ],
+      "summary": "This study reports that MFG-E8 levels are reduced in knee osteoarthritis and that MFG-E8 appears to attenuate pyroptosis and oxidative stress in synovial fibroblasts, with evidence implicating Nrf2 involvement. The findings suggest MFG-E8 may play a protective, anti-inflammatory role in OA-associated synovial inflammation.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

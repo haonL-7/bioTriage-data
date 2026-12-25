@@ -1,0 +1,999 @@
+{
+  "channel": "molecular-cellular-biology",
+  "generated_at": "2026-12-25T23:20:09.725404",
+  "count": 30,
+  "papers": [
+    {
+      "id": "caa891f3c366",
+      "title": "The deubiquitinase OTUD5 stabilizes estrogen receptor-α to promote breast cancer progression and endocrine resistance.",
+      "abstract": "Breast cancer is the most common cancer in women worldwide. More than 70% of breast cancers are oestrogen receptor alpha (ERα)-positive, making them responsive to endocrine therapy. Selective oestrogen receptor modulators such as tamoxifen are widely used in this treatment. However, approximately half of ERα-positive breast cancer patients eventually develop resistance to endocrine therapy, which is a significant clinical challenge. Therefore, understanding the regulation of oestrogen signalling, including how ERα expression and stability are controlled, is crucial for improving breast cancer ",
+      "journal": "The Journal of biological chemistry",
+      "doi": "10.1016/j.jbc.2026.113893",
+      "pmid": "43240634",
+      "first_author": "Yuan L",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbc.2026.113893",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbc.2026.113893"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240634/"
+        }
+      ],
+      "summary": "This study identifies the deubiquitinase OTUD5 as a factor that stabilizes estrogen receptor-α (ERα), thereby promoting breast cancer progression and contributing to endocrine resistance. The finding links OTUD5-mediated ERα stabilization to the clinical challenge of tamoxifen resistance in ERα-positive breast cancer.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "proteomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5a8b0583b630",
+      "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
+      "abstract": "Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-depen",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02706-26",
+      "pmid": "43237460",
+      "first_author": "Polasko AL",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02706-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02706-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237460/"
+        }
+      ],
+      "summary": "This study integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 urinary catheters from chronically catheterized patients to identify drivers of biofilm formation. High-biofilm catheters were enriched for Serratia, Brevundimonas, and Pseudomonas species, along with F-type H+-transporting ATPase and ATP-dependent functions, pointing to intracellular ATP as a candidate driver of biofilm formation.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "proteomics",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e22b42c1bed1",
+      "title": "Transcriptomic Responses to Altered Magnesium Availability and Homeostasis Reveal Changes in Iron Homeostasis and lncRNA Profiles in Schizosaccharomyces pombe.",
+      "abstract": "Magnesium (Mg) is essential for cellular processes, but transcriptional effects of altered Mg availability and homeostasis remain poorly understood. Using RNA-seq, we examined three experimental conditions in Schizosaccharomyces pombe relative to parental cells in standard medium: acute Mg limitation and high Mg (75 mM) in the parental strain, and impaired Mg homeostasis in GA2, which lacks the plasma membrane and vacuolar CorA-family Mg transporters encoded by SPBC27B12.12c and mnr2 and was grown at 75 mM Mg. Cellular Mg and Fe content and cell-cycle profiles of both strains were measured in ",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120968",
+      "pmid": "43238538",
+      "first_author": "Uz Eksi G",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120968",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120968"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238538/"
+        }
+      ],
+      "summary": "This study used RNA-seq to profile transcriptional responses to acute magnesium limitation, high magnesium (75 mM), and impaired magnesium homeostasis (in a transporter mutant strain GA2) in the fission yeast Schizosaccharomyces pombe. The analysis revealed that altered magnesium availability and homeostasis affect iron homeostasis and long non-coding RNA (lncRNA) expression profiles, alongside measured cellular Mg and Fe content and cell-cycle profiles.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b0ca72c7e206",
+      "title": "Macrocycle-Regulated Electrochemiluminescence Biosensors: Reactant Distribution, Interfacial Kinetics, and Excited-State Photophysics.",
+      "abstract": "Electrochemiluminescence (ECL) biosensors offer low background, high sensitivity, and controllable emission, but their performance depends on reactant organization at electrified interfaces, charge-transfer and radical kinetics, and excited-state generation and decay. Macrocyclic hosts provide confined cavities, tunable portals, and reversible noncovalent interactions that regulate these processes and couple molecular recognition to light emission. This review examines representative advances in macrocycle-regulated ECL sensing reported over the past decade, with emphasis on the mechanistic in",
+      "journal": "Biosensors",
+      "doi": "10.3390/bios16120738",
+      "pmid": "43237920",
+      "first_author": "Su L",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbios16120738",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbios16120738"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237920/"
+        }
+      ],
+      "summary": "This review examines how macrocyclic hosts (such as cyclodextrins, cucurbiturils, and calixarenes) regulate electrochemiluminescence biosensors by controlling reactant distribution at electrified interfaces, charge-transfer and radical kinetics, and excited-state generation and decay. It surveys representative advances from the past decade, emphasizing the mechanistic interplay between host-guest recognition and light emission in ECL sensing.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a78c856807a0",
+      "title": "Nanobodies as Enzyme Inhibitors in Cancer: Mechanistic Principles and Therapeutic Applications.",
+      "abstract": "Selective inhibition of cancer-associated enzymes remains challenging because conserved catalytic sites can limit target discrimination and increase toxicity. Nanobodies, the approximately 12-15 kDa variable domains of camelid heavy-chain-only antibodies (VHH domains), offer a complementary strategy by accessing recessed functional epitopes while recognizing less-conserved surrounding surfaces. This review critically examines nanobody-mediated enzyme inhibition in oncology, distinguishing it from enzyme targeting for imaging, payload delivery, or other non-inhibitory applications. Evidence is ",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050112",
+      "pmid": "43238238",
+      "first_author": "Ashja Ardalan A",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050112",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050112"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238238/"
+        }
+      ],
+      "summary": "This review examines how nanobodies (VHH domains, ~12-15 kDa) can selectively inhibit cancer-associated enzymes by binding recessed functional epitopes and less-conserved surrounding surfaces, addressing the challenge that conserved catalytic sites limit target discrimination and increase toxicity. It distinguishes nanobody-mediated enzyme inhibition in oncology from non-inhibitory uses such as imaging and payload delivery.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c77d8a8575c7",
+      "title": "Integrated Transcriptomic and Metabolomic Analysis Reveals Multi-Module Molecular Imbalance Associated with Malformed Pileus in Hybrid-Derived Lentinula edodes.",
+      "abstract": "Hybrid breeding expands genetic diversity in Lentinula edodes and may generate rare phenotypic variations. During fruiting-body screening of hybrid progeny, a small number of malformed pilei were observed and subsequently recurred, providing an opportunity to investigate their associated molecular alterations. Normal and malformed pilei of a single mono-dikaryon hybrid-derived strain (ZJ), collected from one fruiting flush within a single cultivation batch, were comparatively analyzed using transcriptomics and untargeted metabolomics. RNA sequencing of three biological replicates per phenotype",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120954",
+      "pmid": "43238522",
+      "first_author": "Li P",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120954",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120954"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238522/"
+        }
+      ],
+      "summary": "This study compared normal and malformed pilei (caps) from a single hybrid-derived Lentinula edodes strain using RNA sequencing and untargeted metabolomics across three biological replicates per phenotype. The integrated analysis revealed a multi-module molecular imbalance associated with the malformed pileus phenotype. The work links hybrid breeding-induced phenotypic variation to coordinated transcriptomic and metabolomic alterations in the mushroom fruiting body.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "metabolomics",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "99514410cbd0",
+      "title": "Regulation of the NF-κB Pathway by NEDDylation in Chronic Lymphocytic Leukemia: Beyond IκB.",
+      "abstract": "Pevonedistat has long been known to abrogate the constitutive NF-κB signaling in chronic lymphocytic leukemia (CLL) cells and to thwart CLL cell viability. NF-κB is a paradigm of those cellular processes controlled by the destabilization of a regulatory protein, in this case, the inhibitory protein IκB, that sequesters the NF-κB transcription factor in the cytoplasm. Here, we report a reanalysis of a di-Gly screening in chronic lymphocytic leukemia B cells, and we found alterations in the UBL-PTM of numerous members of the NF-κB pathway but surprisingly none in IκB⍺. Those alterations include ",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242291",
+      "pmid": "43238190",
+      "first_author": "Arenas V",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242291",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242291"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238190/"
+        }
+      ],
+      "summary": "Reanalysis of a di-Gly (NEDDylation) screening dataset in chronic lymphocytic leukemia B cells revealed altered ubiquitin-like post-translational modifications across numerous NF-κB pathway members, but unexpectedly none on the canonical inhibitor IκBα. This suggests that pevonedistat's ability to abrogate constitutive NF-κB signaling and reduce CLL cell viability may operate through NEDDylation of NF-κB pathway components beyond IκB.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "proteomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9813c0288609",
+      "title": "E4F1 Regulates Porcine Granulosa Cell Function Through MPC1-Associated Mitochondrial Metabolism.",
+      "abstract": "Granulosa cell proliferation, survival, and metabolic homeostasis are essential for normal follicular development. E4 transcription factor 1 (E4F1) is a multifunctional transcriptional regulator involved in cell-cycle control and mitochondrial metabolism. However, its role and downstream regulatory mechanisms in ovarian granulosa cells remain unclear. In this study, we investigated the function of E4F1 and its downstream regulatory mechanism in primary porcine ovarian granulosa cells. E4F1 depletion markedly inhibited cell proliferation, induced G1-phase cell-cycle arrest, and enhanced apoptot",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242255",
+      "pmid": "43238157",
+      "first_author": "Gu H",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242255",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242255"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238157/"
+        }
+      ],
+      "summary": "This study investigates the role of the transcription factor E4F1 in primary porcine ovarian granulosa cells, showing that depleting E4F1 inhibits proliferation, causes G1-phase cell-cycle arrest, and increases apoptosis. The authors link these effects to E4F1 regulation of mitochondrial metabolism via MPC1, suggesting a role for E4F1 in granulosa cell function and follicular development.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "metabolomics",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "porcine"
+    },
+    {
+      "id": "72c85af690b1",
+      "title": "From Signals to Structure: The Molecular Logic of Hepatic Organogenesis Across Species.",
+      "abstract": "During embryonic development, extracellular signals, transcription factors, and cellular interactions guide liver formation, hepatic specification, cell differentiation, and tissue organization. This narrative, comparative review synthesizes conserved mechanisms and species-specific features of liver development. We searched PubMed/MEDLINE, ScienceDirect, and Google Scholar for studies published between January 2000 and November 2026, prioritizing experimental investigations, lineage tracing, genetic and functional perturbations, fetal tissue analyses, single-cell and spatial approaches, and t",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242251",
+      "pmid": "43238153",
+      "first_author": "de Oliveira VPS",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242251",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242251"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238153/"
+        }
+      ],
+      "summary": "This comparative review synthesizes conserved and species-specific mechanisms governing liver development, covering how extracellular signals, transcription factors, and cell-cell interactions direct hepatic specification, differentiation, and tissue organization. It draws on experimental, lineage-tracing, genetic perturbation, fetal tissue, single-cell, and spatial studies published between 2000 and 2026.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "development",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "84b69f42fbc4",
+      "title": "TFEB Modulators in the Regulation of Autophagy and Their Physiological Functions.",
+      "abstract": "Transcription factor EB (TFEB) functions as accentral regulator of the autophagy-lysosomal pathway (ALP), which is essential for maintaining cellular homeostasis by coordinating lysosomal biogenesis, autophagic flux, and the clearance of protein aggregates. Under both basal and stress conditions-including nutrient deprivation, hypoxia, and mitochondrial or lysosomal damage-TFEB's subcellular localization and activity are tightly controlled by upstream signaling pathways, notably mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, as well as by post-translational mo",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242248",
+      "pmid": "43238151",
+      "first_author": "Franco-Juárez B",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242248",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242248"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238151/"
+        }
+      ],
+      "summary": "This review describes TFEB as a central regulator of the autophagy-lysosomal pathway, coordinating lysosomal biogenesis, autophagic flux, and clearance of protein aggregates. It outlines how TFEB localization and activity are controlled under basal and stress conditions by upstream signaling pathways including mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, as well as post-translational modifications.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "systems-biology",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "79f082b407bc",
+      "title": "Rejuvenation-Centric iPSC-MSC and Extracellular Vesicle Therapeutics: A Proposed Conditional Master-Switch Model.",
+      "abstract": "Induced pluripotent stem cell-derived mesenchymal stromal cells (iPSC-MSCs) and their extracellular vesicles (EVs) provide renewable platforms for regenerative therapy. This narrative review examines five interacting therapeutic modules spanning senescence and the senescence-associated secretory phenotype (SASP), immune regulation, antifibrotic remodeling, vascular repair, and mitochondrial and metabolic rescue. We distinguish changes in the reprogrammed cell source from vesicle cargo mechanisms and recipient-tissue responses. In selected models, senescence and SASP signaling may sustain patho",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242249",
+      "pmid": "43238150",
+      "first_author": "Zhou S",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242249",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242249"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238150/"
+        }
+      ],
+      "summary": "This narrative review proposes a conditional master-switch model for rejuvenation-focused therapies using iPSC-derived mesenchymal stromal cells and their extracellular vesicles. It examines five interacting therapeutic modules—senescence/SASP, immune regulation, antifibrotic remodeling, vascular repair, and mitochondrial/metabolic rescue—while distinguishing effects of the reprogrammed cell source from vesicle cargo and recipient-tissue responses.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "aging",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "651ad07d5e3f",
+      "title": "Integrated Network Pharmacology and Molecular Docking Identify Convergent Melanoma-Associated Targets of Luteolin and Silibinin.",
+      "abstract": "Melanoma is the most aggressive and difficult-to-treat skin cancer. Despite improvements in treatment, patients with melanoma have a poor prognosis and a high recurrence rate. Strong evidence shows that bioactive molecules from plants can effectively prevent and treat melanoma.",
+      "journal": "Diseases (Basel, Switzerland)",
+      "doi": "10.3390/diseases14120478",
+      "pmid": "43237969",
+      "first_author": "Sharma R",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fdiseases14120478",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fdiseases14120478"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237969/"
+        }
+      ],
+      "summary": "This study applies network pharmacology and molecular docking to identify shared melanoma-associated molecular targets of two plant-derived compounds, luteolin and silibinin. The abstract frames the work around melanoma's poor prognosis and the potential of plant bioactive molecules, but reports no specific targets or docking results.",
+      "significance": "Low",
+      "tags": [
+        "network-analysis",
+        "drug-discovery",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "53758b9b9f14",
+      "title": "Adult-Type Granulosa Cell Tumors of the Ovary: FSHR and FOXL2 Signaling and Their Proposed Convergence in Tumor Pathogenesis.",
+      "abstract": "Adult-type granulosa cell tumors (AGCTs) are rare ovarian sex cord-stromal neoplasms that account for approximately 2-5% of all ovarian cancers. This review synthesizes current knowledge on the biological foundations of AGCT, with particular emphasis on the follicle-stimulating hormone receptor (FSHR) and the Forkhead box L2 (FOXL2) transcription factor. Follicle-stimulating hormone (FSH) receptor signaling in granulosa cells regulates proliferation, steroidogenesis, and folliculogenesis primarily via the stimulatory G protein α subunit/cyclic adenosine monophosphate/protein kinase A (Gαs/cAMP",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120763",
+      "pmid": "43238035",
+      "first_author": "Ostrowska Z",
+      "pub_date": "2026-12-06",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120763",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120763"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238035/"
+        }
+      ],
+      "summary": "This review synthesizes current knowledge on the biology of adult-type granulosa cell tumors (AGCTs), a rare ovarian sex cord-stromal cancer, focusing on follicle-stimulating hormone receptor (FSHR) signaling and the FOXL2 transcription factor. It describes how FSH receptor signaling regulates granulosa cell proliferation, steroidogenesis, and folliculogenesis via the Gαs/cAMP/PKA pathway, and proposes that FSHR and FOXL2 signaling converge in AGCT tumor pathogenesis.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "review",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "baa342141e8e",
+      "title": "Comparative Transcriptomic Enrichment Analysis of Muscle-Invasive and Non-Muscle-Invasive Bladder Cancer.",
+      "abstract": "Introduction: Bladder cancer displays significant clinical heterogeneity, with non-muscle-invasive (NMIBC) and muscle-invasive (MIBC) forms differing in prognosis and treatment. Although the genomic and transcriptomic features of both stages are well-characterized and inform clinical care, stage-stratified comparisons of pathway and ontology enrichment across multiple annotation databases remain limited. This study uses pathway- and ontology-based transcriptomic analyses to identify biological processes associated with each stage. Methods: Gene expression data (GSE32894) were analyzed via GEO2",
+      "journal": "Diseases (Basel, Switzerland)",
+      "doi": "10.3390/diseases14120474",
+      "pmid": "43237965",
+      "first_author": "Choudhry H",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fdiseases14120474",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fdiseases14120474"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237965/"
+        }
+      ],
+      "summary": "This study compares pathway and ontology enrichment between non-muscle-invasive and muscle-invasive bladder cancer using gene expression data from GSE32894. The authors identify biological processes associated with each disease stage across multiple annotation databases, addressing a gap in stage-stratified comparative enrichment analyses.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "207abeb15d9e",
+      "title": "Transcriptomic Analysis of Shared and Condition-Associated Features in Normal and Malformed Fruiting Bodies of Field-Collected Phlebopus portentosus.",
+      "abstract": "Phlebopus portentosus is the first artificially cultivable edible bolete with high economic value. Nevertheless, fruiting body malformation frequently occurs during its understory cultivation, and the molecular mechanisms underlying this phenotypic defect remain largely unknown. In this study, we sampled normal and malformed fruiting bodies from four field conditions, namely, fields with farmer-applied pesticides, drought, low-temperature, and rainy-season conditions, and performed eukaryotic reference-guided transcriptome sequencing. As these conditions were observed in the field rather than ",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120917",
+      "pmid": "43238485",
+      "first_author": "Liu J",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120917",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120917"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238485/"
+        }
+      ],
+      "summary": "This study used reference-guided transcriptome sequencing to compare normal and malformed fruiting bodies of the edible bolete Phlebopus portentosus collected from four field conditions (pesticide use, drought, low temperature, and rainy season). The analysis aimed to identify shared and condition-associated transcriptomic features underlying fruiting body malformation, whose molecular mechanisms were previously unknown. The abstract is truncated, so specific findings are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "plants",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "43a6f4bb2373",
+      "title": "Type 2 Diabetes Reshapes the Temporal and Compartment-Specific PPAR-γ/TNF-α Axis During Experimental Periodontitis in a Mouse Model.",
+      "abstract": "Objective: Type 2 diabetes mellitus (T2DM) and periodontitis are interconnected chronic conditions characterized by metabolic and inflammatory dysregulation. Peroxisome proliferator-activated receptor-gamma (PPAR-γ) and tumor necrosis factor-alpha (TNF-α) exert opposing regulatory effects on metabolic and inflammatory pathways, but their temporal relationship during the coexistence of T2DM and periodontitis remains poorly understood. This study investigated the systemic and periodontal expression profiles of PPAR-γ and TNF-α during experimental T2DM, periodontitis, and their coexistence. Metho",
+      "journal": "Dentistry journal",
+      "doi": "10.3390/dj14120794",
+      "pmid": "43237703",
+      "first_author": "Hidalgo MAR",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fdj14120794",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fdj14120794"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237703/"
+        }
+      ],
+      "summary": "This study examined how type 2 diabetes alters the expression of the anti-inflammatory regulator PPAR-γ and the pro-inflammatory cytokine TNF-α over time and across tissue compartments in a mouse model of experimental periodontitis. The abstract is truncated, so specific quantitative findings and conclusions are not reported.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "0a3ab9754d07",
+      "title": "Mechanism Triage for Noncoding Variants: Integrating Sequence-to-Function Prediction with Epigenomic Context.",
+      "abstract": "Noncoding variants are now discovered at scale, but their interpretation remains constrained by a persistent gap between statistical association, regulatory prediction and causal mechanism. Unified sequence-to-function models, exemplified by, but not limited to, AlphaGenome, shift this problem from isolated variant scoring toward mechanism triage, in which multimodal predictions are used to identify the most plausible regulatory layer, the most informative first experiment and the conditions under which a hypothesis should be revised. Here we argue that the value of such models lies not in rep",
+      "journal": "Epigenomes",
+      "doi": "10.3390/epigenomes10040076",
+      "pmid": "43238693",
+      "first_author": "Redfern L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fepigenomes10040076",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fepigenomes10040076"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238693/"
+        }
+      ],
+      "summary": "This perspective argues that unified sequence-to-function models like AlphaGenome should be used for 'mechanism triage' of noncoding variants—identifying the most plausible regulatory layer, the most informative first experiment, and conditions for revising hypotheses—rather than for isolated variant scoring. The authors frame the core challenge as bridging the gap between statistical association, regulatory prediction, and causal mechanism in noncoding variant interpretation.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "epigenomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "67d811a733c5",
+      "title": "Reactive Transcription and LncRNA Function: An Evidence-Tiered Framework for Stress, Inflammation and Cancer.",
+      "abstract": "Background: Long non-coding RNAs (lncRNAs) are among the most frequently reported changes in stress, inflammation and cancer transcriptomes, yet whether an induced lncRNA is a driver, a regulator or a by-product of altered transcription is rarely tested. Two positions dominate the literature: that most lncRNAs are transcriptional noise, and that most are functional. Both rest on real data, and neither tells an investigator what to conclude about a specific lncRNA in a specific dataset. Scope and approach: We use \"reactive transcription\" as an operational null category and not as a new mechanis",
+      "journal": "Epigenomes",
+      "doi": "10.3390/epigenomes10040075",
+      "pmid": "43238692",
+      "first_author": "Imam MS",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fepigenomes10040075",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fepigenomes10040075"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238692/"
+        }
+      ],
+      "summary": "This review addresses the recurring problem of whether an induced long non-coding RNA in stress, inflammation, or cancer transcriptomes is a functional driver, a regulator, or merely a by-product of altered transcription. It proposes using \"reactive transcription\" as an operational null category and outlines an evidence-tiered framework for interpreting specific lncRNAs in specific datasets.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "methodology",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "bd1860e3dfac",
+      "title": "TgLae1 Differentially Regulates Conidiation and Chlamydospore Formation in Trichoderma guizhouense.",
+      "abstract": "Conidiation and chlamydospore formation represent distinct developmental strategies that enable rapid dispersal and long-term persistence in Trichoderma, respectively. However, the molecular mechanisms coordinating the balance between these two spore developmental programs remain largely unknown. In this study, we investigated the role of the global regulator TgLae1 in spore differentiation of T. guizhouense NJAU 4742 (NJAU 4742). Deletion of Tglae1 impaired vegetative growth, reduced aerial hyphal development and surface hydrophobicity, and altered stress-responsive phenotypes. Importantly, l",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120895",
+      "pmid": "43238464",
+      "first_author": "Zhang J",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120895",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120895"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238464/"
+        }
+      ],
+      "summary": "This study investigates the global regulator TgLae1 in the fungus Trichoderma guizhouense, showing that deleting the Tglae1 gene impairs vegetative growth, reduces aerial hyphae and surface hydrophobicity, and alters stress responses. The findings indicate that TgLae1 differentially controls conidiation and chlamydospore formation, two distinct spore developmental programs.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "development",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "59fc849f134e",
+      "title": "Marine Natural Products in Ovarian Cancer Research: Mechanistic Evidence and Translational Priorities.",
+      "abstract": "Recurrence and treatment resistance continue to limit the long-term control of ovarian cancer. Marine natural products offer chemically diverse leads, but their development depends on evidence obtained in relevant disease models rather than on potency alone. This review examines representative compounds by biological source, chemical class, mechanism, and stage of development. Reported effects include apoptosis, cell-cycle arrest, inhibition of invasion and angiogenesis, ferroptosis-associated responses, and activity in drug-resistant models. We distinguish direct target engagement from downst",
+      "journal": "Marine drugs",
+      "doi": "10.3390/md24120425",
+      "pmid": "43239022",
+      "first_author": "Jin J",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmd24120425",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmd24120425"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239022/"
+        }
+      ],
+      "summary": "This review surveys marine natural products as candidate leads for ovarian cancer, organizing representative compounds by biological source, chemical class, mechanism, and development stage. Reported activities include apoptosis, cell-cycle arrest, inhibition of invasion and angiogenesis, ferroptosis-associated responses, and effects in drug-resistant models. The authors emphasize distinguishing direct target engagement from downstream effects and argue that development should rely on evidence from relevant disease models rather than potency alone.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a9998a2c44a6",
+      "title": "Sea Anemone Venom Peptides as Ion Channel Modulators: Structural Diversity, Molecular Mechanism, and Clinical Translational Potential.",
+      "abstract": "Sea anemone venom peptides are typically high-affinity ion-channel ligands, and a subset discriminates between closely related channel subtypes, which makes them promising leads for therapeutic development. Here, we systematically review the structural taxonomy of 227 known sea anemone venom peptides, grouped into ten structural families (Defensin-like, Kunitz-like, ShK-like, BBH, ICK, EGF, ATX III, SA8, SCRiP, and PHAB) plus a residual unassigned set, and delineate their molecular interactions with Nav, Kv, ASIC, TRPV, and P2X channels. Beyond mechanistic classification, we evaluate their tra",
+      "journal": "Marine drugs",
+      "doi": "10.3390/md24120424",
+      "pmid": "43239021",
+      "first_author": "Zhang J",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmd24120424",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmd24120424"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239021/"
+        }
+      ],
+      "summary": "This review systematically classifies 227 known sea anemone venom peptides into ten structural families and maps their molecular interactions with ion channels including Nav, Kv, ASIC, TRPV, and P2X. It highlights that a subset of these peptides discriminates between closely related channel subtypes, making them promising leads for therapeutic development, and evaluates their translational potential.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "structural-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a759d202323a",
+      "title": "Whole-blood transcriptomics reveals stress-responsive and immune regulatory signatures in the Greater Caribbean manatee.",
+      "abstract": "The Greater Caribbean manatee (Trichechus manatus manatus), an endangered subspecies of the American manatee, faces increasing pressures from habitat disturbance and human activity. Molecular indicators of physiological condition remain limited for this subspecies. Here, we characterized the whole-blood transcriptome of 22 individuals, including free-ranging manatees from Belize (2023 and 2024) and individuals under human management in Puerto Rico (2023). Transcriptomic profiles were analysed in parallel with haematological parameters to assess associations between gene expression and physiolo",
+      "journal": "Conservation physiology",
+      "doi": "10.1093/conphys/coag104",
+      "pmid": "43236903",
+      "first_author": "Lunardi D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fconphys%2Fcoag104",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fconphys%2Fcoag104"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236903/"
+        }
+      ],
+      "summary": "This study characterizes the whole-blood transcriptome of 22 Greater Caribbean manatees from Belize and Puerto Rico, integrating gene expression data with haematological parameters. The analysis identifies stress-responsive and immune regulatory signatures associated with physiological condition in this endangered subspecies, providing molecular indicators where none previously existed.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "clinical",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "46ad1c4515f4",
+      "title": "FOXA1 as a Pioneer Transcription Factor: Mechanisms of Gene Regulation, Tissue Development, Metabolism, Immunity, and Cancer Progression.",
+      "abstract": "FOXA1 (Forkhead Box A1) is a pioneer transcription factor that regulates diverse biological processes, including chromatin remodeling, gene expression, cell fate determination, steroid hormone signaling, metabolism, immune regulation, organ and tissue development, and tumorigenesis and progression. Its activity is tightly regulated by multiple mechanisms, including non-coding RNAs, epigenetic modifications, and transcription factors. Drawing on 160 publications, this review examines the upstream regulatory network and downstream molecular mechanisms of FOXA1, with particular emphasis on its bi",
+      "journal": "OncoTargets and therapy",
+      "doi": "10.2147/OTT.S662528",
+      "pmid": "43236815",
+      "first_author": "Li K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FOTT.S662528",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FOTT.S662528"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236815/"
+        }
+      ],
+      "summary": "This review synthesizes 160 publications on FOXA1, a pioneer transcription factor that opens chromatin and regulates gene expression across diverse processes including cell fate, steroid hormone signaling, metabolism, immunity, tissue development, and tumorigenesis. It examines the upstream regulatory network (non-coding RNAs, epigenetic modifications, other transcription factors) and downstream molecular mechanisms of FOXA1, with particular emphasis on its role in cancer progression.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "epigenomics",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1105938037c9",
+      "title": "Artificial intelligence in precision diagnosis and treatment of coronary microvascular dysfunction: research advances and perspectives.",
+      "abstract": "Coronary microvascular dysfunction (CMD) is a core pathophysiological mechanism responsible for myocardial ischemia and adverse prognosis in patients with nonobstructive coronary artery disease. Its diagnosis requires high technical expertise, its pathology is markedly heterogeneous, and its treatment lacks specificity. This narrative review summarizes the advances and limitations of artificial intelligence (AI) in the precision diagnosis and treatment of CMD. Across positron emission tomography-computed tomography, cardiac magnetic resonance, coronary computed tomography angiography, echocard",
+      "journal": "Frontiers in cardiovascular medicine",
+      "doi": "10.3389/fcvm.2026.1922898",
+      "pmid": "43236639",
+      "first_author": "Chen H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcvm.2026.1922898",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcvm.2026.1922898"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236639/"
+        }
+      ],
+      "summary": "This narrative review summarizes how artificial intelligence is being applied to improve the diagnosis and treatment of coronary microvascular dysfunction (CMD), a condition causing myocardial ischemia in patients without obstructive coronary artery disease. It covers AI applications across imaging modalities including PET-CT, cardiac magnetic resonance, coronary CT angiography, and echocardiography, while also discussing current limitations and future perspectives.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "5d893128eaea",
+      "title": "Astrocyte injury and inflammatory reprogramming in AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+      "abstract": "Aquaporin-4 immunoglobulin G (AQP4-IgG)-positive neuromyelitis optica spectrum disorder (NMOSD) is an autoimmune inflammatory disease in which antibodies targeting astrocytic AQP4 initiate tissue injury through complement-dependent and complement-independent mechanisms. Although astrocyte loss characterizes destructive lesions, surviving astrocytes can also undergo functional and inflammatory reprogramming. Experimental studies show changes in AQP4 membrane organization and trafficking, organelle homeostasis, NF-κB-dependent transcription, and cytokine and chemokine production following antibo",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1992223",
+      "pmid": "43236378",
+      "first_author": "Duan L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1992223",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1992223"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236378/"
+        }
+      ],
+      "summary": "This review examines how AQP4-IgG antibodies in NMOSD damage astrocytes through complement-dependent and complement-independent pathways, while also driving surviving astrocytes into functional and inflammatory reprogramming. It highlights experimental evidence of altered AQP4 membrane organization and trafficking, disrupted organelle homeostasis, and NF-κB-dependent transcription leading to cytokine and chemokine production.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2f9431b733f9",
+      "title": "Ferroptosis in cardio-oncology: mechanistic insights, biomarker development, and precision cardioprotection.",
+      "abstract": "Cancer therapy-related cardiovascular toxicity (CTR-CVT) represents a growing clinical challenge, encompassing myocardial dysfunction, myocarditis, vascular injury, arrhythmias, and radiation-associated cardiovascular disease. Although multiple mechanisms contribute to cardiac injury, current clinical surveillance primarily detects myocardial damage rather than identifying the underlying molecular processes. Ferroptosis, an iron-dependent form of regulated cell death driven by lipid peroxidation and impaired antioxidant defense, provides a potential mechanistic framework for understanding sele",
+      "journal": "Frontiers in pediatrics",
+      "doi": "10.3389/fped.2026.1965657",
+      "pmid": "43236328",
+      "first_author": "Li X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffped.2026.1965657",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffped.2026.1965657"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236328/"
+        }
+      ],
+      "summary": "This review examines ferroptosis—an iron-dependent, lipid-peroxidation-driven form of regulated cell death—as a mechanistic framework for cancer therapy-related cardiovascular toxicity, which currently is only detected clinically after myocardial damage has occurred. The authors discuss mechanistic insights, biomarker development, and precision cardioprotection strategies, though the abstract is truncated and specific findings are not detailed.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "30ce6fa7d7e5",
+      "title": "Nrf2 pathway gene polymorphisms and cardiovascular disease and its risk factors.",
+      "abstract": "Oxidative stress contributes to nearly every stage of cardiovascular disease initiation and progression. Nuclear factor erythroid 2-related factor 2 (Nrf2) is a central transcription factor controlling the cellular antioxidant response. Genetic variation in the Nrf2 pathway may alter an individual's oxidative defense capacity and thereby influence susceptibility to cardiovascular disease (CVD) and its risk factors, including hypertension, diabetes, and dyslipidemia. This review focuses on representative polymorphisms in core Nrf2 pathway genes (NFE2L2, KEAP1, NQO1, GST, GCL, HMOX1) and in down",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1986201",
+      "pmid": "43236321",
+      "first_author": "Yuan K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.1986201",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.1986201"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236321/"
+        }
+      ],
+      "summary": "This review examines how common genetic variants in core Nrf2 antioxidant pathway genes (such as NFE2L2, KEAP1, NQO1, GST, GCL, and HMOX1) may influence individual susceptibility to cardiovascular disease and related risk factors like hypertension, diabetes, and dyslipidemia. It synthesizes evidence linking variation in this oxidative-stress defense pathway to cardiovascular outcomes.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "05bf3400818b",
+      "title": "Metabolism-coupled post-translational modifications at the tumor-immune interface: mechanisms and therapeutic opportunities.",
+      "abstract": "Metabolic reprogramming is a fundamental feature of cancer that supports tumor growth and adaptation while profoundly affecting the function of immune cells within the tumor microenvironment. Beyond altering energy production and biosynthetic flux, metabolic changes modify the availability of metabolites, activated intermediates and cofactors required for post-translational modifications (PTMs), thereby linking metabolic state to protein function and chromatin regulation. Metabolism-coupled PTMs are further shaped by writer and eraser enzymes, local metabolite pools and subcellular compartment",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2022642",
+      "pmid": "43236213",
+      "first_author": "Yuan H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2022642",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2022642"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236213/"
+        }
+      ],
+      "summary": "This review examines how metabolic reprogramming in cancer alters the availability of metabolites, intermediates, and cofactors that serve as substrates for post-translational modifications (PTMs), thereby linking metabolic state to protein function and chromatin regulation at the tumor-immune interface. It discusses how these metabolism-coupled PTMs are shaped by writer and eraser enzymes, local metabolite pools, and subcellular compartmentalization, and highlights therapeutic opportunities arising from this crosstalk.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "68bf39a2a64b",
+      "title": "Divergent transcriptional responses to nanomolar simvastatin in cells with distinct epithelial-mesenchymal profiles.",
+      "abstract": "Simvastatin broadly affects cellular metabolism and signaling, directly modulating cholesterol metabolism while exerting pleiotropic effects on processes such as proliferation and epithelial-mesenchymal transition (EMT). However, most experimental studies have used supraphysiological micromolar concentrations, and transcriptional effects at clinically relevant nanomolar concentrations remain poorly defined. Here, we characterized transcriptional responses to nanomolar simvastatin (1-100 nM) after three days of treatment in two human epithelial-derived cell lines, ARPE-19 and hTERT-RPE-1, using",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0363046",
+      "pmid": "43233232",
+      "first_author": "Hulliger EC",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0363046",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0363046"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233232/"
+        }
+      ],
+      "summary": "This study characterizes transcriptional responses to clinically relevant nanomolar concentrations of simvastatin (1-100 nM) after three days of treatment in two human epithelial-derived cell lines, ARPE-19 and hTERT-RPE-1, which differ in their epithelial-mesenchymal profiles. The authors report divergent transcriptional responses between the two cell lines, addressing the gap left by prior studies that used supraphysiological micromolar concentrations.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "866b11678cd1",
+      "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study.",
+      "abstract": "This study explored the potential association between diclofenac and renal toxicity pathways implicated in diabetic nephropathy (DN). The integration of network toxicology, transcriptomic analysis, and machine learning suggested that CASP1 (Caspase 1) and CASP8 (Caspase 8) serve as common targets between diclofenac‑associated genes and DN‑related genes. Although CTSB (Cathepsin B) was retained by all three machine-learning algorithms, it showed no significant differential expression and limited diagnostic value when evaluated by expression profiling and individual-gene ROC analyses. Accordingl",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364787",
+      "pmid": "43232896",
+      "first_author": "Ma X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364787",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364787"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43232896/"
+        }
+      ],
+      "summary": "This study combined network toxicology, transcriptomic analysis, and machine learning to identify genes shared between predicted diclofenac targets and diabetic nephropathy (DN)-associated genes. CASP1 and CASP8 emerged as common targets, while CTSB was retained by all three machine-learning algorithms but showed no significant differential expression or diagnostic value. The work suggests a potential link between diclofenac and renal toxicity pathways relevant to DN.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "transcriptomics",
+        "network-analysis"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    }
+  ]
+}

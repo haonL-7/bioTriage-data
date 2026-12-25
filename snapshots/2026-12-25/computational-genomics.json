@@ -1,0 +1,999 @@
+{
+  "channel": "computational-genomics",
+  "generated_at": "2026-12-25T23:12:53.543701",
+  "count": 30,
+  "papers": [
+    {
+      "id": "fda6069cf3f1",
+      "title": "A Rare CDCA7 Missense Variant Identified in Two Relatives with Hodgkin Lymphoma.",
+      "abstract": "Hodgkin lymphoma (HL) is a lymphoid malignancy with a complex genetic architecture involving inherited susceptibility and acquired somatic alterations. However, the contributions of rare germline variants to familial HL remain poorly understood. We investigated a family with multiple hematological malignancies, including two relatives affected by HL. Whole-exome sequencing (WES) was performed in a 56-year-old male diagnosed at age 31 and his niece, diagnosed at age 12. Both carried an extremely rare heterozygous missense variant in CDCA7 NM_031942.5:c.1244A>T (p.Asp415Val), classified as a var",
+      "journal": "Hematology reports",
+      "doi": "10.3390/hematolrep18060094",
+      "pmid": "43238732",
+      "first_author": "Ciccone MP",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fhematolrep18060094",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fhematolrep18060094"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238732/"
+        }
+      ],
+      "summary": "This study used whole-exome sequencing to investigate a family with multiple hematological malignancies, including two relatives with Hodgkin lymphoma diagnosed at young ages. Both affected individuals carried the same extremely rare heterozygous missense variant in CDCA7 (c.1244A>T, p.Asp415Val), suggesting a possible inherited susceptibility contribution to familial Hodgkin lymphoma.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "cancer",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ea9fe074f508",
+      "title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
+      "abstract": "Maternal obesity disrupts fetal immune system development. Here, we present a computational protocol to predict placental-fetal liver immune interactions in mouse maternal obesity using single-cell RNA sequencing. We detail data preprocessing, quality control, clustering, and cell-type annotation. We then classify maternal and fetal placental macrophages via machine learning, integrate cross-tissue datasets, and model intercellular communication using CellChat. For complete details on the use and execution of this protocol, please refer to Kou et al.1.",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105034",
+      "pmid": "43227087",
+      "first_author": "Kou Z",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227087/"
+        }
+      ],
+      "summary": "This protocol describes a computational workflow for analyzing single-cell RNA sequencing data to study immune interactions between the placenta and fetal liver in a mouse model of maternal obesity. It covers preprocessing, quality control, clustering, cell-type annotation, machine-learning classification of maternal versus fetal placental macrophages, cross-tissue dataset integration, and intercellular communication modeling with CellChat.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "1b23f78dfa74",
+      "title": "Discovering additional genetic loci associated with six psychiatric disorders/traits via FDR regression model, leveraging external genetic and biological data.",
+      "abstract": "Common psychiatric disorders are highly heritable and polygenic, yet much of their genetic contribution remains unexplained. We sought to improve discovery of additional risk loci and genes by leveraging information from genetically correlated traits and biological annotations.",
+      "journal": "EBioMedicine",
+      "doi": "10.1016/j.ebiom.2026.106616",
+      "pmid": "43217902",
+      "first_author": "Rao ST",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106616",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106616"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217902/"
+        }
+      ],
+      "summary": "This study applies an FDR regression model to boost discovery of genetic risk loci and genes for six psychiatric disorders/traits by incorporating information from genetically correlated traits and biological annotations. The approach aims to address the unexplained heritability of these highly polygenic conditions by leveraging external genetic and biological data.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "e06c79d5eea5",
+      "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover.",
+      "abstract": "Genome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions. Existing tools suffer from performance bottlenecks (CrossMap), limited format support (liftOver), or inflexible thread control (FastRemap).",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag953",
+      "pmid": "43209843",
+      "first_author": "Wang Z",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag953",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag953"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209843/"
+        }
+      ],
+      "summary": "FastCrossMap is a new bioinformatics tool for converting genome coordinates between different reference assembly versions, a routine but essential task for integrating genomic data. The authors address performance bottlenecks, limited format support, and inflexible thread control found in existing tools such as CrossMap, liftOver, and FastRemap. The abstract describes the tool's motivation and claimed advantages but does not report benchmark results or quantitative performance gains.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3bef5eeca109",
+      "title": "Global landscape of Staphylococcus aureus prophages.",
+      "abstract": "Prophages integrated into Staphylococcus aureus genome contribute substantially to its plasticity and functional diversity, but their variation in integrase types, integration sites, taxonomy, and accessory gene content has not been characterized at global scale. Here, we present a comprehensive resource based on 774 complete S. aureus genomes. Using modern bioinformatics tools and manual curation, we defined a high-quality set of 1,353 prophages with refined boundaries. We confirmed the prevalence of known prophage integrase types (Sa1int-Sa9int and Sa12int) and described three additional typ",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.01433-26",
+      "pmid": "43202952",
+      "first_author": "Kornienko M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.01433-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.01433-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202952/"
+        }
+      ],
+      "summary": "This study presents a comprehensive global resource of Staphylococcus aureus prophages, analyzing 774 complete genomes to define a high-quality set of 1,353 prophages with refined boundaries. The authors confirmed known integrase types (Sa1int–Sa9int and Sa12int) and described three additional types, characterizing variation in integration sites, taxonomy, and accessory gene content at global scale.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "database"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bc19c882d840",
+      "title": "PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.",
+      "abstract": "The rapid accumulation of bacterial genome sequences has created a need for scalable approaches to interpret individual genomes within a population-level genomic context. Conventional de novo pangenome approaches require large genome collections and substantial computational resources, and are not optimized for rapid analysis of newly sequenced genomes. Here, we present PanWSGA (PanWeb Single Genome Analyzer), a web-based framework for rapid reference-guided interpretation of bacterial genomes using standardized species-level pangenome references. The platform is supported by a curated databas",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79327",
+      "pmid": "43200668",
+      "first_author": "Asif GMSU",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79327",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79327"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200668/"
+        }
+      ],
+      "summary": "PanWSGA is a web-based platform that enables rapid, reference-guided contextualization of individual bacterial genomes within standardized species-level pangenome references. It addresses the limitations of conventional de novo pangenome approaches, which require large genome collections and heavy computational resources and are not optimized for quick analysis of newly sequenced genomes.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "a1449209608f",
+      "title": "Short-read, long-read and hybrid assembly of avian pathogenic Escherichia coli: comparative performance and implementation of a dedicated Galaxy workflow.",
+      "abstract": "Short-read, long-read and hybrid assemblies offer different combinations of nucleotide accuracy and structural resolution, but their effects on downstream genomic characterization remain incompletely defined for avian pathogenic Escherichia coli (APEC). We compared the three strategies across 63 APEC isolates and developed an APEC-focused Galaxy workflow integrating identifier-verified Illumina-Oxford Nanopore Technologies read pairing, hybrid assembly, quality assessment, antimicrobial-resistance and virulence-gene detection, multilocus sequence typing and plasmid reconstruction. Sixty isolat",
+      "journal": "Journal of microbiological methods",
+      "doi": "10.1016/j.mimet.2026.107812",
+      "pmid": "43192868",
+      "first_author": "Laconi A",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mimet.2026.107812",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mimet.2026.107812"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192868/"
+        }
+      ],
+      "summary": "This study compared short-read, long-read, and hybrid assembly strategies across 63 avian pathogenic E. coli (APEC) isolates to assess their effects on downstream genomic characterization. The authors also developed an APEC-focused Galaxy workflow that integrates verified Illumina-Oxford Nanopore read pairing, hybrid assembly, quality assessment, antimicrobial-resistance and virulence-gene detection, MLST, and plasmid reconstruction.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c3e232086585",
+      "title": "Clinicopathological Features and Molecular Characterization of POLE Variants in Endometrial Cancer with Identification of Novel Alterations.",
+      "abstract": "To evaluate the clinical, pathological, and prognostic significance of POLE variants in endometrial cancer using single-center data and complementary bioinformatic analyses.",
+      "journal": "Medeniyet medical journal",
+      "doi": "10.4274/MMJ.galenos.2026.75460",
+      "pmid": "43190450",
+      "first_author": "Arslan O",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4274%2FMMJ.galenos.2026.75460",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4274%2FMMJ.galenos.2026.75460"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190450/"
+        }
+      ],
+      "summary": "This study evaluates the clinical, pathological, and prognostic significance of POLE gene variants in endometrial cancer using single-center patient data combined with bioinformatic analyses, and reports the identification of novel POLE alterations. The abstract provides only the study objective without reporting specific findings or outcomes.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "acdfcf9ce9e8",
+      "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson's disease.",
+      "abstract": "The Latin American Research Consortium on the Genetics of Parkinson's Disease (LARGE-PD) is a multicentre collaboration aimed at understanding the genetic architecture of Parkinson's disease (PD) in this under-represented population using data from 11 countries across the Americas and the Caribbean. Here, we conducted the largest genome-wide association study (GWAS) for PD susceptibility in Latin Americans. We analysed genotype data from LARGE-PD Phase 1 (P1; n = 1504) as the discovery cohort and Phase 2 (P2; n = 6071) for replication using an ancestry-aware genotype-phenotype framework. Given",
+      "journal": "Brain : a journal of neurology",
+      "doi": "10.1093/brain/awag357",
+      "pmid": "43186250",
+      "first_author": "Leal TP",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbrain%2Fawag357",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbrain%2Fawag357"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186250/"
+        }
+      ],
+      "summary": "This study reports the largest genome-wide association study of Parkinson's disease susceptibility in Latin American populations, using LARGE-PD Phase 1 (n=1504) as a discovery cohort and Phase 2 (n=6071) for replication within an ancestry-aware framework. The analysis also incorporated admixture mapping and identified new genetic loci associated with Parkinson's disease in this under-represented population.",
+      "significance": "Medium",
+      "tags": [
+        "population-genetics",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "57739b5271be",
+      "title": "Genetic Regulation of Small RNAs Across Human Tissues and Its Contribution to Human Diseases.",
+      "abstract": "Small RNAs are key regulators of gene expression and have been implicated in many human diseases, yet how genetic variants regulate small RNA expression and subsequently contribute to disease remains largely unknown. Here, we leveraged 16,054 small RNA sequencing samples from 49 human tissues of 942 donors to systematically identify small RNAs associated with human complex traits and diseases. We mapped small RNA quantitative trait loci (sRNA-QTLs) to identify genetic effects across diverse small RNA classes and built tissue-specific small RNA transcriptome-wide association study (sRNA TWAS) p",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79362",
+      "pmid": "43182029",
+      "first_author": "Ye W",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79362",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79362"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43182029/"
+        }
+      ],
+      "summary": "This study used 16,054 small RNA sequencing samples from 49 human tissues across 942 donors to map small RNA quantitative trait loci (sRNA-QTLs) and characterize how genetic variants regulate small RNA expression across diverse small RNA classes. The authors then performed tissue-specific small RNA transcriptome-wide association studies (sRNA TWAS) to link genetically regulated small RNA expression to human complex traits and diseases.",
+      "significance": "High",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "799064fc7468",
+      "title": "Integrative functional annotation of GWAS-identified variants highlights NOD1/2 signaling as an enriched pathway in leprosy susceptibility.",
+      "abstract": "Leprosy is a chronic infectious disease caused by Mycobacterium leprae, with host genetic factors playing a central role in susceptibility. Although genome-wide association studies (GWAS) have identified multiple risk loci, functional interpretation of predominantly non-coding variants remains limited and has not been systematically integrated into a unified functional framework. Here, we performed an integrative in silico functional characterization of 56 genome-wide significant (p < 10⁻⁸) leprosy-associated variants derived from eight independent GWAS. Most variants were non-coding, includin",
+      "journal": "Molecular genetics and genomics : MGG",
+      "doi": "10.1007/s00438-026-02550-9",
+      "pmid": "43179327",
+      "first_author": "Lima ABM",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1007%2Fs00438-026-02550-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1007%2Fs00438-026-02550-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179327/"
+        }
+      ],
+      "summary": "This study performed an integrative in silico functional annotation of 56 genome-wide significant leprosy-associated variants from eight independent GWAS, most of which were non-coding. The analysis highlighted NOD1/2 signaling as an enriched pathway in leprosy susceptibility, providing a unified functional framework for interpreting these risk loci.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "dd4a06446bb2",
+      "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration.",
+      "abstract": "Natural products, also known as specialized metabolites or secondary metabolites, often confer a competitive advantage to the producing organism through specific and potent biological activities. The biosynthesis of these structurally and functionally diverse molecules can be leveraged for a wide variety of applications in drug discovery, biotechnology, and agriculture through increasingly sustainable and scalable methods. Natural product biosynthesis is frequently governed by sets of genes that are physically clustered, commonly known as biosynthetic gene clusters (BGCs). There is an ever-exp",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1161",
+      "pmid": "43177858",
+      "first_author": "Avalon NE",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1161",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1161"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177858/"
+        }
+      ],
+      "summary": "MIBiG 5.0 is an updated version of the Minimum Information about a Biosynthetic Gene cluster database, which curates biosynthetic gene clusters (BGCs) that govern natural product biosynthesis. The release advances BGC curation through global collaborative efforts, supporting applications in drug discovery, biotechnology, and agriculture.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "genomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a9cc95d32086",
+      "title": "A rare heterozygous FOCAD variant in a patient with acute liver failure and multisystem abnormalities: A case report and literature review.",
+      "abstract": "Acute liver failure (ALF) is a life-threatening clinical syndrome with diverse etiologies, and genetic disorders should be considered in young patients with unexplained liver injury, particularly those presenting with multisystem abnormalities. FOCAD has recently been identified as a gene associated with inherited liver disease; however, reported cases have predominantly involved biallelic loss-of-function variants presenting with early-onset cholestatic liver disease. The contribution of heterozygous missense variants in FOCAD to human liver disease remains unclear.",
+      "journal": "Medicine",
+      "doi": "10.1097/MD.0000000000051888",
+      "pmid": "43172274",
+      "first_author": "Niu B",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FMD.0000000000051888",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FMD.0000000000051888"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172274/"
+        }
+      ],
+      "summary": "This case report describes a patient with acute liver failure and multisystem abnormalities carrying a rare heterozygous missense variant in FOCAD, a gene recently linked to inherited liver disease. The authors review the literature, noting that previously reported FOCAD cases mostly involved biallelic loss-of-function variants causing early-onset cholestatic liver disease. The report highlights the unclear role of heterozygous missense FOCAD variants in human liver disease.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "genomics",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "86b4ac3e63a1",
+      "title": "Protocol for disease-gene association retrieval and gene-based association analysis of human GWAS summary statistics using GENEasso.",
+      "abstract": "Gene-based association analysis links signals from genome-wide association studies (GWASs) to candidate genes. Here, we present a protocol for disease-gene association retrieval and gene-based association analysis of human GWAS summary statistics using GENEasso. We describe how to query curated associations, submit GWAS summary statistics, select analysis approaches and reference tissues, and retrieve and compare gene-level results. For complete information on the use and execution of this protocol, please refer to Jiang et al.1.",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105046",
+      "pmid": "43171269",
+      "first_author": "Chen H",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105046",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105046"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171269/"
+        }
+      ],
+      "summary": "This protocol describes how to use GENEasso to retrieve curated disease-gene associations and perform gene-based association analysis on human GWAS summary statistics. It walks users through querying associations, submitting summary statistics, selecting analysis approaches and reference tissues, and retrieving and comparing gene-level results.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "503621d64b31",
+      "title": "HViLM: a foundation model for viral genomics enables prediction of pathogenicity, transmissibility, and host tropism.",
+      "abstract": "Emerging viral pathogens pose critical threats to global health, yet many computational approaches to viral risk assessment are virus specific or task specific, lack leakage-controlled evaluation benchmarks, and require extensive retraining for newly emerging threats. Methods capable of rapidly characterizing viruses across epidemiologically relevant properties (including pathogenicity, transmissibility, and host tropism) are needed to support public health response and prioritize experimental investigation. We present the Human Virome Language Model (HViLM), a domain-specific genomic language",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.01240-26",
+      "pmid": "43170538",
+      "first_author": "Dutta P",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.01240-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.01240-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170538/"
+        }
+      ],
+      "summary": "The authors introduce HViLM, a domain-specific genomic language model trained on human virome sequences, designed to predict epidemiologically relevant viral properties such as pathogenicity, transmissibility, and host tropism. The model aims to provide rapid, generalizable risk assessment for emerging viral pathogens without requiring extensive retraining, addressing limitations of virus- or task-specific computational approaches.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "LLM",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "42e9e7bea19c",
+      "title": "Detection of the MYBL1 Gene Expression in Individual Triple-Negative Breast Subtypes Associated with Clinical Patient Samples and Cell Lines.",
+      "abstract": "The MYBL1 gene is a strong transcriptional activator that is differentially expressed in various cancers. In an earlier study, we observed over-expression of the MYBL1 gene in triple-negative breast cancers following unsupervised bioinformatic analyses of Gene Expression Omnibus datasets. Here, the focus is to examine MYBL1 gene expression levels in the individual triple-negative breast cancer molecular subtypes available as patient samples and cell lines. Patient samples were extracted from The Cancer Genome Atlas and the Gene Expression Omnibus online resources and examined for MYBL1 express",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050107",
+      "pmid": "43238233",
+      "first_author": "Player A",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050107",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050107"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238233/"
+        }
+      ],
+      "summary": "This study examines MYBL1 gene expression levels across individual triple-negative breast cancer molecular subtypes using patient samples from TCGA and GEO and cell lines. Building on prior bioinformatic findings of MYBL1 overexpression in triple-negative breast cancer, the work profiles expression in specific subtypes to characterize where the gene is elevated.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "genomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "0a3ab9754d07",
+      "title": "Mechanism Triage for Noncoding Variants: Integrating Sequence-to-Function Prediction with Epigenomic Context.",
+      "abstract": "Noncoding variants are now discovered at scale, but their interpretation remains constrained by a persistent gap between statistical association, regulatory prediction and causal mechanism. Unified sequence-to-function models, exemplified by, but not limited to, AlphaGenome, shift this problem from isolated variant scoring toward mechanism triage, in which multimodal predictions are used to identify the most plausible regulatory layer, the most informative first experiment and the conditions under which a hypothesis should be revised. Here we argue that the value of such models lies not in rep",
+      "journal": "Epigenomes",
+      "doi": "10.3390/epigenomes10040076",
+      "pmid": "43238693",
+      "first_author": "Redfern L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fepigenomes10040076",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fepigenomes10040076"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238693/"
+        }
+      ],
+      "summary": "This perspective article argues that unified sequence-to-function models like AlphaGenome should be used for 'mechanism triage' of noncoding variants—identifying the most plausible regulatory layer and the most informative first experiment—rather than for isolated variant scoring. The authors contend that the value of these models lies in integrating multimodal predictions with epigenomic context to guide hypothesis testing and revision, addressing the gap between statistical association and causal mechanism.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "epigenomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1bf07d121df1",
+      "title": "Clinical and Molecular Characterization of Two Iranian Boys With Hemophilia: A Pathogenic F8 Frameshift Variant and an F9 Missense Variant of Uncertain Significance.",
+      "abstract": "Hemophilia A (HA) and B (HB) are X-linked bleeding disorders caused by deficiency of coagulation factors VIII (FVIII) and IX (FIX), encoded by F8 and F9, respectively. Reporting variants from under-represented populations strengthens international variant databases, but accurate classification requires rigorous, transparent application of the American College of Medical Genetics and Genomics/Association for Molecular Pathology (ACMG/AMP) framework, particularly when the available evidence is insufficient to reach a definitive classification.",
+      "journal": "Molecular genetics & genomic medicine",
+      "doi": "10.1002/mgg3.70376",
+      "pmid": "43203148",
+      "first_author": "Bakhtari N",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fmgg3.70376",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fmgg3.70376"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203148/"
+        }
+      ],
+      "summary": "This case report describes two Iranian boys with hemophilia, one carrying a pathogenic frameshift variant in F8 (hemophilia A) and the other a missense variant of uncertain significance in F9 (hemophilia B). The authors emphasize that reporting variants from under-represented populations strengthens international variant databases, while accurate classification requires rigorous application of the ACMG/AMP framework, especially when evidence is insufficient for a definitive call.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "00335620abcb",
+      "title": "Development of a 5K liquid-phase capture trait-associated SNP chip for multi-trait genomic selection in pear (Pyrus).",
+      "abstract": "Pear (Pyrus spp.) is a globally important fruit crop whose conventional breeding is constrained by long generation times and low efficiency in trait improvement, creating demand for scalable molecular tools to accelerate genetic gain. Here, we phenotyped 33 fruit-related traits across 668 pear germplasm accessions and performed a genome-wide association study (GWAS) using whole-genome resequencing data. By integrating GWAS signals with previously reported gene variants, we identified 5616 core trait-associated SNPs and developed a 5K liquid-phase capture chip, achieving target-locus coverage o",
+      "journal": "The Plant journal : for cell and molecular biology",
+      "doi": "10.1111/tpj.71259",
+      "pmid": "43200633",
+      "first_author": "Zhang D",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Ftpj.71259",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Ftpj.71259"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200633/"
+        }
+      ],
+      "summary": "The authors phenotyped 33 fruit-related traits in 668 pear accessions and combined GWAS from whole-genome resequencing with previously reported gene variants to identify 5,616 core trait-associated SNPs. They used these SNPs to develop a 5K liquid-phase capture chip for multi-trait genomic selection in pear, achieving high target-locus coverage.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "plants",
+        "population-genetics",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "e5ce09d41abd",
+      "title": "Whole-genome sequencing analysis of vancomycin-resistant Enterococcus faecium isolates from Catalonia, 2023.",
+      "abstract": "Introduction. Vancomycin-resistant Enterococcus faecium (VREfm) is a major nosocomial pathogen whose prevalence has increased across Europe, posing a significant challenge for infection prevention and control.Hypothesis/Gap Statement. Despite the growing burden of VREfm, data on the genomic diversity, resistance mechanisms and transmission dynamics of circulating strains in Catalonia are limited.Aim. To characterize the genomic epidemiology, resistance determinants and transmission patterns of VREfm isolates collected from hospitals across Catalonia, Spain.Methodology. Whole-genome sequencing ",
+      "journal": "Journal of medical microbiology",
+      "doi": "10.1099/jmm.0.002223",
+      "pmid": "43191696",
+      "first_author": "Rubio M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fjmm.0.002223",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fjmm.0.002223"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191696/"
+        }
+      ],
+      "summary": "This study uses whole-genome sequencing to characterize the genomic epidemiology, resistance determinants, and transmission patterns of vancomycin-resistant Enterococcus faecium isolates collected from hospitals across Catalonia in 2023. The work addresses a gap in regional genomic surveillance data for this major nosocomial pathogen.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7b1e7cda3b0",
+      "title": "From Conventional Wheat Breeding to Intelligent Precision Breeding: Technological Transition, Bottlenecks, and Future Pathways.",
+      "abstract": "Wheat (Triticum aestivum L.) is a staple food crop for a large share of the world's population, supplying roughly one-fifth of the calories consumed by humans. Sustaining further gains in wheat yield, grain quality, and resilience to climate change, shrinking arable land, and emerging pathogen pressure will require a fundamental transformation of breeding technologies. This review traces the development of wheat breeding, from empirical selection and systematic hybridisation, through the semi-dwarf varieties of the Green Revolution, to molecular marker-assisted selection (MAS), quantitative tr",
+      "journal": "Plants (Basel, Switzerland)",
+      "doi": "10.3390/plants15233779",
+      "pmid": "43174108",
+      "first_author": "Du C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fplants15233779",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fplants15233779"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174108/"
+        }
+      ],
+      "summary": "This review traces the technological evolution of wheat breeding from empirical selection and hybridization through Green Revolution semi-dwarf varieties to molecular marker-assisted selection and beyond. It outlines the transition toward intelligent precision breeding, identifying current bottlenecks and proposing future pathways to sustain yield, grain quality, and climate resilience.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "review",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2abdb5055f48",
+      "title": "Leveraging Architectural Diversity for DNA Sequence Classification.",
+      "abstract": "High-throughput sequencing technologies generate vast amounts of raw DNA data, whose accurate functional annotation and classification without manual feature extraction remain central challenges in computational genomics. While deep learning methods have shown remarkable success in specialized tasks, such as viral genome detection in metagenomic samples, a systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks is still lacking. In this study, we benchmark four architecture families: multi-branch CNN ensembles, self-attention models, a novel ",
+      "journal": "Sensors (Basel, Switzerland)",
+      "doi": "10.3390/s26237480",
+      "pmid": "43177066",
+      "first_author": "Simion R",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fs26237480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fs26237480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177066/"
+        }
+      ],
+      "summary": "This study benchmarks four deep-learning architecture families—multi-branch CNN ensembles, self-attention models, and a novel architecture—for classifying DNA sequences without manual feature extraction. The authors frame this as a systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks, motivated by the lack of such comparisons despite deep learning's success in specialized tasks like viral genome detection. The abstract is truncated, so specific performance results and the identity of the novel architecture are not reported.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "deep-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "5f35ae311c3e",
+      "title": "Identification of a Novel CYP2B6 Variant and Multiple CYP Gene Variants in Iranian Breast Cancer Patients with Recurrence Following Tamoxifen Therapy.",
+      "abstract": "Tamoxifen is widely used to treat estrogen receptor-positive breast cancer; however, interindividual variability in its metabolism may influence therapeutic exposure. Although pharmacogenetic research has primarily focused on CYP2D6, variants in other cytochrome P450 (CYP) genes may also contribute to metabolic variability. This study aimed to identify and characterize CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy.",
+      "journal": "Pharmacogenomics and personalized medicine",
+      "doi": "10.2147/PGPM.S628129",
+      "pmid": "43230249",
+      "first_author": "Taj Mehrabi Namini P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FPGPM.S628129",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FPGPM.S628129"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230249/"
+        }
+      ],
+      "summary": "This study aimed to identify CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy, focusing on cytochrome P450 genes beyond the commonly studied CYP2D6. The abstract reports the identification of a novel CYP2B6 variant along with multiple other CYP gene variants in this patient group, though specific findings and outcomes are not detailed in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4980469500ab",
+      "title": "Unraveling the potential of short and long read sequencing for human genome profiling.",
+      "abstract": "Short read sequencing technologies have dominated the field of human whole genome sequencing in the past years in terms of cost, throughput, and accuracy. However, thanks to recent technological evolution, long read approaches have become increasingly competitive and complementary to short reads. With the gap in the cost per genome closing slowly between both approaches, long reads might replace short read sequencing in future research and clinical applications. Still, comprehensive evaluation is necessary to conclude on the performance and general advantages of each technology. In this study,",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0363564",
+      "pmid": "43227385",
+      "first_author": "Leduc A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0363564",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0363564"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227385/"
+        }
+      ],
+      "summary": "This study evaluates and compares short-read and long-read sequencing technologies for human whole-genome profiling, noting that long reads are becoming increasingly competitive and complementary as cost gaps narrow. The authors argue that comprehensive evaluation is still needed before concluding on the performance and advantages of each technology for future research and clinical use.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f3dc13353f24",
+      "title": "Characterisation of host CYP450 and NAT2 genetic variation and their relationship with artemether-lumefantrine treatment outcomes in uncomplicated Plasmodium falciparum malaria in Lagos, Nigeria.",
+      "abstract": "Variability in antimalarial drug response, including delayed parasite clearance and recurrent parasitaemia, remains a challenge in malaria-endemic regions such as Nigeria. The cytochrome P450 (CYP450) enzyme family contributes to xenobiotic metabolism, and genetic variation in these pathways may influence artemether-lumefantrine (AL), disposition and treatment response.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1942700",
+      "pmid": "43208592",
+      "first_author": "Etoketim BN",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1942700",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1942700"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208592/"
+        }
+      ],
+      "summary": "This study characterizes genetic variation in host CYP450 enzymes and NAT2 in Nigerian patients with uncomplicated Plasmodium falciparum malaria and examines how these variants relate to artemether-lumefantrine treatment outcomes. The work addresses variability in antimalarial drug response, including delayed parasite clearance and recurrent parasitaemia, by investigating whether host xenobiotic metabolism genetics influence AL disposition and treatment response.",
+      "significance": "Low",
+      "tags": [
+        "population-genetics",
+        "clinical",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e0a886f9dc5b",
+      "title": "Outbreak of Serratia marcescens linked to a neonatal intensive care unit at a Mexico city hospital.",
+      "abstract": "Serratia marcescens is a notable opportunistic pathogen frequently associated with severe nosocomial outbreaks, particularly in immunocompromised neonatal populations.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1969143",
+      "pmid": "43207863",
+      "first_author": "Alvarez-Hernández L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1969143",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1969143"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207863/"
+        }
+      ],
+      "summary": "This paper reports an outbreak of the opportunistic pathogen Serratia marcescens associated with a neonatal intensive care unit at a hospital in Mexico City. The abstract notes that S. marcescens is frequently linked to severe nosocomial outbreaks, especially among immunocompromised neonates, but provides no further details on the investigation or findings.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "276d929cc4c3",
+      "title": "Artificial intelligence in inherited cardiovascular genomics: a critical review of variant-interpretation tools, benchmarking resources and risk-stratification models.",
+      "abstract": "Inherited cardiovascular diseases are clinically and genetically heterogeneous disorders in which rare variants, incomplete penetrance, variable expressivity, polygenic background and environmental influences collectively shape disease manifestation and progression. Although next-generation sequencing has substantially improved the identification of potentially relevant genetic variants, clinical interpretation remains challenging because of the high prevalence of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases. Recent advances ",
+      "journal": "Frontiers in digital health",
+      "doi": "10.3389/fdgth.2026.1927629",
+      "pmid": "43195434",
+      "first_author": "Provaznik V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffdgth.2026.1927629",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffdgth.2026.1927629"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195434/"
+        }
+      ],
+      "summary": "This critical review examines artificial intelligence approaches for interpreting genetic variants, benchmarking resources, and risk-stratification models in inherited cardiovascular disease. It highlights persistent challenges including the high burden of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases that complicate clinical interpretation despite next-generation sequencing advances.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "machine-learning",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "73fb579d3531",
+      "title": "Long-read whole-genome sequencing reveals antimicrobial resistance, virulence determinants, plasmid architechture and pangenome diversity in extensively drug-resistant Klebsiella pneumoniae.",
+      "abstract": "The emergence of multidrug-resistant Klebsiella pneumoniae worldwide poses a major threat to treatment of hospital-acquired infections. To resolve the genomic basis of resistance in Indian clinical settings, we performed long-read whole-genome sequencing and closed genome assembly of six extensively drug-resistant (XDR) urinary isolates. Our objectives were to characterize AMR, virulence, and mobile genetic elements; place these isolates within the global phylogenetic framework of K. pneumoniae; and determine unique genomic signatures that may drive XDR phenotypes in Indian clinical settings.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1916209",
+      "pmid": "43195104",
+      "first_author": "Pardeshi H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1916209",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1916209"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195104/"
+        }
+      ],
+      "summary": "This study used long-read whole-genome sequencing to produce closed genome assemblies for six extensively drug-resistant Klebsiella pneumoniae urinary isolates from Indian clinical settings. The authors characterized antimicrobial resistance genes, virulence factors, and mobile genetic elements, placed the isolates in a global phylogenetic framework, and examined pangenome diversity to identify genomic signatures associated with the XDR phenotype.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5354fc2fd21a",
+      "title": "Method- and tissue source-related variation in mtDNA detection: a comparative pilot study informing a potential assay-selection framework for mitochondrial diseases.",
+      "abstract": "Mitochondrial diseases, partly caused by mutations in mitochondrial DNA (mtDNA), present diagnostic challenges due to variable heteroplasmy, tissue-specific distribution, and the diversity of variant types. To address this, we performed a comparative pilot study to evaluate the performance of four mtDNA sequencing strategies.",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.1961173",
+      "pmid": "43190258",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.1961173",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.1961173"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190258/"
+        }
+      ],
+      "summary": "This pilot study compares four mitochondrial DNA sequencing strategies to assess how detection of mtDNA variants varies by method and tissue source. The work aims to inform a potential assay-selection framework for diagnosing mitochondrial diseases, which are complicated by variable heteroplasmy and tissue-specific variant distribution.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4bc1e0fad7ba",
+      "title": "Combining generative and discriminative evidence for variant post-filtering.",
+      "abstract": "Caller-agnostic post-filtering can change the value of a variant callset, but a model that performs well under benchmark cross-validation is not necessarily the best when deployed on whole-genome sequencing (WGS) data, where feature distributions shift and operating thresholds must be chosen. This work extends a caller-agnostic post-filtering framework to deployment-oriented.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1963592",
+      "pmid": "43189513",
+      "first_author": "Pinto V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1963592",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1963592"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189513/"
+        }
+      ],
+      "summary": "This work extends a caller-agnostic variant post-filtering framework to be deployment-oriented, combining generative and discriminative evidence to handle feature distribution shifts and threshold selection when applied to whole-genome sequencing data. It highlights that models performing well in benchmark cross-validation may not be optimal in real deployment settings.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    }
+  ]
+}

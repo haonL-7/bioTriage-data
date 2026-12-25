@@ -1,0 +1,996 @@
+{
+  "channel": "cancer-biology",
+  "generated_at": "2026-12-25T23:23:50.676424",
+  "count": 30,
+  "papers": [
+    {
+      "id": "6c243367794a",
+      "title": "Mulberry (Morus alba L.) derived bioactive flavonoid Kuwanon H inhibits gastric cancer proliferation and induces apoptosis via targeting the FBXW7/c-Myc axis.",
+      "abstract": "Gastric cancer (GC) is a highly lethal malignancy, and its clinical treatment is severely restricted by metastasis, recurrence, and chemoresistance. Kuwanon H, a flavonoid from Morus alba L., exhibits potential anticancer activity, but its specific mechanism against GC remains unclear.",
+      "journal": "Cancer biology & therapy",
+      "doi": "10.1080/15384047.2026.2763203",
+      "pmid": "43239725",
+      "first_author": "Xu J",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15384047.2026.2763203",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15384047.2026.2763203"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239725/"
+        }
+      ],
+      "summary": "This study investigates Kuwanon H, a flavonoid derived from mulberry (Morus alba L.), as a potential anti-gastric cancer agent. The title indicates that Kuwanon H inhibits gastric cancer cell proliferation and induces apoptosis by targeting the FBXW7/c-Myc signaling axis, though the abstract provides limited mechanistic detail beyond stating the mechanism was previously unclear.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "natural-products"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9c857280b1eb",
+      "title": "ACP6 deficiency enhances immunotherapy sensitivity by regulating chemokines and inducing apCAFs differentiation to activate CD4+/CD8+ T cells in bladder cancer.",
+      "abstract": "Immune checkpoint inhibitor therapy improves the survival of patients with advanced bladder cancer (BLCA), yet many patients exhibit poor therapeutic efficacy due to the development of immunotherapy resistance. Identifying biomarkers to predict immunotherapy efficacy, exploring key mechanisms that modulate the tumor microenvironment (TME) and immunotherapy response, and evaluating their potential as novel targets for combination therapy are critical to improving the prognosis of patients with BLCA.",
+      "journal": "Journal for immunotherapy of cancer",
+      "doi": "10.1136/jitc-2026-016248",
+      "pmid": "43241115",
+      "first_author": "Liang H",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjitc-2026-016248",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjitc-2026-016248"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241115/"
+        }
+      ],
+      "summary": "This study investigates ACP6 deficiency in bladder cancer, reporting that loss of ACP6 enhances sensitivity to immune checkpoint inhibitor therapy. Mechanistically, ACP6 deficiency is linked to altered chemokine regulation and the differentiation of antigen-presenting cancer-associated fibroblasts (apCAFs), which in turn activates CD4+ and CD8+ T cells within the tumor microenvironment. The work positions ACP6 as a potential biomarker for predicting immunotherapy response and as a candidate target for combination therapy in bladder cancer.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "43c1cd7650a3",
+      "title": "Tumor and peripheral immune modulation by FAP-IL2v (simlukafusp alfa) in advanced solid tumors: pharmacodynamic and biomarker analyses from a first-in-human phase I study.",
+      "abstract": "Interleukin-2 (IL-2) has potent immunostimulatory properties, but clinical use is limited by toxicity and preferential expansion of regulatory T cells (Tregs). Simlukafusp alfa (FAP-IL2v) is a fibroblast activation protein-targeted IL-2 variant engineered to engage the intermediate-affinity IL-2Rβγ receptor complex on effector lymphocytes while avoiding IL-2Rα (CD25) binding. We here report exploratory pharmacodynamic and biomarker analyses from a first-in-human phase I study of FAP-IL2v monotherapy in advanced solid tumors.",
+      "journal": "Journal for immunotherapy of cancer",
+      "doi": "10.1136/jitc-2026-016027",
+      "pmid": "43241114",
+      "first_author": "Melero I",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjitc-2026-016027",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjitc-2026-016027"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241114/"
+        }
+      ],
+      "summary": "This study reports exploratory pharmacodynamic and biomarker analyses from a first-in-human phase I trial of simlukafusp alfa (FAP-IL2v), an engineered IL-2 variant designed to target fibroblast activation protein and stimulate effector lymphocytes via the intermediate-affinity IL-2Rβγ receptor while avoiding CD25 binding. The analyses examine tumor and peripheral immune modulation in patients with advanced solid tumors receiving FAP-IL2v monotherapy.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c1e0a72e4066",
+      "title": "Integrated single-cell and bulk transcriptomic analysis of fibroblast heterogeneity, inflammatory programs, and metabolic transcription in endometrial cancer.",
+      "abstract": "Cancer-associated fibroblasts (CAFs) shape the tumor microenvironment, but fibroblast heterogeneity and its relationship to inflammatory and metabolic programs in endometrial cancer (EC) remain unclear.",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103175",
+      "pmid": "43240389",
+      "first_author": "Zhang D",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103175",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103175"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240389/"
+        }
+      ],
+      "summary": "This study integrates single-cell and bulk transcriptomic data to characterize fibroblast heterogeneity in endometrial cancer and examine how distinct cancer-associated fibroblast states relate to inflammatory and metabolic transcriptional programs. The abstract frames the work as addressing an unresolved question about CAF diversity and its coupling to inflammation and metabolism in the endometrial tumor microenvironment.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1a2bc46b462a",
+      "title": "Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.",
+      "abstract": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089 cases and 4843 controls, and identified three novel subsite-specific colorectal cancer risk loci, including rs3767605 (1p13.2, near OVGP1) and rs73175134 (22q13.32, near FAM19A5) for colon cancer, and rs17289925 (3q27.2, near IGF2BP2) for bo",
+      "journal": "Genomics, proteomics & bioinformatics",
+      "doi": "10.1093/gpbjnl/qzag126",
+      "pmid": "43240075",
+      "first_author": "Xin J",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fgpbjnl%2Fqzag126",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fgpbjnl%2Fqzag126"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240075/"
+        }
+      ],
+      "summary": "This Chinese multi-center GWAS meta-analysis of 3,089 colorectal cancer cases and 4,843 controls identified three novel subsite-specific risk loci: two associated with colon cancer (near OVGP1 and FAM19A5) and one with bowel cancer (near IGF2BP2). The findings suggest that colorectal cancer has distinct genetic architecture across anatomical subsites in East Asian populations.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "b30cf8b37e81",
+      "title": "PD-1/PD-L1 in medulloblastoma: Biology, current evidence and therapeutic perspectives.",
+      "abstract": "The programmed cell death protein 1/programmed cell death ligand 1 (PD-1/PD-L1) axis is the most extensively investigated immune checkpoint pathway in medulloblastoma, yet its biological and therapeutic significance remains incompletely understood. This narrative review synthesizes current evidence regarding PD-1/PD-L1 expression, regulatory mechanisms, interactions with the tumor microenvironment (TME), and therapeutic implications in medulloblastoma. Although reported PD-L1 expression varies across studies, the available evidence indicates that its expression is dynamically regulated by the ",
+      "journal": "Neoplasia (New York, N.Y.)",
+      "doi": "10.1016/j.neo.2026.101447",
+      "pmid": "43240474",
+      "first_author": "Esmaeeli S",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.neo.2026.101447",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.neo.2026.101447"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240474/"
+        }
+      ],
+      "summary": "This narrative review synthesizes current evidence on the PD-1/PD-L1 immune checkpoint axis in medulloblastoma, covering its expression, regulatory mechanisms, interactions with the tumor microenvironment, and therapeutic implications. The authors note that reported PD-L1 expression varies across studies and is dynamically regulated, while its biological and therapeutic significance remains incompletely understood.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "636538f3a2aa",
+      "title": "TRIM22 suppresses malignant progression of bladder cancer by ubiquitinating PGK1 and inhibiting glycolysis.",
+      "abstract": "Bladder cancer (BCa) is a prevalent and aggressive urological malignancy with poor prognosis, particularly at advanced stages, for which current therapeutic options remain insufficient. Glycolysis, a hallmark of tumorigenesis, promotes cancer cell proliferation and tumor progression. In this study, we found that tripartite motif protein 22 (TRIM22) expression was significantly reduced in BCa tissues and was associated with advanced tumor stage and unfavorable clinical outcomes. Functional experiments showed that TRIM22 overexpression inhibited BCa cell proliferation, migration and invasion in ",
+      "journal": "Neoplasia (New York, N.Y.)",
+      "doi": "10.1016/j.neo.2026.101445",
+      "pmid": "43240475",
+      "first_author": "Xiao S",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.neo.2026.101445",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.neo.2026.101445"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240475/"
+        }
+      ],
+      "summary": "This study reports that the protein TRIM22 is significantly reduced in bladder cancer tissues and correlates with advanced tumor stage and poor clinical outcomes. Functionally, TRIM22 overexpression suppressed bladder cancer cell proliferation, migration, and invasion, apparently by ubiquitinating PGK1 and thereby inhibiting glycolysis.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "metabolomics",
+        "proteomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "78caa2fbc0b1",
+      "title": "Multiscale Crosstalk in Gastric Carcinogenesis: From Etiologic Insults to Tumor Ecosystem Remodeling.",
+      "abstract": "Gastric carcinogenesis involves interactions among etiologic exposures, susceptible epithelial populations, and the surrounding tissue environment. How these interactions establish persistent precancerous states and subsequently sustain malignant phenotypes remains incompletely understood. This narrative review integrates clinical and experimental evidence across host susceptibility, infection and environmental exposures, precancerous evolution, tumor-intrinsic signaling, and microenvironmental remodeling. Persistent mucosal injury can alter glandular niches, promote lineage reprogramming, and",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242320",
+      "pmid": "43238219",
+      "first_author": "Meng L",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242320",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242320"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238219/"
+        }
+      ],
+      "summary": "This narrative review synthesizes clinical and experimental evidence on gastric carcinogenesis, integrating host susceptibility, infection and environmental exposures, precancerous evolution, tumor-intrinsic signaling, and microenvironmental remodeling. It emphasizes that persistent mucosal injury can alter glandular niches and promote lineage reprogramming, contributing to persistent precancerous states and malignant phenotypes. The review frames gastric cancer as a multiscale crosstalk between etiologic insults, susceptible epithelial populations, and the tissue environment.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "422af172dae7",
+      "title": "Metabolic Dysfunction-Associated Steatotic Liver Disease and Colorectal Cancer in an Omani Cohort: Prevalence, Clinicopathological Phenotype, Cardiometabolic Multimorbidity, Chemotherapy Safety, and Long-Term Survival.",
+      "abstract": "Background: Metabolic dysfunction-associated steatotic liver disease (MASLD) and colorectal cancer (CRC) share insulin resistance and chronic inflammation, and MASLD may alter hepatic handling of chemotherapy. Data on MASLD in CRC from the Arab Gulf are scarce. Methods: We retrospectively analyzed 348 Omani patients with CRC from a single tertiary center (177 early-onset CRC [EOCRC], <50 years; 171 late-onset CRC [LOCRC], ≥50 years). MASLD was defined as imaging-documented steatosis plus ≥ 1 cardiometabolic criterion, operationalized from the 2023 multi-society consensus. The FIB-4 index was c",
+      "journal": "Clinics and practice",
+      "doi": "10.3390/clinpract16120243",
+      "pmid": "43238265",
+      "first_author": "Al Ftisi MK",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fclinpract16120243",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fclinpract16120243"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238265/"
+        }
+      ],
+      "summary": "This retrospective single-center study of 348 Omani colorectal cancer patients examined the prevalence of metabolic dysfunction-associated steatotic liver disease (MASLD), its clinicopathological associations, cardiometabolic multimorbidity, chemotherapy safety, and long-term survival, comparing early-onset (<50 years) and late-onset (≥50 years) cases. The abstract is truncated, so specific prevalence estimates and outcome findings are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "c80ef50377dc",
+      "title": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics.",
+      "abstract": "Triple-negative breast cancer (TNBC) accounts for approximately 15-20% of all breast cancers and remains one of the most aggressive and therapeutically challenging subtypes. Defined by the absence of estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) expression, TNBC lacks established molecular targets and is characterized by rapid progression, early recurrence, extensive molecular heterogeneity, and poor clinical outcomes. The disease disproportionately affects younger women and minority populations, including individuals of African America",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242299",
+      "pmid": "43238197",
+      "first_author": "Mishra J",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242299",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242299"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238197/"
+        }
+      ],
+      "summary": "This review examines kinase signaling pathways as therapeutic targets in triple-negative breast cancer (TNBC) and TNBC brain metastases, covering molecular mechanisms and precision therapeutic strategies. TNBC is defined by the absence of ER, PR, and HER2 expression, lacks established molecular targets, and is characterized by rapid progression, early recurrence, extensive heterogeneity, and poor outcomes, disproportionately affecting younger women and minority populations.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f703ae4746d1",
+      "title": "Beyond the Tumor Cell: How Cancer-Associated Fibroblasts' Reprogramming Modulates Targeted Therapy Response Across HR+, HER2+, and Triple-Negative Breast Cancer.",
+      "abstract": "Breast cancer (BC) therapeutic resistance is a dynamic process driven by both tumor-intrinsic and tumor microenvironment (TME)-related mechanisms. Accumulating evidence highlights the pivotal role of cancer-associated fibroblasts (CAFs), a major TME component, in modulating treatment outcomes, promoting immune evasion, and sustaining tumor progression. Based on an extensive literature search across PubMed and ClinicalTrials.gov spanning 2006-2026, this review provides an integrated, mechanistic overview of CAF-mediated therapeutic resistance across BC subtypes, examining both intrinsic and the",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242297",
+      "pmid": "43238195",
+      "first_author": "Camerino I",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242297",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242297"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238195/"
+        }
+      ],
+      "summary": "This review synthesizes literature on how cancer-associated fibroblasts (CAFs) in the tumor microenvironment drive resistance to targeted therapies across HR+, HER2+, and triple-negative breast cancer subtypes. It integrates mechanistic evidence on CAF reprogramming, immune evasion, and tumor progression to explain treatment outcomes beyond tumor-intrinsic factors.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "review",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2e4531ba75f4",
+      "title": "Added Value of Location-Specific High-Risk Nodal Stations on CT for Assessing Lymph Node Metastasis in Early Gastric Cancer.",
+      "abstract": "Background/Objectives: To evaluate whether incorporating primary tumor location into CT assessment of regional lymph nodes improves preoperative risk stratification for lymph node metastasis (LNM) in early gastric cancer (EGC), and whether adding endoscopic factors improves it further. Methods: We retrospectively reviewed 308 patients who underwent gastrectomy for EGC. Location-specific high-risk nodal stations (LSHNSs) were predefined according to primary tumor location, and CT scans were independently reviewed by two readers for a measurable lymph node ≥ 3 mm in short-axis diameter within th",
+      "journal": "Tomography (Ann Arbor, Mich.)",
+      "doi": "10.3390/tomography12120182",
+      "pmid": "43239485",
+      "first_author": "Lee JW",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Ftomography12120182",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Ftomography12120182"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239485/"
+        }
+      ],
+      "summary": "This retrospective study of 308 early gastric cancer patients evaluated whether incorporating primary tumor location-specific high-risk nodal stations into CT assessment improves preoperative prediction of lymph node metastasis. The authors also examined whether adding endoscopic factors further improves risk stratification. The abstract is truncated, so the specific performance results are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "64a1ffe642a8",
+      "title": "Stimulant Medications for Fatigue in Primary Brain Tumors and Brain Metastases: A Scoping Review of Efficacy and Safety.",
+      "abstract": "Cancer-related fatigue is a prevalent and debilitating symptom in patients with primary brain tumors and brain metastases, significantly affecting quality of life and daily functioning. Although stimulant and wakefulness-promoting medications have been investigated as potential treatments, their efficacy and safety in this population remain uncertain. A scoping review following JBI methodological guidance was conducted to map the evidence and identify research gaps, and the findings are presented as an evidence map. PubMed, Embase, Scopus, and ClinicalTrials.gov databases were searched from in",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060182",
+      "pmid": "43238948",
+      "first_author": "Brennan HB",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060182",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060182"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238948/"
+        }
+      ],
+      "summary": "This scoping review maps the existing evidence on stimulant and wakefulness-promoting medications for treating cancer-related fatigue in patients with primary brain tumors and brain metastases. Following JBI methodological guidance, the authors searched PubMed, Embase, Scopus, and ClinicalTrials.gov and present their findings as an evidence map to identify research gaps. The abstract does not report specific efficacy or safety results.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "94be21fe6a2e",
+      "title": "LVTX-6, a Spider-Venom Peptide, Exhibits Potent Anticancer Activity In Vitro and In Vivo.",
+      "abstract": "Spider venoms contain diverse bioactive peptides, some of which have demonstrated anticancer activity in preclinical models. In this study, we identified and characterized LVTX-6, a previously uncharacterized cationic amphipathic α-helical peptide derived from the transcriptome of the wolf spider Lycosa vittata. LVTX-6 exhibited potent and selective cytotoxicity against a panel of cancer cell lines, with the highest potency observed in B16-F10 melanoma cells (IC50 = 3.7 ± 0.87 μM after 24 h). At relatively low concentrations, LVTX-6 significantly inhibited the long-term clonogenic survival, mi",
+      "journal": "Toxins",
+      "doi": "10.3390/toxins18120547",
+      "pmid": "43239459",
+      "first_author": "Lu M",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Ftoxins18120547",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Ftoxins18120547"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239459/"
+        }
+      ],
+      "summary": "Researchers identified LVTX-6, a cationic amphipathic α-helical peptide from the wolf spider Lycosa vittata transcriptome, and showed it has potent, selective cytotoxicity against cancer cell lines, most strongly against B16-F10 melanoma cells (IC50 = 3.7 μM at 24 h). At low concentrations it also inhibited long-term clonogenic survival and other cancer-related phenotypes, with activity demonstrated both in vitro and in vivo.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "994d6ac14a3d",
+      "title": "Cellular Senescence Within the Hypoxic Vascular Barrier of Tumors: Linking Intratumoral Angiogenesis to Emerging Therapeutic Strategies.",
+      "abstract": "The complexity and heterogeneity of the tumor microenvironment (TME) facilitate cancer progression and dissemination. Among other biological processes shaping solid tumors, hypoxia, abnormal angiogenesis and cellular senescence play pivotal roles in TME remodeling and therapeutic resistance. Herein, we examine the emerging interplay between hypoxia and endothelial senescence within tumors and elucidate the manner in which senescent endothelial cells (ECs) contribute to a dysfunctional vascular-immune barrier while acquiring a senescence-associated secretory phenotype (SASP). The aforementioned",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120792",
+      "pmid": "43238064",
+      "first_author": "Vagena S",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120792",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120792"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238064/"
+        }
+      ],
+      "summary": "This review examines how hypoxia and endothelial cell senescence interact within the tumor microenvironment, focusing on how senescent endothelial cells contribute to a dysfunctional vascular-immune barrier through their senescence-associated secretory phenotype (SASP). It links intratumoral angiogenesis to emerging therapeutic strategies targeting these processes.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "review",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "22003cf495d7",
+      "title": "MEG3 Promotes Tumorigenicity in Metastatic Hepatoblastoma Through FAK Signaling.",
+      "abstract": "Background: Long non-coding RNAs (lncRNAs) regulate cancer progression, but their role in hepatoblastoma metastasis remains incompletely defined. Maternally expressed gene 3 (MEG3) is a lncRNA upregulated in metastatic hepatoblastoma that promotes motility. Focal adhesion kinase (FAK) is a regulator of motility and metastasis. The current study evaluated the relation between MEG3 and FAK signaling in hepatoblastoma. Methods: Ingenuity Pathway Analysis identified pathways activated in metastatic hepatoblastoma cells. Associations between MEG3 and PTK2 expression were evaluated in hepatoblastoma",
+      "journal": "Non-coding RNA",
+      "doi": "10.3390/ncrna12060053",
+      "pmid": "43239181",
+      "first_author": "Brown ML",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fncrna12060053",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fncrna12060053"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239181/"
+        }
+      ],
+      "summary": "This study investigates the long non-coding RNA MEG3, which is upregulated in metastatic hepatoblastoma, and its relationship to FAK (PTK2) signaling in promoting tumor cell motility. Using pathway analysis and expression association analyses, the authors link MEG3 to activation of FAK signaling pathways in metastatic hepatoblastoma cells.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "240fbba86ad8",
+      "title": "Bispecific Antibody-Mediated Co-Phagocytosis: A Strategy to Remodel the Tumor Microenvironment and Augment Natural and Engineered T Cell Therapies for Solid Tumors.",
+      "abstract": "Free-floating immunosuppressive soluble factors in the tumor microenvironment (TME) are major contributors to the inhibition of immune cell therapies. The conventional soluble factor-neutralizing antibody strategy is often limited in achieving sustained effects due to the continuous replenishment of these soluble factors within the TME and a lack of effective clearance mechanisms mediated by conventional neutralizing antibodies.",
+      "journal": "Antibodies (Basel, Switzerland)",
+      "doi": "10.3390/antib15060116",
+      "pmid": "43238132",
+      "first_author": "Fan Z",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fantib15060116",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fantib15060116"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238132/"
+        }
+      ],
+      "summary": "This paper proposes a bispecific antibody strategy that induces co-phagocytosis to clear immunosuppressive soluble factors from the tumor microenvironment, addressing the limitation that conventional neutralizing antibodies cannot sustain effects due to continuous factor replenishment. The approach is framed as a way to remodel the TME and augment both natural and engineered T cell therapies for solid tumors.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ea8051c333dd",
+      "title": "Long-Term Survival in Claudin 18.2-Positive Metastatic Pancreatic Adenocarcinoma Treated with First-Line Zolbetuximab Plus Gemcitabine and Nab-Paclitaxel: A Case Report and Literature Review.",
+      "abstract": "Background and Clinical Significance: Metastatic pancreatic adenocarcinoma has a poor prognosis. Median overall survival with standard first-line chemotherapy is approximately 8.5-11 months. Claudin 18.2 (CLDN18.2) is a tight-junction protein expressed in a subset of pancreatic adenocarcinomas. Zolbetuximab is a monoclonal antibody directed against CLDN18.2. Case presentation: A 69-year-old female patient presented with progressive abdominal distension. Computed tomography (CT) showed a pancreatic tail lesion, bilateral cystic ovarian masses, peritoneal carcinomatosis and innumerable pulmonary",
+      "journal": "Reports (MDPI)",
+      "doi": "10.3390/reports9040427",
+      "pmid": "43239371",
+      "first_author": "Alami S",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Freports9040427",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Freports9040427"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239371/"
+        }
+      ],
+      "summary": "This case report describes a 69-year-old woman with metastatic pancreatic adenocarcinoma positive for Claudin 18.2 who achieved long-term survival after first-line treatment with zolbetuximab (an anti-CLDN18.2 monoclonal antibody) combined with gemcitabine and nab-paclitaxel. The report contextualizes the case with a literature review noting that standard first-line chemotherapy yields median overall survival of roughly 8.5-11 months, highlighting CLDN18.2 as a potential therapeutic target in a subset of pancreatic cancers.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a304535c6c98",
+      "title": "Neuroimmune Synaptic Signaling in Cancer: Mechanisms of Tumor Innervation, Immune Escape, and Therapeutic Targeting.",
+      "abstract": "Cancer is increasingly recognized as a neuroimmune disease in which dynamic interactions among tumor cells, nerves, and immune cells shape disease progression. Recent advances in cancer neuroscience have revealed that tumors actively recruit and remodel neural networks, generating an innervated tumor microenvironment that promotes tumor growth, metastasis, therapeutic resistance, and immune evasion. This review synthesizes current evidence on neuroimmune synaptic signaling, a mechanistic framework describing structured communication between neural and immune compartments through neurotransmitt",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242262",
+      "pmid": "43238163",
+      "first_author": "Farzeen I",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242262",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242262"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238163/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that tumors actively recruit and remodel neural networks, creating an innervated tumor microenvironment that drives growth, metastasis, therapeutic resistance, and immune evasion. It frames these interactions as neuroimmune synaptic signaling—structured communication between neural and immune compartments via neurotransmitters—and discusses therapeutic targeting of these pathways.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology",
+        "neuroscience"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "f223aadfd2f4",
+      "title": "Immunophenotypic Features of TIL Distribution in Oral Squamous Cell Carcinoma of Tongue and Lip.",
+      "abstract": "Oral squamous cell carcinoma is the most common form of squamous cell carcinoma of the head and neck. Squamous cell carcinoma of the tongue and lip is of the greatest scientific interest. Chemokines CXCL9-11 and CCL20 are of great importance in the formation of the tumor microenvironment, as they ensure the migration of lymphocytes to the site of neoplasia of the oral mucosa. However, the role of various lymphocytes, particularly T-lymphocytes, in regulating the inflammatory response depending on the localization of OSCC and the degree of its expression remains a subject of debate.",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120779",
+      "pmid": "43238051",
+      "first_author": "Demyashkin G",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120779",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120779"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238051/"
+        }
+      ],
+      "summary": "This study examines the immunophenotypic distribution of tumor-infiltrating lymphocytes (TILs) in oral squamous cell carcinoma of the tongue and lip, focusing on the roles of chemokines CXCL9-11 and CCL20 in lymphocyte migration to the tumor microenvironment. The abstract frames the question of how different lymphocyte subsets, particularly T-lymphocytes, regulate inflammatory responses depending on tumor localization and expression degree, noting this remains debated.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "db6446cc98c1",
+      "title": "Immune Cell Plasticity in Response to Tumor-Derived Extracellular Vesicles in Papillary Thyroid Carcinoma and Benign Hyperplasia: A Preliminary Study.",
+      "abstract": "Papillary thyroid carcinoma (PTC) is the most common endocrine malignancy. Although tumor genetics are well characterized, the systemic interaction between tumor-derived extracellular vesicles (EVs) and the immune system remains poorly understood and may reveal novel diagnostic biomarkers and mechanisms of immune evasion. Peripheral blood mononuclear cells (PBMCs) from subjects with thyroid hyperplasia and PTC were analyzed by flow cytometry. PBMCs were then stimulated with EVs derived from PTC cell lines of different aggressiveness (BCPAP and K1) to assess immune plasticity and cytokine secre",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242245",
+      "pmid": "43238147",
+      "first_author": "Piacente M",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242245",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242245"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238147/"
+        }
+      ],
+      "summary": "This preliminary study examined how tumor-derived extracellular vesicles (EVs) from papillary thyroid carcinoma cell lines of differing aggressiveness influence peripheral blood mononuclear cell immune plasticity and cytokine secretion, alongside flow cytometry profiling of PBMCs from hyperplasia and PTC subjects. The work explores the systemic interaction between tumor EVs and the immune system as a potential source of diagnostic biomarkers and immune evasion mechanisms.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "45363ebeb446",
+      "title": "Spatial Mass Spectrometry Imaging of Tumor Invasive Margins: Proteomic Features, Metastatic Biology, and Translational Challenges.",
+      "abstract": "The invasive margin of a solid tumor is a spatially heterogeneous interface involving malignant cells, extracellular matrix, stromal populations, and immune cells. Histopathology remains central to surgical margin assessment, but it does not directly measure all molecular changes that may extend into adjacent tissue. Matrix-assisted laser desorption/ionization mass spectrometry imaging (MALDI-MSI) can map the distribution of molecular features while preserving tissue context, and complementary ambient ionization methods may support rapid tissue characterization. This review examines spatial ma",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242239",
+      "pmid": "43238141",
+      "first_author": "Aebisher D",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242239",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242239"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238141/"
+        }
+      ],
+      "summary": "This review examines how spatial mass spectrometry imaging, particularly MALDI-MSI and complementary ambient ionization methods, can map molecular features at tumor invasive margins while preserving tissue context. It covers proteomic features of the invasive margin, links to metastatic biology, and translational challenges for surgical margin assessment beyond conventional histopathology.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "proteomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6d33342df3f8",
+      "title": "Late Extremity Soft Tissue and Skeletal Muscle Metastases in Leiomyosarcoma.",
+      "abstract": "Leiomyosarcoma (LMS) commonly metastasizes to the lungs and liver, while metastases to extremity soft tissue and skeletal muscle are less well described. This study aimed to characterize the clinical features and metastatic latency of these atypical metastases. We retrospectively reviewed 44 patients with biopsy-confirmed metastatic LMS treated at a single institution between January 2019 and February 2025. Patients were stratified into those who developed extremity soft tissue or skeletal muscle metastases (atypical group, n = 11) and those who developed metastases exclusively to other sites ",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120765",
+      "pmid": "43238037",
+      "first_author": "Kashyap J",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120765",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120765"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238037/"
+        }
+      ],
+      "summary": "This retrospective single-institution study characterizes atypical metastases of leiomyosarcoma to extremity soft tissue and skeletal muscle in 44 patients, comparing 11 patients with these atypical sites to those with metastases elsewhere. The work describes clinical features and metastatic latency of these less commonly reported metastatic patterns.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "79d18811475f",
+      "title": "Identification of HPV-Related Multiphenotypic Sinonasal Carcinoma Among Tumors Diagnosed as Sinonasal Adenoid Cystic Carcinoma: A Retrospective Descriptive Case Series with a Detailed Case Report.",
+      "abstract": "Background and Clinical Significance: Human papillomavirus (HPV)-related multiphenotypic sinonasal carcinoma (HMSC) can resemble adenoid cystic carcinoma (AdCC). We describe HPV and p16 findings in tumors diagnosed as sinonasal AdCC, with a detailed report of one HMSC. Case Presentation: Eleven sinonasal tumors diagnosed as AdCC during 2011-2023 and six non-sinonasal AdCC comparators underwent HPV nested polymerase chain reaction (PCR) and p16 immunohistochemistry. PCR-positive tumors underwent viral-load measurement and DNA/RNA in situ hybridization (ISH); PCR-negative, p16-overexpressing tum",
+      "journal": "Reports (MDPI)",
+      "doi": "10.3390/reports9040420",
+      "pmid": "43239364",
+      "first_author": "Nakayoshi H",
+      "pub_date": "2026-12-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Freports9040420",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Freports9040420"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239364/"
+        }
+      ],
+      "summary": "This retrospective case series tested 11 sinonasal tumors originally diagnosed as adenoid cystic carcinoma (AdCC) and six non-sinonasal AdCC comparators for HPV (nested PCR) and p16 overexpression, with PCR-positive cases further evaluated by viral-load measurement and DNA/RNA in situ hybridization. The study identifies HPV-related multiphenotypic sinonasal carcinoma (HMSC) among tumors previously classified as sinonasal AdCC and provides a detailed case report of one HMSC. The findings highlight that HMSC can be misdiagnosed as AdCC and that HPV/p16 testing helps distinguish these entities.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "c7fd0e002c44",
+      "title": "Interstitial Lung Diseases Associated with Lung Cancer: Histopathological and Molecular Presentation, with a Focus on Programmed-Death Ligand 1 (PD-L1): A Retrospective Case-Control Study.",
+      "abstract": "The correlation between lung cancer (LC) and interstitial lung diseases (ILDs) is well known. LC molecular and immunological status has gained importance due to therapeutic implications. We aimed to describe ILD-LC patients to understand differences in programmed-death ligand-1 (PD-L1) and mutations, compared to LC patients, and different ILD diagnoses. We retrospectively gathered 49 ILD-LC patients and 132 LC patients without ILD (NON-ILD). We focused on LC histotype, staging, PD-L1 and mutations. ILD patients' most prevalent histotype was squamous cell carcinoma (SCC) (41%), with a high prev",
+      "journal": "Current oncology (Toronto, Ont.)",
+      "doi": "10.3390/curroncol33120762",
+      "pmid": "43238034",
+      "first_author": "Castelli G",
+      "pub_date": "2026-12-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcurroncol33120762",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcurroncol33120762"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238034/"
+        }
+      ],
+      "summary": "This retrospective case-control study compared 49 lung cancer patients with interstitial lung disease (ILD-LC) to 132 lung cancer patients without ILD, examining histotype, staging, PD-L1 expression, and mutations. The most prevalent histotype among ILD-LC patients was squamous cell carcinoma (41%), and the study aimed to characterize differences in PD-L1 and molecular status between the groups and across ILD diagnoses.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "genomics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "67189b51f26b",
+      "title": "Magnesium-Based Alloys for Osteosarcoma Therapy and Post-Resection Bone Reconstruction.",
+      "abstract": "Osteosarcoma management is considered highly challenging due to the possibility of local recurrence, metastasis, and the reconstruction of critical-sized bone defects after large-margin tumor resection. Biodegradable Mg-based alloy implants offer an approach that combines oncological and regenerative functions, providing temporary mechanical support with biologically active degradation. This review discusses current osteosarcoma treatments and clinical challenges, antineoplastic mechanisms, and bone and blood vessel regeneration in the presence of Mg-based implants. This study explores how all",
+      "journal": "Journal of functional biomaterials",
+      "doi": "10.3390/jfb17120634",
+      "pmid": "43238788",
+      "first_author": "Manescu Paltanea V",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjfb17120634",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjfb17120634"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238788/"
+        }
+      ],
+      "summary": "This review examines biodegradable magnesium-based alloy implants as a dual-purpose strategy for osteosarcoma, combining local antitumor activity with support for bone and blood vessel regeneration after tumor resection. It covers current osteosarcoma treatments and clinical challenges alongside the proposed antineoplastic mechanisms and regenerative effects of Mg-based implants.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "42e9e7bea19c",
+      "title": "Detection of the MYBL1 Gene Expression in Individual Triple-Negative Breast Subtypes Associated with Clinical Patient Samples and Cell Lines.",
+      "abstract": "The MYBL1 gene is a strong transcriptional activator that is differentially expressed in various cancers. In an earlier study, we observed over-expression of the MYBL1 gene in triple-negative breast cancers following unsupervised bioinformatic analyses of Gene Expression Omnibus datasets. Here, the focus is to examine MYBL1 gene expression levels in the individual triple-negative breast cancer molecular subtypes available as patient samples and cell lines. Patient samples were extracted from The Cancer Genome Atlas and the Gene Expression Omnibus online resources and examined for MYBL1 express",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050107",
+      "pmid": "43238233",
+      "first_author": "Player A",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050107",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050107"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238233/"
+        }
+      ],
+      "summary": "This study examines MYBL1 gene expression levels across individual triple-negative breast cancer molecular subtypes using patient samples from TCGA and GEO and cell line data. Building on prior bioinformatic findings of MYBL1 overexpression in triple-negative breast cancer, the work characterizes expression patterns within specific subtypes.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "genomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "e349a01ab0ab",
+      "title": "Long Non-Coding RNAs in Bladder Cancer: Insights into Metabolic Reprogramming and Therapeutic Resistance.",
+      "abstract": "Bladder cancer (BLCA) is characterized by extensive metabolic reprogramming, that supports tumor growth, adaptation to microenvironmental stress, and therapeutic resistance. Long non-coding RNAs (lncRNAs) have emerged as important regulators of metabolic alterations, their role extends beyond regulating individual metabolic enzymes to coordinating interconnected metabolic pathways. This review summarizes the molecular mechanisms by which lncRNAs regulate glucose, glutamine, lipid, and redox metabolism in BLCA and examines their contribution to metabolic plasticity and tumor microenvironmental ",
+      "journal": "Non-coding RNA",
+      "doi": "10.3390/ncrna12060051",
+      "pmid": "43239179",
+      "first_author": "Zipporah A A",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fncrna12060051",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fncrna12060051"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239179/"
+        }
+      ],
+      "summary": "This review summarizes how long non-coding RNAs regulate glucose, glutamine, lipid, and redox metabolism in bladder cancer, extending beyond single-enzyme control to coordination of interconnected metabolic pathways. It also examines how these lncRNA-driven metabolic changes contribute to metabolic plasticity, tumor microenvironment adaptation, and therapeutic resistance.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fc410bf42af2",
+      "title": "Early Chemoimmunotherapy for Severe Malignant Central Airway Obstruction When Therapeutic Airway Intervention Is Declined: A Case Report.",
+      "abstract": "Background and Clinical Significance: Severe malignant central airway obstruction can cause fatal asphyxia. Therapeutic airway intervention generally provides the most immediate relief, but some patients decline it. Case Presentation: A 74-year-old woman presented with approximately 90% tracheal obstruction and complete right main bronchial occlusion. Pancreatic metastasis was present at diagnosis; contrast-enhanced brain CT showed no brain metastases. She declined airway stenting and radiotherapy. Because diagnostic bronchoscopy was considered liable to worsen her respiratory status, carbopla",
+      "journal": "Reports (MDPI)",
+      "doi": "10.3390/reports9040406",
+      "pmid": "43239350",
+      "first_author": "Nigi A",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Freports9040406",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Freports9040406"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239350/"
+        }
+      ],
+      "summary": "This case report describes a 74-year-old woman with severe malignant central airway obstruction (approximately 90% tracheal obstruction and complete right main bronchial occlusion) who declined airway stenting and radiotherapy. She was instead treated with early chemoimmunotherapy (carboplatin-based), though the abstract is truncated before reporting outcomes.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8179f21858eb",
+      "title": "Survival Outcomes with an ID8-Luc-Derived Inactivated Whole-Cell Vaccine Formulation with and Without Anti-VEGF Antibody in a Syngeneic Murine Ovarian Cancer Model.",
+      "abstract": "Background: Therapeutic cancer vaccines are designed to induce or amplify tumor-directed immune responses, but their efficacy may be limited by the immunosuppressive tumor microenvironment. Vascular endothelial growth factor (VEGF) contributes to tumor progression and immune suppression and may therefore represent a rational target for combination with cancer immunotherapy. Methods: We evaluated a murine analog of the Innocell™ inactivated whole-tumor-cell immunotherapy platform alone and in combination with anti-VEGF antibody therapy in the ID8-Luc syngeneic ovarian cancer model in C57BL/6 mi",
+      "journal": "Vaccines",
+      "doi": "10.3390/vaccines14121021",
+      "pmid": "43239507",
+      "first_author": "Maranon D",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fvaccines14121021",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fvaccines14121021"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239507/"
+        }
+      ],
+      "summary": "This study tested a murine analog of an inactivated whole-tumor-cell vaccine platform (Innocell™) alone and combined with anti-VEGF antibody in the ID8-Luc syngeneic ovarian cancer mouse model. The abstract reports survival outcomes for these treatment arms, evaluating whether targeting VEGF-related immunosuppression improves vaccine efficacy.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    }
+  ]
+}

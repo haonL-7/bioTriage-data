@@ -1,0 +1,667 @@
+{
+  "channel": "databases-knowledge-graphs",
+  "generated_at": "2026-12-25T23:17:52.063670",
+  "count": 20,
+  "papers": [
+    {
+      "id": "9db408c6dfd3",
+      "title": "Metadata Schema Based on the Data Catalog Vocabulary (DCAT) for the National Health Data Catalogue: Implementation Study.",
+      "abstract": "Rich, standardized metadata are essential for improving the findability, accessibility, interoperability, and reusability (FAIR) of health research resources. The European Health Data Space (EHDS) requires harmonized catalog metadata across countries, yet national implementations demonstrating how Data Catalog Vocabulary (DCAT)-based standards can be operationalized in practice are still limited.",
+      "journal": "JMIR medical informatics",
+      "doi": "10.2196/94304",
+      "pmid": "43231498",
+      "first_author": "Dos Santos Vieira B",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2196%2F94304",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2196%2F94304"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231498/"
+        }
+      ],
+      "summary": "This implementation study describes how a DCAT-based metadata schema was operationalized for a national health data catalogue to support FAIR principles and EHDS harmonization requirements. It addresses the limited practical demonstrations of DCAT-based standards in national health data cataloguing contexts.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1487dbdede03",
+      "title": "A multi-layer, multi-species graph-based framework for comparative analysis of sRNA-mediated regulation.",
+      "abstract": "Small RNAs (sRNAs) are central post-transcriptional regulators of bacterial gene expression, yet their evolutionary dynamics remain difficult to resolve due to limited sequence conservation. While sequence-homologous sRNAs can retain or diverge in function, unrelated sRNAs may independently evolve to regulate similar biological processes, making functional conservation invisible to sequence-based approaches. Here, we present a multi-layer, multi-species graph-based framework that integrates experimentally detected sRNA-messenger RNA interactions, orthology relationships, functional annotations",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.00793-26",
+      "pmid": "43049348",
+      "first_author": "Cohen S",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.00793-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.00793-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43049348/"
+        }
+      ],
+      "summary": "The authors present a multi-layer, multi-species graph-based framework for comparing sRNA-mediated regulation across bacteria, integrating experimentally detected sRNA-mRNA interactions, orthology relationships, and functional annotations. The approach addresses the difficulty of resolving sRNA evolutionary dynamics when sequence conservation is limited, since functionally analogous regulation can arise from unrelated sRNAs.",
+      "significance": "Medium",
+      "tags": [
+        "network-analysis",
+        "transcriptomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9ec8b1f1769a",
+      "title": "Regulatory role of AMPH in type 2 diabetes-related acute ocular inflammation: animal model and clinical relevance studies.",
+      "abstract": "Diabetes mellitus (DM) is the most prevalent chronic disease worldwide, with China having the highest incidence rate. DM is classified into type 1 diabetes mellitus (T1DM) and type 2 diabetes mellitus (T2DM). Over 90% of diabetes cases are T2DM, which can cause damage to multiple organs, with ocular tissue being one of the most affected. This study investigates key regulatory genes involved in acute ocular inflammation in T2DM, aiming to provide effective treatment strategies for diabetic ocular damage.",
+      "journal": "BMC endocrine disorders",
+      "doi": "10.1186/s12902-026-02408-6",
+      "pmid": "43218430",
+      "first_author": "Guo Z",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12902-026-02408-6",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12902-026-02408-6"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218430/"
+        }
+      ],
+      "summary": "This study investigates key regulatory genes involved in acute ocular inflammation associated with type 2 diabetes, focusing on the role of AMPH. Using an animal model alongside clinical relevance analyses, the authors aim to identify therapeutic targets for diabetic ocular damage. The abstract provides background on T2DM prevalence and ocular complications but does not report specific findings.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "genomics",
+        "metabolomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "1c8f25426e53",
+      "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models.",
+      "abstract": "The exponential growth of Mendelian randomization (MR) literature has created challenges for systematically organising and synthesising evidence, with key information fragmented across heterogeneous publications. We present MR-KG, a knowledge graph resource using large language models (LLMs) to systematically extract and structure published MR evidence at scale.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag944",
+      "pmid": "43209866",
+      "first_author": "Liu Y",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag944",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag944"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209866/"
+        }
+      ],
+      "summary": "MR-KG is a knowledge graph resource that uses large language models to automatically extract and structure Mendelian randomization evidence from the rapidly growing MR literature. The resource addresses the challenge of fragmented information across heterogeneous publications by organizing published MR findings at scale.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "LLM",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5238e46ee3e0",
+      "title": "Physiological and transcriptomic insights into phosphate solubilization by Aspergillus aculeatus under salt stress.",
+      "abstract": "In saline-alkali soil, higher salinity increases the fixation of phosphorus, leading to a decrease in the soil's available phosphorus content. Aspergillus aculeatus, a moderately halotolerant fungus with plant growth-promoting traits, exhibits potential for improving P utilization in saline-alkaline soils. However, the physiological and transcriptomic responses associated with phosphate solubilization by A. aculeatus under salt stress remain unclear. In this study, A. aculeatus was used as the experimental strain, and four groups were established, including SP (soluble P and no salt), SPS (sol",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.01217-26",
+      "pmid": "43170455",
+      "first_author": "Shi X",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.01217-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.01217-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170455/"
+        }
+      ],
+      "summary": "This study investigates how the halotolerant fungus Aspergillus aculeatus solubilizes phosphate under salt stress, using physiological measurements and transcriptomic profiling across four experimental groups combining soluble/insoluble phosphorus with and without salt. The work characterizes the physiological and gene-expression responses associated with phosphate solubilization under saline conditions, addressing a gap in understanding how this plant growth-promoting fungus functions in saline-alkali soils.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f93b0e45338b",
+      "title": "UniProt: the Universal Protein Knowledgebase in 2027.",
+      "abstract": "The aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expande",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1225",
+      "pmid": "43150870",
+      "first_author": "",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1225",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1225"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150870/"
+        }
+      ],
+      "summary": "UniProt continues to serve as a comprehensive, freely accessible protein knowledgebase, now containing 150 million protein entries from 184,000 species in its 2026_03 release. The resource introduces a scalable reference proteome selection workflow to reduce redundancy while preserving taxonomic and protein diversity, and it cross-links data from 190 external resources with expanded expert curation.",
+      "significance": "High",
+      "tags": [
+        "database",
+        "proteomics",
+        "protein-structure"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bf86748a8163",
+      "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.",
+      "abstract": "The Virtual Metabolic Human (VMH 2.0, https://vmh.life) has been rebuilt as an interconnected knowledge base of human and microbial metabolism, nutrition, drugs, and disease. Since the 2019 release, the human resource has moved from a single generic reconstruction to sex-specific, organ-resolved whole-body models of adults and infants. The microbial resource has grown 300-fold to over 255 000 reconstructions, each with predicted secretion and uptake fluxes, complemented by 14 451 sample-specific microbiome community models. The disease resource expanded 50-fold to 14 308 disease entities linke",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1243",
+      "pmid": "43134082",
+      "first_author": "Chenna S",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1243",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1243"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134082/"
+        }
+      ],
+      "summary": "VMH 2.0 is a rebuilt knowledge base integrating human and microbial metabolism with nutrition, drugs, and disease data. It now offers sex-specific, organ-resolved whole-body metabolic models for adults and infants, alongside a 300-fold expansion to over 255,000 microbial reconstructions with predicted secretion and uptake fluxes, plus 14,451 sample-specific microbiome community models. The disease resource has also expanded 50-fold to 14,308 disease entities.",
+      "significance": "High",
+      "tags": [
+        "metabolomics",
+        "microbiome",
+        "database"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a311f34a176b",
+      "title": "Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies.",
+      "abstract": "PubChem BioAssay is a public repository that archives the descriptions of biological assay experiments and their test results against chemical substances. Semantic Web technologies and standards have the potential to facilitate the large-scale integration and reasoning of bioactivity data in PubChem BioAssay, fostering its sharing, reuse, and analysis across chemical, biological, and life science domains. This article describes the semantic annotation of PubChem BioAssay using Resource Description Framework (RDF) statements. A set of standardized ontologies enhancing data integration and inter",
+      "journal": "Journal of cheminformatics",
+      "doi": "10.1186/s13321-026-01229-y",
+      "pmid": "43133529",
+      "first_author": "Kim S",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13321-026-01229-y",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13321-026-01229-y"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43133529/"
+        }
+      ],
+      "summary": "This paper describes the semantic annotation of PubChem BioAssay data using Resource Description Framework (RDF) statements and standardized ontologies. The approach aims to enable large-scale integration, reasoning, sharing, and reuse of bioactivity data across chemical, biological, and life science domains.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5eede2c97fc9",
+      "title": "Precious3GPT: multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery.",
+      "abstract": "We present Precious3GPT (P3GPT), a multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery that serves as a multi-task resource for hypothesis generation. It supports multiple tasks, including age prediction across species, target discovery, tissue/sex/disease sample classification, drug sensitivity prediction, replication of omics responses, and prediction of biological and phenotypic responses to compound treatment. The model combines textual, tabular, and knowledge graph-derived representations of biological experiments to provide insights into mo",
+      "journal": "Aging",
+      "doi": "10.18632/aging.206447",
+      "pmid": "43131103",
+      "first_author": "Galkin F",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.18632%2Faging.206447",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.18632%2Faging.206447"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131103/"
+        }
+      ],
+      "summary": "The authors introduce Precious3GPT (P3GPT), a multimodal transformer trained on multi-species, multi-omics, and multi-tissue data for aging research and drug discovery. The model supports multiple tasks including age prediction across species, target discovery, sample classification by tissue/sex/disease, drug sensitivity prediction, and prediction of biological and phenotypic responses to compound treatment. It integrates textual, tabular, and knowledge graph-derived representations of biological experiments to support hypothesis generation.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "aging",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cee95e7ec626",
+      "title": "MAMO-KG: An Evidence-Aware Knowledge Graph for Multi-Omics and Contextual Biological Knowledge Integration in Pleurotus ostreatus.",
+      "abstract": "Pleurotus ostreatus is an economically important edible mushroom whose biological knowledge is distributed across heterogeneous molecular databases and the scientific literature, while experimental context is critical for interpreting reported biological relationships. However, molecular, environmental, developmental, and phenotype-related information is represented using heterogeneous semantic structures, limiting cross-scale integration and evidence traceability. We developed MAMO-KG (Multi-Agent Multi-Omics Knowledge Graph), an evidence-aware framework for integrating and organizing heterog",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120912",
+      "pmid": "43238480",
+      "first_author": "Lin N",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120912",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120912"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238480/"
+        }
+      ],
+      "summary": "The authors present MAMO-KG, an evidence-aware knowledge graph framework that integrates heterogeneous multi-omics data with contextual biological knowledge (environmental, developmental, and phenotype information) for the edible mushroom Pleurotus ostreatus. The framework addresses the challenge of combining semantically diverse data sources while preserving evidence traceability for reported biological relationships.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "systems-biology",
+        "multi-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "38f94c86a3b7",
+      "title": "AptCancerDB: a curated knowledgebase and translational discovery platform for aptamers against cancer-related targets.",
+      "abstract": "Aptamers are emerging as important molecular recognition ligands in oncology, playing significant roles in cancer diagnostics, targeted therapies, drug delivery systems, and molecular imaging. Numerous aptamers have advanced to clinical trials, indicating their potential for real-world applications; however, existing databases fail to capture that. To bridge this critical gap, we developed AptCancerDB (https://webs.iiitd.edu.in/raghava/aptcancerdb/), a comprehensive, manually curated database of experimentally verified aptamers targeting cancer cells or their associated targets. The current re",
+      "journal": "NAR cancer",
+      "doi": "10.1093/narcan/zcag037",
+      "pmid": "43201645",
+      "first_author": "Bajiya N",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnarcan%2Fzcag037",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnarcan%2Fzcag037"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201645/"
+        }
+      ],
+      "summary": "AptCancerDB is a manually curated database of experimentally verified aptamers that target cancer cells or cancer-associated targets, covering applications in diagnostics, targeted therapy, drug delivery, and imaging. It aims to fill a gap left by existing databases that do not capture aptamers advancing to clinical trials, serving as a translational discovery platform.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "41a97e68b2e8",
+      "title": "De Novo Transcriptome Assembly, Functional Annotation, and Identification of Potential EST-SSR Markers in Opuntia streptacantha.",
+      "abstract": "Opuntia streptacantha Lem. is a cactus species native to Mexico that is adapted to arid environments and exhibits Crassulacean Acid Metabolism (CAM) photosynthesis. Despite its ecological and biological relevance, genomic resources for this species remain limited. This study aimed to generate and functionally characterize a de novo transcriptome of O. streptacantha and to identify potential EST-SSR markers from transcript sequences. The RNA-Seq dataset comprised ten paired-end libraries derived from cladodes collected from drought-stressed, well-watered, cold-treated, and temperature-control p",
+      "journal": "Plants (Basel, Switzerland)",
+      "doi": "10.3390/plants15233760",
+      "pmid": "43174090",
+      "first_author": "Arias-Moreno DM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fplants15233760",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fplants15233760"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174090/"
+        }
+      ],
+      "summary": "This study generated a de novo transcriptome assembly for the arid-adapted cactus Opuntia streptacantha using RNA-Seq data from ten libraries across drought, cold, and control conditions. The authors functionally annotated the transcriptome and identified potential EST-SSR markers from the transcript sequences. The work provides a foundational genomic resource for a species with limited existing genomic data.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "plants",
+        "genomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "ec8b3321da6a",
+      "title": "Traditional Chinese Medicine Knowledge Graph for Hypertension With Emotional Comorbidity: Development and Blinded Question-Answering Evaluation Study.",
+      "abstract": "Traditional Chinese medicine (TCM) literature on hypertension with anxiety, depression, or insomnia contains descriptions of syndrome patterns, treatment principles, formulas, and herbs. A focused knowledge graph can organize these associations and their sources, but its contribution to generated answers requires separate evaluation.",
+      "journal": "JMIR medical informatics",
+      "doi": "10.2196/101606",
+      "pmid": "43118486",
+      "first_author": "Su X",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2196%2F101606",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2196%2F101606"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43118486/"
+        }
+      ],
+      "summary": "This study develops a focused traditional Chinese medicine knowledge graph organizing syndrome patterns, treatment principles, formulas, and herbs for hypertension with emotional comorbidities (anxiety, depression, insomnia), along with their sources. It then evaluates the graph's contribution to generated answers using a blinded question-answering assessment. The abstract does not report specific results or performance metrics.",
+      "significance": "Low",
+      "tags": [
+        "database",
+        "clinical",
+        "LLM"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "15e3ac83d4ee",
+      "title": "Integration of genotyping by sequencing and machine learning for genome-wide identification of informative markers for body weight in broiler chickens.",
+      "abstract": "Identifying associations between single nucleotide polymorphisms (SNPs) and economically important traits is fundamental to modern poultry breeding programs. However, genome-wide studies based on commercial high-density SNP arrays are often prohibitively expensive, particularly for large populations and in resource-limited settings. Therefore, this study employed a cost-effective genotyping-by-sequencing (GBS) approach combined with two ensemble machine learning algorithms, Random Forest (RF) and Gradient Boosting Machine (GBM), to identify informative markers of body weight (BW) at hatch, 3 w",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.107997",
+      "pmid": "43019861",
+      "first_author": "Bani Saadat H",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.107997",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.107997"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43019861/"
+        }
+      ],
+      "summary": "This study combined cost-effective genotyping-by-sequencing (GBS) with two ensemble machine learning algorithms, Random Forest and Gradient Boosting Machine, to identify informative SNP markers associated with body weight in broiler chickens. The approach aims to provide a cheaper alternative to high-density SNP arrays for genome-wide association studies in poultry breeding programs.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "machine-learning",
+        "population-genetics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "algorithm"
+    },
+    {
+      "id": "06878c236c58",
+      "title": "EchoGO: annotation-context-aware functional interpretation of transcriptomic data.",
+      "abstract": "Functional enrichment of transcriptomic datasets can be constrained by incomplete annotation, uneven identifier recognition, and uncertainty about which organism annotation resource provides the most informative functional context. EchoGO is a reproducible downstream framework that retains target GOseq enrichment as the primary functional evidence while evaluating the same transcriptomic response across researcher-selected organism annotation contexts using experiment-specific backgrounds. Evidence is assembled at the GO-term level with its analytical and organism provenance, allowing research",
+      "journal": "MethodsX",
+      "doi": "10.1016/j.mex.2026.104222",
+      "pmid": "42997842",
+      "first_author": "Escobar-Sierra C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mex.2026.104222",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mex.2026.104222"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42997842/"
+        }
+      ],
+      "summary": "EchoGO is a reproducible downstream framework for functional enrichment of transcriptomic data that keeps target GOseq enrichment as the primary evidence while comparing the same transcriptomic response across researcher-selected organism annotation contexts using experiment-specific backgrounds. Evidence is assembled at the GO-term level together with its analytical and organism provenance, addressing incomplete annotation, uneven identifier recognition, and uncertainty about which organism annotation resource is most informative.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "6f7ab50579ae",
+      "title": "Improving the Diagnosis of Inherited Kidney Diseases Through Domain-Specific Databases.",
+      "abstract": "The diagnostic accuracy of phenotype-matching tools for rare diseases depends not only on the algorithm but also on the quality of the disease definitions. Inherited kidney diseases (IKDs) pose a significant challenge for clinical diagnosis due to substantial phenotypic overlap and heterogeneity, but many patients remain undiagnosed despite growing access to genetic testing. This study assesses whether an expert-curated, IKD-specific database (CURATED) provides a closer phenotypic match to real patients than the Mondo Disease Ontology (MONDO), a broad, general-purpose resource.",
+      "journal": "Kidney international reports",
+      "doi": "10.1016/j.ekir.2026.107104",
+      "pmid": "42985555",
+      "first_author": "León R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ekir.2026.107104",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ekir.2026.107104"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42985555/"
+        }
+      ],
+      "summary": "This study compares an expert-curated, kidney-disease-specific database (CURATED) against the broad Mondo Disease Ontology (MONDO) for phenotype matching in inherited kidney diseases. The authors argue that diagnostic accuracy of phenotype-matching tools depends heavily on the quality of disease definitions, and they assess whether the domain-specific resource yields closer phenotypic matches to real patients. The work highlights the challenge of phenotypic overlap and heterogeneity in inherited kidney diseases, where many patients remain undiagnosed despite genetic testing.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "clinical",
+        "genomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "algorithm"
+    },
+    {
+      "id": "08a49fc2d1c3",
+      "title": "Functional mapping of the Trypanosoma cruzi serinome by fluorophosphonate activity-based protein profiling.",
+      "abstract": "Serine hydrolases (SHs) constitute one of the largest enzyme superfamilies in eukaryotes, yet their roles in Trypanosoma cruzi, the causative agent of Chagas disease, remain largely uncharacterized. Here, we report an activity-based chemoproteomic map of the T. cruzi epimastigote serinome by combining genome-informed in silico curation with whole-cell activity-based protein profiling (ABPP) using a panel of cell-permeable fluorophosphonate (FP)-alkyne probes. Whole-cell labelling followed by label-free quantitative proteomics (LFQ-MS) identified 37 enriched SH-like proteins, including 35 with ",
+      "journal": "Bioorganic & medicinal chemistry",
+      "doi": "10.1016/j.bmc.2026.118793",
+      "pmid": "42704945",
+      "first_author": "Isern JA",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bmc.2026.118793",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bmc.2026.118793"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42704945/"
+        }
+      ],
+      "summary": "This study maps the active serine hydrolase (serinome) of Trypanosoma cruzi epimastigotes by combining genome-informed in silico curation with whole-cell activity-based protein profiling using cell-permeable fluorophosphonate-alkyne probes and label-free quantitative proteomics. The approach identified 37 enriched serine hydrolase-like proteins, 35 of which had not been previously characterized in this Chagas disease parasite.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "5590b48f014c",
+      "title": "Digital footprints of tourism in the department of Sucre, Colombia: A tourism dataset.",
+      "abstract": "This study presents a tourism dataset based on metadata for the department of Sucre, Colombia, constructed from Foursquare and Google Maps data. The dataset comprises more than 33,000 records, including variables such as location, temporality, place categories, and subcategories, tourist profiles based on the TPM model, and inferred gender. We implemented a methodology that combines automated data extraction via APIs, data cleaning and integration, manual labeling based on a tourism place ontology, and machine learning models for variable inference. The validation process assessed the consiste",
+      "journal": "Data in brief",
+      "doi": "10.1016/j.dib.2026.113486",
+      "pmid": "43214661",
+      "first_author": "Almanza-González D",
+      "pub_date": "2026-08-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dib.2026.113486",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dib.2026.113486"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214661/"
+        }
+      ],
+      "summary": "This paper presents a tourism dataset for the department of Sucre, Colombia, built from Foursquare and Google Maps metadata. It contains over 33,000 records with variables including location, temporality, place categories and subcategories, tourist profiles based on the TPM model, and inferred gender. The methodology combined API-based automated extraction, data cleaning and integration, manual labeling using a tourism place ontology, and machine learning for variable inference.",
+      "significance": "Low",
+      "tags": [
+        "database",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "977ffaf25ab3",
+      "title": "mcp-proto-okn: natural-language access to open scientific knowledge graphs through the model context protocol.",
+      "abstract": "The proto-Open Knowledge Network is a National Science Foundation program to connect dozens of domain-specific knowledge graphs(KGs). However, graphs differ in their architecture (Resource Description Framework -RDF- versus property graphs), making querying across graphs challenging.",
+      "journal": "Bioinformatics advances",
+      "doi": "10.1093/bioadv/vbag365",
+      "pmid": "43217413",
+      "first_author": "Rose PW",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioadv%2Fvbag365",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioadv%2Fvbag365"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217413/"
+        }
+      ],
+      "summary": "The paper introduces mcp-proto-okn, a tool that provides natural-language access to the proto-Open Knowledge Network, an NSF program linking dozens of domain-specific knowledge graphs. It addresses the challenge that these graphs use different architectures (RDF versus property graphs), which complicates cross-graph querying, by using the Model Context Protocol to enable natural-language interaction.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "tool",
+        "LLM"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "aaa2e1b2853a",
+      "title": "Technology and code SEAZIT-DIVER: a web application for integrating and visualizing interlaboratory zebrafish embryonic developmental toxicity data.",
+      "abstract": "Interlaboratory differences in zebrafish embryo screening protocols, endpoint definitions, and terminology for altered phenotypes complicate the comparison and interpretation of developmental toxicity data. To facilitate exploration of these heterogeneous data, we developed the Systematic Evaluation of the Application of Zebrafish in Toxicology Data Integration and Visualization Enabling Resource (SEAZIT-DIVER), which integrates and visualizes data from the SEAZIT Interlaboratory Study while linking summary results to endpoint-level evidence. This manuscript describes the application design an",
+      "journal": "Frontiers in toxicology",
+      "doi": "10.3389/ftox.2026.1988898",
+      "pmid": "43195386",
+      "first_author": "Hsieh JH",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Fftox.2026.1988898",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Fftox.2026.1988898"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195386/"
+        }
+      ],
+      "summary": "SEAZIT-DIVER is a web application that integrates and visualizes zebrafish embryonic developmental toxicity data from the SEAZIT Interlaboratory Study, addressing inconsistencies in protocols, endpoint definitions, and phenotype terminology across laboratories. The tool links summary results to endpoint-level evidence to support exploration and comparison of heterogeneous interlaboratory data.",
+      "significance": "Low",
+      "tags": [
+        "tool",
+        "database",
+        "toxicology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "zebrafish"
+    }
+  ]
+}

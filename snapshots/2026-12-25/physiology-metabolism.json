@@ -1,0 +1,1982 @@
+{
+  "channel": "physiology-metabolism",
+  "generated_at": "2026-12-25T23:27:00.883444",
+  "count": 60,
+  "papers": [
+    {
+      "id": "0b93168275f4",
+      "title": "How natural products, botanical extracts, and synthetic compounds modulate circadian rhythms: molecular targets and therapeutic potential.",
+      "abstract": "Circadian rhythms regulate our 24-hour sleep-wake cycle, and disruption of circadian rhythms can increase the risk of metabolic, neuropsychiatric, inflammatory, oncologic, and cardiovascular disorders. For decades, many researchers have explored various pharmacological and nutritional strategies to identify therapeutic agents to modulate circadian function. In this review, we first categorize circadian rhythm modulators of synthetic compounds, natural products, and crude botanical extracts, and describe their physiological targets. We discuss how some of the modulators converge on core or auxi",
+      "journal": "Animal cells and systems",
+      "doi": "10.1080/19768354.2026.2779972",
+      "pmid": "43236699",
+      "first_author": "Lee JH",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19768354.2026.2779972",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19768354.2026.2779972"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236699/"
+        }
+      ],
+      "summary": "This review categorizes synthetic compounds, natural products, and crude botanical extracts that modulate circadian rhythms and describes their physiological targets. It discusses how some modulators converge on core or auxiliary circadian machinery, highlighting therapeutic potential for circadian-disruption-linked disorders.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e1462b7b54e7",
+      "title": "Stress signaling via (p)ppGpp promotes interspecies competition of Streptococcus mutans against Streptococcus sanguinis.",
+      "abstract": "Competitive interactions between commensal and cariogenic bacteria shape dental biofilm ecology. However, the role of the stringent response alarmone (p)ppGpp in coordinating interspecies competition remains poorly understood.",
+      "journal": "Journal of oral microbiology",
+      "doi": "10.1080/20002297.2026.2780377",
+      "pmid": "43236697",
+      "first_author": "Kneubühler J",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F20002297.2026.2780377",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F20002297.2026.2780377"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236697/"
+        }
+      ],
+      "summary": "This study examines how the stringent response alarmone (p)ppGpp in the cariogenic bacterium Streptococcus mutans influences its competitive interactions with the commensal Streptococcus sanguinis in dental biofilms. The abstract frames the work around the poorly understood role of (p)ppGpp-mediated stress signaling in coordinating interspecies competition, though specific findings are not detailed in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0288ddd54646",
+      "title": "Obesity: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Interventions, and Future Perspectives.",
+      "abstract": "Obesity is a chronic, heterogeneous disease whose clinical consequences are incompletely captured by body mass index. While global prevalence has risen markedly, recent trajectories vary by region, age, and sex. Focusing primarily on adults, this narrative review integrates epidemiology and clinical phenotypes with genetic, behavioral and environmental determinants, molecular pathogenesis, multisystem complications, and therapeutics. Human imaging and tissue studies distinguish fat quantity from its distribution and cellular organization, whereas experimental studies implicate adipokine, immun",
+      "journal": "MedComm",
+      "doi": "10.1002/mco2.71190",
+      "pmid": "43207867",
+      "first_author": "Zhang X",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fmco2.71190",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fmco2.71190"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207867/"
+        }
+      ],
+      "summary": "This narrative review integrates current knowledge on adult obesity, covering epidemiology, clinical phenotypes, genetic and environmental risk factors, molecular pathogenesis, multisystem complications, and therapeutic interventions. It emphasizes that body mass index incompletely captures obesity's clinical consequences, highlighting the importance of fat distribution and cellular organization as revealed by imaging and tissue studies.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "c517ad70e6bd",
+      "title": "Targeting the glucagon receptor to promote energy expenditure and weight loss.",
+      "abstract": "Obesity and metabolic diseases, including type 2 diabetes, are global health challenges with significant morbidity and mortality. Despite the numerous lifestyle and pharmacological approaches to combat these conditions, long-term weight management remains challenging for many individuals due, at least in part, to homeostatic regulation of energy balance in response to caloric restriction. Newer weight loss drug classes, namely the glucagon-like peptide-1 and glucose-dependent insulinotropic peptide receptor agonist peptide agents, have proven to be reliable and effective for targeting the calo",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "doi": "10.1152/ajpendo.90089.2026",
+      "pmid": "43112691",
+      "first_author": "Smelter AA",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1152%2Fajpendo.90089.2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1152%2Fajpendo.90089.2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43112691/"
+        }
+      ],
+      "summary": "This review discusses targeting the glucagon receptor as a strategy to increase energy expenditure and promote weight loss in obesity and type 2 diabetes. It frames glucagon receptor agonism as a complement to existing GLP-1 and GIP receptor agonist therapies, which are effective but limited by homeostatic energy-balance responses to caloric restriction.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5261f1cd9746",
+      "title": "Overproduction of the transketolase TktC limits ribose 5-phosphate availability and impairs gluconeogenic growth of Salmonella Typhimurium.",
+      "abstract": "The genome of Salmonella enterica subsp. enterica sv. Typhimurium str. LT2 (S. Typhimurium) encodes three transketolase enzymes: TktA, TktB, and TktC. TktA and TktB are the canonical transketolases in the pentose phosphate pathway (PPP), while the primary function of TktC is not yet known. In this work, we investigate the mechanism through which TktC overproduction causes a defect during growth of S. Typhimurium using succinate as the sole carbon and energy source and come to three main findings. Firstly, we provide physiological and genetic evidence that TktC diverts ribose 5-phosphate away f",
+      "journal": "The Journal of biological chemistry",
+      "doi": "10.1016/j.jbc.2026.113891",
+      "pmid": "43240635",
+      "first_author": "McCormick RD",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbc.2026.113891",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbc.2026.113891"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240635/"
+        }
+      ],
+      "summary": "This study examines why overproducing the non-canonical transketolase TktC impairs growth of Salmonella Typhimurium on succinate as a sole carbon source. The authors provide physiological and genetic evidence that TktC diverts ribose 5-phosphate away from its normal metabolic routes, limiting ribose 5-phosphate availability and thereby causing the gluconeogenic growth defect.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e3b8ffc9ab13",
+      "title": "Pathogen-mediated metabolism of cytochrome bc1 inhibitors in Mycobacterium tuberculosis is structure-dependent and distinct from host metabolism.",
+      "abstract": "Tuberculosis drug development has traditionally focused on host metabolism, whereas the ability of Mycobacterium tuberculosis to metabolize active compounds remains poorly understood. Here, we investigated pathogen-mediated metabolism of three cytochrome bc₁ inhibitors, Q203 (telacebec), JNJ2901, and JNJ4052, which target the validated respiratory-chain component cytochrome bc₁. Compound depletion and metabolite formation were characterized by high-resolution LC-MS in the reference strain H37Rv and in clinical isolates across multiple lineages and culture conditions. Under standard laboratory ",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03902-26",
+      "pmid": "43237481",
+      "first_author": "Maes V",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03902-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03902-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237481/"
+        }
+      ],
+      "summary": "This study examined how Mycobacterium tuberculosis itself metabolizes three cytochrome bc1 inhibitor drugs (telacebec/Q203, JNJ2901, and JNJ4052), rather than focusing only on host metabolism as is traditional in TB drug development. Using high-resolution LC-MS, the authors tracked compound depletion and metabolite formation in the reference strain H37Rv and clinical isolates across lineages and culture conditions, finding that pathogen-mediated metabolism is structure-dependent and distinct from host metabolism.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d86db045ed7a",
+      "title": "Immunometabolism in HIV-tuberculosis coinfection: from systemic metabolism to tissue niches.",
+      "abstract": "HIV and Mycobacterium tuberculosis (Mtb) coinfection remains the leading cause of death from infectious disease in low- and middle-income countries, yet classical explanations focused on CD4⁺ T-cell depletion do not fully account for the persistently elevated tuberculosis risk seen in people living with HIV even after virological suppression on antiretroviral therapy. We propose that HIV/Mtb coinfection is better understood not as additive immunosuppression, but as a multi-scale immunometabolic disease, in which competition for shared metabolic substrates between host immune cells, Mtb and HIV",
+      "journal": "Journal of biomedical science",
+      "doi": "10.1186/s12929-026-01308-0",
+      "pmid": "43229204",
+      "first_author": "Adduri S",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs12929-026-01308-0",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs12929-026-01308-0"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229204/"
+        }
+      ],
+      "summary": "This review proposes that HIV-tuberculosis coinfection should be understood as a multi-scale immunometabolic disease rather than simple additive immunosuppression. The authors argue that competition for shared metabolic substrates among host immune cells, Mtb, and HIV helps explain the persistently elevated TB risk in people with HIV even after successful antiretroviral therapy and virological suppression.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6362801e4b0c",
+      "title": "Lipid droplet lipolysis in POMC neurons regulates energy homeostasis in a sex-specific manner.",
+      "abstract": "The hypothalamus is a central regulator of glucose and energy homeostasis, with arcuate nucleus (ARC) neurons orchestrating these processes. Agouti-related peptide (AgRP) and pro-opiomelanocortin (POMC) neurons integrate metabolic cues to control feeding behavior and systemic metabolism. Among these cues, fatty acids (FA) have emerged as key modulators of ARC neuronal activity. While neuronal sensing of circulating FA has begun to be defined, the contribution of FA derived from endogenous lipid stores to ARC neuron function and energy homeostasis remains largely unexplored. We recently identif",
+      "journal": "Molecular metabolism",
+      "doi": "10.1016/j.molmet.2026.102500",
+      "pmid": "43228196",
+      "first_author": "Majeur D",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.molmet.2026.102500",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.molmet.2026.102500"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228196/"
+        }
+      ],
+      "summary": "This study investigates how lipolysis of endogenous lipid droplets in hypothalamic POMC neurons contributes to energy homeostasis, an area previously unexplored compared to sensing of circulating fatty acids. The findings indicate that lipid droplet lipolysis in POMC neurons regulates energy balance in a sex-specific manner.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1c01ef57257c",
+      "title": "Integrated biodiesel and green hydrogen production in circular biorefineries: a prisma-compliant systematic review of waste valorisation pathways, circular loop closure, life cycle assessment, and techno-economic performance.",
+      "abstract": "The concurrent production of biodiesel and biological hydrogen within circular biorefineries could convert the two principal by-products of transesterification, crude glycerol and lipid-extracted biomass, into additional energy carriers. This Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020-compliant systematic review synthesises 76 studies (2016-2026; peer-reviewed articles and verified grey literature) on integrating biodiesel production with dark fermentation, photofermentation, microbial electrolysis cells (MEC) and direct biophotolysis, together with life c",
+      "journal": "Bioresources and bioprocessing",
+      "doi": "10.1186/s40643-026-01178-2",
+      "pmid": "43226852",
+      "first_author": "Mougnol JB",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs40643-026-01178-2",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs40643-026-01178-2"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226852/"
+        }
+      ],
+      "summary": "This PRISMA-compliant systematic review synthesizes 76 studies on integrating biodiesel production with biological hydrogen generation in circular biorefineries, focusing on valorizing transesterification by-products (crude glycerol and lipid-extracted biomass) via dark fermentation, photofermentation, microbial electrolysis cells, and direct biophotolysis. It also covers circular loop closure, life cycle assessment, and techno-economic performance of these integrated pathways.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "e22b42c1bed1",
+      "title": "Transcriptomic Responses to Altered Magnesium Availability and Homeostasis Reveal Changes in Iron Homeostasis and lncRNA Profiles in Schizosaccharomyces pombe.",
+      "abstract": "Magnesium (Mg) is essential for cellular processes, but transcriptional effects of altered Mg availability and homeostasis remain poorly understood. Using RNA-seq, we examined three experimental conditions in Schizosaccharomyces pombe relative to parental cells in standard medium: acute Mg limitation and high Mg (75 mM) in the parental strain, and impaired Mg homeostasis in GA2, which lacks the plasma membrane and vacuolar CorA-family Mg transporters encoded by SPBC27B12.12c and mnr2 and was grown at 75 mM Mg. Cellular Mg and Fe content and cell-cycle profiles of both strains were measured in ",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120968",
+      "pmid": "43238538",
+      "first_author": "Uz Eksi G",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120968",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120968"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238538/"
+        }
+      ],
+      "summary": "This study used RNA-seq to profile transcriptional responses in the fission yeast Schizosaccharomyces pombe under acute magnesium limitation, high magnesium (75 mM), and impaired magnesium homeostasis in a mutant lacking two CorA-family Mg transporters. The authors report that altered magnesium availability and homeostasis induce changes in iron homeostasis and long non-coding RNA (lncRNA) expression profiles, alongside measurements of cellular Mg and Fe content and cell-cycle profiles.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0eae19aa7c41",
+      "title": "Probing phosphatidylcholine-dependent stress tolerance and cell morphology with choline analogs in Acetobacter pasteurianus.",
+      "abstract": "Phosphatidylcholine (PC) is a major membrane phospholipid in acetic acid bacteria and plays an important role in stress tolerance. However, the effects of modifying the PC headgroup on its physiological functions remain poorly understood in bacterial systems. Here, using Acetobacter pasteurianus SKU1108, we investigated whether clickable choline analogs could be used to generate modified phospholipids through a heterologous choline-dependent PC synthase (pcs) pathway and whether the resulting lipids could restore PC-dependent phenotypes. An engineered ΔpmtA + pcs strain lacking the native PC b",
+      "journal": "RSC chemical biology",
+      "doi": "10.1039/d6cb00319b",
+      "pmid": "43236474",
+      "first_author": "Hagiwara T",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6cb00319b",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6cb00319b"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236474/"
+        }
+      ],
+      "summary": "This study tested whether clickable choline analogs can be incorporated into phosphatidylcholine (PC) in Acetobacter pasteurianus via a heterologous choline-dependent PC synthase pathway, and whether the resulting modified lipids can restore PC-dependent phenotypes. Using an engineered ΔpmtA + pcs strain lacking native PC biosynthesis, the authors probed how headgroup modification affects stress tolerance and cell morphology.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f5f92fc9e904",
+      "title": "From Fat to Flame: Adipose Tissue Inflammation, Organ Crosstalk, and Emerging Therapeutic Strategies.",
+      "abstract": "Obesity has emerged as one of the most important global health challenges and is increasingly recognized as a chronic inflammatory disease rather than a mere disorder of energy imbalance. Adipose tissue is now understood as a dynamic immunometabolic organ capable of regulating systemic metabolism, endocrine signaling, and immune responses. Under conditions of chronic nutrient excess, adipose tissue undergoes profound structural and functional remodeling characterized by adipocyte hypertrophy, hypoxia, immune-cell infiltration, extracellular matrix remodeling, and activation of inflammatory pat",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242305",
+      "pmid": "43238204",
+      "first_author": "Agabiti Rosei C",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242305",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242305"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238204/"
+        }
+      ],
+      "summary": "This review reframes obesity as a chronic inflammatory disease rather than a simple energy imbalance, highlighting adipose tissue as a dynamic immunometabolic organ that regulates systemic metabolism, endocrine signaling, and immune responses. It describes how chronic nutrient excess drives adipose remodeling—including adipocyte hypertrophy, hypoxia, immune-cell infiltration, and extracellular matrix changes—and discusses organ crosstalk and emerging therapeutic strategies.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "immunology",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f6fa55312159",
+      "title": "Multi-omics analyses reveal oxidized phospholipids-driven metabolic reprogramming.",
+      "abstract": "Oxidized phospholipids (OxPLs), particularly oxidized phosphocholines (OxPCs), are bioactive products of lipid peroxidation that accumulate under metabolic and oxidative stress. Elevated in cardiometabolic diseases such as atherosclerosis and metabolic dysfunction associated steatohepatitis (MASH), OxPCs are established drivers of local inflammation and tissue injury. Their amphiphilic nature enables them to travel across biological membranes and body fluids, thus exhibiting broader systemic effects. However, whether OxPCs regulate systemic metabolism remains unknown. Using multi-omics analyse",
+      "journal": "Redox biology",
+      "doi": "10.1016/j.redox.2026.104529",
+      "pmid": "43233702",
+      "first_author": "Ji J",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.redox.2026.104529",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.redox.2026.104529"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233702/"
+        }
+      ],
+      "summary": "This study uses multi-omics analyses to investigate whether oxidized phosphocholines (OxPCs), bioactive lipid peroxidation products elevated in cardiometabolic diseases, regulate systemic metabolism beyond their known local inflammatory effects. The abstract is truncated and does not report specific findings, so the key results cannot be summarized.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "multi-omics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "018bc3c2ed36",
+      "title": "Tuna Blood Peptides as Value-Added Marine Ingredients: Anti-Fatigue Efficacy and Multi-Target Mechanisms.",
+      "abstract": "Tuna blood peptides (TFBPs), derived from a byproduct of tuna processing, possess a variety of biological activities; however, their anti-fatigue effects and underlying mechanisms of action remain insufficiently explored. This study systematically evaluated the anti-fatigue efficacy of TFBPs in vivo using animal fatigue models, zebrafish and mice. In zebrafish models, TFBP treatment significantly reduced reactive oxygen species (ROS) levels, suggesting effective protection against hypoxia-induced oxidative stress. In mice, TFBP administration prolonged exhaustive swimming time and improved phy",
+      "journal": "Marine drugs",
+      "doi": "10.3390/md24120466",
+      "pmid": "43239062",
+      "first_author": "Yang H",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmd24120466",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmd24120466"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239062/"
+        }
+      ],
+      "summary": "This study evaluates anti-fatigue effects of peptides derived from tuna blood, a processing byproduct, using zebrafish and mouse fatigue models. TFBP treatment reduced reactive oxygen species in zebrafish, indicating protection against hypoxia-induced oxidative stress, and prolonged exhaustive swimming time in mice. The work supports valorizing tuna processing waste as a functional marine ingredient.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "tool",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "faef49bed8ca",
+      "title": "A single-nucleus atlas of the adult laying hen liver reveals transcriptional heterogeneity and enhanced transcript detection through enriched genome annotation.",
+      "abstract": "The liver of laying hens supports both systemic metabolism and reproduction through the synthesis of egg yolk precursors, yet its cellular diversity at the adult stage remains poorly characterized. Here, we generated a single-nucleus RNA sequencing atlas from frozen liver samples of eight 90-week-old laying hens and evaluated how genome annotation influences transcript detection and the characterization of cellular heterogeneity. Using the Ensembl reference annotation, we retained 117,263 nuclei and identified the major hepatic cell populations, including hepatocytes, endothelial cells, cholan",
+      "journal": "Genomics",
+      "doi": "10.1016/j.ygeno.2026.111351",
+      "pmid": "43205855",
+      "first_author": "Lagoutte L",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ygeno.2026.111351",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ygeno.2026.111351"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205855/"
+        }
+      ],
+      "summary": "This study generated a single-nucleus RNA sequencing atlas of adult laying hen liver from eight 90-week-old hens, retaining 117,263 nuclei and identifying major hepatic cell populations including hepatocytes, endothelial cells, and cholangiocytes. The authors also evaluated how genome annotation affects transcript detection and the characterization of cellular heterogeneity, finding that enriched annotation improved transcript detection.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "05e110f6f2bc",
+      "title": "Bioresource-derived Guage Jiedu prescription confers coordinated therapeutic benefits in a diabetes-associated breast cancer model: an exploratory study integrating extraction standardization, network pharmacology, and multi-omics.",
+      "abstract": "This study investigates the pharmacological mechanisms of Guage Jiedu Prescription (GJP), a natural bioresource, in treating breast cancer (BC) complicated with type 2 diabetes mellitus (T2DM). Mendelian randomization suggested a potential causal association between genetically proxied T2DM and BC risk. Liquid chromatography-mass spectrometry identified 50 chemical constituents in the prescription, among which berberine was characterized as a core bioactive component. Network pharmacology revealed 95 potential therapeutic targets, with CASP3, HIF1A, IL6, AKT1, JUN, and STAT3 identified as top ",
+      "journal": "Bioresources and bioprocessing",
+      "doi": "10.1186/s40643-026-01180-8",
+      "pmid": "43197146",
+      "first_author": "Sun Y",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs40643-026-01180-8",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs40643-026-01180-8"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197146/"
+        }
+      ],
+      "summary": "This exploratory study examines how Guage Jiedu Prescription (GJP), a natural bioresource-derived formulation, may treat breast cancer occurring alongside type 2 diabetes. Using Mendelian randomization, LC-MS chemical profiling (identifying 50 constituents, with berberine as a core component), and network pharmacology, the authors identified 95 potential therapeutic targets, highlighting CASP3, HIF1A, IL6, AKT1, JUN, and STAT3 as top candidates. The work integrates extraction standardization with multi-omics to propose coordinated therapeutic mechanisms.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "network-analysis",
+        "multi-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "056eb1212057",
+      "title": "A Novel Long Noncoding RNA, HEMR, Coordinates Hepatic Fructose Metabolism.",
+      "abstract": "Background: Excessive dietary fructose intake and the hepatic metabolism of this excess fructose contribute to dysglycemia and metabolic disease, yet the upstream RNA-based regulatory mechanisms remain incompletely defined. We identified a novel long noncoding RNA (lncRNA), hepatic energy metabolism regulator (HEMR), as a potential metabolic regulator. Methods: To define its physiological role in liver metabolism, we selectively depleted HEMR in mouse liver using virally delivered short hairpin RNA (shRNA) and conducted comprehensive metabolic phenotyping along with mechanistic analyses. Resul",
+      "journal": "Non-coding RNA",
+      "doi": "10.3390/ncrna12060054",
+      "pmid": "43239182",
+      "first_author": "Wu K",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fncrna12060054",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fncrna12060054"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239182/"
+        }
+      ],
+      "summary": "The authors identify a novel long noncoding RNA, HEMR, as a regulator of hepatic fructose metabolism in mice. Selective liver depletion of HEMR via shRNA combined with metabolic phenotyping and mechanistic analyses suggests HEMR plays a physiological role in liver fructose handling, though the abstract is truncated before the specific results are reported.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "55493ab2ea8c",
+      "title": "Organelles in Tune: The Harmony of Corticogenesis.",
+      "abstract": "Cytoplasmic organelles are distinct compartments that specialize in executing a wide repertoire of functions. Throughout the life of the cell, organelles are constantly remodeled, which can manifest as changes in their size, morphology, and localization. This reorganization of intracellular architecture enables the cell to adapt its morphology and physiology to its changing states and needs. In this review, we summarize current knowledge on the dynamics of the major cytoplasmic organelles and their roles in cortical neurogenesis. We describe in detail how organelles change during such processe",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242285",
+      "pmid": "43238184",
+      "first_author": "Zhukov VV",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242285",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242285"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238184/"
+        }
+      ],
+      "summary": "This review summarizes current knowledge on how major cytoplasmic organelles are dynamically remodeled during cortical neurogenesis, including changes in their size, morphology, and localization. It describes how this reorganization of intracellular architecture supports the changing states and needs of cells during corticogenesis.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2ea533ad3c65",
+      "title": "Engineered probiotics attenuate metabolic dysfunction in diet-induced obesity through tri-agonist delivery and gut-brain-microbiota axis modulation.",
+      "abstract": "Obesity involves dysregulated crosstalk among metabolic, microbial, and neuroendocrine networks. To address these, we engineered Escherichia coli Nissle 1917 (EcN) to orally produce and activate a rationally designed tri-agonist peptide targeting GLP-1, GIP, and glucagon receptors. By combining Δlpp modification with an enteropeptidase-cleavable cell-penetrating linker, the probiotic enables in situ secretion, mucosal activation and delivery of bioactive peptides. In diet-induced obese mice, oral administration of engineered EcN markedly reduced weight gain, improved glucose tolerance, and alt",
+      "journal": "Bioengineering & translational medicine",
+      "doi": "10.1002/btm2.70204",
+      "pmid": "43201572",
+      "first_author": "Huo D",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fbtm2.70204",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fbtm2.70204"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201572/"
+        }
+      ],
+      "summary": "Researchers engineered the probiotic E. coli Nissle 1917 to produce and deliver a tri-agonist peptide targeting GLP-1, GIP, and glucagon receptors in the gut. In diet-induced obese mice, oral administration of the engineered probiotic reduced weight gain and improved glucose tolerance, suggesting a gut-brain-microbiota axis mechanism.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "synthetic-biology",
+        "metabolomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "0e41c9e382d3",
+      "title": "Chrono-Therapeutics in Type 2 Diabetes: Translational Perspectives Using Continuous Glucose Monitoring for Integrated Optimization of Pharmacological, Nutritional, and Lifestyle Interventions.",
+      "abstract": "Type 2 diabetes mellitus (T2DM) is a multisystem endocrine disorder that requires multidisciplinary management in solving its global health challenge, as its prevalence increases despite the scientific advances in therapeutic and dietary interventions. The management strategies are expected to be personalized rather than \"one-size-fits-all\", as their efficacy has declined over time. This occurred because of the often-overlooked significance of circadian rhythms, despite their physiological roles in energy balance, endocrine, and β-cell function. The misalignment of pharmaceutical interventions",
+      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "doi": "10.1096/fj.202603064R",
+      "pmid": "43096991",
+      "first_author": "Fayomi SI",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1096%2Ffj.202603064R",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1096%2Ffj.202603064R"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096991/"
+        }
+      ],
+      "summary": "This review argues that circadian rhythm misalignment is an overlooked factor undermining the effectiveness of type 2 diabetes management, and that chrono-therapeutic approaches—timing pharmacological, nutritional, and lifestyle interventions to the body's internal clock—could improve outcomes. It highlights continuous glucose monitoring as a practical tool for capturing individual glycemic rhythms and personalizing integrated treatment strategies.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "02e5c1c54152",
+      "title": "Circadian Disruption in C57BL/6J Mice After Acute T20 Exposure: Effects on Locomotor, Thermal, and Sleep-Wake Rhythmicity.",
+      "abstract": "Circadian disruption (CD), a mismatch between the endogenous circadian clock and the external environment, is linked to numerous physiological and neurological disorders. Mouse models of CD frequently rely solely on locomotor activity (LA) despite its susceptibility to environmental masking and its poor representation of sleep physiology. Here, we combined real-time telemetry of LA, core body temperature (CBT), and prefrontal cortex (PFC) EEG in freely moving adult C57BL/6J mice to assess acute CD effects during the final 48 h of an 8-day T20 paradigm (10 h light/10 h dark). Acute exposure to ",
+      "journal": "Clocks & sleep",
+      "doi": "10.3390/clockssleep8040083",
+      "pmid": "43237666",
+      "first_author": "D'aloisio G",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fclockssleep8040083",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fclockssleep8040083"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237666/"
+        }
+      ],
+      "summary": "This study used real-time telemetry of locomotor activity, core body temperature, and prefrontal cortex EEG in freely moving C57BL/6J mice to assess acute circadian disruption during the final 48 hours of an 8-day T20 (10 h light/10 h dark) paradigm. The work addresses the limitation of mouse circadian disruption models that rely solely on locomotor activity, which is susceptible to environmental masking and poorly reflects sleep physiology, by combining multiple physiological readouts.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "aging"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "84b69f42fbc4",
+      "title": "TFEB Modulators in the Regulation of Autophagy and Their Physiological Functions.",
+      "abstract": "Transcription factor EB (TFEB) functions as accentral regulator of the autophagy-lysosomal pathway (ALP), which is essential for maintaining cellular homeostasis by coordinating lysosomal biogenesis, autophagic flux, and the clearance of protein aggregates. Under both basal and stress conditions-including nutrient deprivation, hypoxia, and mitochondrial or lysosomal damage-TFEB's subcellular localization and activity are tightly controlled by upstream signaling pathways, notably mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, as well as by post-translational mo",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242248",
+      "pmid": "43238151",
+      "first_author": "Franco-Juárez B",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242248",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242248"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238151/"
+        }
+      ],
+      "summary": "This review describes TFEB as a central regulator of the autophagy-lysosomal pathway, coordinating lysosomal biogenesis, autophagic flux, and clearance of protein aggregates. It details how TFEB's localization and activity are controlled under basal and stress conditions by upstream signaling pathways including mTORC1, AMPK, Akt, and Ca2+-dependent phosphatases such as calcineurin and PP2A, along with post-translational modifications.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "systems-biology",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "687fc7ec2611",
+      "title": "Metabolic Consequences of Psychotropic Medication in Women with Lipedema: Clinical Implications, Differential Assessment, and Therapeutic Strategies.",
+      "abstract": "Women with lipedema may experience chronic pain, functional impairment, and psychological distress, sometimes requiring psychotropic medication. Several antidepressants and antipsychotics are associated with clinically meaningful weight gain and metabolic adverse effects. Whether these drugs directly accelerate lipedema-specific adipose tissue pathology, however, is unknown. This narrative review distinguishes established drug-related metabolic effects from clinical observations and testable hypotheses concerning regional lipedema tissue. We summarize mechanisms involving appetite regulation, ",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242254",
+      "pmid": "43238156",
+      "first_author": "Faulhaber J",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242254",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242254"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238156/"
+        }
+      ],
+      "summary": "This narrative review examines how psychotropic medications used by women with lipedema may contribute to weight gain and metabolic adverse effects, while distinguishing established drug-related metabolic effects from clinical observations and untested hypotheses about whether these drugs directly worsen lipedema-specific adipose tissue pathology. The authors discuss mechanisms such as appetite regulation and outline clinical implications, differential assessment, and therapeutic strategies for managing these patients.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "a5233f83a4d4",
+      "title": "Brainstem neuropeptide Y neurons detect glucose deficiency to drive feeding behavior.",
+      "abstract": "The ability to detect declining glucose availability and initiate hunger is fundamental for survival. Neuropeptide Y (NPY) neurons within the hypothalamus are established regulators of feeding behavior. Here, we sought to determine whether NPY nucleus of the solitary tract (NPYNTS) neurons function as glucose-sensitive regulators of hunger.",
+      "journal": "Molecular metabolism",
+      "doi": "10.1016/j.molmet.2026.102488",
+      "pmid": "43160427",
+      "first_author": "Martynova Y",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.molmet.2026.102488",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.molmet.2026.102488"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160427/"
+        }
+      ],
+      "summary": "This study investigates whether neuropeptide Y neurons in the nucleus of the solitary tract (NPYNTS) of the brainstem act as glucose sensors that trigger hunger and feeding behavior. The authors frame this as a test of whether these brainstem NPY neurons, distinct from established hypothalamic NPY neurons, detect declining glucose availability to drive feeding.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "46e28ae3a282",
+      "title": "Glutamine Alleviates Hydrogen Peroxide-Induced Apoptosis in IPEC-J2 Cells by Inhibiting YAP Phosphorylation.",
+      "abstract": "Glutamine (Gln) is a conditionally essential amino acid that plays a crucial physiological role in animals, performing an irreplaceable function in intestinal mucosal repair, energy metabolism, and the maintenance of redox homeostasis. Our study shows that treatment with 600 μmol/L H2O2 for 2 h consistently induces oxidative damage in IPEC-J2 cells, whereas pretreatment with 1 mmol/L Gln significantly alleviated H2O2-induced decreases in cell viability, reduced intracellular reactive oxygen species (ROS) and lactate dehydrogenase (LDH) levels in the culture medium, and simultaneously increased",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242242",
+      "pmid": "43238144",
+      "first_author": "Wan S",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242242",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242242"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238144/"
+        }
+      ],
+      "summary": "This study shows that pretreating porcine intestinal epithelial (IPEC-J2) cells with glutamine protects them against hydrogen peroxide-induced oxidative damage, improving cell viability and reducing ROS and LDH release. The protective effect appears to work by inhibiting YAP phosphorylation, linking glutamine to Hippo/YAP signaling in intestinal cells.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7b1ab92741e2",
+      "title": "Targeting Endothelial Dysfunction in Wound Repair: Mechanisms and Emerging Therapeutic Strategies.",
+      "abstract": "The vascular endothelium is a dynamic regulator of hemostasis, inflammation, angiogenesis, tissue perfusion, and remodeling throughout wound repair. In chronic diseases such as diabetes mellitus, obesity, chronic kidney disease, and peripheral vascular disease, endothelial dysfunction contributes to impaired healing through reduced nitric oxide bioavailability, oxidative stress, persistent inflammatory activation, altered mechanotransduction, dysregulated vascular endothelial growth factor signaling, and endothelial-to-mesenchymal transition. Although these conditions produce distinct endothel",
+      "journal": "Medicines (Basel, Switzerland)",
+      "doi": "10.3390/medicines13040035",
+      "pmid": "43238935",
+      "first_author": "Schutzman LM",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmedicines13040035",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmedicines13040035"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238935/"
+        }
+      ],
+      "summary": "This review examines how the vascular endothelium regulates hemostasis, inflammation, angiogenesis, and tissue remodeling during wound repair, and how endothelial dysfunction in chronic diseases such as diabetes, obesity, chronic kidney disease, and peripheral vascular disease impairs healing. It highlights mechanisms including reduced nitric oxide bioavailability, oxidative stress, persistent inflammation, altered mechanotransduction, dysregulated VEGF signaling, and endothelial-to-mesenchymal transition, and discusses emerging therapeutic strategies targeting these pathways.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "87ea72b488b5",
+      "title": "Precision Metabolic Therapy for Obesity-Associated Cancers.",
+      "abstract": "Obesity is a major risk factor for at least thirteen cancer types: patients with obesity exhibit not only increased cancer incidence, but also increased recurrence and cancer-specific mortality. However, both obesity and cancer are highly heterogeneous diseases, and growing evidence suggests that metabolic therapies may exert context-dependent effects determined by host metabolic status, tumor genotype, and tumor metabolic phenotype. This emerging framework has fueled interest in precision metabolic oncology, an approach that integrates pharmacologic modulation of systemic metabolism with pati",
+      "journal": "Physiology (Bethesda, Md.)",
+      "doi": "10.1152/physiol.90118.2026",
+      "pmid": "43138035",
+      "first_author": "Koomson AA",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1152%2Fphysiol.90118.2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1152%2Fphysiol.90118.2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138035/"
+        }
+      ],
+      "summary": "This review discusses how obesity increases the risk, recurrence, and mortality of at least thirteen cancer types, while emphasizing that both obesity and cancer are highly heterogeneous. It argues that metabolic therapies can have context-dependent effects shaped by host metabolic status, tumor genotype, and tumor metabolic phenotype, motivating a precision metabolic oncology approach that combines pharmacologic modulation of systemic metabolism with tumor-targeted strategies.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e808605d05f9",
+      "title": "Recent advances in nanomaterial-based flexible sensors for sports health monitoring.",
+      "abstract": "With the rapid development of smart wearable devices and personalized health management technologies, continuous and noninvasive monitoring of human movement and physiological health status has become an important research focus. Owing to their excellent stretchability, conformal contact with the skin, and sensitive signal transduction capabilities, flexible sensors have shown considerable potential for sports health monitoring. In particular, the unique electrical, mechanical, and interfacial properties of nanomaterials provide new opportunities to enhance the sensitivity, stability, and mult",
+      "journal": "Nanoscale advances",
+      "doi": "10.1039/d6na00943c",
+      "pmid": "43236486",
+      "first_author": "Yao J",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6na00943c",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6na00943c"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236486/"
+        }
+      ],
+      "summary": "This review surveys recent progress in nanomaterial-based flexible sensors for continuous, noninvasive monitoring of human movement and physiological health during sports. It highlights how nanomaterials' electrical, mechanical, and interfacial properties improve sensor sensitivity, stability, and multifunctionality for wearable health management.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "tool",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e79cfb9ae20a",
+      "title": "Impact of Normobaric Hyperoxia on Mechanical and Physiological Performance in Cyclists Following a Pre-Competitive Wash-Out Period.",
+      "abstract": "Performance in short-duration track cycling relies on the ability to generate maximal power output and tolerate metabolic acidosis. This study investigated the impact of a recovery protocol with normobaric hyperoxia (FiO2 ≈ 0.77) on performance during a subsequent 90s all-out test, assessing its residual effect following a 5 min normoxic wash-out period simulating the transition interval typical of competition logistics. Ten trained cyclists (eight men, two women; 29.1 ± 9.46 years) completed this randomized, crossover, experimental study. Following a high-intensity activation protocol (3 × 15",
+      "journal": "Sports (Basel, Switzerland)",
+      "doi": "10.3390/sports14120550",
+      "pmid": "43239286",
+      "first_author": "Obreo A",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fsports14120550",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fsports14120550"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239286/"
+        }
+      ],
+      "summary": "This randomized crossover study examined whether a recovery protocol using normobaric hyperoxia (FiO2 ≈ 0.77) improves subsequent 90-second all-out cycling performance in ten trained cyclists, even after a 5-minute normoxic wash-out period simulating competition logistics. The abstract is truncated and does not report the study's results or conclusions, so the direction and magnitude of any effect cannot be determined from the available text.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "1dc9619c2ec8",
+      "title": "Aortic arch repair in neonates and infants: Risk stratification.",
+      "abstract": "Neonatal and infant aortic arch repair spans a risk spectrum. We examined how single-ventricle physiology, operative burden, and early lactate burden relate to major adverse outcome.",
+      "journal": "JTCVS open",
+      "doi": "10.1016/j.xjon.2026.102097",
+      "pmid": "43236659",
+      "first_author": "Kılıç Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xjon.2026.102097",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xjon.2026.102097"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236659/"
+        }
+      ],
+      "summary": "This study examines how single-ventricle physiology, operative burden, and early lactate burden relate to major adverse outcomes in neonates and infants undergoing aortic arch repair. The abstract frames neonatal and infant aortic arch repair as spanning a risk spectrum, but no specific results or effect sizes are reported in the available text.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6e07fbacec47",
+      "title": "The overlooked host axis: biological sex, metabolic dysfunction and antitumor immunity in esophagogastric cancer.",
+      "abstract": "Upper gastrointestinal cancers remain a major cause of cancer-related deaths because of frequent diagnosis at advanced stages, biological heterogeneity and limited durable benefit from systemic therapies. Esophageal adenocarcinoma, esophagealgastric junction cancer and gastric adenocarcinoma also display pronounced sex differences in incidence and clinicopathological characteristics. Clinical evidence also indicates sex-related differences in chemotherapy tolerability, whereas recent analyses of immune checkpoint inhibitor trials have not consistently demonstrated a sex-by-treatment interactio",
+      "journal": "ESMO gastrointestinal oncology",
+      "doi": "10.1016/j.esmogo.2026.100449",
+      "pmid": "43214658",
+      "first_author": "Thieme R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100449",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.esmogo.2026.100449"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214658/"
+        }
+      ],
+      "summary": "This review highlights biological sex as an underappreciated axis influencing incidence, clinicopathological features, chemotherapy tolerability, and antitumor immunity in esophagogastric cancers. It notes that analyses of immune checkpoint inhibitor trials have not consistently shown a sex-by-treatment interaction, underscoring the need to better understand sex-linked and metabolic factors in these malignancies.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "59b50889bb3a",
+      "title": "Oral polyprodrug reprograms the hepatic metabolism-aging axis for systemic anti-aging.",
+      "abstract": "Obesity, aging and metabolic disorders are intricately interconnected, with each condition exacerbating the others and creating a self-reinforcing pathological cycle. As the central organ governing systemic metabolism, the liver plays a pivotal role in coordinating energy homeostasis, inflammation, and pathways related to aging. We hypothesized that disrupting this cycle specifically within the liver could offer a targeted and effective strategy for treating obesity and aging-related metabolic dysfunctions. To this end, we developed a novel polyprodrug platform, poly(ursodeoxycholic acid-butyr",
+      "journal": "Asian journal of pharmaceutical sciences",
+      "doi": "10.1016/j.ajps.2026.101211",
+      "pmid": "43182299",
+      "first_author": "Zhang W",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ajps.2026.101211",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ajps.2026.101211"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43182299/"
+        }
+      ],
+      "summary": "The authors developed an oral polyprodrug platform combining ursodeoxycholic acid and butyrate, designed to target the liver and disrupt the self-reinforcing cycle linking obesity, aging, and metabolic dysfunction. The abstract frames the liver as the central coordinator of energy homeostasis, inflammation, and aging-related pathways, and proposes hepatic-targeted intervention as a strategy for treating obesity and aging-associated metabolic disorders.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "metabolomics",
+        "aging"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2797371796e1",
+      "title": "Winter Hypoxia Causes Size-Dependent Costs in a Freshwater Ectotherm.",
+      "abstract": "In temperate freshwaters, winter exposes aquatic ectotherms to low temperatures and under-ice hypoxia. As climate change alters these winter regimes, understanding how hypoxia affects energy balance and overwinter performance becomes critical, particularly in relation to body size, which shapes metabolic demand, energy reserves, and fitness. We experimentally exposed larvae of the mayfly Cloeon dipterum to 4°C combined with normoxia, short-term hypoxia (7 days) and prolonged hypoxia (29 days) and quantified their survival, oxygen consumption rate, body condition and energy reserves. Hypoxia re",
+      "journal": "Ecology and evolution",
+      "doi": "10.1002/ece3.74899",
+      "pmid": "43170119",
+      "first_author": "Riha D",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fece3.74899",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fece3.74899"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170119/"
+        }
+      ],
+      "summary": "This study experimentally exposed mayfly larvae (Cloeon dipterum) to winter conditions of 4°C with normoxia, short-term hypoxia (7 days), and prolonged hypoxia (29 days), measuring survival, oxygen consumption, body condition, and energy reserves. The findings show that winter hypoxia imposes size-dependent costs on this freshwater ectotherm, with effects varying by exposure duration and body size.",
+      "significance": "Low",
+      "tags": [
+        "evolution",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "73cde483b90e",
+      "title": "Moderate- vs. high-carbohydrate diets on glucose metabolism and insulin sensitivity during weight maintenance in overweight Indian adults: A pilot randomized parallel group trial.",
+      "abstract": "Indian adults have a high burden of metabolic abnormalities, possibly related to their diet composition. This pilot study compared moderate vs high-carbohydrate (MC vs HC, 40 vs 60% carbohydrate) diets during a weight maintenance period, following weight loss, on glucose metabolism, insulin sensitivity, body weight and composition, and lipid profile.",
+      "journal": "Asia Pacific journal of clinical nutrition",
+      "doi": "10.6133/apjcn.202612_35(6).0007",
+      "pmid": "43162017",
+      "first_author": "Sharieff S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.6133%2Fapjcn.202612_35%286%29.0007",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.6133%2Fapjcn.202612_35%286%29.0007"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162017/"
+        }
+      ],
+      "summary": "This pilot randomized trial compared moderate-carbohydrate (40%) versus high-carbohydrate (60%) diets during a weight-maintenance phase after weight loss in overweight Indian adults. The study assessed effects on glucose metabolism, insulin sensitivity, body weight and composition, and lipid profile. As a pilot, it provides preliminary evidence on whether carbohydrate proportion matters for metabolic outcomes during weight maintenance in this population.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "metabolomics",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a3947a8b1abf",
+      "title": "Dlx5-6-dependent GABAergic programs shape hypothalamic control of energy balance and insulin sensitivity.",
+      "abstract": "GABAergic neurons in the hypothalamus play a pivotal role in regulating feeding, energy expenditure, and glucose metabolism. The homeodomain transcription factors Dlx5 and Dlx6 are well-established regulators of GABA-neuron development, but their contribution to the organization of metabolic control circuits remains elusive. Here, we investigated the metabolic consequences of Dlx5-6 deletion in GABA neurons. Mice lacking Dlx5-6 in this lineage displayed reduced body weight and lean mass, decreased locomotor activity, and lower whole-body energy expenditure, together with altered substrate util",
+      "journal": "npj metabolic health and disease",
+      "doi": "10.1038/s44324-026-00140-2",
+      "pmid": "43119996",
+      "first_author": "Hassouna R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs44324-026-00140-2",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs44324-026-00140-2"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43119996/"
+        }
+      ],
+      "summary": "This study shows that deleting the transcription factors Dlx5 and Dlx6 in hypothalamic GABAergic neurons alters metabolic control circuits in mice. These mice had reduced body weight and lean mass, decreased locomotor activity, lower whole-body energy expenditure, and altered substrate utilization, indicating that Dlx5-6-dependent GABAergic programs shape hypothalamic regulation of energy balance and insulin sensitivity.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "be24e36a2eb4",
+      "title": "Functional heterogeneity of adipose-derived extracellular vesicles in obesity and related metabolic diseases.",
+      "abstract": "Obesity alters extracellular vesicle (EV) release and cargo composition in adipose tissue, with consequences for local and systemic metabolism. Adipose tissue-derived EVs (AdEVs) originate from mature adipocytes, macrophages, stromal or stem cells, and other stromal vascular cells. Their effects depend on cellular source, anatomical depot, donor metabolic state, and the recipient tissue. This narrative review examines these determinants of functional heterogeneity and relates them to metabolic and cardiovascular disease. Comparative studies identify distinct protein and lipid signatures in vis",
+      "journal": "Adipocyte",
+      "doi": "10.1080/21623945.2026.2765637",
+      "pmid": "43096774",
+      "first_author": "Zhang C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F21623945.2026.2765637",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F21623945.2026.2765637"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096774/"
+        }
+      ],
+      "summary": "This narrative review examines how adipose tissue-derived extracellular vesicles (AdEVs) vary functionally depending on their cellular source, anatomical depot, donor metabolic state, and recipient tissue, particularly in the context of obesity. It relates this heterogeneity to metabolic and cardiovascular disease and highlights comparative studies identifying distinct protein and lipid signatures in visceral versus other adipose depots.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "metabolomics",
+        "proteomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "374d6db17350",
+      "title": "A Murinized Bimagrumab Analogue Increases Skeletal Muscle Mass and Improves Cardiometabolic Remodelling in Experimental Hypertrophic Cardiomyopathy.",
+      "abstract": "Hypertrophic cardiomyopathy (HCM) involves left ventricular hypertrophy and metabolic dysfunction. Given the role of skeletal muscle in systemic metabolism, we investigated whether activin type II receptor inhibition with CDD866, a murinized bimagrumab analogue that induces skeletal muscle hypertrophy, improves physical performance and cardiometabolic remodelling in established HCM.",
+      "journal": "Journal of cachexia, sarcopenia and muscle",
+      "doi": "10.1002/jcsm.70420",
+      "pmid": "43012350",
+      "first_author": "Baka T",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fjcsm.70420",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fjcsm.70420"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43012350/"
+        }
+      ],
+      "summary": "This study investigates whether CDD866, a murinized analogue of bimagrumab that inhibits activin type II receptors and induces skeletal muscle hypertrophy, can improve physical performance and cardiometabolic remodelling in an experimental model of established hypertrophic cardiomyopathy (HCM). The abstract frames HCM as involving left ventricular hypertrophy and metabolic dysfunction, and highlights the role of skeletal muscle in systemic metabolism as the rationale for the intervention.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "08c947f6d87e",
+      "title": "Biological sex modifies the link between nutrient intake and metabolic dysfunction-associated steatotic liver disease: intrinsic oxidative vulnerability in females.",
+      "abstract": "Whether biological sex modifies the association between diet and liver disease remains unclear. We applied a reverse-translational strategy linking sex-stratified population data with mechanistic studies in a murine model.",
+      "journal": "Journal of the Endocrine Society",
+      "doi": "10.1210/jendso/bvag253",
+      "pmid": "43011481",
+      "first_author": "Khusnullina A",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1210%2Fjendso%2Fbvag253",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1210%2Fjendso%2Fbvag253"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43011481/"
+        }
+      ],
+      "summary": "This study uses a reverse-translational approach, combining sex-stratified population data with mechanistic mouse experiments, to test whether biological sex modifies the relationship between nutrient intake and metabolic dysfunction-associated steatotic liver disease (MASLD). The title indicates the authors report that females show intrinsic oxidative vulnerability linking diet to liver disease, though the abstract provides no specific effect sizes or mechanistic details.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "1c5214137eab",
+      "title": "Metabolic homeostasis and productive lifespan of high-yielding dairy cows during periparturience: molecular mechanisms and precision interventions.",
+      "abstract": "The periparturient period is one of the most metabolically challenging stages in the dairy cow's life cycle, and a negative energy balance (NEB) during this period may have longer-term consequences for productive lifespan through mechanisms potentially involving metabolic memory. This narrative review consolidates current evidence on the molecular basis of periparturient NEB, metabolic interactions among the liver, mammary glands, intestines, and rumen microbiota, early-life programming and potential metabolic-memory mechanisms, and the role of metabolic resilience in relation to productive li",
+      "journal": "Veterinary and animal science",
+      "doi": "10.1016/j.vas.2026.100907",
+      "pmid": "43001245",
+      "first_author": "Li F",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.vas.2026.100907",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.vas.2026.100907"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43001245/"
+        }
+      ],
+      "summary": "This narrative review consolidates evidence on the molecular basis of negative energy balance (NEB) during the periparturient period in high-yielding dairy cows, including metabolic interactions among the liver, mammary glands, intestines, and rumen microbiota. It also examines early-life programming and potential metabolic-memory mechanisms, and discusses how metabolic resilience relates to productive lifespan and precision interventions.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "microbiome",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "e83a60a9a0e5",
+      "title": "Endothelial nitric oxide signaling in cellular and systemic metabolism.",
+      "abstract": "Endothelial cell-derived nitric oxide (NO) is best known for its role in the regulation of vascular tone. However, growing evidence shows that endothelial NO acts as a flux- and compartment-dependent redox regulator of cellular and systemic metabolism. NO directly modulates metabolic networks through reversible or irreversible chemical modification of iron centers, reactive cysteine and tyrosine residues as well as fatty acids. Mechanisms of NO-mediated regulation of cellular metabolism include the S-nitrosation of enzymes involved in glycolysis, oxidative phosphorylation and nucleotide biosyn",
+      "journal": "Redox biology",
+      "doi": "10.1016/j.redox.2026.104443",
+      "pmid": "42900998",
+      "first_author": "Siragusa M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.redox.2026.104443",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.redox.2026.104443"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42900998/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that endothelial-derived nitric oxide acts beyond vascular tone regulation as a redox regulator of cellular and systemic metabolism. NO modulates metabolic networks via chemical modifications of iron centers, reactive cysteine and tyrosine residues, and fatty acids, including S-nitrosation of enzymes in glycolysis, oxidative phosphorylation, and nucleotide biosynthesis.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "systems-biology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9fd9391d1fee",
+      "title": "Neuroendocrine regulation of appetite and energy balance in metabolic disorders.",
+      "abstract": "The physiological control mechanisms that govern appetite and energy balance function through neuroendocrine systems that link central nervous system functions to peripheral organ activities and hormonal distribution pathways. The hypothalamus operates as the main control center, which processes metabolic information from hormones like leptin, insulin, ghrelin, and gut-derived peptides to govern both eating and energy use. People consume food through homeostatic processes, which control appetite together with non-homeostatic processes, which include reward pathways and circadian rhythms. The b",
+      "journal": "IBRO neuroscience reports",
+      "doi": "10.1016/j.ibneur.2026.09.017",
+      "pmid": "42861025",
+      "first_author": "Khatun MM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ibneur.2026.09.017",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ibneur.2026.09.017"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42861025/"
+        }
+      ],
+      "summary": "This review describes how neuroendocrine systems, centered on the hypothalamus, integrate hormonal signals such as leptin, insulin, ghrelin, and gut-derived peptides to regulate appetite and energy balance. It also covers non-homeostatic influences on eating, including reward pathways and circadian rhythms, in the context of metabolic disorders.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3902232de8e2",
+      "title": "Astrocyte-derived extracellular vesicles regulate proopiomelanocortin neurons and modify food intake and glucose metabolism.",
+      "abstract": "Astrocytes actively regulate hypothalamic circuits involved in energy balance, yet the mechanisms are not completely understood. Here we analyzed whether extracellular vesicles (EVs) released by hypothalamic astrocytes carry nutritionally sensitive signals that modulate metabolism, focusing on the potential role of proopiomelanocortin (POMC) neurons in this response and whether miRNAs carried in these EVs are involved.",
+      "journal": "Metabolism: clinical and experimental",
+      "doi": "10.1016/j.metabol.2026.156792",
+      "pmid": "42829179",
+      "first_author": "Collado-Perez R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.metabol.2026.156792",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.metabol.2026.156792"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42829179/"
+        }
+      ],
+      "summary": "This study investigates whether extracellular vesicles released by hypothalamic astrocytes carry nutritionally sensitive signals that modulate metabolism by acting on POMC neurons. The authors examine the involvement of miRNAs contained in these astrocyte-derived EVs in regulating food intake and glucose metabolism.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f9f3901b057e",
+      "title": "Voltage Dependence of Na+/K+-ATPase: From Electrogenic Transport to Isoform-Specific Physiology.",
+      "abstract": "Membrane potential influences Na+/K+-ATPase function through coupled energetic and kinetic mechanisms that shape its electrogenic current across the cell membrane. This conceptual integrative review integrates electrophysiological, structural, isoform-specific, and modeling evidence to distinguish three levels of description: net charge transported per canonical cycle, voltage-dependent cycle free energy, and voltage-sensitive microscopic transition rates. Classic experiments identify extracellular Na+ release and rebinding as major sources of voltage sensitivity, while K+-associated transient",
+      "journal": "Membranes",
+      "doi": "10.3390/membranes16120407",
+      "pmid": "43238965",
+      "first_author": "Mansur PRV",
+      "pub_date": "2026-11-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmembranes16120407",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmembranes16120407"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238965/"
+        }
+      ],
+      "summary": "This integrative review examines how membrane voltage affects the Na+/K+-ATPase, distinguishing three levels of description: net charge moved per cycle, voltage-dependent cycle free energy, and voltage-sensitive microscopic transition rates. Classic electrophysiological evidence points to extracellular Na+ release and rebinding as the main sources of voltage sensitivity, alongside K+-associated transients, and the review connects these mechanisms to isoform-specific physiology and modeling.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "structural-biology",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ff5847f04f11",
+      "title": "Stress unmasks disconnected endocrine coordination of glucose metabolism in Duchenne muscular dystrophy.",
+      "abstract": "Skeletal muscle orchestrates systemic metabolism, dynamically coordinating glucose uptake and fuel use to match energy demand. In Duchenne muscular dystrophy (DMD), loss of dystrophin is associated with altered metabolic regulation. Using physiological stress to unmask metabolic deficits in the mdx mouse model of DMD, we show that stress hormone signaling rises without an appropriate poststress rise in insulin secretion, maintaining hyperglycemia despite elevated basal glucose uptake in skeletal muscle. Rather than reflecting increased gluconeogenesis, this hyperglycemia appears to stem from i",
+      "journal": "Science advances",
+      "doi": "10.1126/sciadv.ael3567",
+      "pmid": "43084694",
+      "first_author": "Major GS",
+      "pub_date": "2026-11-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1126%2Fsciadv.ael3567",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1126%2Fsciadv.ael3567"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43084694/"
+        }
+      ],
+      "summary": "In the mdx mouse model of Duchenne muscular dystrophy, physiological stress reveals a metabolic defect: stress hormone signaling increases but insulin secretion fails to rise appropriately afterward, sustaining hyperglycemia despite elevated basal glucose uptake in skeletal muscle. The hyperglycemia appears not to result from increased gluconeogenesis, suggesting disconnected endocrine coordination of glucose metabolism.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "clinical",
+        "systems-biology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "b55b50abf663",
+      "title": "[Impacts of sulfur limitation on carbon flux and proteome resource allocation in Saccharomyces cerevisiae].",
+      "abstract": "Sulfur is an essential element for the assembly and homeostasis of iron-sulfur clusters in cells. To elucidate carbon flux and proteome resource reallocation strategies of Saccharomyces cerevisiae under sulfur limitation, this study systematically investigated sulfur-limited chemostat cultures by integrating multi-omics analysis with the Pirt energy model. Metabolic flux analysis revealed that under aerobic conditions, tricarboxylic acid (TCA) cycle flux was markedly constrained [<0.3 mmol/(g DCW·h)], triggering overflow metabolism and resulting in a specific ethanol production rate of 11.38 m",
+      "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+      "doi": "10.13345/j.cjb.260163",
+      "pmid": "43098917",
+      "first_author": "Yang J",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13345%2Fj.cjb.260163",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13345%2Fj.cjb.260163"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43098917/"
+        }
+      ],
+      "summary": "This study used sulfur-limited chemostat cultures of Saccharomyces cerevisiae combined with multi-omics analysis and the Pirt energy model to examine how sulfur limitation reshapes carbon flux and proteome resource allocation. Under aerobic conditions, TCA cycle flux was strongly constrained, triggering overflow metabolism and a specific ethanol production rate of 11.38 (units truncated in abstract).",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "proteomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "58ad54b50795",
+      "title": "Endothelial genetic models and the control of systemic metabolism.",
+      "abstract": "The vascular endothelium is increasingly recognized as an active regulator of systemic metabolism rather than a passive interface between blood and tissues. Endothelial-specific genetic models demonstrate that perturbations in perfusion, trans-endothelial transport, inflammatory and stress signaling, genome integrity, senescence, and angiocrine pathways influence insulin sensitivity, adipose tissue remodeling, liver steatosis and inflammation, skeletal muscle glucose handling, and pancreatic β-cell function. These models also highlight substantial context dependence across vascular beds, disea",
+      "journal": "Trends in endocrinology and metabolism: TEM",
+      "doi": "10.1016/j.tem.2026.10.012",
+      "pmid": "43086070",
+      "first_author": "de Almeida AJPO",
+      "pub_date": "2026-11-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tem.2026.10.012",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tem.2026.10.012"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43086070/"
+        }
+      ],
+      "summary": "This review argues that the vascular endothelium actively regulates systemic metabolism rather than serving as a passive barrier. Endothelial-specific genetic models show that perturbations in perfusion, trans-endothelial transport, inflammatory signaling, genome integrity, senescence, and angiocrine pathways affect insulin sensitivity, adipose remodeling, liver steatosis, muscle glucose handling, and β-cell function. The authors emphasize substantial context dependence across vascular beds and disease states.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "genomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a759d202323a",
+      "title": "Whole-blood transcriptomics reveals stress-responsive and immune regulatory signatures in the Greater Caribbean manatee.",
+      "abstract": "The Greater Caribbean manatee (Trichechus manatus manatus), an endangered subspecies of the American manatee, faces increasing pressures from habitat disturbance and human activity. Molecular indicators of physiological condition remain limited for this subspecies. Here, we characterized the whole-blood transcriptome of 22 individuals, including free-ranging manatees from Belize (2023 and 2024) and individuals under human management in Puerto Rico (2023). Transcriptomic profiles were analysed in parallel with haematological parameters to assess associations between gene expression and physiolo",
+      "journal": "Conservation physiology",
+      "doi": "10.1093/conphys/coag104",
+      "pmid": "43236903",
+      "first_author": "Lunardi D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fconphys%2Fcoag104",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fconphys%2Fcoag104"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236903/"
+        }
+      ],
+      "summary": "This study characterized the whole-blood transcriptome of 22 Greater Caribbean manatees, combining free-ranging individuals from Belize with managed individuals in Puerto Rico, and analyzed gene expression alongside haematological parameters. The analysis identified stress-responsive and immune regulatory gene expression signatures associated with physiological condition in this endangered subspecies. The work provides molecular indicators of physiological state that were previously limited for this population.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5d457d912950",
+      "title": "Physical activity in Parkinson's disease: a 10-year descriptive update of reported outcomes.",
+      "abstract": "Physical activity (PA) is an important adjunct intervention for individuals with Parkinson's disease (PD). Since our previous review, PA intervention studies have increased substantially, warranting an updated review.",
+      "journal": "Frontiers in neurology",
+      "doi": "10.3389/fneur.2026.1989821",
+      "pmid": "43236574",
+      "first_author": "Bara M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffneur.2026.1989821",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffneur.2026.1989821"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236574/"
+        }
+      ],
+      "summary": "This paper is an updated review of physical activity intervention studies in Parkinson's disease, noting that such studies have increased substantially since the authors' previous review. It provides a 10-year descriptive update of reported outcomes from these interventions.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "964b5d8a82d0",
+      "title": "The multifaced of genus Calotropis: integrating phytochemistry, traditional medicine, pharmacological activities, ecological resilience, and toxicity for modern drug discovery.",
+      "abstract": "The genus Calotropis (Apocynaceae), encompassing the widely studied species C. procera, C. gigantea, and the lesser-known C. acia, represents a multifaceted group of perennial plants that have captivated researchers across disciplines due to their extraordinary chemical complexity, deep-rooted ethnomedicinal heritage, and remarkable ecological adaptability. Contemporary pharmacological investigations have validated these ethnomedicinal claims, demonstrating potent antimicrobial, antioxidant, anti-inflammatory, anticancer, wound-healing, antidiabetic, antidiarrheal, anthelmintic, anti-ulcer, an",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1935063",
+      "pmid": "43236483",
+      "first_author": "Mohammed HA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1935063",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1935063"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236483/"
+        }
+      ],
+      "summary": "This review synthesizes phytochemical, ethnomedicinal, pharmacological, ecological, and toxicological knowledge on the plant genus Calotropis (Apocynaceae), covering C. procera, C. gigantea, and the lesser-studied C. acia. It highlights the genus's chemical complexity and ecological resilience while noting that modern pharmacological studies have validated traditional uses such as antimicrobial, antioxidant, anti-inflammatory, anticancer, wound-healing, antidiabetic, and other activities. The review frames this integrated knowledge as a basis for modern drug discovery from the genus.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e1e3cd639052",
+      "title": "Veno-venous extracorporeal membrane oxygenation and impact on hemodynamics.",
+      "abstract": "This review describes the intricates physiological interactions leading to hemodynamic instability in case of acute respiratory distress syndrome (ARDS), particularly through the impact on right ventricle (RV) and the application of veno-venous extracorporeal membrane oxygenation (VV-ECMO). In ARDS, all 3 components of RV function (preload, afterload and contractility) are altered by blood gas alteration, lung mechanics and intrathoracic pressure leading to shock and right ventricle failure. In such situation, VV-ECMO is interesting as it participates to the hemodynamic stabilization, both dir",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2039025",
+      "pmid": "43236399",
+      "first_author": "Cousin VL",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2039025",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2039025"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236399/"
+        }
+      ],
+      "summary": "This review describes how acute respiratory distress syndrome (ARDS) alters all three components of right ventricular function—preload, afterload, and contractility—through blood gas changes, lung mechanics, and intrathoracic pressure, leading to shock and right ventricular failure. It then discusses how veno-venous extracorporeal membrane oxygenation (VV-ECMO) can contribute to hemodynamic stabilization in this setting.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "800c429c704a",
+      "title": "Evolution of JAK-STAT signaling and the specialization of JAK3.",
+      "abstract": "The evolution of multicellular organisms required molecular systems capable of coordinating communication among specialized cells, tissues, and organs. Protein kinases, particularly tyrosine kinases, became central components of these signaling networks by converting extracellular information into intracellular biochemical and transcriptional responses. The Janus kinase (JAK) family provides a striking example of how molecular evolution can generate signaling specificity while preserving a conserved regulatory framework. Among the four mammalian JAKs; (JAK1, JAK2, JAK3, and TYK2), JAK3 has und",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1997562",
+      "pmid": "43236386",
+      "first_author": "Mishra J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1997562",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1997562"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236386/"
+        }
+      ],
+      "summary": "This review examines the evolutionary history of the Janus kinase (JAK) family and how signaling specificity arose while preserving a conserved regulatory framework. It highlights JAK3 as a striking example of specialization among the four mammalian JAKs (JAK1, JAK2, JAK3, and TYK2), though the abstract is truncated before detailing the specific findings on JAK3.",
+      "significance": "Low",
+      "tags": [
+        "evolution",
+        "immunology",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "bb5070c8496f",
+      "title": "Targeting cellular senescence in bronchopulmonary dysplasia: from mechanisms to therapeutic opportunities.",
+      "abstract": "Cellular senescence, traditionally defined as an irreversible cell cycle arrest in response to various stressors, has evolved beyond its canonical role in tumor suppression to emerge as a pivotal biological process in development, tissue homeostasis, and disease pathogenesis. The senescence-associated secretory phenotype (SASP)-a dynamic and complex repertoire of secreted factors-mediates both physiological and pathological effects, with chronic inflammation and impaired tissue repair now recognized as core drivers of diverse age-related and developmental disorders. Bronchopulmonary dysplasia ",
+      "journal": "Frontiers in pediatrics",
+      "doi": "10.3389/fped.2026.2036891",
+      "pmid": "43236368",
+      "first_author": "Qian XD",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffped.2026.2036891",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffped.2026.2036891"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236368/"
+        }
+      ],
+      "summary": "This review examines cellular senescence and the senescence-associated secretory phenotype (SASP) as contributors to bronchopulmonary dysplasia, a chronic lung disease of premature infants. It frames chronic inflammation and impaired tissue repair as core drivers and discusses senescence-targeting therapeutic opportunities, moving from mechanistic understanding toward potential interventions.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "development",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "51bf45b3972e",
+      "title": "Antifungal mechanism of Pinus pumila needle essential oil against Fusarium solani revealed by physiological and transcriptomic analyses.",
+      "abstract": "Fusarium solani was a widely distributed plant-pathogenic fungus that caused serious diseases in various crops. Pinus pumila needle essential oil (PNEO), which was rich in terpenoid compounds, exhibited promising antifungal activity. This study aimed to elucidate the antifungal mechanism of PNEO against F. solani. The results showed that PNEO disrupted fungal membrane integrity and permeability, as evidenced by increased leakage of intracellular nucleic acids and proteins, elevated conductivity, decreased ergosterol content, enhanced PI fluorescence, and pronounced hyphal damage. In addition, ",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2055693",
+      "pmid": "43236263",
+      "first_author": "Mi S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2055693",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2055693"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236263/"
+        }
+      ],
+      "summary": "This study investigates how Pinus pumila needle essential oil (PNEO), rich in terpenoids, inhibits the plant-pathogenic fungus Fusarium solani. Physiological assays showed PNEO disrupted fungal membrane integrity and permeability, with increased leakage of nucleic acids and proteins, elevated conductivity, reduced ergosterol content, and hyphal damage, complemented by transcriptomic analysis of the antifungal mechanism.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "microbiology",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5738a006ddbe",
+      "title": "Exploratory single-cell multi-omics analysis of female physiological and emotional states nominates an N-α-acetyl-L-arginine-BUD31 pathway in GZMK-expressing CD4+ T cells relevant to endometrial cancer immunity.",
+      "abstract": "Female physiological and emotional states, including menstrual and mood states, may be linked to gynecologic malignancies through systemic metabolic and immune changes. However, the circulating signals and immune-cell mechanisms underlying these potential connections remain unclear. We investigated these connections in endometrial cancer (EC) through population multi-omics and functional experiments.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2011788",
+      "pmid": "43236209",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2011788",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2011788"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236209/"
+        }
+      ],
+      "summary": "This exploratory study uses population-level single-cell multi-omics and functional experiments to link female physiological and emotional states (menstrual and mood states) to endometrial cancer immunity. The authors nominate an N-α-acetyl-L-arginine–BUD31 pathway in GZMK-expressing CD4+ T cells as a potential circulating signal and immune mechanism connecting these states to gynecologic malignancy.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "multi-omics",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "13ab0b570083",
+      "title": "Mitochondrial dysfunction in MASH: a critical appraisal of iron-dependent lipid peroxidation and ferroptotic cell death.",
+      "abstract": "Metabolic dysfunction-associated steatohepatitis (MASH) is a progressive fibroinflammatory liver disease for which therapeutic responses remain incomplete and heterogeneous. Although mitochondrial dysfunction and ferroptosis are each implicated in MASH, mitochondrial injury neither establishes ferroptosis nor automatically excludes it. We evaluate mitochondrial involvement as a context-dependent hypothesis, without treating mitochondrial integrity as a criterion for ferroptosis. Studies are evaluated in two steps: ferroptotic death must first be supported by cell death coupled to iron-dependen",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.2003572",
+      "pmid": "43236187",
+      "first_author": "Zhao X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.2003572",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.2003572"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236187/"
+        }
+      ],
+      "summary": "This critical appraisal examines the relationship between mitochondrial dysfunction and ferroptotic cell death in metabolic dysfunction-associated steatohepatitis (MASH), arguing that mitochondrial injury neither proves nor rules out ferroptosis. The authors propose a two-step evaluation framework in which ferroptotic death must first be supported by cell death coupled to iron-dependent lipid peroxidation before mitochondrial involvement is considered. The review treats mitochondrial contribution as a context-dependent hypothesis rather than a defining criterion for ferroptosis.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "68d304a9b453",
+      "title": "Dietary intake, metabolic responses, and recovery during weight making in boxing: a systematic review.",
+      "abstract": "Dietary restriction and post-weigh-in feeding are central to weight making in boxing, yet evidence concerning dietary intake, metabolic responses, and recovery remains fragmented. This systematic review synthesized boxing-specific evidence across different phases of weight making.",
+      "journal": "Frontiers in nutrition",
+      "doi": "10.3389/fnut.2026.1975453",
+      "pmid": "43236155",
+      "first_author": "Sun Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnut.2026.1975453",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnut.2026.1975453"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236155/"
+        }
+      ],
+      "summary": "This systematic review synthesizes boxing-specific evidence on dietary intake, metabolic responses, and recovery across the different phases of weight making, including dietary restriction before weigh-in and refeeding afterward. The authors note that the existing evidence is fragmented, and the review consolidates what is known across these phases.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "70747018909a",
+      "title": "Deciphering and differentiating the Metabolomic profile for drug-induced liver injury.",
+      "abstract": "Timely diagnosis of drug-induced liver injury (DILI) could improve patient outcomes and blood-based biomarkers to facilitate this are an unmet need. Metabolites are promising biomarker candidates owing to their ability to closely reflect real-time disease status, however, metabolic perturbations that occur in response to DILI remain poorly understood. The goal of this preclinical study was to characterize metabolic shifts associated with different DILI-causing drugs using an immortalized human hepatocyte HC-04 cell line.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1919685",
+      "pmid": "43236143",
+      "first_author": "Kennedy AD",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1919685",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1919685"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236143/"
+        }
+      ],
+      "summary": "This preclinical study characterizes metabolic shifts associated with drug-induced liver injury (DILI) using an immortalized human hepatocyte cell line (HC-04) exposed to different DILI-causing drugs. The work aims to identify blood-based metabolite biomarkers that could enable timely diagnosis of DILI, addressing an unmet clinical need.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "3e3578142ac1",
+      "title": "Gastrointestinal and colorectal symptoms in athletes and sportspeople: normalisation, misattribution and under-investigation.",
+      "abstract": "Endurance sport is widely promoted for its cardiovascular and metabolic benefits; however, its impact on gastrointestinal health is less well reported and discussed. Gastrointestinal symptoms are highly prevalent among athletes, yet are frequently normalised as an expected consequence of training. This assumption risks misattribution of symptoms, delayed diagnosis of underlying pathology and suboptimal clinical care. Exercise-induced physiological changes-including splanchnic hypoperfusion, altered motility and increased intestinal permeability-contribute to symptom development, particularly d",
+      "journal": "BMJ open sport & exercise medicine",
+      "doi": "10.1136/bmjsem-2026-003457",
+      "pmid": "43236109",
+      "first_author": "Sutton PA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fbmjsem-2026-003457",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fbmjsem-2026-003457"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236109/"
+        }
+      ],
+      "summary": "This paper argues that gastrointestinal symptoms are highly prevalent among endurance athletes but are often dismissed as a normal consequence of training, risking misattribution, delayed diagnosis of underlying pathology, and suboptimal care. It describes exercise-induced physiological changes such as splanchnic hypoperfusion, altered motility, and increased intestinal permeability that contribute to these symptoms.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f375bad61ab2",
+      "title": "Ventilatory, metabolic and thoracoabdominal operational-volume patterns during walking in anorexia nervosa and obesity: a case-control study.",
+      "abstract": "Studying adaptations in ventilation, metabolism, and operational volume during controlled physical activity provides valuable insights into the physiological impact of extreme body composition variations. This study investigated how these alterations modulate respiratory and metabolic responses to standardised submaximal exercise in women with anorexia nervosa (AN) and obesity (OB) compared with normal-weight (NW) controls.",
+      "journal": "Frontiers in physiology",
+      "doi": "10.3389/fphys.2026.1960119",
+      "pmid": "43236040",
+      "first_author": "LoMauro A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphys.2026.1960119",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphys.2026.1960119"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236040/"
+        }
+      ],
+      "summary": "This case-control study compared ventilatory, metabolic, and thoracoabdominal operational-volume responses to standardized submaximal walking in women with anorexia nervosa, women with obesity, and normal-weight controls. The study aimed to characterize how extreme body composition variations modulate respiratory and metabolic adaptations during controlled physical activity.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "case-control"
+    },
+    {
+      "id": "e78e9c5d0ba4",
+      "title": "Obesity pathophysiology and exercise training: genetic, epigenetic, and endocrine mechanisms.",
+      "abstract": "Obesity is a multifactorial metabolic disorder characterized by excessive adipose tissue accumulation and associated with inflammatory, genetic, epigenetic, and endocrine alterations. Its pathophysiology involves complex interactions between energy balance, adipose tissue dysfunction, and hormonal regulation, contributing to insulin resistance and metabolic complications. Genetic susceptibility and epigenetic mechanisms, including DNA methylation, histone modifications, and microRNA regulation, have been implicated in obesity development and its associated metabolic disturbances. Adipose tissu",
+      "journal": "Frontiers in physiology",
+      "doi": "10.3389/fphys.2026.1950221",
+      "pmid": "43189795",
+      "first_author": "Joaquim VHA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphys.2026.1950221",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphys.2026.1950221"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189795/"
+        }
+      ],
+      "summary": "This review examines the multifactorial pathophysiology of obesity, focusing on how genetic susceptibility, epigenetic mechanisms (DNA methylation, histone modifications, microRNA regulation), and endocrine dysregulation interact with energy balance and adipose tissue dysfunction to drive insulin resistance and metabolic complications. It also considers the role of exercise training in modulating these genetic, epigenetic, and endocrine pathways.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "epigenomics",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

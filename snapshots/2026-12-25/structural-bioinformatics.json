@@ -1,0 +1,1000 @@
+{
+  "channel": "structural-bioinformatics",
+  "generated_at": "2026-12-25T23:14:30.815528",
+  "count": 30,
+  "papers": [
+    {
+      "id": "27d2577618b6",
+      "title": "Design and synthesis of novel 2-naphthol-diazene-phenoxy-1,2,3-triazole-acetamides as potent and selective α-glucosidase inhibitors: in vitro enzyme inhibition, kinetic, and computational studies.",
+      "abstract": "α-Glucosidase is an important therapeutic target for the development of new agents for the management of type 2 diabetes. Herein, a novel series of 2-naphthol-diazene-phenoxy-1,2,3-triazole-acetamide hybrids 7a-m was designed using a molecular hybridization strategy, synthesized, and evaluated as α-glucosidase inhibitors. This hybrid scaffold represents a new chemotype for α-glucosidase inhibition. All synthesized derivatives inhibited α-glucosidase in vitro with IC50 values ranging from submicromolar to micromolar, corresponding to a 5.5- to 1500-fold potency improvement over acarbose (IC50 =",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra10252b",
+      "pmid": "43236970",
+      "first_author": "Najafi H",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra10252b",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra10252b"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236970/"
+        }
+      ],
+      "summary": "The authors designed and synthesized a series of 2-naphthol-diazene-phenoxy-1,2,3-triazole-acetamide hybrid compounds (7a-m) as a new chemotype for inhibiting α-glucosidase, a therapeutic target for type 2 diabetes. All derivatives inhibited the enzyme in vitro with IC50 values from submicromolar to micromolar, representing 5.5- to 1500-fold greater potency than the reference drug acarbose. Kinetic and computational studies were also performed to characterize the inhibition.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "metabolomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "6b9375475868",
+      "title": "Docking-derived multi-view molecular images for deep learning-based activity prediction and virtual screening.",
+      "abstract": "Molecular docking is widely used in structure-based virtual screening. However, accurate hit prioritization remains challenging, especially for metalloproteins, because metal-ligand coordination and energy-based scoring are often difficult to model with sufficient reliability. This study proposes a virtual screening strategy using a docking-conditioned ligand-image model (DOCK) that integrates molecular docking with deep learning by encoding docking-derived ligand poses as multi-view molecular images. For this purpose, histone deacetylase 1 (HDAC1), a zinc-dependent enzyme, was employed as a m",
+      "journal": "Journal of cheminformatics",
+      "doi": "10.1186/s13321-026-01375-3",
+      "pmid": "43235249",
+      "first_author": "Yun J",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13321-026-01375-3",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13321-026-01375-3"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235249/"
+        }
+      ],
+      "summary": "The authors propose DOCK, a virtual screening strategy that encodes docking-derived ligand poses as multi-view molecular images and feeds them to a deep learning model for activity prediction. They apply the approach to HDAC1, a zinc-dependent metalloprotein where metal-ligand coordination and energy-based scoring are hard to model reliably. The method aims to improve hit prioritization in structure-based virtual screening.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "deep-learning",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "ed0218694590",
+      "title": "Substrate Recognition and Hydrolytic Aromatic Defluorination by the Chlorothalonil Dehalogenase from Pseudomonas Sp. CTN-3.",
+      "abstract": "Halogenated aromatic compounds are widely used industrial chemicals whose environmental persistence is largely attributed to the stability of carbon-halogen bonds. Chlorothalonil dehalogenase (Chd) from Pseudomonas sp. CTN-3 is a Zn(II)-dependent enzyme that hydrolytically dechlorinates the fungicide chlorothalonil through a nucleophilic aromatic substitution (SNAr) mechanism. Despite structural characterization of Chd, the determinants governing substrate recognition and catalytic scope remain unclear. Here, molecular dynamics simulations, docking calculations, and quantum chemical analysis w",
+      "journal": "The Journal of biological chemistry",
+      "doi": "10.1016/j.jbc.2026.113884",
+      "pmid": "43234099",
+      "first_author": "Gerlich G",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbc.2026.113884",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbc.2026.113884"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234099/"
+        }
+      ],
+      "summary": "This study investigates how the Zn(II)-dependent chlorothalonil dehalogenase (Chd) from Pseudomonas sp. CTN-3 recognizes its substrate and catalyzes hydrolytic aromatic defluorination via a nucleophilic aromatic substitution mechanism. Using molecular dynamics simulations, docking, and quantum chemical analysis, the authors probe the determinants of substrate recognition and the enzyme's catalytic scope beyond its native chlorothalonil substrate.",
+      "significance": "Low",
+      "tags": [
+        "structural-biology",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "97715965e60e",
+      "title": "An integrative multi-omics prioritizes CCT3 and CCT7 as prognostically relevant chaperonin targets in hepatocellular carcinoma.",
+      "abstract": "Hepatocellular carcinoma (HCC) is associated with poor prognosis and limited therapies, highlighting the need for novel molecular targets. Chaperones regulate proteostasis and carcinogenesis, but their specific roles in HCC remain poorly defined. Here, we present an integrative multi-omics analysis framework that combines bulk transcriptomics, single-cell RNA sequencing, proteomics, clinical outcome data, and structure-based computational modeling to systematically prioritize prognostic and druggable molecular candidates in HCC. Using a curated compendium of human heat shock and chaperonin gen",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103179",
+      "pmid": "43233797",
+      "first_author": "Jayakumar MN",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103179",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103179"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233797/"
+        }
+      ],
+      "summary": "This study presents an integrative multi-omics framework combining bulk transcriptomics, single-cell RNA-seq, proteomics, clinical outcome data, and structure-based modeling to prioritize prognostic and druggable chaperone targets in hepatocellular carcinoma. The analysis identifies CCT3 and CCT7, members of the chaperonin complex, as prognostically relevant and potentially druggable targets in HCC.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "multi-omics",
+        "proteomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "b74c62265bc8",
+      "title": "Multi-target enzyme inhibitory activities and computational studies of newly synthesized furan-2,5-dicarboxylic acid derived bis-Schiff bases.",
+      "abstract": "A new series of bis-Schiff base derivatives based on furan-2,5-dicarboxylic acid group was synthesized, characterized via the modern spectroscopic techniques, and evaluated for their inhibitory activities against α-amylase, α-glucosidase and thymidine phosphorylase (TP). The synthesized compounds showed dual inhibitory activity against α-amylase and α-glucosidase with compound 4 being the most potent with IC50 of 13.51 ± 0.02 µM and 14.99 ± 0.08 µM, respectively. Moderate to weak inhibitory activities were observed for the remaining compounds against the standard drug (acarbose). In the case o",
+      "journal": "RSC advances",
+      "doi": "10.1039/d6ra12789d",
+      "pmid": "43230017",
+      "first_author": "Shah S",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6ra12789d",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6ra12789d"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230017/"
+        }
+      ],
+      "summary": "Researchers synthesized a series of bis-Schiff base derivatives from furan-2,5-dicarboxylic acid and tested them against α-amylase, α-glucosidase, and thymidine phosphorylase. Compound 4 showed the strongest dual inhibition of α-amylase and α-glucosidase, with IC50 values of 13.51 µM and 14.99 µM, respectively, while other compounds were weaker than the standard drug acarbose. Computational studies were also performed alongside the experimental enzyme assays.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "671d6f693f81",
+      "title": "Immunoinformatics and molecular dynamics-based design of a multi-epitope vaccine targeting conserved spike epitopes shared by SARS-CoV-2, BatCoV RaTG13, and pangolin coronavirus.",
+      "abstract": "The continued emergence of SARS-CoV-2 variants and the persistence of related coronaviruses in animal reservoirs highlight the need for vaccines capable of eliciting broader protective immune responses. Closely related sarbecoviruses, including BatCoV RaTG13 and pangolin coronavirus (pangolin-CoV), share conserved regions within their spike proteins that may serve as targets for cross-protective vaccine design. This study employed an immunoinformatics-based approach to design a multi-epitope vaccine targeting conserved spike regions shared among these three coronaviruses. Cytotoxic T-lymphocyt",
+      "journal": "Genomics & informatics",
+      "doi": "10.1186/s44342-026-00098-z",
+      "pmid": "43229296",
+      "first_author": "Ansah EO",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs44342-026-00098-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs44342-026-00098-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229296/"
+        }
+      ],
+      "summary": "This study uses immunoinformatics and molecular dynamics simulations to design a multi-epitope vaccine targeting conserved spike protein regions shared by SARS-CoV-2, bat coronavirus RaTG13, and pangolin coronavirus. The goal is a vaccine candidate capable of eliciting broader, cross-protective immune responses against related sarbecoviruses. The abstract is truncated, so specific epitope selections and validation results are not fully reported.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "5c3a6b1d0750",
+      "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency.",
+      "abstract": "Persistent latent HIV reservoirs constitute a major obstacle to viral eradication, despite advances in HIV treatment. Current latency reversal agents (LRAs) exhibit limited potency and safety, underscoring the need to identify novel compounds capable of targeting latency with improved efficacy. Endophytic fungi, such as Alternaria alternata, produce structurally diverse metabolites shaped by ecological adaptation, representing a promising yet underexplored source of bioactive molecules. Integrating computational approaches provides a cost-effective framework for predicting bioactivity, uncover",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015034",
+      "pmid": "43227204",
+      "first_author": "Anyaneji UJ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227204/"
+        }
+      ],
+      "summary": "This study combines network pharmacology with a transcriptomic meta-analysis to identify metabolites from the endophytic fungus Alternaria alternata and their predicted human host targets that may be relevant to reversing HIV latency. The work proposes a computational, cost-effective framework for prioritizing fungal natural products as candidate latency reversal agents.",
+      "significance": "Low",
+      "tags": [
+        "network-analysis",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "9b7e0eaa248b",
+      "title": "3DRISM Solvation for Accurate and Large-Scale Protein Hydration Prediction and Mechanistic Interpretation.",
+      "abstract": "Solvation plays essential roles in protein stability, molecular recognition, and enzyme catalysis. The three-dimensional reference interaction site model (3DRISM), an integral equation theory of molecular solvation, provides an attractive balance between computational efficiency and predictive accuracy by explicitly predicting 3-dimensional hydration structures while avoiding the costly sampling required by explicit-solvent molecular dynamics (MD) simulations. However, its performance for protein-wide hydration prediction has not been systematically evaluated across a large and diverse set of ",
+      "journal": "The journal of physical chemistry. B",
+      "doi": "10.1021/acs.jpcb.6c07644",
+      "pmid": "43226673",
+      "first_author": "Swanson PC",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jpcb.6c07644",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jpcb.6c07644"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226673/"
+        }
+      ],
+      "summary": "This paper evaluates the three-dimensional reference interaction site model (3DRISM), an integral equation theory of molecular solvation, for predicting protein-wide hydration structures across a large and diverse protein set. The authors assess its balance of computational efficiency and predictive accuracy compared to explicit-solvent molecular dynamics, which requires costly sampling. The work aims to establish 3DRISM as a practical tool for large-scale protein hydration prediction and mechanistic interpretation.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "80eaf0fa9b84",
+      "title": "Implementation of SPICA/pSPICA Coarse-Grained Models in GENESIS for Large-Scale Molecular Dynamics Simulations.",
+      "abstract": "The rapid advancement of high-performance computing and simulation software has significantly expanded the accessible temporal and spatial scales in biomolecular simulations. Coarse-grained (CG) models further extend these capabilities by reducing the number of degrees of freedom, enabling simulations of large biological assemblies over extended time scales. In this work, we present GENESIS-SPICA, a high-performance implementation of the SPICA CG force field and its polar water variant (pSPICA) within the GENESIS software. The implementation accurately reproduces the results obtained with esta",
+      "journal": "Journal of chemical theory and computation",
+      "doi": "10.1021/acs.jctc.6c01657",
+      "pmid": "43226581",
+      "first_author": "Jung J",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jctc.6c01657",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jctc.6c01657"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226581/"
+        }
+      ],
+      "summary": "This paper describes GENESIS-SPICA, an implementation of the SPICA coarse-grained force field and its polar water variant (pSPICA) within the GENESIS molecular dynamics software. The implementation is designed for high-performance simulation of large biological assemblies over extended time scales and is reported to accurately reproduce results from the reference implementation.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "tool",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "9e3cc7687623",
+      "title": "Structure-Guided Virtual Screening for Candidate Ligands of the Plasmopara viticola Effector Pvit47.",
+      "abstract": "Grapevine downy mildew is caused by the obligate biotrophic oomycete Plasmopara viticola. Pvit47 is a candidate effector with tandem WY/LWY domains and no experimentally resolved structure. We combined AlphaFold 3 modelling, comparative sequence and structure analysis, pocket prediction and high-throughput virtual screening to prioritise small molecules for experimental binding studies. Two pocket predictors identified a cavity (P1) within the WY1 domain, selected for screening based on its overlap with a predicted protein-interaction surface. Rigid docking of 1,000,000 ZINC22 molecules yielde",
+      "journal": "Journal of fungi (Basel, Switzerland)",
+      "doi": "10.3390/jof12120967",
+      "pmid": "43238535",
+      "first_author": "Succi M",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjof12120967",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjof12120967"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238535/"
+        }
+      ],
+      "summary": "This study used AlphaFold 3 modelling, comparative sequence and structure analysis, and pocket prediction to characterise the grapevine downy mildew effector Pvit47, which lacks an experimentally resolved structure. A cavity (P1) in the WY1 domain was selected for high-throughput virtual screening of 1,000,000 ZINC22 molecules to prioritise candidate ligands for experimental binding studies.",
+      "significance": "Low",
+      "tags": [
+        "structural-biology",
+        "protein-structure",
+        "drug-discovery",
+        "plants"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "1572d81a016e",
+      "title": "Thermodynamic descriptors from molecular dynamics as machine learning features for extrapolable property prediction.",
+      "abstract": "The limited extrapolative power of structure-based machine learning (ML) models is a critical bottleneck in chemical discovery, particularly for industrial R&D, where navigating uncharted chemical space to find next-generation materials or drugs is paramount. These models, reliant on structural descriptors or graph neural networks (GNNs), often fail when predicting properties for molecules with novel chemotypes. Here, we introduce a physics-augmented ML framework that overcomes this limitation. Our approach replaces conventional structural inputs with thermodynamic properties such as heat of v",
+      "journal": "Journal of cheminformatics",
+      "doi": "10.1186/s13321-026-01362-8",
+      "pmid": "43224513",
+      "first_author": "Espejo NH",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13321-026-01362-8",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13321-026-01362-8"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224513/"
+        }
+      ],
+      "summary": "The authors propose a physics-augmented machine learning framework that replaces conventional structural descriptors or graph neural network inputs with thermodynamic properties derived from molecular dynamics simulations to improve extrapolative property prediction. They argue this approach addresses the limited extrapolative power of structure-based models when predicting properties for molecules with novel chemotypes, which is a bottleneck in chemical discovery for materials and drugs.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "methodology",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "1da3119e1069",
+      "title": "Understanding Colloidal Stability and Protein Corona Formation of Poly(glycerol)- and Poly(ethylene glycol)-Coated Nanodiamonds through Combined Experimental and Computational Studies.",
+      "abstract": "Hydrophilic polymer coatings on nanoparticles (NPs) critically improve their biological performance by enhancing colloidal stability while suppressing protein adsorption. Linear poly(ethylene glycol) (PEG) has long served as the benchmark, whereas hyperbranched poly(glycerol) (PG) has recently emerged as a promising alternative, especially for coating various inorganic NPs. Herein, we systematically compare PEG and PG coatings on detonation nanodiamonds (NDs) at various densities to elucidate their colloidal stability and protein-antifouling capability by combining experiments and simulations.",
+      "journal": "ACS nano",
+      "doi": "10.1021/acsnano.6c12370",
+      "pmid": "43222558",
+      "first_author": "Yu J",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsnano.6c12370",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsnano.6c12370"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222558/"
+        }
+      ],
+      "summary": "This study systematically compares linear PEG and hyperbranched poly(glycerol) coatings on detonation nanodiamonds across a range of coating densities, using both experiments and simulations to assess colloidal stability and resistance to protein adsorption (protein corona formation). The work evaluates PG as a promising alternative to the PEG benchmark for coating inorganic nanoparticles.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "tool",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "1e0e74251505",
+      "title": "MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery.",
+      "abstract": "Structure-based drug discovery (SBDD) seeks to generate small molecules that bind protein targets with high affinity while maintaining synthetic accessibility and favorable physicochemical properties. Despite recent advances in SBDD, particularly those driven by artificial intelligence and deep generative models, drug discovery remains a challenging problem because many important biochemical factors are still overlooked or inadequately represented in current computational models. We propose MAPLE-Drug, a model-agnostic, physics-informed active learning framework that integrates molecular docki",
+      "journal": "Journal of chemical information and modeling",
+      "doi": "10.1021/acs.jcim.6c03101",
+      "pmid": "43222482",
+      "first_author": "Dhiman N",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jcim.6c03101",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jcim.6c03101"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222482/"
+        }
+      ],
+      "summary": "The authors propose MAPLE-Drug, a model-agnostic, physics-informed active learning framework for structure-based drug discovery that integrates molecular docking into the generative/optimization loop. The framework is designed to address biochemical factors that current AI-driven SBDD models overlook or inadequately represent, while targeting high-affinity binding alongside synthetic accessibility and favorable physicochemical properties.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "biochemical"
+    },
+    {
+      "id": "cf5a0305d559",
+      "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53.",
+      "abstract": "Intrinsically disordered proteins (IDPs), including the N-terminal transactivation region of p53, function through heterogeneous conformational ensembles rather than a single stable tertiary structure. Generative structural models (GSMs) offer rapid conformation generation, but their ability to represent flexible, unbound states requires assessment against complementary experimental observables. Here, we benchmark six GSM architectures (AlphaFold3, Boltz-2x, AlphaFlow, BioEmu, idpSAM, and IDPFold) against all-atom molecular dynamics (MD) ensembles comprising five independent 1 μs trajectories ",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015012",
+      "pmid": "43222417",
+      "first_author": "Bakker M",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015012",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015012"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222417/"
+        }
+      ],
+      "summary": "This study benchmarks six generative structural models (AlphaFold3, Boltz-2x, AlphaFlow, BioEmu, idpSAM, and IDPFold) against all-atom molecular dynamics ensembles of the p53 N-terminal transactivation domain, an intrinsically disordered protein. The comparison evaluates how well these models capture the heterogeneous conformational ensembles of flexible, unbound states rather than a single stable structure.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "0509665eadd9",
+      "title": "AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42.",
+      "abstract": "Antibodies can now be designed de novo to recognize predefined epitopes on folded proteins. For short, disordered epitopes, however, predicting the antibody-antigen interface with sufficient accuracy to guide functional optimization remains challenging. Here, we present an AlphaFold-guided strategy for optimizing single-domain antibodies that inhibit the aggregation of amyloid-β42 (Aβ42), a peptide implicated in Alzheimer's disease. We recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. The mean pred",
+      "journal": "ACS chemical biology",
+      "doi": "10.1021/acschembio.6c00672",
+      "pmid": "43222089",
+      "first_author": "Zhang S",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facschembio.6c00672",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facschembio.6c00672"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222089/"
+        }
+      ],
+      "summary": "The authors developed an AlphaFold-guided strategy to optimize single-domain antibodies that inhibit aggregation of amyloid-β42, a peptide linked to Alzheimer's disease. They reframed paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. This approach addresses the challenge of predicting antibody-antigen interfaces for short, disordered epitopes.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "drug-discovery",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d29a3866ab17",
+      "title": "Unmasking local interactions in ionic solutions by viscosity-normalized quadrupolar NMR relaxation.",
+      "abstract": "Ionic solutions underlie batteries, natural waters, and metal recovery, yet their local structure is hard to access. Quadrupolar relaxation NMR could probe it, but in concentrated solutions rising viscosity raises the relaxation rate R 1 and hides local mechanistic change, so the technique is widely considered a blunt tool. This problem is more pronounced for low-gamma nuclei (here 25Mg, 43Ca, 35Cl, and 17O), whose weak sensitivity limits reliable measurements. We show herein that dividing the relaxation rate R 1 by the solution viscosity η (R 1/η) suppresses the viscosity contribution. While ",
+      "journal": "Chemical science",
+      "doi": "10.1039/d6sc07967a",
+      "pmid": "43230015",
+      "first_author": "Wong A",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1039%2Fd6sc07967a",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1039%2Fd6sc07967a"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230015/"
+        }
+      ],
+      "summary": "The authors show that dividing quadrupolar NMR relaxation rates (R1) by solution viscosity (η) removes the viscosity-driven increase in relaxation that otherwise masks local structural information in concentrated ionic solutions. This viscosity-normalized approach enables probing of local interactions for low-gamma nuclei such as 25Mg, 43Ca, 35Cl, and 17O, which were previously difficult to measure reliably.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "718232092baa",
+      "title": "Metal-Chelating Peptides Derived from Tilapia Skin (Oreochromis Niloticus) as Collagenase Inhibitors: Preparation, Characterization, and In Silico Analysis.",
+      "abstract": "Metal-chelating peptides with collagenase inhibitory activity were prepared from tilapia skin via enzymatic hydrolysis and immobilized metal affinity chromatography (IMAC). Their activity and mechanisms were evaluated using in vitro assays and computational modeling. Tilapia skin hydrolysate obtained after 4 h of alkaline protease hydrolysis exhibited the highest collagenase inhibition rate and the strongest Zn2+ and Mg2+ binding activities. Fraction F2 exhibited a collagenase inhibition rate of 61.41 ± 0.69% and an IC50 of 15.77 mg/mL, and was enriched in Gly, Arg, Pro, Glu, Ala, and Cys resi",
+      "journal": "Marine drugs",
+      "doi": "10.3390/md24120464",
+      "pmid": "43239060",
+      "first_author": "Long X",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmd24120464",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmd24120464"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239060/"
+        }
+      ],
+      "summary": "Researchers produced metal-chelating peptides from tilapia skin by enzymatic hydrolysis and IMAC fractionation, finding that a 4-hour alkaline protease hydrolysate had the strongest collagenase inhibition and Zn2+/Mg2+ binding. Fraction F2 achieved 61.41% collagenase inhibition (IC50 15.77 mg/mL) and was enriched in Gly, Arg, Pro, Glu, Ala, and Cys residues, with mechanisms explored via in vitro assays and computational modeling.",
+      "significance": "Low",
+      "tags": [
+        "proteomics",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "d5a6bead2b0e",
+      "title": "4IR Technologies in Molecular Oncology: Artificial Intelligence-Driven Structural Bioinformatics, Cancer Metabolism, and Precision Therapeutics.",
+      "abstract": "Artificial intelligence, machine learning, big data analytics, automation and interconnected biomedical systems integrated with molecular oncology are converging rapidly because of the emergence of the Fourth Industrial Revolution (4IR). These integrations are highly relevant, as modern interpretations of cancer biology depend on integrative, multi-scale datasets comprising genetic alterations, transcriptomic programs, proteomic states, metabolomic fluxes, structural conformations, cellular phenotypes and clinicopathological outcomes. In this review, we consider the three artificial intelligen",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050109",
+      "pmid": "43238235",
+      "first_author": "Aruleba RT",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050109",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050109"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238235/"
+        }
+      ],
+      "summary": "This review examines how Fourth Industrial Revolution technologies—particularly AI, machine learning, and big data analytics—are being integrated into molecular oncology. It focuses on three areas: AI-driven structural bioinformatics, cancer metabolism, and precision therapeutics, arguing that modern cancer biology requires integrative, multi-scale datasets spanning genomics, transcriptomics, proteomics, metabolomics, and clinical outcomes.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "machine-learning",
+        "structural-biology",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "651ad07d5e3f",
+      "title": "Integrated Network Pharmacology and Molecular Docking Identify Convergent Melanoma-Associated Targets of Luteolin and Silibinin.",
+      "abstract": "Melanoma is the most aggressive and difficult-to-treat skin cancer. Despite improvements in treatment, patients with melanoma have a poor prognosis and a high recurrence rate. Strong evidence shows that bioactive molecules from plants can effectively prevent and treat melanoma.",
+      "journal": "Diseases (Basel, Switzerland)",
+      "doi": "10.3390/diseases14120478",
+      "pmid": "43237969",
+      "first_author": "Sharma R",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fdiseases14120478",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fdiseases14120478"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237969/"
+        }
+      ],
+      "summary": "This study applies network pharmacology and molecular docking to identify shared melanoma-associated targets of two plant-derived compounds, luteolin and silibinin. The abstract frames the work around melanoma's poor prognosis and the potential of plant bioactive molecules, but reports no specific targets or docking results.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "network-analysis",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "ed46dec50427",
+      "title": "Phytochemical Profiling and Dermocosmeceutical Potential of Tetraclinis articulata (Vahl) Mast.: In Vitro and In Silico Insights.",
+      "abstract": "For centuries, Tetraclinis articulata (Vahl) Mast. has been widely employed in the North African traditional medicine to manage various health conditions, particularly skin disorders. The current study aimed to comprehensively evaluate the in vitro antioxidant capacity, phytochemical composition, enzyme inhibitory potential, and antimicrobial activity of different extracts obtained from T. articulata aerial parts. Among the tested extracts, the ethanolic extract exhibited the strongest antioxidant activity, which correlated with its high phenolic and flavonoid contents. This extract also showe",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72039",
+      "pmid": "43231090",
+      "first_author": "Khatib S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72039",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72039"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231090/"
+        }
+      ],
+      "summary": "This study profiles the phytochemistry of Tetraclinis articulata aerial part extracts and evaluates their antioxidant, enzyme-inhibitory, and antimicrobial activities for potential dermocosmetic use. The ethanolic extract showed the strongest antioxidant activity, correlating with its high phenolic and flavonoid content, and also demonstrated enzyme inhibition.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "plants"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "f1b56e738587",
+      "title": "METTL3-Mediated Slc3a2 Translation Regulates Neuronal Ferroptosis in Cerebral Ischemia-Reperfusion Injury.",
+      "abstract": "N6-methyladenosine (m6A), the most abundant mRNA modification in mammals, plays a critical role in ischemia/reperfusion (I/R) injury across organs. However, its roles in cerebral I/R injury have remained unclear.",
+      "journal": "CNS neuroscience & therapeutics",
+      "doi": "10.1002/cns.71330",
+      "pmid": "43226458",
+      "first_author": "Yao Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcns.71330",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcns.71330"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226458/"
+        }
+      ],
+      "summary": "This study investigates how the m6A RNA modification enzyme METTL3 regulates neuronal ferroptosis in cerebral ischemia-reperfusion injury. The title indicates that METTL3-mediated translation of Slc3a2 is the key mechanism linking m6A modification to neuronal ferroptosis in this context.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "neuroscience",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3062ca3f293a",
+      "title": "Design, Synthesis, In Silico Studies and Anticancer Evaluation of Quinoline-Based Schiff Base Derivatives as EGFR Inhibitors Against MDA-MB-231 and Hep-G2 Cell Lines.",
+      "abstract": "A series of novel Schiff base derivatives of (E)-3-(2-((substituted benzylidene) amino)acetyl)-4-hydroxy-1-phenyl/methylquinolin-2(1H)-one has been successfully prepared and screened for their anticancer activity against MDA-MB-231 and Hep-G2 cell lines. The synthesised compounds were characterised by IR, 1H NMR, 1 3C NMR and HRMS. The compound with the strongest antiproliferative activity was E-a1, with TGI, GI50 and IC50 values of less than 10 µg/mL, which is comparable to the standard drugs adriamycin and bosutinib. The DAPI staining analysis confirmed the apoptosis-associated nuclear morph",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72032",
+      "pmid": "43219910",
+      "first_author": "Naik S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72032",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72032"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219910/"
+        }
+      ],
+      "summary": "The authors synthesized a series of novel quinoline-based Schiff base derivatives and screened them for anticancer activity against MDA-MB-231 (breast) and Hep-G2 (liver) cancer cell lines. The most potent compound, E-a1, showed antiproliferative activity with TGI, GI50, and IC50 values below 10 µg/mL, comparable to the standards adriamycin and bosutinib. DAPI staining confirmed apoptosis-associated nuclear morphological changes, and the compounds were evaluated in silico as EGFR inhibitors.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "b68172c02f37",
+      "title": "Chemical Composition, Biological Activities, and In Silico Analysis of the Essential Oil From Gynura procumbens (Lour.) Merr. Aerial Parts.",
+      "abstract": "Gynura procumbens is an important medicinal plant traditionally used to manage oxidative stress, inflammation, and metabolic disorders. In this study, the essential oil obtained from its aerial parts by hydrodistillation was characterized by gas chromatography-mass spectrometry (GC-MS) and evaluated for its biological activities, complemented by in silico analyses. Oxygenated sesquiterpenes dominated the essential oil (68.77% ± 1.19%), with spathulenol (34.54% ± 0.60%), caryophyllene oxide (11.02% ± 0.19%), α-cadinol (8.87% ± 0.15%), α-muurolol (7.90% ± 0.14%), linalool (6.85% ± 0.12%), and ge",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72027",
+      "pmid": "43219905",
+      "first_author": "Thanh NTK",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72027",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72027"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219905/"
+        }
+      ],
+      "summary": "This study characterizes the essential oil from Gynura procumbens aerial parts using GC-MS, finding that oxygenated sesquiterpenes dominate the composition (68.77%), with spathulenol (34.54%) and caryophyllene oxide (11.02%) as major constituents. The oil was evaluated for biological activities and complemented by in silico analyses, though the abstract is truncated before reporting specific activity results.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "plants",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "2f4bdef0af8e",
+      "title": "Phenolic Profiling, Enzyme Inhibition, and Molecular Modeling of Bingöl Propolis and Bee Bread: Antiproliferative Effects on 451-Lu Melanoma Cells and Biocompatibility on HDF.",
+      "abstract": "Bee-derived products represent valuable matrices in bio-medicine due to their complex bioactive profiles. This study investigated the therapeutic potential of standardized, wax and oil free ethanolic extracts of propolis and bee bread (perga) from the high-altitude flora of Bingöl (Türkiye). Phenolic fingerprints were characterized using LC-MS/MS (Orbitrap). Their dermatological relevance was evaluated via in vitro inhibitory assays against tyrosinase (PDB ID: 5M8Q) and collagenase (PDB ID: 966C), complemented by in silico molecular docking simulations utilizing AutoDock Vina. Cellular impacts",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72035",
+      "pmid": "43219902",
+      "first_author": "Demirkan Z",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72035",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72035"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219902/"
+        }
+      ],
+      "summary": "This study characterized the phenolic profiles of wax- and oil-free ethanolic extracts of propolis and bee bread from Bingöl, Türkiye, using LC-MS/MS, and evaluated their enzyme inhibition against tyrosinase and collagenase alongside in silico molecular docking. The extracts were also tested for antiproliferative effects on 451-Lu melanoma cells and biocompatibility on human dermal fibroblasts (HDF).",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "drug-discovery",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "866b11678cd1",
+      "title": "Molecular overlap between predicted diclofenac targets and diabetic nephropathy-associated genes: An integrated network toxicology, machine learning, and molecular docking study.",
+      "abstract": "This study explored the potential association between diclofenac and renal toxicity pathways implicated in diabetic nephropathy (DN). The integration of network toxicology, transcriptomic analysis, and machine learning suggested that CASP1 (Caspase 1) and CASP8 (Caspase 8) serve as common targets between diclofenac‑associated genes and DN‑related genes. Although CTSB (Cathepsin B) was retained by all three machine-learning algorithms, it showed no significant differential expression and limited diagnostic value when evaluated by expression profiling and individual-gene ROC analyses. Accordingl",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364787",
+      "pmid": "43232896",
+      "first_author": "Ma X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364787",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364787"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43232896/"
+        }
+      ],
+      "summary": "This study integrated network toxicology, transcriptomic analysis, and machine learning to identify genes shared between predicted diclofenac targets and diabetic nephropathy (DN)-associated genes. CASP1 and CASP8 emerged as common targets, while CTSB was retained by all three machine-learning algorithms but showed no significant differential expression or diagnostic value. The work suggests a potential mechanistic link between diclofenac and renal toxicity pathways relevant to DN.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "machine-learning",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "5f35ae311c3e",
+      "title": "Identification of a Novel CYP2B6 Variant and Multiple CYP Gene Variants in Iranian Breast Cancer Patients with Recurrence Following Tamoxifen Therapy.",
+      "abstract": "Tamoxifen is widely used to treat estrogen receptor-positive breast cancer; however, interindividual variability in its metabolism may influence therapeutic exposure. Although pharmacogenetic research has primarily focused on CYP2D6, variants in other cytochrome P450 (CYP) genes may also contribute to metabolic variability. This study aimed to identify and characterize CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy.",
+      "journal": "Pharmacogenomics and personalized medicine",
+      "doi": "10.2147/PGPM.S628129",
+      "pmid": "43230249",
+      "first_author": "Taj Mehrabi Namini P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FPGPM.S628129",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FPGPM.S628129"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230249/"
+        }
+      ],
+      "summary": "This study aimed to identify CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy, moving beyond the usual focus on CYP2D6 to examine other cytochrome P450 genes. The abstract describes the goal of characterizing a novel CYP2B6 variant along with multiple CYP gene variants in this patient group, though no specific findings or results are reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e8df89dfedea",
+      "title": "Integrated Bulk and Single-Cell Transcriptomic Analysis Highlights Adaptive Immune Response-Associated Genes in COPD.",
+      "abstract": "Chronic obstructive pulmonary disease (COPD) is a major global health burden characterized by persistent airflow limitation and systemic immune-inflammatory dysfunction. The precise role of adaptive immune response dysregulation in its pathogenesis remains unclear, limiting the development of targeted therapies.",
+      "journal": "International journal of chronic obstructive pulmonary disease",
+      "doi": "10.2147/COPD.S633390",
+      "pmid": "43230194",
+      "first_author": "Wang S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FCOPD.S633390",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FCOPD.S633390"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230194/"
+        }
+      ],
+      "summary": "This study integrates bulk and single-cell transcriptomic data to identify adaptive immune response-associated genes implicated in COPD pathogenesis. The authors frame the work around the unclear role of adaptive immune dysregulation in COPD, aiming to highlight candidate genes that could inform targeted therapy development. No specific genes or quantitative findings are reported in the available abstract text.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "24da30c8a02d",
+      "title": "Brevilin A Suppresses Melanoma Growth and Identifies a miR-320c/NFKB1-Associated Regulatory Signature Linked to G2/M Arrest.",
+      "abstract": "Brevilin A (BVA), a natural sesquiterpene lactone, has shown antitumor activity in several cancer types, but its anti-melanoma activity and associated regulatory features remain incompletely understood. This study aimed to evaluate the anti-melanoma effects of BVA and to identify candidate molecular programs associated with its activity.",
+      "journal": "Drug design, development and therapy",
+      "doi": "10.2147/DDDT.S630657",
+      "pmid": "43230180",
+      "first_author": "Chi Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FDDDT.S630657",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FDDDT.S630657"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230180/"
+        }
+      ],
+      "summary": "This study evaluates the anti-melanoma activity of brevilin A, a natural sesquiterpene lactone, and identifies a miR-320c/NFKB1-associated regulatory signature linked to G2/M cell cycle arrest. The findings suggest BVA suppresses melanoma growth through this candidate molecular program.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "74192071445f",
+      "title": "Integrative Computational Analyses Suggest a Potential Rutin-TOP2A Association Linked to Immune and Metabolic Features in Glioma.",
+      "abstract": "The crosstalk between molecular alterations and the tumor immune microenvironment is associated with glioma progression and therapeutic response. In this integrative study, we combined network pharmacology, bulk transcriptomic profiling, immune-cell deconvolution, single-cell analysis, in silico virtual knockout, molecular docking, molecular dynamics simulation, and preliminary in vitro validation to investigate a potential relationship among rutin, TOP2A, and glioma-associated biological features. TOP2A was prioritized as the sole gene shared by 972 differentially expressed genes, 84 genes in",
+      "journal": "International journal of genomics",
+      "doi": "10.1155/ijog/9879691",
+      "pmid": "43225640",
+      "first_author": "Shen D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fijog%2F9879691",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fijog%2F9879691"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225640/"
+        }
+      ],
+      "summary": "This integrative computational study combined network pharmacology, bulk and single-cell transcriptomics, immune deconvolution, virtual knockout, molecular docking, and molecular dynamics simulations to explore a potential link between the flavonoid rutin and the gene TOP2A in glioma. TOP2A was prioritized as the sole gene shared across multiple analytical filters, and the authors report associations with immune and metabolic features, supported by preliminary in vitro validation. The work is exploratory and proposes a candidate rutin-TOP2A association rather than establishing a mechanism.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "single-cell",
+        "drug-discovery",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "2216878cbeaf",
+      "title": "Computational characterization of WASP WH1 domain missense mutations reveals potential disruptors of the WASP-WIP interaction.",
+      "abstract": "Wiskott-Aldrich syndrome (WAS) is a rare inborn error of immunity (IEI) caused by pathogenic variants in the WAS gene. Many of these variants cluster within the N-terminal WH1 domain of WASP, a critical region for interaction with WASP-interacting protein (WIP). WIP stabilizes WASP and preserves its cellular function, and disruption of this protein-protein interaction may contribute directly to disease pathogenesis. In the present study, we used an integrated computational workflow to investigate the effect of WH1-domain missense variants on the WASP-WIP interaction.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0362673",
+      "pmid": "43222349",
+      "first_author": "Makhloufi F",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0362673",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0362673"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222349/"
+        }
+      ],
+      "summary": "This study applies an integrated computational workflow to assess how missense variants in the WASP WH1 domain affect the interaction between WASP and its stabilizing partner WIP, a region where many Wiskott-Aldrich syndrome variants cluster. The analysis identifies variants predicted to disrupt the WASP-WIP interaction, suggesting a mechanism that may contribute to disease pathogenesis.",
+      "significance": "Low",
+      "tags": [
+        "protein-structure",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    }
+  ]
+}

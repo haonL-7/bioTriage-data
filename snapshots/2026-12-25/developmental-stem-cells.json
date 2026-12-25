@@ -1,0 +1,998 @@
+{
+  "channel": "developmental-stem-cells",
+  "generated_at": "2026-12-25T23:24:40.608355",
+  "count": 30,
+  "papers": [
+    {
+      "id": "5a6a34380ba2",
+      "title": "Comparative proteomic profiling of conditioned media from dental pulp stem cells and stem cells from human exfoliated deciduous teeth.",
+      "abstract": "Mesenchymal stromal cell-conditioned medium (MSC-CM) varies with cellular source. This study compared dental pulp stem cell-conditioned medium (DPSC-CM) and conditioned medium from stem cells from human exfoliated deciduous teeth (SHED-CM), with pooled bone marrow MSC-CM (BMSC-CM) as a descriptive non-dental reference.",
+      "journal": "Regenerative therapy",
+      "doi": "10.1016/j.reth.2026.101233",
+      "pmid": "43219762",
+      "first_author": "Al-Sharabi N",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.reth.2026.101233",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.reth.2026.101233"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219762/"
+        }
+      ],
+      "summary": "This study compares the protein composition of conditioned media from two dental stem cell sources—dental pulp stem cells (DPSC-CM) and stem cells from human exfoliated deciduous teeth (SHED-CM)—using pooled bone marrow MSC-conditioned medium as a non-dental reference. The work highlights that MSC-conditioned medium composition varies with cellular source, providing a comparative proteomic profile of these dental-derived secretomes.",
+      "significance": "Low",
+      "tags": [
+        "proteomics",
+        "metabolomics",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d0c0b41db18e",
+      "title": "Altered Expression of UFMylation Pathway Proteins Is Linked with Cancer Stem Cell Features and Aggressive Clinical Phenotype of Head and Neck Cancer.",
+      "abstract": "Objectives: Head and neck squamous cell carcinoma (HNSCC), with oral squamous cell carcinoma (OSCC) comprising approximately 90% of cases, is a highly aggressive cancer characterized by frequent recurrence, therapy resistance, and poor prognosis, all largely attributed to the presence of cancer stem cells (CSCs). The UFMylation pathway, a recently described post-translational modification, has been implicated in the regulation of cancer cell survival, proliferation, and stemness; however, its clinical significance in HNSCC remains poorly understood. In the present study, we aimed to examine th",
+      "journal": "Oncology research",
+      "doi": "10.32604/or.2026.083630",
+      "pmid": "43225326",
+      "first_author": "Vukovic Derfi K",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.32604%2For.2026.083630",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.32604%2For.2026.083630"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225326/"
+        }
+      ],
+      "summary": "This study examines how proteins in the UFMylation pathway—a recently described post-translational modification—are expressed in head and neck squamous cell carcinoma and whether their altered expression relates to cancer stem cell features and aggressive clinical outcomes. The authors report links between UFMylation pathway protein expression, stemness characteristics, and a more aggressive clinical phenotype in these tumors.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "proteomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1e91b80c77b5",
+      "title": "Beyond sleep: Melatonin signaling and therapeutic frontiers in scalp skin and hair follicle biology.",
+      "abstract": "The scalp is a specialized skin region characterized by a high density of hair follicles (HFs), which exhibit remarkable regenerative capacity and harbor stem cell populations involved in skin repair and wound healing. Hair loss, although often dismissed as a cosmetic concern, is associated with complex alterations in the vascular, metabolic, structural, and inflammatory components of the scalp microenvironment. Alopecia, including androgenetic alopecia and alopecia areata, can substantially impair quality of life, affecting emotional well-being, self-esteem, and social functioning. Melatonin ",
+      "journal": "Histology and histopathology",
+      "doi": "10.14670/HH-25-193",
+      "pmid": "43235966",
+      "first_author": "Favero G",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.14670%2FHH-25-193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.14670%2FHH-25-193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235966/"
+        }
+      ],
+      "summary": "This review examines melatonin signaling in scalp skin and hair follicle biology, highlighting how the scalp's dense hair follicle stem cell populations support regeneration and wound healing. It discusses how hair loss conditions like androgenetic alopecia and alopecia areata involve vascular, metabolic, structural, and inflammatory changes in the scalp microenvironment and affect quality of life. The abstract is truncated, so specific therapeutic conclusions about melatonin are not fully reported.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "development",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8b794d412802",
+      "title": "Patient-derived retinal organoids carrying the RS1 variants p.E72K and exon 3 deletion show impaired photoreceptor development.",
+      "abstract": "Variants in the RS1 gene cause X-linked retinoschisis (XLRS), an inherited retinal disease characterised by splitting of the retinal layers. Animal models have been valuable for studying XLRS pathomechanisms, but have translational limitations, and human-relevant models are needed to understand the underlying biology. Here we generated retinal organoids from induced pluripotent stem cells of two XLRS patients with severe early-onset disease, carrying either the missense variant c.214G>A (p.E72K) or a deletion of exon 3, c.78+365_c.184+607del (del.ex3), using a Matrigel-embedding protocol. Both",
+      "journal": "Disease models & mechanisms",
+      "doi": "10.1242/dmm.053062",
+      "pmid": "43235965",
+      "first_author": "Heredero Berzal A",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1242%2Fdmm.053062",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1242%2Fdmm.053062"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235965/"
+        }
+      ],
+      "summary": "Researchers generated retinal organoids from induced pluripotent stem cells of two patients with X-linked retinoschisis carrying either the RS1 missense variant p.E72K or an exon 3 deletion, using a Matrigel-embedding protocol. These patient-derived organoids provide a human-relevant model for studying XLRS pathomechanisms, which animal models have struggled to fully capture.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "development",
+        "tool"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "952d6953e22c",
+      "title": "Stem cell-mediated articular cartilage regeneration with BMP-2 and cabozantinib in a large animal model.",
+      "abstract": "Articular cartilage injuries and degeneration remain a major clinical challenge due to the limited intrinsic regenerative capacity of cartilage and the inability of current treatments to reliably restore hyaline cartilage. We previously reported that microfracture -activated skeletal stem cells (SSCs) can be stimulated to generate hyaline cartilage through a locally delivered Bone Morphogenetic Protein-2 (BMP-2) and soluble Vascular Endothelial Growth Factor Receptor-1 (sVEGFR1) antagonist. Here, we developed a translationally relevant strategy by replacing the sVEGFR1 antagonist and the PEG-b",
+      "journal": "Bone research",
+      "doi": "10.1038/s41413-026-00594-6",
+      "pmid": "43228735",
+      "first_author": "Takematsu E",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41413-026-00594-6",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41413-026-00594-6"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228735/"
+        }
+      ],
+      "summary": "This study develops a translationally relevant strategy for articular cartilage regeneration in a large animal model by stimulating microfracture-activated skeletal stem cells with BMP-2 combined with cabozantinib, replacing a prior sVEGFR1 antagonist approach. The goal is to reliably restore hyaline cartilage, addressing the limited intrinsic regenerative capacity of cartilage and the shortcomings of current treatments.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "b21e0bba834b",
+      "title": "Reciprocal ZEB1-FGFR3 regulation controls skeletal development.",
+      "abstract": "Mesenchymal stem cell (MSC) lineage commitment during bone development is orchestrated by specific transcriptional factors, but the molecular drivers remain elusive. Here, we identified the zinc-finger transcription factor ZEB1 as a pivotal regulator of early skeletogenesis in perichondrial stem cells. Conditional deletion of Zeb1 in Prx1+ mesenchymal cells resulted in severe chondrodysplasia, characterized by impaired MSC proliferation and defective chondrogenic capacity, whereas osteogenic function was only minimally affected. Transcriptional profiling of Zeb1-deleted MSCs identified Fgfr3, ",
+      "journal": "JCI insight",
+      "doi": "10.1172/jci.insight.207846",
+      "pmid": "43226129",
+      "first_author": "Zang CZ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2Fjci.insight.207846",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2Fjci.insight.207846"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226129/"
+        }
+      ],
+      "summary": "This study identifies the transcription factor ZEB1 as a key regulator of early skeletal development in perichondrial stem cells, showing that its deletion in Prx1+ mesenchymal cells causes severe chondrodysplasia with impaired MSC proliferation and chondrogenic capacity while osteogenic function is largely preserved. Transcriptional profiling of Zeb1-deleted MSCs identified Fgfr3 as a downstream target, revealing a reciprocal ZEB1-FGFR3 regulatory relationship controlling skeletal development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "transcriptomics",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "67cf0f1757a0",
+      "title": "Protocol for characterizing sensory-like neurons post-thaw and evaluating viability, morphology, and function.",
+      "abstract": "Human induced pluripotent stem cell-derived sensory-like neurons (iSNs) recapitulate key neuronal markers and functional properties. However, their fragile morphology and limited adhesion complicate their transport and handling. Here, we present a cryopreservation protocol using commercially available media to preserve differentiated immature neurons and evaluate post-thaw morphology, viability, and functionality. We describe steps for neuronal differentiation, iSN freezing, thawing, maturation, and validation. This innovative approach enables standardized experimental batches, greater flexibi",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105070",
+      "pmid": "43227091",
+      "first_author": "Finke L",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227091/"
+        }
+      ],
+      "summary": "This protocol describes a method for cryopreserving differentiated human induced pluripotent stem cell-derived sensory-like neurons (iSNs) using commercially available media, addressing their fragile morphology and poor adhesion that complicate transport and handling. The paper details steps for neuronal differentiation, freezing, thawing, maturation, and validation of post-thaw morphology, viability, and function. The approach aims to enable standardized experimental batches and greater flexibility in handling these neurons.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ac56a7e6bb8e",
+      "title": "Dynamic T cell remodeling post-allogeneic hematopoietic stem cell transplantation identifies an FGFBP2-marked low-exhaustion effector T cell subset in patients with sustained remission.",
+      "abstract": "Relapse remains the leading cause of treatment failure in patients with acute myeloid leukemia (AML) following allogeneic hematopoietic stem cell transplantation (allo-HSCT). Although donor T cell-mediated graft-versus-leukemia (GVL) activity contributes to durable disease control, the transcriptional and clonal dynamics of post-transplant T cell reconstitution associated with sustained remission remain poorly understood.",
+      "journal": "Biomarker research",
+      "doi": "10.1186/s40364-026-01070-3",
+      "pmid": "43224540",
+      "first_author": "Tian Y",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs40364-026-01070-3",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs40364-026-01070-3"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224540/"
+        }
+      ],
+      "summary": "This study examines the transcriptional and clonal dynamics of donor T cell reconstitution after allogeneic hematopoietic stem cell transplantation in AML patients, aiming to understand immune correlates of sustained remission. The authors identify an FGFBP2-marked low-exhaustion effector T cell subset associated with durable disease control, suggesting a potential biomarker for graft-versus-leukemia activity.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "95ee65437e74",
+      "title": "Generation of implantation-competent blastoids from chemically reprogrammed mouse fibroblasts.",
+      "abstract": "Recent advances in stem cell-based embryo models have provided insights into early mammalian development without using natural embryos. However, most available models rely on transcription factor-based genetic reprogramming, raising concerns regarding their biological instability and limited reproducibility. It remains unclear whether implantation-competent embryo-like structures can be generated solely by chemical reprogramming. Here we demonstrate that mouse fibroblasts can be reprogrammed into chemically induced extended pluripotent stem cells (ciEPSCs) without genetic modification, and tha",
+      "journal": "Experimental & molecular medicine",
+      "doi": "10.1038/s12276-026-01917-7",
+      "pmid": "43224055",
+      "first_author": "Ahn KS",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs12276-026-01917-7",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs12276-026-01917-7"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224055/"
+        }
+      ],
+      "summary": "This study shows that mouse fibroblasts can be converted into chemically induced extended pluripotent stem cells (ciEPSCs) using only chemical reprogramming, without any genetic modification. These ciEPSCs were then used to generate implantation-competent blastoid embryo models, offering a potentially more stable and reproducible alternative to transcription-factor-based embryo models.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "2aaf8c6a1791",
+      "title": "Lipid droplets act as mechanical stressors that drive nuclear rupture and cell death in FPLD2 adipocytes.",
+      "abstract": "Familial partial lipodystrophy of Dunnigan-type (FPLD2) is a nuclear envelopathy characterized by atrophy of lower-body adipose tissue and concomitant upper-body fat accumulation. FPLD2 is caused by mutations in the LMNA gene that encodes a critical nuclear lamina component with pleiotropic functions in gene regulation, chromatin architecture, and nuclear plasticity. Molecular insight into the etiology of FPLD2 is limited by a lack of tractable cell models reflecting lower-body adipose depots, and the wide range of lamin A functions. Using a human gluteofemoral primary adipose-derived stem cel",
+      "journal": "The Journal of biological chemistry",
+      "doi": "10.1016/j.jbc.2026.113874",
+      "pmid": "43223231",
+      "first_author": "Nissen L",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbc.2026.113874",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbc.2026.113874"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223231/"
+        }
+      ],
+      "summary": "Using a human gluteofemoral primary adipose-derived stem cell model of FPLD2, the authors show that lipid droplets act as mechanical stressors that drive nuclear rupture and cell death in adipocytes. This provides molecular insight into the etiology of Dunnigan-type familial partial lipodystrophy, a nuclear envelopathy caused by LMNA mutations.",
+      "significance": "Medium",
+      "tags": [
+        "structural-biology",
+        "cell-death",
+        "disease-model"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "da8753cd9565",
+      "title": "PLoRI provides a drift-robust, label-free brightfield readout of contraction in free-floating 3D cardiac models.",
+      "abstract": "Three-dimensional cardiac models are increasingly used to study heart development, disease, and drug responses, where contraction is a functional output readable without disturbing the tissue. Label-free analysis of brightfield video needs no stain or contact, but existing approaches are limited in free-floating models: a fixed resting reference fails once the model drifts and rotates, and frame-by-frame optical flow is noise-prone and weak in optically dense tissue. We introduce PLoRI (per-pixel local rest-referenced intensity), which references each pixel to its own recent resting level, rec",
+      "journal": "Cell reports methods",
+      "doi": "10.1016/j.crmeth.2026.101699",
+      "pmid": "43223194",
+      "first_author": "Jang E",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101699",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101699"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223194/"
+        }
+      ],
+      "summary": "PLoRI is a new image-analysis method that measures contraction in free-floating 3D cardiac models from label-free brightfield video. It works by referencing each pixel to its own recent resting intensity level, which makes the readout robust to tissue drift and rotation and avoids the noise problems of frame-by-frame optical flow in optically dense tissue.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "tool",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e74a16f88519",
+      "title": "Nutrient Restriction Alters Trophoblast Stem Cell Extracellular Vesicle miRNA Cargo and Highlights miR-141-3p as a Candidate Regulator of Endothelial Angiogenesis.",
+      "abstract": "Fetal growth restriction (FGR) affects approximately 10% of pregnancies worldwide and is commonly associated with placental insufficiency and impaired angiogenesis. The molecular mechanisms linking metabolic stress to defective placental vascular development remain unclear. We modeled metabolic stress by culturing human trophoblast stem cells (hTSCs) under 50% nutrient restriction and investigated extracellular vesicle (EV)-associated microRNA (miRNA) signaling to endothelial cells. Broad media restriction reduced hTSC metabolic activity and proliferation, as evidenced by decreased Ki67 expres",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242311",
+      "pmid": "43238213",
+      "first_author": "Eason CR",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242311",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242311"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238213/"
+        }
+      ],
+      "summary": "This study models fetal growth restriction by culturing human trophoblast stem cells under 50% nutrient restriction and examining how this metabolic stress changes the microRNA cargo of their extracellular vesicles. Nutrient restriction reduced trophoblast metabolic activity and proliferation, and altered EV-associated miRNAs, with miR-141-3p highlighted as a candidate regulator of endothelial angiogenesis.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "development",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0679553d4824",
+      "title": "Translational Challenges: Therapeutic Strategies and Research Gaps in Walker-Warburg Syndrome.",
+      "abstract": "Walker-Warburg syndrome (WWS) is the most severe phenotype within the spectrum of dystroglycanopathies, a group of congenital muscular dystrophies caused by defective glycosylation or direct impairment of α-dystroglycan. Clinically, WWS presents at birth with hypotonia, muscle weakness, structural brain malformations including cobblestone lissencephaly, cerebellar hypoplasia, hydrocephalus, and ocular abnormalities such as retinal dysplasia and microphthalmia. Diagnosis is supported by neuroimaging, with genetic testing providing molecular confirmation when pathogenic variants are identified. ",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242314",
+      "pmid": "43238212",
+      "first_author": "Osorio M",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242314",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242314"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238212/"
+        }
+      ],
+      "summary": "This review addresses Walker-Warburg syndrome, the most severe dystroglycanopathy, a group of congenital muscular dystrophies caused by defective glycosylation or impairment of α-dystroglycan. It describes the clinical presentation—hypotonia, muscle weakness, cobblestone lissencephaly, cerebellar hypoplasia, hydrocephalus, and ocular abnormalities—and notes that diagnosis relies on neuroimaging with genetic testing for molecular confirmation. The paper focuses on therapeutic strategies and research gaps in this condition.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6af20c47d739",
+      "title": "VEXAS syndrome: from molecular pathogenesis to an evolving therapeutic landscape.",
+      "abstract": "VEXAS syndrome is an acquired autoinflammatory disease caused by somatic UBA1 mutations in haematopoietic stem cells. Most patients require prolonged glucocorticoid therapy and face substantial morbidity and mortality. Current anti-inflammatory treatments can improve clinical manifestations but have not been shown to reduce the mutant clone. Allogeneic haematopoietic stem cell transplantation can achieve clinical remission and clonal clearance and remains the only potentially curative intervention, making selective depletion of UBA1-mutant haematopoiesis a major unmet need. Mechanistic studies",
+      "journal": "Inflammation and regeneration",
+      "doi": "10.1186/s41232-026-00455-z",
+      "pmid": "43229356",
+      "first_author": "Higashitani K",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs41232-026-00455-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs41232-026-00455-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229356/"
+        }
+      ],
+      "summary": "VEXAS syndrome is an acquired autoinflammatory disorder driven by somatic UBA1 mutations in haematopoietic stem cells, and most patients need long-term glucocorticoids with substantial morbidity and mortality. Current anti-inflammatory therapies ease symptoms but do not reduce the mutant clone, while allogeneic stem cell transplantation remains the only potentially curative option, highlighting selective depletion of UBA1-mutant haematopoiesis as a key unmet need.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "genomics",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ee07cbd0d26b",
+      "title": "Optimizing Cardiomyocyte Purification: A Comparison of Fluorescent-Activated Cell Sorting (FACS) and Magnetic-Activated Cell Sorting (MACS) from Human Induced Pluripotent Stem Cell (hiPSC)-Derived 3D Embryoid Bodies (EBs) and Cardiac Organoids.",
+      "abstract": "Efficient purification of cardiomyocytes derived from human induced pluripotent stem cells (hiPSCs) is essential for reliable downstream applications in disease modeling, drug discovery, and cardiac tissue engineering, yet differentiation protocols typically yield heterogeneous populations containing non-myocyte contaminating cell types. This study directly compared Fluorescence-Activated Cell Sorting (FACS) and Magnetic-Activated Cell Sorting (MACS) as surface protein-based enrichment strategies for isolating cardiomyocytes from hiPSC-derived three-dimensional (3D) cardiac organoids and embry",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060185",
+      "pmid": "43238951",
+      "first_author": "Devendran A",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060185",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060185"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238951/"
+        }
+      ],
+      "summary": "This study directly compares FACS and MACS as surface-protein-based enrichment methods for purifying cardiomyocytes from hiPSC-derived 3D cardiac organoids and embryoid bodies. The work addresses the heterogeneity of standard differentiation protocols, which produce contaminating non-myocyte populations that hinder downstream disease modeling, drug discovery, and tissue engineering applications.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool",
+        "single-cell"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "52fdfbb15107",
+      "title": "Physiologically Guided Recellularization of Small-Diameter Vascular Grafts: From Cellular Integration to Functional Maturation.",
+      "abstract": "The development of functional small-diameter vascular grafts (SDVGs) faces unique and severe patency challenges when used in arterial constructs particularly for coronary artery replacements. The dominant failure mechanisms include thrombosis, intimal hyperplasia, and insufficient endothelialization of the luminal surface, all of which undermine long-term graft performance and clinical translation. In this review, strategies for integrating scaffold biofunctionalization, stem-cell-based recellularization, and the bioreactor conditioning of small-diameter vascular grafts (SDVGs) are examined as",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242301",
+      "pmid": "43238200",
+      "first_author": "Gurel M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242301",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242301"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238200/"
+        }
+      ],
+      "summary": "This review examines strategies for developing functional small-diameter vascular grafts, focusing on the failure mechanisms of thrombosis, intimal hyperplasia, and insufficient endothelialization that limit long-term patency. It surveys approaches combining scaffold biofunctionalization, stem-cell-based recellularization, and bioreactor conditioning to promote cellular integration and functional maturation of grafts intended for arterial applications such as coronary artery replacement.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "synthetic-biology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "06c4f7eddd55",
+      "title": "High-Iron Stress Selection Generates Iron-Tolerant hiPSCs with Preserved Neural Differentiation Potential.",
+      "abstract": "Iron overload, an important pathological feature of intracerebral hemorrhage (ICH), may compromise the survival and functional properties of transplanted neural cells. However, strategies to generate human induced pluripotent stem cells (hiPSCs) with enhanced tolerance to iron stress and the associated cellular responses remain poorly understood. In this study, two iron-selection strategies, involving stepwise escalation of FeCl2 concentrations and progressively prolonged exposure to a fixed high concentration of FeCl2, were employed to establish iron-tolerant hiPSC populations (hiPSC-C5600 an",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242283",
+      "pmid": "43238183",
+      "first_author": "Tang S",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242283",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242283"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238183/"
+        }
+      ],
+      "summary": "This study developed two selection strategies—stepwise escalation of FeCl2 concentration and progressively prolonged exposure to a fixed high FeCl2 concentration—to generate iron-tolerant human induced pluripotent stem cell populations. The resulting iron-tolerant hiPSCs retained their neural differentiation potential, suggesting a possible cell source for transplantation in intracerebral hemorrhage where iron overload threatens graft survival.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d97e2581d8d3",
+      "title": "PDK4 Coordinates Proliferation and Differentiation of Porcine Skeletal Muscle Satellite Cells in Association with Stage-Specific Transcription Factor Modules.",
+      "abstract": "The reciprocal equilibrium between satellite cell proliferation and differentiation is vital for muscle development, and metabolic switches primarily dictate muscle stem cell fate. Nonetheless, key metabolic regulators controlling the proliferation-differentiation switch in porcine satellite cells (PSCs) remain poorly understood. In this study, we combined single-cell transcriptomics, bulk RNA-seq, and in vitro functional assays to dissect the regulatory function of the metabolic gene PDK4 during PSC myogenic differentiation. Single-cell transcriptomic profiling showed that PDK4 displays fiber",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242279",
+      "pmid": "43238180",
+      "first_author": "Guo Y",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242279",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242279"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238180/"
+        }
+      ],
+      "summary": "This study used single-cell transcriptomics, bulk RNA-seq, and in vitro functional assays to investigate how the metabolic gene PDK4 regulates the switch between proliferation and differentiation in porcine skeletal muscle satellite cells. The authors report that PDK4 is associated with stage-specific transcription factor modules during myogenic differentiation, though the abstract is truncated before the full results are described.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "porcine"
+    },
+    {
+      "id": "810100b50fb6",
+      "title": "Loss of Dystrophin Dp71 Expression Affects the Differentiation and Function of Macrophages.",
+      "abstract": "Background: Mutations in the DMD gene encoding dystrophins cause progressive muscle degeneration accompanied by severe sterile inflammation. Although macrophages are the predominant muscle-infiltrating immune cells and play central roles in both tissue damage and regeneration, they are not known to express specific dystrophin proteoforms. However, we recently observed specific dystrophin transcript expression correlating with tumour-infiltrating macrophages. Methods: To address proteome complexity, we combined proteomics, immunoblotting and immunolocalization with molecular (qPCR, transcriptom",
+      "journal": "Proteomes",
+      "doi": "10.3390/proteomes14040065",
+      "pmid": "43239392",
+      "first_author": "Chira N",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fproteomes14040065",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fproteomes14040065"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239392/"
+        }
+      ],
+      "summary": "This study investigates whether macrophages express specific dystrophin proteoforms, focusing on Dp71, and how its loss affects macrophage differentiation and function. Using proteomics, immunoblotting, immunolocalization, and molecular techniques, the authors examine dystrophin expression in macrophages in the context of DMD-related sterile inflammation. The abstract is truncated, so specific findings on the functional consequences of Dp71 loss are not fully reported.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "immunology",
+        "transcriptomics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "a304535c6c98",
+      "title": "Neuroimmune Synaptic Signaling in Cancer: Mechanisms of Tumor Innervation, Immune Escape, and Therapeutic Targeting.",
+      "abstract": "Cancer is increasingly recognized as a neuroimmune disease in which dynamic interactions among tumor cells, nerves, and immune cells shape disease progression. Recent advances in cancer neuroscience have revealed that tumors actively recruit and remodel neural networks, generating an innervated tumor microenvironment that promotes tumor growth, metastasis, therapeutic resistance, and immune evasion. This review synthesizes current evidence on neuroimmune synaptic signaling, a mechanistic framework describing structured communication between neural and immune compartments through neurotransmitt",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242262",
+      "pmid": "43238163",
+      "first_author": "Farzeen I",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242262",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242262"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238163/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that tumors actively recruit and remodel neural networks, creating an innervated tumor microenvironment that drives growth, metastasis, therapy resistance, and immune evasion. It frames neuroimmune synaptic signaling—structured communication between neural and immune compartments via neurotransmitters—as a mechanistic framework for these interactions, and discusses therapeutic targeting of tumor innervation and neuroimmune crosstalk.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology",
+        "neuroscience"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "8479d4e4fc1e",
+      "title": "From Stem Cell Atlases to Virtual Stem Cells: Artificial Intelligence for Predicting Cell Fate and Function.",
+      "abstract": "Single-cell and multimodal atlases have transformed the characterization of stem cell heterogeneity and developmental states, yet molecular identity alone cannot establish how cells will respond to interventions or perform biological functions. This narrative review examines the progression from descriptive atlases to artificial intelligence (AI) models for predicting stem cell fate and function. Current approaches are discussed, including trajectory inference, lineage-informed modeling, perturbation response prediction, and image-based assessment of cellular properties. These methods offer co",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242261",
+      "pmid": "43238162",
+      "first_author": "Szydlak R",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242261",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242261"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238162/"
+        }
+      ],
+      "summary": "This narrative review traces the evolution from descriptive single-cell and multimodal stem cell atlases toward AI models that predict stem cell fate and function. It surveys current approaches including trajectory inference, lineage-informed modeling, perturbation response prediction, and image-based assessment of cellular properties, arguing that molecular identity alone cannot predict how cells respond to interventions.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "2813f87ac889",
+      "title": "Comparative Analysis of HBEC3-KT Differentiation in 2D, 3D Organoid, and Air-Liquid Interface Cultures Highlights Method-Specific Features of Multilineage Airway Epithelial Maturation.",
+      "abstract": "The immortalized human bronchial epithelial cell line HBEC3-KT is widely used to study airway epithelial biology, but its differentiation potential under different culture conditions remains incompletely characterized. This study compared differentiation in 2D monolayer, 3D Matrigel organoid, and air-liquid interface (ALI) cultures. ALI differentiation was evaluated using PneumaCult™-ALI medium or Airway Epithelial Cell Basal Medium supplemented with the synthetic retinoid EC23. Epithelial maturation was assessed by histology, transepithelial electrical resistance, Reverse transcription quanti",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060181",
+      "pmid": "43238947",
+      "first_author": "Salkhordeh Z",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060181",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060181"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238947/"
+        }
+      ],
+      "summary": "This study compares how the immortalized human bronchial epithelial cell line HBEC3-KT differentiates across three culture formats: 2D monolayers, 3D Matrigel organoids, and air-liquid interface (ALI) cultures, with ALI tested using two different media formulations. Epithelial maturation was assessed by histology, transepithelial electrical resistance, and gene expression, revealing method-specific features of multilineage airway epithelial maturation. The work provides a characterization of HBEC3-KT differentiation potential across culture systems, which had been incompletely defined.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "8a5c4664c951",
+      "title": "Cellular and Transcriptional Differences Between Retinal Organoids and Optic Vesicle-Containing Brain Organoids.",
+      "abstract": "Retinal organoids have become important platforms for studying human retinal development and disease. Here, we compared human induced pluripotent stem cell-derived retinal organoids (ROs) and optic vesicle-containing brain organoids (OVBs) after three months of culture. We combined histology, immunofluorescence staining and single-cell RNA sequencing to characterize the two platforms. Transcriptomic analysis of 28,012 cells from one pooled sequencing sample per platform revealed shared retinal-lineage features and differences in cellular composition and transcriptional programmes between the t",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242256",
+      "pmid": "43238158",
+      "first_author": "Tao Y",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242256",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242256"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238158/"
+        }
+      ],
+      "summary": "This study compared human iPSC-derived retinal organoids (ROs) and optic vesicle-containing brain organoids (OVBs) after three months of culture using histology, immunofluorescence, and single-cell RNA sequencing of 28,012 cells. The two platforms shared retinal-lineage features but differed in cellular composition and transcriptional programmes. The work characterizes how these two organoid models diverge in retinal development.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "6bfbf485abaa",
+      "title": "An Integrated Suspended Bioelectronic Platform for Electrophysiological Recording from Brain Organoids.",
+      "abstract": "Brain organoid electrophysiology requires recording interfaces that accommodate three-dimensional tissue geometry while remaining compatible with organoid culture. Conventional planar microelectrode arrays (MEAs) offer limited geometric compatibility with these tissues, motivating the development of mechanically adaptive recording platforms. Here, we present an integrated suspended bioelectronic platform comprising 108 recording sites for brain organoid culture and extracellular recording. The device combines an ultrathin central serpentine mesh with perforated peripheral support and circumfer",
+      "journal": "Biosensors",
+      "doi": "10.3390/bios16120704",
+      "pmid": "43237886",
+      "first_author": "Wen X",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbios16120704",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbios16120704"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237886/"
+        }
+      ],
+      "summary": "The authors present a suspended bioelectronic platform with 108 recording sites designed to interface with three-dimensional brain organoids while remaining compatible with organoid culture. The device uses an ultrathin central serpentine mesh with perforated peripheral support to better accommodate the tissue's 3D geometry than conventional planar microelectrode arrays.",
+      "significance": "Medium",
+      "tags": [
+        "tool",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "104ad58b1a84",
+      "title": "Differentiation of Human Pluripotent Cell-Derived Neural Rosettes to Neurons with Dopaminergic Phenotypes by Small Molecules.",
+      "abstract": "A major challenge for regenerative medicine is differentiation of pluripotent cells to one of the hundreds of specialized cell types in the human body, without the introduction of animal traits or pathogens that would make them useless for transplantation. One approach to this problem is differentiation promoted by small molecules. In this work, a chemical library was prepared based on compounds that are neurotrophic for rat dopaminergic neurons and mimic some effects of glial cell-derived neurotrophic factor (GDNF). Members of a library of a N-(heteroarylsulfamoyl)-phenyl cinnamides were stud",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050106",
+      "pmid": "43238232",
+      "first_author": "Kochegarov A",
+      "pub_date": "2026-11-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050106",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050106"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238232/"
+        }
+      ],
+      "summary": "This study screened a chemical library of N-(heteroarylsulfamoyl)-phenyl cinnamides, designed to mimic GDNF neurotrophic effects, for their ability to direct human pluripotent cell-derived neural rosettes toward dopaminergic neuron phenotypes. The work explores small-molecule-driven differentiation as an animal-free, pathogen-free route to transplantable specialized neurons for regenerative medicine.",
+      "significance": "Low",
+      "tags": [
+        "synthetic-biology",
+        "drug-discovery",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "72156e307eab",
+      "title": "Brain Organoid-Driven Robots: Defining the Next Frontier of Biohybrid Intelligence.",
+      "abstract": "Human brain organoids are emerging as more than models of brain development and disease. Recent advances suggest they can also serve as living computational systems capable of learning from and responding to their environment. When combined with bioelectronic interfaces and robotic platforms, these organoids can enable brain organoid-driven robots (BORs), a new class of biohybrid intelligent systems that integrate living neural tissue with engineered devices. In this perspective, we introduce a conceptual framework for BORs, describing their design, key engineering challenges, and opportunitie",
+      "journal": "Biomimetics (Basel, Switzerland)",
+      "doi": "10.3390/biomimetics11120859",
+      "pmid": "43237775",
+      "first_author": "Hossain MK",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiomimetics11120859",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiomimetics11120859"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237775/"
+        }
+      ],
+      "summary": "This perspective article proposes a conceptual framework for brain organoid-driven robots (BORs), biohybrid systems that combine living human brain organoids with bioelectronic interfaces and robotic platforms. The authors describe the design of such systems, the key engineering challenges involved, and the opportunities they present as living computational systems that can learn from and respond to their environment.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "synthetic-biology",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoid"
+    },
+    {
+      "id": "cddea356fc59",
+      "title": "Dynamics of epigenomic landscape in response to environmental cues: implications for growth, differentiation, and adaptation.",
+      "abstract": "Living organisms continuously encounter environmental fluctuations, including temperature extremes, variable nutrient availability, hypoxia, toxic exposures, and biotic challenges. Environmental variability shapes organismal development and performance through regulatory processes that connect external cues with genome function. Therefore integrative study linking environmental signals, cellular sensing and signal transduction, epigenomic reconfiguration, transcriptional responses, and adaptive phenotypes in plants and animals is the need of the hour. Temperature fluctuations, nutrient availab",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1924518",
+      "pmid": "43236251",
+      "first_author": "Seem K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1924518",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1924518"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236251/"
+        }
+      ],
+      "summary": "This review article argues for integrative research linking environmental signals to epigenomic reconfiguration and adaptive phenotypes in plants and animals. It highlights how temperature extremes, nutrient variability, hypoxia, toxic exposures, and biotic challenges shape development and performance through regulatory processes connecting external cues with genome function. The abstract is truncated and reports no specific findings.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "review",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8bb834a58b71",
+      "title": "Kidney organoids: toward engineering a third option.",
+      "abstract": "Kidney organoid technology has become a key platform for kidney research and translational medicine, but its transition from laboratory model to clinical product has only begun. We survey progress across construction strategies, applications, and translational bottlenecks. Construction now spans defined cell sources, tunable hydrogels, bioprinting and organ-on-a-chip manufacturing, and directed differentiation, and the resulting platforms differ enough in maturity, perfusion, and scalability that platform choice should follow the application. In disease modeling, drug screening, and regenerati",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2048070",
+      "pmid": "43236236",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2048070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2048070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236236/"
+        }
+      ],
+      "summary": "This review surveys the current state of kidney organoid technology, covering construction strategies such as defined cell sources, tunable hydrogels, bioprinting, organ-on-a-chip manufacturing, and directed differentiation. It highlights that platforms vary in maturity, perfusion, and scalability, so platform choice should be driven by the intended application. The authors also discuss applications in disease modeling, drug screening, and regeneration, along with translational bottlenecks limiting the move from lab model to clinical product.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "development",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "survey"
+    },
+    {
+      "id": "5f5d7501a6dc",
+      "title": "A multicenter real-world analysis of brentuximab vedotin-based regimens for relapsed/refractory classical Hodgkin lymphoma in China.",
+      "abstract": "Despite advances in therapeutic strategies, the management of relapsed/refractory classical Hodgkin lymphoma (R/R cHL) remains a major clinical challenge. Brentuximab vedotin (BV), an anti-CD30 antibody-drug conjugate, has demonstrated promising anti-tumour activity in patients with R/R cHL.",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2027700",
+      "pmid": "43236062",
+      "first_author": "Zhong N",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2027700",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2027700"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236062/"
+        }
+      ],
+      "summary": "This multicenter real-world study analyzes brentuximab vedotin (BV)-based regimens in Chinese patients with relapsed/refractory classical Hodgkin lymphoma, a population with limited treatment options. The abstract frames BV, an anti-CD30 antibody-drug conjugate, as a promising therapy with demonstrated anti-tumour activity in this setting, though specific outcomes are not reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "24655645e908",
+      "title": "Transcriptomic analysis of breast tumors identifies the lncRNA ROCR as a regulator of cancer stem cell features.",
+      "abstract": "Breast cancer tumors harbor a subpopulation of cancer stem cells (CSCs) that drive metastasis, treatment resistance, and recurrence. Currently, no therapies specifically target CSCs. These cells are regulated at multiple molecular levels by signaling pathways and molecules that control their self-renewal and differentiation features. In this context, long noncoding RNAs (lncRNAs) have emerged as master regulators of gene expression that modulate key signaling pathways and cellular programs sustaining the stemness phenotype. In this study, we sought lncRNAs not previously implicated in breast c",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1965055",
+      "pmid": "43225156",
+      "first_author": "Tellez-Jimenez O",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1965055",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1965055"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225156/"
+        }
+      ],
+      "summary": "This study used transcriptomic analysis of breast tumors to identify the long noncoding RNA ROCR as a regulator of cancer stem cell features. The authors sought lncRNAs not previously implicated in breast cancer stemness, addressing the lack of therapies that specifically target cancer stem cells, which drive metastasis, treatment resistance, and recurrence.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "noncoding-RNA"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

@@ -1,0 +1,1745 @@
+{
+  "channel": "ml-biology",
+  "generated_at": "2026-12-25T23:16:43.084744",
+  "count": 53,
+  "papers": [
+    {
+      "id": "6f1ede8e5fc0",
+      "title": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement.",
+      "abstract": "β-Elemene is a highly valuable broad-spectrum antitumor sesquiterpene whose oral emulsion and injectable formulations have been approved by the National Medical Products Administration (NMPA) of China. However, plant extraction is constrained by low yields and high costs, whereas chemical synthesis suffers from low efficiency and poor enantioselectivity, and raises environmental concerns. Here, we constructed an efficient Komagataella phaffii cell factory for β-elemene biomanufacturing as a scalable and sustainable alternative. By combining protein language model (PLM)-guided pre-screening wit",
+      "journal": "Synthetic and systems biotechnology",
+      "doi": "10.1016/j.synbio.2026.11.009",
+      "pmid": "43214736",
+      "first_author": "Ye C",
+      "pub_date": "2027-06-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.009",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.synbio.2026.11.009"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214736/"
+        }
+      ],
+      "summary": "The authors engineered Komagataella phaffii as a microbial cell factory for producing β-elemene, a valuable antitumor sesquiterpene, as a scalable alternative to plant extraction and chemical synthesis. They used a protein language model to guide pre-screening and engineering of germacrene A synthase, combined with enhanced efflux to boost production levels.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "metabolomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "40533c8800c3",
+      "title": "Beyond the training distribution: domain shift in protein machine learning.",
+      "abstract": "Protein machine learning is trained on a narrow slice of biology. Structural and sequence databases favor a few model organisms and proteins that crystallize cleanly, so models falter precisely where biologists need them most: orphan proteins, membrane proteins, disordered regions and understudied lineages. This review traces the origins of that mismatch, proposes a five-axis taxonomy of protein-specific shifts, documents the data leakage that inflates current benchmarks, and surveys mitigation strategies. A final argument runs the other way: some failures mark the boundary where learned rules",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-80810-3",
+      "pmid": "43234828",
+      "first_author": "Jamal MH",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-80810-3",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-80810-3"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234828/"
+        }
+      ],
+      "summary": "This review examines how protein machine learning models are trained on a narrow, biased slice of biology—favoring well-studied model organisms and easily crystallized proteins—and therefore perform poorly on orphan proteins, membrane proteins, disordered regions, and understudied lineages. It proposes a five-axis taxonomy of protein-specific domain shifts, documents data leakage that inflates benchmark performance, and surveys mitigation strategies. The authors also argue that some model failures reveal the boundary where learned rules break down.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "protein-structure",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "6b0dbf95dbc7",
+      "title": "Noninvasive Interpretable Machine Learning Model and Nomogram for Early Identification of Intestinal Stricture in Ulcerative Colitis: Model Development and Validation Study.",
+      "abstract": "Intestinal stricture is a complication of ulcerative colitis (UC) that is associated with poor long-term outcomes. Assessment of stricture primarily relies on endoscopy, which increases patient burden and health care costs. Therefore, developing a noninvasive and cost-effective tool for early identification of existing strictures is of significant clinical importance and can help guide appropriate clinical management.",
+      "journal": "JMIR medical informatics",
+      "doi": "10.2196/93474",
+      "pmid": "43233367",
+      "first_author": "Liu Z",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2196%2F93474",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2196%2F93474"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233367/"
+        }
+      ],
+      "summary": "This study develops and validates a noninvasive, interpretable machine learning model and nomogram for early identification of intestinal stricture in patients with ulcerative colitis, aiming to reduce reliance on endoscopy. The tool is intended to be cost-effective and to help guide clinical management of this complication.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "1fc4bf2cf7d2",
+      "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific.",
+      "abstract": "RNA tertiary architecture is stabilized by both canonical and non-canonical base pairs, yet the degree to which non-canonical interaction patterns are directly encoded in primary sequences remains poorly understood. In this study, we developed a pairwise deep learning framework, the Signal Decoding Transformer (SDT), to investigate the sequence-based predictability of non-canonical RNA motifs, alongside established RNA 2D structure predictors as methodological baselines. Our findings reveal that the sequence-encoded predictability of non-canonical interactions is not universal. While recurrent",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015033",
+      "pmid": "43233248",
+      "first_author": "Hladki P",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015033",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015033"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233248/"
+        }
+      ],
+      "summary": "The authors developed a pairwise deep learning framework, the Signal Decoding Transformer (SDT), to test whether non-canonical RNA base-pairing interactions can be predicted directly from primary sequence, benchmarking against established RNA 2D structure predictors. They find that sequence-based predictability of non-canonical interactions is not universal but highly motif-specific, with some recurrent motifs well encoded in sequence while others are not.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "deep-learning",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "9b7e0eaa248b",
+      "title": "3DRISM Solvation for Accurate and Large-Scale Protein Hydration Prediction and Mechanistic Interpretation.",
+      "abstract": "Solvation plays essential roles in protein stability, molecular recognition, and enzyme catalysis. The three-dimensional reference interaction site model (3DRISM), an integral equation theory of molecular solvation, provides an attractive balance between computational efficiency and predictive accuracy by explicitly predicting 3-dimensional hydration structures while avoiding the costly sampling required by explicit-solvent molecular dynamics (MD) simulations. However, its performance for protein-wide hydration prediction has not been systematically evaluated across a large and diverse set of ",
+      "journal": "The journal of physical chemistry. B",
+      "doi": "10.1021/acs.jpcb.6c07644",
+      "pmid": "43226673",
+      "first_author": "Swanson PC",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jpcb.6c07644",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jpcb.6c07644"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226673/"
+        }
+      ],
+      "summary": "This paper systematically evaluates the three-dimensional reference interaction site model (3DRISM), an integral-equation solvation theory, for predicting protein-wide hydration structures across a large and diverse set of proteins. The authors position 3DRISM as a computationally efficient alternative to explicit-solvent molecular dynamics that still captures three-dimensional hydration patterns relevant to protein stability, recognition, and catalysis. The work aims to establish the method's accuracy and scalability for large-scale protein hydration prediction and mechanistic interpretation.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "e2b2af9f0750",
+      "title": "Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design.",
+      "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effec",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2625112123",
+      "pmid": "43203699",
+      "first_author": "Rousset Y",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2625112123",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2625112123"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/"
+        }
+      ],
+      "summary": "This paper examines whether machine learning models that predict enzyme turnover numbers (kcat) truly capture mutation-specific effects, or whether their reported accuracy is inflated by systematic biases in heterogeneous variant datasets such as closely related sequences and reporting patterns. The authors show that overcoming these data biases enables accurate prediction of kcat fold changes for computational protein design.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "protein-structure",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "97214a20157d",
+      "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research.",
+      "abstract": "Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types.",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1113",
+      "pmid": "43225927",
+      "first_author": "Glen AK",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1113",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1113"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225927/"
+        }
+      ],
+      "summary": "KRAKEN is a provenance-tracked knowledge graph that integrates existing biomedical graphs (Translator KG Open, RTX-KG2, ROBOKOP) with specialized resources such as RefMet, LIPID MAPS, NIH Common Data Elements, and the Polygenic Score Catalog, plus derived wellness measures like biological age and biological BMI. It aims to fill the gap left by disease- and drug-focused graphs by better representing multiomic and wellness-relevant content, spanning roughly 26 million nodes and 121 million edges across 62 entity types.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "systems-biology",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ea9fe074f508",
+      "title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
+      "abstract": "Maternal obesity disrupts fetal immune system development. Here, we present a computational protocol to predict placental-fetal liver immune interactions in mouse maternal obesity using single-cell RNA sequencing. We detail data preprocessing, quality control, clustering, and cell-type annotation. We then classify maternal and fetal placental macrophages via machine learning, integrate cross-tissue datasets, and model intercellular communication using CellChat. For complete details on the use and execution of this protocol, please refer to Kou et al.1.",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105034",
+      "pmid": "43227087",
+      "first_author": "Kou Z",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227087/"
+        }
+      ],
+      "summary": "This protocol describes a computational workflow for analyzing single-cell RNA sequencing data to study immune interactions between the placenta and fetal liver in a mouse model of maternal obesity. It covers preprocessing, quality control, clustering, cell-type annotation, machine-learning classification of maternal versus fetal placental macrophages, cross-tissue dataset integration, and intercellular communication modeling with CellChat.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "44c8d162ed31",
+      "title": "The Algorithm of Life: An AI Roadmap for Unrelated-Donor Allogeneic Hematopoietic Cell Transplantation.",
+      "abstract": "Unrelated-donor allogeneic hematopoietic cell transplantation (allo-HCT) involves decisions about the recipient, donor selection, graft collection, and post-transplant care. Machine learning (ML) has been investigated at several points in this process. The available studies differ in scope and validation, and no integrated artificial intelligence (AI) system has been validated across the entire transplant pathway. This Perspective examines the published evidence within a ten-domain framework reflecting the practical sequence of unrelated-donor transplantation. Studies have addressed mortality,",
+      "journal": "Hematology reports",
+      "doi": "10.3390/hematolrep18060093",
+      "pmid": "43238731",
+      "first_author": "Samara P",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fhematolrep18060093",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fhematolrep18060093"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238731/"
+        }
+      ],
+      "summary": "This perspective article reviews published evidence on machine learning applications across the unrelated-donor allogeneic hematopoietic cell transplantation pathway, organized into a ten-domain framework that follows the practical sequence of recipient evaluation, donor selection, graft collection, and post-transplant care. The authors note that existing studies vary in scope and validation, and that no integrated AI system has been validated across the entire transplant pathway.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "clinical",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "algorithm"
+    },
+    {
+      "id": "5f2eb5b34e8b",
+      "title": "CryoLigATE: Enhancing the Resolvability of Cryo-EM Maps in Protein-Ligand Complexes Using Deep Learning.",
+      "abstract": "Cryo-electron microscopy (cryo-EM) has become a central tool for structure-based drug discovery, yet ligand-binding sites often remain substantially less well resolved than the surrounding protein, limiting reliable atomic interpretation. Although deep-learning methods have substantially improved overall cryo-EM map quality, their predominantly protein-focused training limits their ability to recover ligand density. Here we present CryoLigATE, a deep learning framework specifically designed to enhance densities associated with protein-bound ligands in cryo-EM maps. We curate a chemically and s",
+      "journal": "Journal of chemical information and modeling",
+      "doi": "10.1021/acs.jcim.6c03034",
+      "pmid": "43209283",
+      "first_author": "Haloi N",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jcim.6c03034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jcim.6c03034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209283/"
+        }
+      ],
+      "summary": "CryoLigATE is a deep learning framework designed to improve the resolution of ligand densities in cryo-EM maps of protein-ligand complexes, addressing the common problem that ligand-binding sites are less well resolved than the surrounding protein. The authors curate a chemically diverse training dataset and train a model specifically focused on recovering ligand-associated density, unlike existing protein-focused enhancement methods.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "deep-learning",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cryo-em"
+    },
+    {
+      "id": "33bcbf0cba39",
+      "title": "LigQ2: a Modular Framework for Protein Sequence-Guided Ligand Prioritization and Chemical Retrieval.",
+      "abstract": "Prioritizing candidate ligands remains challenging for protein targets with limited direct bioactivity data for which evidence from related proteins can provide a valuable starting point. Here, we present LigQ2, an open-source, modular, locally executable, and extensible framework that builds on the protein-sequence-guided ligand retrieval concept introduced by the original LigQ workflow, retrieving curated PDB- and ChEMBL-derived ligand evidence from protein FASTA queries through sequence-, nearest-neighbor-, and domain-based strategies and using it to rank compounds from ZINC or user-defined",
+      "journal": "Journal of chemical information and modeling",
+      "doi": "10.1021/acs.jcim.6c02746",
+      "pmid": "43206371",
+      "first_author": "Schottlender G",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jcim.6c02746",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jcim.6c02746"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206371/"
+        }
+      ],
+      "summary": "LigQ2 is an open-source, modular framework that prioritizes candidate ligands for protein targets with limited bioactivity data by leveraging evidence from related proteins. It retrieves curated PDB- and ChEMBL-derived ligand evidence from protein FASTA queries using sequence-, nearest-neighbor-, and domain-based strategies, then ranks compounds from ZINC or user-defined libraries. The tool is locally executable and extensible, building on the original LigQ workflow.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "tool",
+        "protein-structure"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5f7fe571c1c8",
+      "title": "Multimodal large language model enables protein function prediction.",
+      "abstract": "Predicting the functions of proteins can greatly accelerate biological discovery and applications, where deep learning methods have recently shown great potential. However, these methods predominantly predict protein functions as discrete categories, which fails to capture the nuanced and complex nature of protein functions. Furthermore, existing methods require the development of separate models for each prediction task, a potentially resource-heavy and time-consuming process. Here we present ProteinChat, a versatile, multimodal large language model that takes a protein's amino acid sequence ",
+      "journal": "Nature structural & molecular biology",
+      "doi": "10.1038/s41594-026-01943-z",
+      "pmid": "43206546",
+      "first_author": "Guo H",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41594-026-01943-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41594-026-01943-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206546/"
+        }
+      ],
+      "summary": "ProteinChat is a multimodal large language model that predicts protein function from amino acid sequence, addressing the limitation of existing deep learning methods that output only discrete functional categories and require separate models per task. The approach aims to capture nuanced, complex protein functions within a single versatile framework.",
+      "significance": "High",
+      "tags": [
+        "protein-structure",
+        "LLM",
+        "deep-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "5005c53faba2",
+      "title": "Machine Learning-Enhanced MALDI-TOF Mass Spectrometry for Rapid Antimicrobial Resistance Prediction in Clinical Isolates: A Systematic Review.",
+      "abstract": "Antimicrobial resistance is a major global health threat, creating an urgent need for rapid and reliable pathogen identification. Combining machine learning algorithms with matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS) offers a promising approach for predicting resistance directly from microbial protein spectra.",
+      "journal": "Journal of global antimicrobial resistance",
+      "doi": "10.1016/j.jgar.2026.12.009",
+      "pmid": "43205711",
+      "first_author": "Zeyaullah M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jgar.2026.12.009",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jgar.2026.12.009"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205711/"
+        }
+      ],
+      "summary": "This systematic review examines the combination of machine learning with MALDI-TOF mass spectrometry to predict antimicrobial resistance directly from microbial protein spectra in clinical isolates. The authors frame this as a promising route to rapid, reliable resistance prediction, addressing the urgent need for faster pathogen characterization amid the global antimicrobial resistance threat.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "proteomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "69a5030bd9ee",
+      "title": "ShigaLMS: an in silico artificial intelligence prediction tool for Shigella species identification and serotyping from MALDI-TOF MS lipid profiles.",
+      "abstract": "Distinguishing Shigella spp. from Escherichia coli remains a long-standing challenge in clinical microbiology, as both organisms are nearly indistinguishable by routine matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS). Here, we present an integrated lipid-centric workflow combining MALDI-TOF MS lipid profiling, machine-learning algorithms, and complementary shotgun lipidomics for rapid discrimination of Shigella spp. and E. coli. A total of 210 genomically characterized isolates, representing all four Shigella species, together with genetically divers",
+      "journal": "Journal of clinical microbiology",
+      "doi": "10.1128/jcm.01085-26",
+      "pmid": "43202938",
+      "first_author": "Díaz-Formoso L",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fjcm.01085-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fjcm.01085-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202938/"
+        }
+      ],
+      "summary": "This paper introduces ShigaLMS, an integrated workflow that uses MALDI-TOF MS lipid profiling combined with machine-learning algorithms and shotgun lipidomics to distinguish Shigella species from Escherichia coli, which are otherwise nearly indistinguishable by routine MALDI-TOF MS. The approach was developed using 210 genomically characterized isolates covering all four Shigella species, enabling rapid species identification and serotyping directly from lipid profiles.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "metabolomics",
+        "clinical",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "7e467291d775",
+      "title": "Predicting HLA Class I Allele Groups Associated with T-Cell Epitopes from Peptide Sequence: A Multi-Label Classification Approach with a Fine-Tuned Protein Language Model.",
+      "abstract": "The rapid and accurate identification of peptide epitopes is a significant challenge in modern vaccine development. Predicting T-cell epitopes is particularly complex due to the necessity of considering Human Leukocyte Antigen (HLA) alleles. Furthermore, the practical application of existing prediction models is often hindered by their low accessibility, as they require users to input multiple complex parameters beyond the peptide sequence. To address these limitations, we developed a deep-learning-based framework that predicts Class I T-cell epitopes and their associated HLA Class I allele gr",
+      "journal": "Journal of microbiology and biotechnology",
+      "doi": "10.4014/jmb.2608.08030",
+      "pmid": "43225023",
+      "first_author": "Yu MS",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4014%2Fjmb.2608.08030",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4014%2Fjmb.2608.08030"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225023/"
+        }
+      ],
+      "summary": "The authors developed a deep-learning framework that predicts Class I T-cell epitopes and their associated HLA Class I allele groups directly from peptide sequence alone, using multi-label classification with a fine-tuned protein language model. This addresses limitations of existing models that require users to supply multiple complex parameters beyond the peptide sequence, aiming to improve accessibility for vaccine development applications.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "deep-learning",
+        "protein-structure"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "prediction model"
+    },
+    {
+      "id": "f5a77c8385d0",
+      "title": "Serum autoantibody signatures in acute neuralgic amyotrophy: a prospective biomarker discovery study.",
+      "abstract": "Neuralgic amyotrophy (NA, Parsonage-Turner syndrome) is an immune-mediated peripheral neuropathy for which no validated laboratory biomarkers currently exist. Early diagnosis remains challenging because diagnosis relies largely on clinical presentation. This exploratory study aimed to identify candidate autoantibody signatures associated with acute NA that may support future development of biomarker-based diagnostic approaches.",
+      "journal": "Journal of neuroimmunology",
+      "doi": "10.1016/j.jneuroim.2026.579162",
+      "pmid": "43205099",
+      "first_author": "Holle JF",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jneuroim.2026.579162",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jneuroim.2026.579162"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205099/"
+        }
+      ],
+      "summary": "This exploratory prospective study aimed to identify serum autoantibody signatures associated with acute neuralgic amyotrophy (Parsonage-Turner syndrome), an immune-mediated peripheral neuropathy lacking validated laboratory biomarkers. The work is framed as candidate biomarker discovery to support future diagnostic approaches, though no specific findings are reported in the abstract.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "clinical",
+        "biomarker-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a2b491bd2743",
+      "title": "Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome.",
+      "abstract": "The spread of antimicrobial resistance is commonly associated with the dissemination of antibiotic resistance genes (ARGs) via horizontal gene transfer. However, whether resistance is organized, mobilized and selected as higher-order genetic units in phage-mediated contexts remains unclear. We developed ARG-DPLM, a dual protein language model framework enabling sensitive identification of divergent ARGs. Applying this framework to 1722 human gut metagenomic samples spanning the Human Development Index (HDI) gradient, we constructed a global atlas of phage-associated resistance determinants. Ou",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-80484-x",
+      "pmid": "43223973",
+      "first_author": "He L",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-80484-x",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-80484-x"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223973/"
+        }
+      ],
+      "summary": "The authors developed ARG-DPLM, a dual protein language model framework for sensitive detection of divergent antibiotic resistance genes, and applied it to 1,722 human gut metagenomes across an HDI gradient to build a global atlas of phage-associated resistance determinants. The work addresses whether resistance genes are organized, mobilized, and selected as higher-order genetic units in phage-mediated contexts in the gut microbiome.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9ec0a52bbc3a",
+      "title": "SOORENA: Self-lOOp containing or autoREgulatory Nodes in biological network Analysis.",
+      "abstract": "Autoregulatory mechanisms, in which proteins regulate their own activity or expression, are fundamental to dynamic biological networks but remain difficult to systematically identify from the literature. We present SOORENA ( https://soorena.it.helsinki.fi/soorena/ ), a searchable database supported by a two-stage transformer-based literature-mining pipeline for detecting and classifying protein autoregulation in PubMed abstracts. The models were developed using 1332 experimentally validated abstracts. On held-out test sets, Stage 1 achieved 96.0% accuracy and 97.8% precision, while Stage 2 ach",
+      "journal": "NPJ systems biology and applications",
+      "doi": "10.1038/s41540-026-00862-5",
+      "pmid": "43193530",
+      "first_author": "Arar H",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41540-026-00862-5",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41540-026-00862-5"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193530/"
+        }
+      ],
+      "summary": "SOORENA is a searchable database built on a two-stage transformer-based literature-mining pipeline that detects and classifies protein autoregulation (proteins regulating their own activity or expression) in PubMed abstracts. The models were trained on 1,332 experimentally validated abstracts and achieved 96.0% accuracy and 97.8% precision in Stage 1 on held-out test sets. This provides a systematic resource for identifying autoregulatory mechanisms that are otherwise difficult to extract from the literature.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "machine-learning",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a3f509076f14",
+      "title": "Protocol for constructing a large language model benchmark from human aging omics and clinical data.",
+      "abstract": "Benchmarks for large language models in biology are usually built from text, so answers can be recalled rather than derived. Here, we present a protocol for constructing LongevityBench, an evaluation suite built directly from clinical, DNA methylation, transcriptomic, proteomic, and genetic data. We describe steps for curating source datasets, partitioning them on biologically appropriate units, defining tasks with source-derived labels, rendering standardized prompts, and auditing the assembled benchmark for leakage. For complete details on the use and execution of this protocol, please refer",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105061",
+      "pmid": "43179517",
+      "first_author": "Alnajdawi A",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105061",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105061"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179517/"
+        }
+      ],
+      "summary": "This protocol describes how to build LongevityBench, an evaluation suite for large language models constructed directly from human aging-related clinical, DNA methylation, transcriptomic, proteomic, and genetic data rather than from text. It outlines steps for curating source datasets, partitioning them on biologically appropriate units, defining tasks with source-derived labels, rendering standardized prompts, and auditing the benchmark for data leakage. The goal is to prevent models from recalling answers and instead require them to derive answers from the provided data.",
+      "significance": "Medium",
+      "tags": [
+        "LLM",
+        "aging",
+        "methodology",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "c8b731f3aca3",
+      "title": "An Audit of the Standard Antioxidant-Peptide Benchmark: Amino-Acid Composition Matches Nine Published Models.",
+      "abstract": "Machine-learning tools are used to rank antioxidant peptides before laboratory testing, and newer deep-learning models report higher accuracy than older ones on a shared benchmark built from AnOxPePred. This study asked what those accuracies measure. Logistic regression on 20 amino-acid frequencies and peptide length was compared with nine published models under the published folds, label, and protocol, and five comparator architectures were retrained from scratch on the same folds. The 21-feature model exceeded the published area under the receiver operating characteristic curve (AUC) in all ",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050110",
+      "pmid": "43238236",
+      "first_author": "Gül F",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050110",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050110"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238236/"
+        }
+      ],
+      "summary": "This audit shows that a simple logistic regression model using only amino-acid composition (20 frequencies plus peptide length) matched or exceeded the reported performance of nine published machine-learning models on the standard AnOxPePred antioxidant-peptide benchmark. The authors also retrained five comparator architectures from scratch on the same folds. The results suggest that reported accuracy gains on this benchmark may largely reflect compositional signal rather than genuine model sophistication.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "methodology",
+        "proteomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "75f35f70ac20",
+      "title": "Unsupervised random forests for interpretable representation analysis of protein conformational landscapes.",
+      "abstract": "Understanding biomolecular function from molecular simulations requires extracting low-dimensional, interpretable representations from high-dimensional trajectories. While recent machine learning techniques have improved representation learning, they often rely on supervision, extensive hyperparameter tuning, or yield opaque latent embeddings. Here, we introduce unsupervised random forest (URF), a self-supervised adaptation of random forests for interpretable and scalable feature selection from unlabeled simulation data. URF assigns feature importances based on internal structure without requi",
+      "journal": "Patterns (New York, N.Y.)",
+      "doi": "10.1016/j.patter.2026.101659",
+      "pmid": "43236763",
+      "first_author": "Sahil M",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.patter.2026.101659",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.patter.2026.101659"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236763/"
+        }
+      ],
+      "summary": "The authors introduce unsupervised random forests (URF), a self-supervised adaptation of random forests that selects interpretable features from unlabeled molecular simulation trajectories without supervision or extensive hyperparameter tuning. URF assigns feature importances based on the internal structure of the data, offering a scalable alternative to opaque latent-embedding methods for analyzing protein conformational landscapes.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "protein-structure",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "2d591c53069e",
+      "title": "Foundation Models and Multimodal AI for Live-Cell Imaging: From Cell Tracking to Biological Interpretation.",
+      "abstract": "Cellular migration, division, and differentiation are inherently dynamic and play critical roles in disease progression, therapeutic response, and tissue repair. Live-cell imaging can resolve these processes by tracking individual cells and relating their trajectories to changes in morphology and function. Biological interpretation depends on more than accurate masks: cell identity, changing state and experimental context must remain linked throughout the analysis. Existing reviews address computational imaging, cell dynamics and multimodal artificial intelligence (AI), but a synthesis centred",
+      "journal": "Journal of imaging",
+      "doi": "10.3390/jimaging12120637",
+      "pmid": "43238320",
+      "first_author": "Chen Z",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjimaging12120637",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjimaging12120637"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238320/"
+        }
+      ],
+      "summary": "This review synthesizes how foundation models and multimodal AI are being applied to live-cell imaging, spanning tasks from cell tracking and segmentation to linking trajectories with morphology, cell identity, and experimental context. It argues that biological interpretation requires more than accurate segmentation masks, since cell state and context must stay connected throughout analysis. The paper positions itself as a synthesis centered on this integration gap, complementing existing reviews on computational imaging, cell dynamics, and multimodal AI.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "deep-learning",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "0bd0f0d03b71",
+      "title": "Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis.",
+      "abstract": "Protein co-abundance clusters preserved across tissues can nominate shared disease mechanisms and therapeutic targets, particularly where proteins implicated in organ-confined diseases converge in other tissues. Yet cross-tissue proteomic studies have examined pre-selected tissue pairs, leaving most combinations, and non-obvious relationships among them, unexplored. Exhaustive comparison requires consistently assessing thousands of candidate clusters from hundreds of tissue-pair networks across heterogeneous evidence, a scale beyond manual curation. We present an LLM-agent framework for large-",
+      "journal": "ArXiv",
+      "doi": "",
+      "pmid": "43200885",
+      "first_author": "Wu D",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200885/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200885/"
+        }
+      ],
+      "summary": "The authors present an LLM-agent framework that automates the exhaustive comparison of protein co-abundance clusters across hundreds of tissue-pair networks, a scale of analysis beyond manual curation. This approach uncovers conserved cross-tissue protein co-abundance programs that were not accessible through single-dataset or pre-selected tissue-pair analyses, potentially nominating shared disease mechanisms and therapeutic targets.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "LLM",
+        "network-analysis"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "dc8a44baa265",
+      "title": "Heimdall: Disentangling tokenizer design in single-cell foundation models.",
+      "abstract": "Foundation models for single-cell RNA sequencing (scRNA-seq) are increasingly being used, yet their performance depends on how cells are tokenized. Single-cell data lack a canonical tokenization scheme, leaving choices in single-cell foundation models (scFMs) heuristic and difficult to evaluate. We introduce Heimdall, a unified framework for dissecting and redesigning scFM tokenizers. By decomposing tokenization into modules, Heimdall identifies components contributing to robust generalization and enables principled tokenizer design. Using a minimal transformer backbone, we find that tokenizer",
+      "journal": "Cell genomics",
+      "doi": "10.1016/j.xgen.2026.101458",
+      "pmid": "43172223",
+      "first_author": "Haber E",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xgen.2026.101458",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xgen.2026.101458"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43172223/"
+        }
+      ],
+      "summary": "Heimdall is a unified framework for dissecting and redesigning tokenizers used in single-cell foundation models, decomposing tokenization into modular components to identify which design choices drive robust generalization. Using a minimal transformer backbone, the authors show that tokenizer design choices can be evaluated in a principled way rather than heuristically.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a0948fb889df",
+      "title": "Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.",
+      "abstract": "tRNA-derived small RNAs (tsRNAs) play critical regulatory roles in complex human diseases, yet accurate prediction of tsRNA-disease associations is challenging, as it demands joint modeling of tsRNA sequence semantics and heterogeneous association patterns in sparse networks while avoiding the uninformative easy negative collapse caused by conventional negative sampling.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag932",
+      "pmid": "43170639",
+      "first_author": "Lan W",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag932",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag932"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170639/"
+        }
+      ],
+      "summary": "This paper presents a computational method for predicting associations between tRNA-derived small RNAs (tsRNAs) and human diseases. The approach combines RNA-FM sequence embeddings with hard negative sampling to jointly model tsRNA sequence semantics and sparse association networks, addressing the problem of uninformative easy negatives in conventional sampling. The abstract does not report specific performance results or validation outcomes.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "transcriptomics",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7ec679a4315",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model.",
+      "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The ",
+      "journal": "ArXiv",
+      "doi": "",
+      "pmid": "43200908",
+      "first_author": "Zhang J",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200908/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200908/"
+        }
+      ],
+      "summary": "RiboLoop is a family of RNA foundation models that repeatedly apply shared Transformer layers, increasing computational depth without adding parameters and making representations traceable across loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "deep-learning",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "4a4a1d09ac10",
+      "title": "Genome-Coordinate Pretraining Captures Sample-Conditioned Variation Across Pan-Cancer Multi-Omics.",
+      "abstract": "Genomic multi-omic data are heterogeneous in molecular identity, genomic support and numerical form, making it difficult to represent measurements within a common encoding framework. Here we introduce genome-coordinate encoding (GCE), which uses genomic position and interval extent as a shared reference for genome-anchored molecular measurements, and integrate it into a recurrent Transformer for multi-omic pretraining. We applied GCE-Transformer to 23,091 samples from The Cancer Genome Atlas (TCGA), keeping the breast invasive carcinoma project (TCGA-BRCA) entirely out of pretraining and model",
+      "journal": "Biology",
+      "doi": "10.3390/biology15232272",
+      "pmid": "43177459",
+      "first_author": "Fang Q",
+      "pub_date": "2026-12-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiology15232272",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiology15232272"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177459/"
+        }
+      ],
+      "summary": "The authors introduce genome-coordinate encoding (GCE), a framework that uses genomic position and interval extent as a shared reference to place heterogeneous genome-anchored molecular measurements into a common encoding, integrated into a recurrent Transformer for multi-omic pretraining. They applied GCE-Transformer to 23,091 TCGA samples while holding out the breast invasive carcinoma project (TCGA-BRCA) entirely from pretraining. The approach is presented as capturing sample-conditioned variation across pan-cancer multi-omics.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "multi-omics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0b123d1a6801",
+      "title": "Decoding acrolein-driven prostate cancer pathogenesis: REXO2 identification through single-cell multi-omics and computational modeling.",
+      "abstract": "Acrolein, a highly reactive α,β-unsaturated aldehyde abundant in tobacco smoke and polluted air, is an established environmental carcinogen linked to prostate cancer (PCa). How it promotes PCa at the molecular level, however, remains poorly understood.",
+      "journal": "Annals of medicine",
+      "doi": "10.1080/07853890.2026.2776842",
+      "pmid": "43237576",
+      "first_author": "Zhou H",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F07853890.2026.2776842",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F07853890.2026.2776842"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237576/"
+        }
+      ],
+      "summary": "This study investigates the molecular mechanisms by which acrolein, an environmental carcinogen found in tobacco smoke and polluted air, promotes prostate cancer. Using single-cell multi-omics and computational modeling, the authors identify REXO2 as a key gene involved in acrolein-driven prostate cancer pathogenesis.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "6e9c97cd60f5",
+      "title": "Integrated multi-omics and machine learning analyses to improve and explore molecular subtypes and immune profiles of primary hepatocellular carcinoma.",
+      "abstract": "Hepatocellular carcinoma (HCC) is a highly heterogeneous malignancy with poor prognosis and limited treatment options. A comprehensive understanding of its molecular subtypes and immune context is urgently needed to guide precision therapy.",
+      "journal": "Discover oncology",
+      "doi": "10.1007/s12672-026-05955-5",
+      "pmid": "43229873",
+      "first_author": "Yuan K",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1007%2Fs12672-026-05955-5",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1007%2Fs12672-026-05955-5"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229873/"
+        }
+      ],
+      "summary": "The abstract introduces a study that integrates multi-omics data with machine learning to characterize molecular subtypes and immune profiles of primary hepatocellular carcinoma. The stated goal is to improve understanding of HCC heterogeneity to guide precision therapy, but no specific findings or results are reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "machine-learning",
+        "multi-omics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "93500d0a2a98",
+      "title": "Comparative analysis of predicted type III effector repertoires in environmental Pseudomonas identifies new candidate effectors.",
+      "abstract": "The type III secretion system (T3SS) enables bacterial communication with eukaryotic hosts through effector translocation. While effector repertoires are well characterized in pathogens such as Pseudomonas syringae, their diversity and function in a broader environmental context remain largely unexplored. In this study, we investigated the diversity of type III effector proteins (T3SEs) in environmental Pseudomonas strains and compared them with effectors of pathogenic P. syringae. Using a customized bioinformatics pipeline based on the machine-learning tool Effectidor, we analysed a dataset o",
+      "journal": "Microbial genomics",
+      "doi": "10.1099/mgen.0.001935",
+      "pmid": "43222302",
+      "first_author": "Nedeljković M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fmgen.0.001935",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fmgen.0.001935"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222302/"
+        }
+      ],
+      "summary": "This study used a customized bioinformatics pipeline built on the machine-learning tool Effectidor to predict type III secreted effector repertoires in environmental Pseudomonas strains and compare them with known effectors from pathogenic Pseudomonas syringae. The analysis identified new candidate effectors, expanding understanding of effector diversity beyond well-characterized pathogens.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "machine-learning",
+        "genomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "f3365cfec86a",
+      "title": "Development and validation of a four-gene prognostic signature derived from interleukin signaling-related genes in hepatitis B virus-associated hepatocellular carcinoma.",
+      "abstract": "This study aimed to develop and validate a prognostic signature derived from interleukin signaling-related genes (IRGs) and to characterize its associated molecular and immune features in hepatitis B virus-associated hepatocellular carcinoma (HBV-HCC). Using data from public databases, differentially expressed genes (DEGs) were intersected with IRGs to identify candidates. Prognostic genes were selected via univariate Cox regression and machine learning to construct a risk model. The model was validated, and two risk groups were analyzed for pathway enrichment, immune infiltration, and somatic",
+      "journal": "Journal of applied biomedicine",
+      "doi": "10.32725/jab.2026.014",
+      "pmid": "43219085",
+      "first_author": "Fang P",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.32725%2Fjab.2026.014",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.32725%2Fjab.2026.014"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219085/"
+        }
+      ],
+      "summary": "This study built a four-gene prognostic risk signature from interleukin signaling-related genes to predict outcomes in hepatitis B virus-associated hepatocellular carcinoma (HBV-HCC). Using public data, the authors identified candidate genes, selected prognostic ones via Cox regression and machine learning, and validated the model while comparing high- and low-risk groups for pathway enrichment, immune infiltration, and somatic features. The signature stratifies patients into risk groups with distinct molecular and immune characteristics.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "a418f09adcde",
+      "title": "DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction.",
+      "abstract": "Proteolysis-targeting chimeras (PROTACs) induce targeted protein degradation by bridging a protein of interest (POI) and an E3 ubiquitin ligase. Accurate degradation prediction remains challenging due to the dependence of PROTACs on cooperative ternary-complex formation, where linker conformational flexibility and protein contextual semantics are often insufficiently captured by existing static or single-scale computational representations.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag879",
+      "pmid": "43205910",
+      "first_author": "Liu Z",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag879",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag879"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43205910/"
+        }
+      ],
+      "summary": "The paper introduces DCAP-PROTAC, a computational framework for predicting whether a PROTAC molecule will successfully induce degradation of a target protein. It addresses a key limitation of existing methods by modeling the conformational flexibility of the PROTAC linker and capturing protein context at multiple resolutions, rather than relying on static, single-scale representations. The approach is motivated by the fact that PROTAC activity depends on cooperative formation of a ternary complex between the target protein, the PROTAC, and an E3 ligase.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "protein-structure",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "eedd273b41e8",
+      "title": "Data-Centric Evaluation of Protein Function Prediction Pipelines.",
+      "abstract": "Performance estimates in protein function prediction depend not only on model choice but also on upstream decisions that define the learning problem. Using antioxidant protein classification as a controlled case study, we evaluated how dataset harmonisation, protein representation, redundancy control, and partitioning strategy affect protein machine learning pipelines. We integrated 18,804 records from 12 publicly available dataset entries into a curated consensus dataset of 4193 protein sequences. One-hot encoding and six pretrained protein language model representations were evaluated as mod",
+      "journal": "International journal of molecular sciences",
+      "doi": "10.3390/ijms272310840",
+      "pmid": "43176280",
+      "first_author": "Soto-García N",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fijms272310840",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fijms272310840"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176280/"
+        }
+      ],
+      "summary": "This study examines how upstream data decisions—dataset harmonisation, protein representation, redundancy control, and partitioning strategy—affect performance estimates in protein function prediction pipelines, using antioxidant protein classification as a case study. The authors integrated 18,804 records from 12 public dataset entries into a curated consensus dataset of 4,193 protein sequences and compared one-hot encoding against six pretrained protein language model representations. The work highlights that performance estimates depend heavily on these data-centric choices, not just model selection.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "542a427087bd",
+      "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design.",
+      "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a r",
+      "journal": "ArXiv",
+      "doi": "",
+      "pmid": "43229819",
+      "first_author": "Zhu L",
+      "pub_date": "2026-11-28",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229819/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229819/"
+        }
+      ],
+      "summary": "PACK* introduces a probably approximately correct (PAC) method for estimating partition functions used in ensemble-based protein design, where exact computation is intractable due to exponentially growing residue conformation assignment spaces and costly constrained local minimization. The approach aims to make partition function estimation for bound complexes, receptors, and ligands computationally feasible while retaining quantitative accuracy.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "algorithm"
+    },
+    {
+      "id": "2abdb5055f48",
+      "title": "Leveraging Architectural Diversity for DNA Sequence Classification.",
+      "abstract": "High-throughput sequencing technologies generate vast amounts of raw DNA data, whose accurate functional annotation and classification without manual feature extraction remain central challenges in computational genomics. While deep learning methods have shown remarkable success in specialized tasks, such as viral genome detection in metagenomic samples, a systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks is still lacking. In this study, we benchmark four architecture families: multi-branch CNN ensembles, self-attention models, a novel ",
+      "journal": "Sensors (Basel, Switzerland)",
+      "doi": "10.3390/s26237480",
+      "pmid": "43177066",
+      "first_author": "Simion R",
+      "pub_date": "2026-11-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fs26237480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fs26237480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177066/"
+        }
+      ],
+      "summary": "This study benchmarks four deep learning architecture families—multi-branch CNN ensembles, self-attention models, and a novel architecture—for classifying DNA sequences without manual feature extraction. It addresses the lack of systematic evaluation of how diverse architectural paradigms generalize across genomic classification tasks, motivated by the scale of high-throughput sequencing data.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "deep-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "b466239b1149",
+      "title": "Diagnostic value and research progress of metagenomic sequencing combined with artificial intelligence in fever of unknown origin.",
+      "abstract": "Fever of unknown origin (FUO) remains a major clinical challenge worldwide due to its complex etiology and limited performance of conventional pathogen detection methods. Metagenomic next-generation sequencing (mNGS) has emerged as a powerful unbiased tool for identifying rare, fastidious and mixed pathogens associated with FUO. Nevertheless, massive sequencing data, high background noise and difficult result interpretation restrict its large-scale clinical application. Artificial intelligence (AI) provides new solutions to optimize the whole workflow of mNGS and improve diagnostic efficiency.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1911623",
+      "pmid": "43236518",
+      "first_author": "Wang M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1911623",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1911623"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236518/"
+        }
+      ],
+      "summary": "This review examines how combining metagenomic next-generation sequencing (mNGS) with artificial intelligence can improve diagnosis of fever of unknown origin (FUO), a condition whose complex etiology and limitations of conventional pathogen detection make it clinically challenging. The authors note that mNGS is a powerful unbiased tool for detecting rare, fastidious, and mixed pathogens, but its clinical use is constrained by massive data volumes, high background noise, and difficult interpretation. AI is presented as a way to optimize the mNGS workflow and improve diagnostic efficiency.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6bfc374973b6",
+      "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment.",
+      "abstract": "Fertility-preserving treatment of endometrial cancer requires suppression of malignant cells while retaining an endometrium capable of responding to hormones. Why apparently similar tumours differ in progestin response, and why histological remission does not ensure reproductive recovery, remain unresolved regulatory questions. This critical narrative review examines artificial intelligence (AI) and related computational methods in literature published from 2020 through 22 November 2026 on reconstructing and experimentally testing gene regulatory networks relevant to these outcomes. We disting",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.2045684",
+      "pmid": "43230323",
+      "first_author": "Liang K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.2045684",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.2045684"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230323/"
+        }
+      ],
+      "summary": "This narrative review examines how AI and related computational methods have been used to reconstruct and experimentally test gene regulatory networks relevant to progestin response and reproductive recovery in fertility-preserving treatment of endometrial cancer. It highlights unresolved regulatory questions, including why similar tumours differ in progestin response and why histological remission does not guarantee reproductive recovery.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "machine-learning",
+        "cancer",
+        "network-analysis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "317bae6f5a6e",
+      "title": "Mitochondrial Biogenesis-Associated Molecular Signatures Reveal Metabolic and Immune Alterations in IgA Nephropathy.",
+      "abstract": "IgA nephropathy (IgAN), the predominant primary immune-mediated glomerulopathy, is an important contributor to progressive chronic kidney disease. Mitochondrial injury has been linked to renal damage, yet the molecular program associated with mitochondrial biogenesis (MB) in IgAN has not been fully delineated.",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S646591",
+      "pmid": "43230156",
+      "first_author": "Duan Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S646591",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S646591"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230156/"
+        }
+      ],
+      "summary": "This study investigates molecular signatures associated with mitochondrial biogenesis in IgA nephropathy, the most common primary immune-mediated kidney disease. The authors aim to delineate how mitochondrial biogenesis-related programs relate to metabolic and immune alterations in IgAN, addressing a gap in understanding mitochondrial injury in renal damage.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2cf8b4121a64",
+      "title": "Development and validation of an interpretable machine learning model for predicting the need for repeat fiberoptic bronchoscopy in children with severe Mycoplasma pneumoniae pneumonia.",
+      "abstract": "To develop and validate an interpretable machine learning model for predicting the need for repeat Fiberoptic bronchoscopy (FB) in children with severe Mycoplasma pneumoniae pneumonia (SMPP).",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1949455",
+      "pmid": "43229990",
+      "first_author": "Wu Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1949455",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1949455"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229990/"
+        }
+      ],
+      "summary": "This study develops and validates an interpretable machine learning model to predict whether children with severe Mycoplasma pneumoniae pneumonia will require a repeat fiberoptic bronchoscopy. The model aims to support clinical decision-making by identifying patients likely to need a second procedure, though the abstract provides no reported performance metrics or specific predictors.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "5784ae5d2a45",
+      "title": "Machine learning-assisted identification of single-nucleotide polymorphisms for source attribution of Salmonella enterica in the United States.",
+      "abstract": "Single-nucleotide polymorphism (SNP) panels are widely proposed for source attribution of Salmonella enterica isolates, but most evaluations use random cross-validation, which does not account for population structure. We tested whether source-associated genomic signatures represent transferable source-niche adaptation or merely reflect phylogenetic lineage. To address this question, we first characterized the population structure of three serotypes through pan-genome, pairwise SNP-distance, and whole-cohort phylogenetic analyses of genome-wide SNPs identified with a reference-free method (kSN",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1957480",
+      "pmid": "43225158",
+      "first_author": "Zhang W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1957480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1957480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225158/"
+        }
+      ],
+      "summary": "This study evaluates whether SNP panels used for Salmonella source attribution capture genuine source-niche adaptation or merely reflect phylogenetic lineage, using pan-genome, pairwise SNP-distance, and whole-cohort phylogenetic analyses of genome-wide SNPs identified with a reference-free method across three serotypes. The authors highlight that random cross-validation fails to account for population structure and apply machine learning to identify SNPs for source attribution in the United States.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "machine-learning",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "c7aff933bb63",
+      "title": "Flavoromics-based investigation of deodorization strategies for Thamnaconus septentrionalis surimi: Insights from SAFE-GC-O-MS, E-nose, and EEG.",
+      "abstract": "Thamnaconus septentrionalis surimi suffers from intense fishy off-odor that limits consumer acceptance. Five deodorization strategies-untreated control (CK), Lactiplantibacillus plantarum fermentation (LP), citric acid-NaCl chemical treatment (CD), ultrasound-ozone physical treatment (PD), and yeast fermentation-were systematically compared using sensory QDA, electronic nose/tongue, SAFE-GC-O-MS, OPLS-DA, machine learning, and EEG-based neural perception. LP achieved a 74.0% reduction in fishy odor intensity (p < 0.05) while preserving desirable textural and nutritional properties. Among 115 v",
+      "journal": "Current research in food science",
+      "doi": "10.1016/j.crfs.2026.101641",
+      "pmid": "43219600",
+      "first_author": "Fang Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.crfs.2026.101641",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.crfs.2026.101641"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219600/"
+        }
+      ],
+      "summary": "This study compared five deodorization strategies for Thamnaconus septentrionalis surimi, finding that Lactiplantibacillus plantarum fermentation (LP) reduced fishy odor intensity by 74.0% while preserving desirable texture and nutritional properties. The work integrated sensory evaluation, electronic nose/tongue, SAFE-GC-O-MS, OPLS-DA, machine learning, and EEG-based neural perception to systematically assess odor profiles.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    },
+    {
+      "id": "3969b928a035",
+      "title": "AbRaCD: fast sampling-based prediction of antibody complementarity-determining region loops.",
+      "abstract": "Accurate modeling of antibody complementarity-determining region (CDR) loops remains challenging due to their high sequence diversity and conformational flexibility, particularly for the third heavy-chain loop (H3), which encodes much of antigen-binding specificity. Limited coevolutionary signal and high structural variability often reduce the reliability of deep learning-based predictions.",
+      "journal": "Bioinformatics advances",
+      "doi": "10.1093/bioadv/vbag361",
+      "pmid": "43217061",
+      "first_author": "Martín-Hernández I",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioadv%2Fvbag361",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioadv%2Fvbag361"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217061/"
+        }
+      ],
+      "summary": "AbRaCD is a fast, sampling-based method for predicting antibody complementarity-determining region (CDR) loop structures, targeting the especially challenging heavy-chain H3 loop. The authors motivate the approach by noting that high sequence diversity, conformational flexibility, and limited coevolutionary signal reduce the reliability of deep learning-based CDR predictions.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "deep learning"
+    },
+    {
+      "id": "f2bf327705b4",
+      "title": "MANUL: A Multi-Omics Deep Learning Model for Molecular Staging and Survival Prediction in Bladder Cancer.",
+      "abstract": "Muscle-invasive bladder cancer (MIBC) is characterized by poor prognosis and heterogeneous outcomes. Effective computational integration of multi-omics data for prognostic prediction remains challenging. Patients electing bladder-sparing therapy lack pathological staging from radical cystectomy, creating a clinical gap that molecular surrogates may address.",
+      "journal": "Cancer informatics",
+      "doi": "10.1177/11769351261517569",
+      "pmid": "43208010",
+      "first_author": "Chang PM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F11769351261517569",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F11769351261517569"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43208010/"
+        }
+      ],
+      "summary": "The authors present MANUL, a multi-omics deep learning model designed to integrate molecular data for staging and survival prediction in muscle-invasive bladder cancer. The work targets a clinical gap where patients choosing bladder-sparing therapy lack pathological staging from radical cystectomy, which molecular surrogates could potentially fill. The abstract describes the motivation and intended application but does not report specific performance results.",
+      "significance": "Low",
+      "tags": [
+        "deep-learning",
+        "multi-omics",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "42986b17753c",
+      "title": "DeepCDS: Ab Initio Coding Sequence Prediction in Prokaryotic Metagenomic Short Reads.",
+      "abstract": "Accurate coding sequence prediction in short prokaryotic metagenomic sequences, such as Illumina reads, remains challenging due to sequence fragmentation, unknown sequence origins, and sequencing errors. Here, we introduce DeepCDS, a deep learning-based ab initio coding sequence predictor trained on short prokaryotic sequences with and without simulated Illumina-like sequencing errors. DeepCDS integrates embeddings from the protein language model ESM-2 with nucleotide-level information to predict complete and partial coding sequences. Benchmarking on 215 phylogenetically diverse prokaryotic or",
+      "journal": "Computational and structural biotechnology journal",
+      "doi": "10.34133/csbj.0294",
+      "pmid": "43207910",
+      "first_author": "Nielsen LS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fcsbj.0294",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fcsbj.0294"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207910/"
+        }
+      ],
+      "summary": "DeepCDS is a deep learning tool for ab initio coding sequence prediction directly from short prokaryotic metagenomic reads, addressing challenges like fragmentation, unknown origins, and sequencing errors. It combines protein language model (ESM-2) embeddings with nucleotide-level information to identify complete and partial coding sequences. Benchmarking was performed on 215 phylogenetically diverse prokaryotic organisms.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "deep-learning",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "940c8f859659",
+      "title": "AI-based calorie and macronutrient estimation for Lebanese dishes using single-view images.",
+      "abstract": "Accurate dietary assessment is essential for understanding nutrition-related health risks, yet existing methods remain costly, intrusive, and difficult to scale. This work investigates whether deep learning applied to food images can support automated estimation of calories and macronutrients for Lebanese cuisine, with a specific focus on single-view food recognition and portion size estimation. A culturally specific taxonomy of 174 Lebanese and regionally relevant food items is constructed and supported by 7,062 cleaned real images collected from public datasets and web sources, augmented wit",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364138",
+      "pmid": "43204607",
+      "first_author": "Hariri S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364138",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364138"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204607/"
+        }
+      ],
+      "summary": "This study builds a culturally specific dataset of 174 Lebanese and regional food items with 7,062 cleaned real images, and investigates whether deep learning on single-view food photos can automate estimation of calories and macronutrients. The work focuses on food recognition and portion size estimation as the basis for scalable dietary assessment.",
+      "significance": "Low",
+      "tags": [
+        "deep-learning",
+        "machine-learning",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "f6d80d49bd36",
+      "title": "Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.",
+      "abstract": "Predicting protein function from sequence is a central problem in computational biology. Although deep learning has advanced predictive accuracy, most models remain difficult to interpret, offering little insight into which residues drive a given functional prediction. We present a framework that jointly addresses performance and interpretability. First, protein sequences are encoded with embeddings from the ESM-2 protein language model and processed by a hybrid convolutional neural network (CNN) and multilayer perceptron (MLP) architecture with residual connections and gated units, predicting",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364263",
+      "pmid": "43204566",
+      "first_author": "Esfandabadi VM",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364263",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364263"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204566/"
+        }
+      ],
+      "summary": "The authors present a framework for protein function prediction that combines ESM-2 protein language model embeddings with a hybrid CNN-MLP architecture featuring residual connections and gated units. The work emphasizes interpretability by using gradient-based saliency mapping to identify which residues drive functional predictions, addressing the common limitation of deep learning models being opaque. The abstract is truncated, so specific performance results are not reported.",
+      "significance": "Medium",
+      "tags": [
+        "protein-structure",
+        "machine-learning",
+        "deep-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "5ec1019658c7",
+      "title": "PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification.",
+      "abstract": "Motivation: Sequence-based prediction can support the annotation of bioactive peptides (BPs) and protein posttranslational modification (PTM) sites, but evaluation can be affected by duplicate examples, small test sets, and class imbalance. Results: We present PDeepPP, a sequence-based framework trained as a separate model for each task that combines frozen ESM-2 representations with parallel Transformer and convolutional branches and scores peptide sequences for bioactivity and candidate residues of protein sequences for modification. The benchmark comprised 20 BP and 13 PTM tasks, evaluated ",
+      "journal": "Computational and structural biotechnology journal",
+      "doi": "10.34133/csbj.0302",
+      "pmid": "43229857",
+      "first_author": "Zhai J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fcsbj.0302",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fcsbj.0302"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43229857/"
+        }
+      ],
+      "summary": "PDeepPP is a sequence-based framework that combines frozen ESM-2 protein language model representations with parallel Transformer and convolutional branches to predict bioactive peptides and posttranslational modification sites. The authors benchmarked it across 20 bioactivity and 13 PTM tasks, training a separate model per task and addressing common evaluation pitfalls such as duplicate examples, small test sets, and class imbalance.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "08c503e9cf29",
+      "title": "Multi-view feature learning and anatomical structure enhancement for fine-grained squirrel skull classification (Sciuridae, Callosciurus).",
+      "abstract": "Fine-grained recognition of biological morphology remains constrained by subtle structural variation, limited anatomical information from single-view imaging and inefficient integration of heterogeneous visual evidence. This study developed a multi-view deep-learning framework for squirrel skull classification. Multi-view images are utilised as inputs to construct a deep-learning framework that converts multi-source perceptual information into highly discriminative feature representations. The architecture integrates multi-view collaborative feature extraction, cross-view dynamic fusion and fi",
+      "journal": "Biodiversity data journal",
+      "doi": "10.3897/BDJ.14.e208580",
+      "pmid": "43225415",
+      "first_author": "Yang H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3897%2FBDJ.14.e208580",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3897%2FBDJ.14.e208580"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225415/"
+        }
+      ],
+      "summary": "This study presents a multi-view deep-learning framework for fine-grained classification of squirrel skulls (Sciuridae, Callosciurus) that combines collaborative multi-view feature extraction with cross-view dynamic fusion to better capture subtle anatomical variation. The approach addresses limitations of single-view imaging and inefficient integration of heterogeneous visual evidence in biological morphology recognition.",
+      "significance": "Low",
+      "tags": [
+        "deep-learning",
+        "machine-learning",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "96dc6f89dd21",
+      "title": "Integrating protein language models and homology-based methods for functional annotation in non-model forest trees: a case study in Castanea sativa Mill.",
+      "abstract": "Functional annotation of protein sequences is a fundamental step in genome biology; however, homology-based methods leave a substantial fraction of non-model species proteomes uncharacterized. In this study, we present a systematic comparison of FANTASIA v1.0, a protein language model-based annotation tool, and two homology-based approaches, Blast2GO and AHRD, applied to the complete haplotype 1 proteome of Castanea sativa. FANTASIA annotated 99.99% of the 57,653 proteins, compared with 67.3% for Blast2GO, and employed a substantially broader functional vocabulary (10,118 vs. 4,445 unique GO t",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1993406",
+      "pmid": "43214438",
+      "first_author": "Postigo-Luque R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1993406",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1993406"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43214438/"
+        }
+      ],
+      "summary": "This study compares FANTASIA v1.0, a protein language model-based annotation tool, against two homology-based methods (Blast2GO and AHRD) on the complete haplotype 1 proteome of the non-model forest tree Castanea sativa. FANTASIA annotated 99.99% of the 57,653 proteins versus 67.3% for Blast2GO and produced a much broader functional vocabulary (10,118 vs. 4,445 unique GO terms). The work demonstrates that protein language models can substantially reduce the uncharacterized fraction of non-model species proteomes.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "machine-learning",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b17268329044",
+      "title": "Multi-omics prioritization of low-annotation Arabidopsis stress-associated proteins.",
+      "abstract": "Many plant proteins remain sparsely annotated, limiting the use of multi-omics measurements to generate testable hypotheses for stress biology. We asked whether complementary molecular and interaction evidence could prioritize low-annotation proteins associated with transcriptional responses to salt, mannitol, and heat.",
+      "journal": "Frontiers in plant science",
+      "doi": "10.3389/fpls.2026.1996886",
+      "pmid": "43201335",
+      "first_author": "Hu X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpls.2026.1996886",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpls.2026.1996886"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201335/"
+        }
+      ],
+      "summary": "This study asks whether combining complementary molecular and interaction evidence from multi-omics data can prioritize sparsely annotated Arabidopsis proteins linked to transcriptional responses under salt, mannitol, and heat stress. The work aims to generate testable hypotheses for stress biology despite limited functional annotation of many plant proteins.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "multi-omics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3953ac09c32a",
+      "title": "Potential of Underutilised Plant-Based Protein and Nutrient Sources as Alternative to Conventional Fishmeal for Sustainable Tropical Aquaculture: A Critical Review.",
+      "abstract": "Aquaculture faces growing challenges associated with cost, availability and long-term sustainability of conventional feed ingredients, particularly fishmeal (FM) and soybean meal (SBM). Consequently, interest has increased in underutilised plant-based proteins (PBPs) and nutrient sources as potential alternative feed resources for tropical aquaculture. While FM remains the primary source of protein due to its high digestibility, balanced amino acid (AA) profile and palatability, reliance on finite marine resources and fluctuating market conditions has intensified the search for alternative fee",
+      "journal": "Aquaculture nutrition",
+      "doi": "10.1155/anu/5838149",
+      "pmid": "43195481",
+      "first_author": "Damusaru JH",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fanu%2F5838149",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fanu%2F5838149"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195481/"
+        }
+      ],
+      "summary": "This critical review examines underutilised plant-based proteins and nutrient sources as alternatives to fishmeal and soybean meal in tropical aquaculture feeds. It highlights that while fishmeal remains preferred for its digestibility, amino acid balance, and palatability, reliance on finite marine resources and market volatility drives the search for sustainable alternatives. The review assesses the potential of these underutilised plant resources to reduce feed costs and improve sustainability.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "plants",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "78be4fa7f44d",
+      "title": "Next-generation proteomic platforms for hepatocellular carcinoma: bridging technology and clinical application.",
+      "abstract": "HCC, the most common primary liver cancer, is a leading cause of cancer-related deaths worldwide. Hundreds of thousands of new cases are diagnosed each year, underscoring the urgent need for improved strategies in early detection, prognosis, and therapeutic intervention. This review aims to comprehensively evaluate next-generation proteomic platforms and ML-based analytical approaches used in understanding HCC biology and integrating findings into clinical practice. It covers MS-based DDA, DIA, targeted proteomics (SRM/MRM, PRM), single-cell proteomics, spatial proteomics, top-down proteomics,",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2026689",
+      "pmid": "43189761",
+      "first_author": "Delik A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2026689",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2026689"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189761/"
+        }
+      ],
+      "summary": "This review evaluates next-generation proteomic platforms—including MS-based DDA, DIA, targeted approaches (SRM/MRM, PRM), single-cell, spatial, and top-down proteomics—alongside machine-learning analytical methods for studying hepatocellular carcinoma biology. It aims to assess how these technologies can be integrated into clinical practice for improved early detection, prognosis, and therapeutic intervention in HCC.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2f3ef8821819",
+      "title": "​Integrating imaging, omics, and clinical data in oncology: a critical review of multimodal artificial intelligence fusion strategies and translational challenges.",
+      "abstract": "Multimodal artificial intelligence (AI) represents a paradigm shift in precision oncology, harnessing data modalities such as medical imaging, histopathology, radiomics, genomics, transcriptomics, multi-omics, and electronic health records (EHRs) to improve cancer diagnosis, prognosis, and personalized treatment selection.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.1996779",
+      "pmid": "43189753",
+      "first_author": "Baruri S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.1996779",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.1996779"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189753/"
+        }
+      ],
+      "summary": "This critical review examines strategies for fusing multimodal data—including medical imaging, histopathology, radiomics, genomics, transcriptomics, multi-omics, and electronic health records—with artificial intelligence to improve cancer diagnosis, prognosis, and personalized treatment selection in precision oncology. It also discusses translational challenges involved in integrating these diverse data types into clinical practice.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "electronic health record"
+    }
+  ]
+}
