@@ -1,0 +1,572 @@
+{
+  "channel": "single-cell-omics",
+  "generated_at": "2026-12-29T02:12:13.030155",
+  "count": 17,
+  "papers": [
+    {
+      "id": "4c1986fb6e58",
+      "title": "Multi-omics reveals the THBS2/NF-κB/ICAM-1 Axis driving fibroblast pro-fibrotic transformation in deep venous thrombosis.",
+      "abstract": "Deep vein thrombosis (DVT) fibrosis is a pivotal pathological link in the development of post-thrombotic syndrome (PTS), yet its cellular heterogeneity and molecular mechanisms remain poorly understood.",
+      "journal": "Genomics",
+      "doi": "10.1016/j.ygeno.2026.111352",
+      "pmid": "43234279",
+      "first_author": "Pan BZ",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ygeno.2026.111352",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ygeno.2026.111352"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234279/"
+        }
+      ],
+      "summary": "This study uses multi-omics approaches to investigate the cellular heterogeneity and molecular mechanisms underlying fibrosis in deep vein thrombosis (DVT), a key pathological link to post-thrombotic syndrome. The authors identify a THBS2/NF-κB/ICAM-1 axis that drives pro-fibrotic transformation of fibroblasts.",
+      "significance": "Medium",
+      "tags": [
+        "multi-omics",
+        "transcriptomics",
+        "fibrosis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5a69912dc4f2",
+      "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data.",
+      "abstract": "Transcription factors (TFs) have millions of potential binding sites across the human genome, but only a fraction are bound in a given context. Genomic footprinting aims to identify context-specific binding sites by detecting patterns in open chromatin data. While powerful, these approaches face technical challenges, especially in single-cell applications. We developed a benchmarking framework for cell-type-specific footprinting and used it to evaluate the consistency, reproducibility, and equivalency of three leading methods across data quality scenarios and as a function of cell-type similar",
+      "journal": "Cell systems",
+      "doi": "10.1016/j.cels.2026.101814",
+      "pmid": "43233974",
+      "first_author": "Everitt A",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cels.2026.101814",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cels.2026.101814"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233974/"
+        }
+      ],
+      "summary": "This study introduces a benchmarking framework to evaluate three leading genomic footprinting algorithms for predicting transcription factor binding sites from single-cell open chromatin data. The authors assess the methods' consistency, reproducibility, and equivalency across varying data quality scenarios and levels of cell-type similarity. The work highlights technical challenges specific to single-cell footprinting and provides a systematic comparison of existing approaches.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "single-cell",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "fb3f6d8ce410",
+      "title": "Categorization and analysis of 16 computational methods for estimating cell potency from single-cell RNA-seq data.",
+      "abstract": "Inferring hidden cellular dynamics from static single-cell RNA sequencing (scRNA-seq) data remains a critical challenge. Beyond pseudotime trajectories and RNA velocities, cell potency provides another perspective by estimating cellular differentiation potential from gene expression levels. We review 16 computational methods that define cell potency under different, sometimes contrasting, assumptions. On the basis of how they summarize gene expression into a potency measure, we categorize them into average-based, entropy-based, and knowledge-based methods. Using a unified set of mathematical n",
+      "journal": "Cell systems",
+      "doi": "10.1016/j.cels.2026.101762",
+      "pmid": "42956748",
+      "first_author": "Wang Q",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cels.2026.101762",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cels.2026.101762"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42956748/"
+        }
+      ],
+      "summary": "This review categorizes 16 computational methods for estimating cell potency (differentiation potential) from static single-cell RNA-seq data into average-based, entropy-based, and knowledge-based approaches. The authors analyze these methods under a unified mathematical framework, highlighting that they rely on different, sometimes contrasting assumptions about how gene expression reflects potency.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "45ba42cf9cb3",
+      "title": "CardioVerse: An AI-Assisted Integrative Cardiac Multi-Omics Database.",
+      "abstract": "The heart undergoes extensive molecular and cellular remodeling across development, aging, and disease, yet the resulting multi-omics data remain scattered across modalities and platforms, limiting the exploration of cardiac regulatory programs across multiple omics modalities. Here we present CardioVerse, an AI-assisted integrative cardiac multi-omics database that unifies eight modalities (single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, TF ChIP-seq, histone ChIP-seq, ATAC-seq, proteomics, and metabolomics) across four species within a unified platform for data exploration and ana",
+      "journal": "Protein & cell",
+      "doi": "10.1093/procel/pwag086",
+      "pmid": "43179219",
+      "first_author": "Xu P",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fprocel%2Fpwag086",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fprocel%2Fpwag086"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179219/"
+        }
+      ],
+      "summary": "CardioVerse is an AI-assisted database that integrates eight cardiac omics modalities—including single-cell and bulk RNA-seq, spatial transcriptomics, ChIP-seq, ATAC-seq, proteomics, and metabolomics—across four species into a single platform. It aims to enable exploration of cardiac regulatory programs across modalities during heart development, aging, and disease, where data were previously scattered across platforms.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "multi-omics",
+        "single-cell",
+        "spatial-omics",
+        "cardiac"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3995d3b10732",
+      "title": "A versatile set of computational tools for inference of genetic ancestry from human molecular data.",
+      "abstract": "Molecular properties of human diseases and conditions often exhibit dependence on the genetic ancestry of the donor. In order to make more human molecular data available for ancestry-informed research, we developed a computational framework termed Robust Ancestry Inference using Data Synthesis (RAIDS) for inference of genetic ancestry from sequence data that pose challenges to genotyping. The data-synthesis procedure, underlying RAIDS, makes it a unique tool capable of rigorously assessing and optimizing the accuracy of inference for each individual molecular profile, with no resort to cohort ",
+      "journal": "bioRxiv : the preprint server for biology",
+      "doi": "10.64898/2026.10.09.758080",
+      "pmid": "42999047",
+      "first_author": "Belleau P",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.10.09.758080",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.10.09.758080"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42999047/"
+        }
+      ],
+      "summary": "The authors present RAIDS (Robust Ancestry Inference using Data Synthesis), a computational framework for inferring genetic ancestry from human molecular data that is difficult to genotype. A data-synthesis procedure allows RAIDS to rigorously assess and optimize ancestry inference accuracy for each individual molecular profile without relying on cohort-level information.",
+      "significance": "Medium",
+      "tags": [
+        "population-genetics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "ffe499f4f046",
+      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK+ Macrophages as a Potential Therapeutic Target.",
+      "abstract": "Gastric cancer (GC) exhibits high heterogeneity that complicates patient stratification and treatment strategy. In this study, we developed POST (Precision Oncology guided by Single-cell Techniques), a multimodal framework integrating single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathological image to link patient stratification with therapeutic target prioritization. Leveraging the diagnostic counterpart of POST, patients are stratified into low-risk (LR) and high-risk (HR) subgroups by gene expression profiles, with distinct survival outcomes. The HR group has low sensi",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79130",
+      "pmid": "43128208",
+      "first_author": "Chen S",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79130",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79130"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43128208/"
+        }
+      ],
+      "summary": "The authors present POST, a multimodal framework that integrates single-cell RNA-seq, bulk RNA-seq, spatial transcriptomics, and H&E pathology images to stratify gastric cancer patients into low- and high-risk subgroups with distinct survival outcomes. Applying the framework, they identify MERTK+ macrophages as a potential therapeutic target in the high-risk group.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "cancer",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f1739a930c4",
+      "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network.",
+      "abstract": "In metabolic reaction networks (MRNs), the local enrichment of a biologically regulated property, such as gene transcription level, within a metabolic pathway indicates that the pathway is preferentially regulated over its neighboring pathways. However, present pathway enrichment analysis methods generally compare a pathway of genes to a background distribution constructed by resampling all genes and therefore lack the sensitivity and specificity to identify locally enriched pathways. To improve the performance for analyzing local enrichment, we present Rawk.",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1014973",
+      "pmid": "43204642",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1014973",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1014973"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43204642/"
+        }
+      ],
+      "summary": "Rawk is a new method for metabolic pathway enrichment analysis that uses random walks on metabolic reaction networks to detect pathways whose regulated properties (e.g., gene transcription levels) are locally enriched relative to neighboring pathways. Unlike existing methods that compare pathways against a background of resampled genes, Rawk is designed to improve sensitivity and specificity for identifying locally enriched pathways.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "network-analysis",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ff9cd0b64f78",
+      "title": "Transcriptomic Sequencing Reveals Chronic IFN-γ Inflammation Phenocopies the Aging Ovarian Immune Landscape but Diverges in Double Negative T Cell Expansion.",
+      "abstract": "Whether chronic inflammation drives ovarian immune aging or merely accompanies it remains unclear.",
+      "journal": "American journal of reproductive immunology (New York, N.Y. : 1989)",
+      "doi": "10.1111/aji.70348",
+      "pmid": "43117907",
+      "first_author": "Sharma Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Faji.70348",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Faji.70348"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43117907/"
+        }
+      ],
+      "summary": "This study uses transcriptomic sequencing to compare the ovarian immune landscape of aged mice with that of mice subjected to chronic IFN-γ-driven inflammation. Chronic IFN-γ inflammation largely phenocopies the immune features of the aging ovary, but the two conditions diverge in the expansion of double-negative T cells. The findings suggest that chronic inflammation can reproduce much of the aging ovarian immune environment while highlighting a specific cellular difference.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "aging"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "487e7ab7039e",
+      "title": "Integrative bulk and single-cell transcriptomics identifies a HERC5-linked immune-attenuated risk program for pulmonary metastasis/relapse in osteosarcoma.",
+      "abstract": "Pulmonary metastasis/relapse (PM/R) is a major cause of osteosarcoma treatment failure. We aimed to develop a compact transcriptomic PM/R risk score and characterize associated immune and single-cell programs.",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103070",
+      "pmid": "42858644",
+      "first_author": "Li Z",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42858644/"
+        }
+      ],
+      "summary": "This study integrates bulk and single-cell transcriptomic data to build a compact risk score for predicting pulmonary metastasis or relapse in osteosarcoma, a major cause of treatment failure. The authors link this risk program to HERC5 and an immune-attenuated phenotype, and characterize the associated immune and single-cell programs.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "09eb2acec39d",
+      "title": "A Real-Data-Driven Framework for Evaluating Differential Transcript Usage Methods Across Long-Read Bulk, Single-Cell, and Spatial Transcriptomics.",
+      "abstract": "Differential transcript usage (DTU) analysis reveals transcript-level regulation in alternative splicing. With the rapid adoption of long-read sequencing in bulk, single-cell, and spatial transcriptomics, reliable evaluation of DTU methods under real biological conditions becomes essential. Current evaluation frameworks mainly rely on simulated data, which can introduce bias and may not reflect true regulatory mechanisms. A real-data-driven framework is constructed to evaluate DTU methods across long-read bulk, single-cell, and spatial transcriptomics. The framework includes two key components",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.77756",
+      "pmid": "42755034",
+      "first_author": "Zhang C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.77756",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.77756"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42755034/"
+        }
+      ],
+      "summary": "This paper introduces a real-data-driven framework for benchmarking differential transcript usage (DTU) methods across long-read bulk, single-cell, and spatial transcriptomics. It addresses the limitation that existing evaluation frameworks rely mainly on simulated data, which can introduce bias and may not reflect true biological regulatory mechanisms. The framework is built around two key components for evaluating DTU methods under real biological conditions.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "spatial-omics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "56da5d396e49",
+      "title": "A Composite interaction Score: Prioritizing cell-cell interactions from single-cell RNA-seq with application to pre-menopausal epithelial barriers.",
+      "abstract": "Cell-cell interactions (CCIs) govern tissue homeostasis, immune regulation, and barrier defense. To study these processes, multiple computational tools have been developed to infer CCIs from single-cell RNA-sequencing (scRNA-seq) data, but each tool relies on distinct scoring metrics, making their results difficult to reconcile. Consequently, no standard framework exists for prioritizing predicted CCIs. Simple consensus strategies, such as averaging ranks, treat agreement across the entire spectrum equally and often fail to highlight the most biologically meaningful CCIs.",
+      "journal": "Journal of advanced research",
+      "doi": "10.1016/j.jare.2026.03.046",
+      "pmid": "41875947",
+      "first_author": "Kholod O",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jare.2026.03.046",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jare.2026.03.046"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41875947/"
+        }
+      ],
+      "summary": "The authors propose a composite interaction score that integrates outputs from multiple CCI inference tools applied to scRNA-seq data, addressing the lack of a standard framework for reconciling and prioritizing predicted cell-cell interactions. They demonstrate its application to pre-menopausal epithelial barriers, arguing that simple consensus approaches like rank averaging fail to highlight the most biologically meaningful interactions.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "13ceb9e6f0ec",
+      "title": "Single-cell RNA Sequencing Reveals Collagen Interactions between Detached Osteoclasts and Activated Fibroblasts in Granulation Tissue Surrounding Sequestra in MRONJ.",
+      "abstract": "Medication-related osteonecrosis of the jaw (MRONJ) is a rare but serious complication of anti-resorptive agents. Resorptive osteoclasts firmly attached to bone surfaces cannot be detected using single-cell RNA-Seq (scRNA-Seq). We hypothesized that multinucleated giant and detached osteoclasts (DetOCs) can be detected by this method, and aimed to elucidate the roles of DetOCs that had remained uncharacterized by conventional research techniques. scRNA-Seq was performed on granulation tissues surrounding sequestra from four patients with MRONJ and radicular cysts, a common odontogenic infectiou",
+      "journal": "The Kobe journal of medical sciences",
+      "doi": "10.24546/0100506351",
+      "pmid": "43218059",
+      "first_author": "Nakanishi C",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.24546%2F0100506351",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.24546%2F0100506351"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43218059/"
+        }
+      ],
+      "summary": "Using single-cell RNA sequencing of granulation tissue surrounding bone sequestra from four MRONJ patients, the authors identified multinucleated, detached osteoclasts (DetOCs) that are missed by conventional methods targeting bone-attached osteoclasts. Analysis revealed collagen interactions between these DetOCs and activated fibroblasts, suggesting a previously uncharacterized role for detached osteoclasts in MRONJ pathology.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1d4664302e39",
+      "title": "scSAGA: single-cell sampled Gromov-Wasserstein alignment for scalable and memory-efficient integration of multimodal single-cell data.",
+      "abstract": "Several different methods exist for multimodal integration of single-cell RNA-seq (scRNA-seq) and chromatin accessibility (scATAC-seq) data. However, these methods either suffer from quadratic memory and runtime complexity, which hinders their applicability to large datasets, or trade-off geometric fidelity for efficiency, which limits performance when modalities have disjoint features. Consequently, there is no existing framework that simultaneously preserves manifold structure and scales to organism-wide multimodal single-cell datasets.",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag883",
+      "pmid": "43146817",
+      "first_author": "Bhattaram S",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag883",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag883"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146817/"
+        }
+      ],
+      "summary": "The paper introduces scSAGA, a method for integrating multimodal single-cell RNA-seq and chromatin accessibility data using sampled Gromov-Wasserstein alignment. It addresses the limitations of existing methods that either require quadratic memory and runtime or sacrifice geometric fidelity, aiming to preserve manifold structure while scaling to organism-wide datasets.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "62ca1427edae",
+      "title": "Isocitrate dehydrogenase-associated remodeling of tumor-associated macrophage states in glioma: an integrated single-cell and bulk-transcriptomic analysis.",
+      "abstract": "Tumor-associated macrophages (TAMs) and related myeloid populations exhibit considerable heterogeneity in glioma. Isocitrate dehydrogenase (IDH) status is associated with the immune microenvironment, but cell-state composition, within-state expression and bulk-tissue signature enrichment provide different levels of evidence. We examined IDH-associated myeloid programs and their context-dependent prognostic relevance.",
+      "journal": "Translational cancer research",
+      "doi": "10.21037/tcr-2026-2564",
+      "pmid": "43140843",
+      "first_author": "Wang M",
+      "pub_date": "2026-11-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21037%2Ftcr-2026-2564",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21037%2Ftcr-2026-2564"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140843/"
+        }
+      ],
+      "summary": "This study integrates single-cell and bulk transcriptomic data to examine how IDH mutation status in glioma relates to the heterogeneity and composition of tumor-associated macrophage and myeloid cell states. The authors compare cell-state composition, within-state gene expression, and bulk-tissue signature enrichment as distinct levels of evidence for IDH-associated myeloid programs. They further assess whether these myeloid programs have context-dependent prognostic relevance.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ae65b6843fd8",
+      "title": "Extracellular matrix responses to ischemic stroke in mice: A matrisome-wide screen of public transcriptomes.",
+      "abstract": "Extracellular matrix (ECM) remodeling accompanies ischemic brain injury, but which ECM genes and programs respond, in which cells and how consistently is unclear.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364732",
+      "pmid": "43222361",
+      "first_author": "Liu J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364732",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364732"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222361/"
+        }
+      ],
+      "summary": "This study performs a matrisome-wide screen of publicly available mouse transcriptomes to identify extracellular matrix genes and programs that respond to ischemic stroke. It aims to characterize which ECM genes change, in which cell types, and how consistently these responses appear across datasets.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "genomics",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "f8f69e9dd80e",
+      "title": "A peroxisome-related prognostic signature is associated with reduced lymphocytic infiltration in hepatocellular carcinoma.",
+      "abstract": "Peroxisomes coordinate hepatic lipid metabolism and their dysfunction is linked to hepatocarcinogenesis, yet the prognostic relevance of peroxisome-related gene (PRG) expression in hepatocellular carcinoma (HCC) is incompletely defined. We analyzed five single-cell RNA-seq datasets (76,762 cells), TCGA-LIHC (n = 371) and five external cohorts with survival. A 131-gene PRG set scored peroxisome activity. A ten-gene peroxisome-related prognostic signature (PRS) was derived within an eight-algorithm framework and evaluated by nested cross-validation, multivariable Cox regression, random-effects m",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364808",
+      "pmid": "43222359",
+      "first_author": "Jin G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364808",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364808"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222359/"
+        }
+      ],
+      "summary": "The authors built a 131-gene peroxisome-related gene set and used single-cell RNA-seq data plus TCGA-LIHC and external cohorts to derive a ten-gene prognostic signature for hepatocellular carcinoma. The signature was validated with nested cross-validation and multivariable Cox regression, and was associated with reduced lymphocytic infiltration in tumors.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "3727b7dc0213",
+      "title": "Machine learning-driven ferroptosis modeling identifies RPGRIP1L as a target in breast cancer prognosis and non-apoptotic cell death.",
+      "abstract": "Non-apoptotic cell death, particularly ferroptosis, critically regulates tumor progression and therapy resistance. However, the comprehensive prognostic landscape of ferroptosis-related genes (FRGs) and their impact on the tumor microenvironment (TME) in breast cancer (BRCA) remain incompletely defined. This study aimed to develop a robust, machine-learning-derived FRG prognostic signature for BRCA and experimentally validate the biological function of its core identified gene, RPGRIP1L.",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1978436",
+      "pmid": "43201274",
+      "first_author": "Gao J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1978436",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1978436"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43201274/"
+        }
+      ],
+      "summary": "This study uses machine learning to build a prognostic signature from ferroptosis-related genes in breast cancer and identifies RPGRIP1L as a core gene whose biological function is experimentally validated. The work links ferroptosis, a non-apoptotic form of cell death, to breast cancer prognosis and the tumor microenvironment.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "machine-learning",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "machine learning"
+    }
+  ]
+}

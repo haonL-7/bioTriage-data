@@ -1,0 +1,996 @@
+{
+  "channel": "microbiology-infectious-disease",
+  "generated_at": "2026-12-29T02:21:45.364411",
+  "count": 30,
+  "papers": [
+    {
+      "id": "e5e3ccfbb118",
+      "title": "Osteoclast Depletion in Lesional Bone of Patients with Medication-Related Osteonecrosis and Osteoradionecrosis of the Jaw: a pilot study.",
+      "abstract": "Recently, osteoclasts have been recognized as bone resident macrophages contributing to the defence against bacterial invasion and the subsequent tissue regeneration. The aim of this pilot study was to evaluate the hypothesis of osteoclast depletion as an important feature of treatment-related osteonecrosis of the jaw (ONJ), a chronic condition characterized by infection and necrosis of maxillary or mandibular bone.",
+      "journal": "Journal of stomatology, oral and maxillofacial surgery",
+      "doi": "10.1016/j.jormas.2026.103137",
+      "pmid": "43243868",
+      "first_author": "Ciriaco M",
+      "pub_date": "2026-12-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jormas.2026.103137",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jormas.2026.103137"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243868/"
+        }
+      ],
+      "summary": "This pilot study tests the hypothesis that osteoclast depletion is a key feature of treatment-related osteonecrosis of the jaw (ONJ), a chronic condition involving infection and necrosis of maxillary or mandibular bone. The authors frame osteoclasts as bone-resident macrophages that contribute to defense against bacterial invasion and subsequent tissue regeneration, and evaluate whether loss of these cells is associated with ONJ in patients with medication-related osteonecrosis and osteoradionecrosis.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ed48893a0851",
+      "title": "Pathogenic characteristics of a non-recombinant NADC30-like PRRSV strain ZJhz021 in infected pigs.",
+      "abstract": "NADC30-like porcine reproductive and respiratory syndrome virus (PRRSV) has emerged as the dominant epidemic strain in China, yet virulence varies considerably among isolates and the host immune characteristics underlying these differences remain unclear. We isolated an NADC30-like PRRSV strain designated ZJhz021. Complete genome sequencing classified it into PRRSV-2 lineage 1.8 with 95.0% nucleotide identity to the prototype NADC30 strain. In vitro, ZJhz021 and HuN4 showed comparable replication kinetics in Marc-145 cells and porcine alveolar macrophages (PAMs); however, ZJhz021 inflicted mar",
+      "journal": "Virologica Sinica",
+      "doi": "10.1016/j.virs.2026.12.006",
+      "pmid": "43243805",
+      "first_author": "Sun Q",
+      "pub_date": "2026-12-27",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.virs.2026.12.006",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.virs.2026.12.006"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243805/"
+        }
+      ],
+      "summary": "Researchers isolated and characterized a non-recombinant NADC30-like PRRSV strain (ZJhz021) from pigs, sequencing its complete genome and classifying it as PRRSV-2 lineage 1.8 with 95.0% nucleotide identity to the prototype NADC30 strain. The strain showed replication kinetics comparable to the highly pathogenic HuN4 strain in Marc-145 cells and porcine alveolar macrophages, though the abstract notes differences in the damage it inflicted.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "immunology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "porcine"
+    },
+    {
+      "id": "4369a590f56b",
+      "title": "Increasing Carbapenem Non-Susceptibility, High Rates In Klebsiella pneumoniae And The Acinetobacter baumannii Complex, And Limited In Vitro Empiric Regimen Coverage Among Intra-Abdominal Bacterial Isolates At A Tertiary-Care Hospital In Southwestern Saudi Arabia, 2012 To 2024: A Laboratory-Based Surveillance Study.",
+      "abstract": "To describe intra-abdominal isolates, non-susceptibility and trends, in vitro coverage of guideline-listed empiric regimens, and associated factors at a Saudi tertiary-care hospital.",
+      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+      "doi": "10.1016/j.ijid.2026.109389",
+      "pmid": "43243262",
+      "first_author": "Abdelrahim IM",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ijid.2026.109389",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ijid.2026.109389"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243262/"
+        }
+      ],
+      "summary": "This laboratory-based surveillance study describes intra-abdominal bacterial isolates from a tertiary-care hospital in southwestern Saudi Arabia over 2012–2024, reporting increasing carbapenem non-susceptibility, high rates in Klebsiella pneumoniae and the Acinetobacter baumannii complex, and limited in vitro coverage of guideline-listed empiric regimens. It also examines factors associated with these resistance patterns.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "a0916a69c4e9",
+      "title": "Cardiac morphological and morphometric changes in cats with detectable bone marrow immunolabelling for feline leukaemia virus.",
+      "abstract": "Cardiomyopathies are common in cats, but their phenotypic distribution varies between populations, potentially reflecting differences in feline leukaemia virus (FeLV) prevalence. This study compared morphometric and histological cardiac findings in cats with and without detectable FeLV immunolabelling in the bone marrow. Fifty-three cats were included. FeLV infection status was assessed by immunohistochemistry using an anti-gp70 antibody in the bone marrow and 31 were negative and 22 were positive. Cats with detectable FeLV immunolabelling in bone marrow showed significantly greater left ventr",
+      "journal": "Journal of comparative pathology",
+      "doi": "10.1016/j.jcpa.2026.12.002",
+      "pmid": "43243063",
+      "first_author": "Lorenzetti DM",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jcpa.2026.12.002",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jcpa.2026.12.002"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243063/"
+        }
+      ],
+      "summary": "This study compared cardiac morphometric and histological findings between cats with and without detectable feline leukaemia virus (FeLV) immunolabelling in bone marrow, using anti-gp70 immunohistochemistry across 53 cats (31 negative, 22 positive). Cats with detectable bone marrow FeLV immunolabelling showed significantly greater left ventricular measurements, suggesting an association between FeLV status and cardiac morphology.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a9e1143b4df7",
+      "title": "Hepatic lesions in domestic cats naturally infected with feline leukaemia virus.",
+      "abstract": "Feline leukaemia virus (FeLV), a retrovirus, affects cats globally and is associated with both neoplastic and infectious diseases, and although there have been occasional reports of its link to liver lesions, the extent of its involvement remains unclear. The objective of this study was to characterize and compare histopathological findings in liver samples from cats with detectable FeLV immunolabelling in the bone marrow and from cats lacking detectable FeLV immunolabelling in the bone marrow. To achieve this, immunohistochemistry with anti-FeLV gp70 antibody was used to differentiate between",
+      "journal": "Journal of comparative pathology",
+      "doi": "10.1016/j.jcpa.2026.12.001",
+      "pmid": "43243061",
+      "first_author": "Lorenzetti DM",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jcpa.2026.12.001",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jcpa.2026.12.001"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243061/"
+        }
+      ],
+      "summary": "This study characterizes histopathological liver findings in domestic cats naturally infected with feline leukaemia virus (FeLV), comparing liver samples from cats with detectable FeLV immunolabelling in bone marrow against those without. Immunohistochemistry with anti-FeLV gp70 antibody was used to distinguish between the groups and assess hepatic involvement.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b8ecd950a8ae",
+      "title": "Endothelial immunosuppressive remodeling in infectious diseases and sepsis: features, mechanisms, and therapeutic opportunities.",
+      "abstract": "Immunosuppression is increasingly recognized as a major determinant of adverse outcomes in infections and sepsis, contributing to impaired pathogen clearance, secondary infections, and poor clinical outcomes. Although this immunosuppressive state has traditionally been attributed to immune cell dysfunction, accumulating evidence indicates that endothelial cells (ECs) actively participate in immune regulation and undergo profound immunosuppressive remodeling during infection. These endothelial alterations reshape endothelial-immune interactions and contribute to the establishment of an immunosu",
+      "journal": "International immunopharmacology",
+      "doi": "10.1016/j.intimp.2026.117859",
+      "pmid": "43242883",
+      "first_author": "Wang H",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.intimp.2026.117859",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.intimp.2026.117859"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242883/"
+        }
+      ],
+      "summary": "This review argues that endothelial cells actively contribute to immunosuppression during infections and sepsis, rather than immune cell dysfunction being the sole cause. It describes how endothelial cells undergo immunosuppressive remodeling that reshapes endothelial-immune interactions, and discusses the underlying mechanisms and potential therapeutic opportunities.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d1d5cfc47dd0",
+      "title": "Macrophage gasdermin D contributes to host defense against Staphylococcus warneri isolated from porcine intermuscular abscesses.",
+      "abstract": "Staphylococcus warneri (S. warneri) is a coagulase-negative staphylococcus with variable pathogenic potential and has been linked to opportunistic infections in humans and animals. This study examined macrophage inflammatory responses to a porcine abscess derived S. warneri isolate. Clinical necropsy and hematoxylin and eosin (H&E) staining revealed multiple subcutaneous and intermuscular abscesses with marked inflammatory cell infiltration, suggesting a local inflammatory response associated with this isolate. In RAW264.7 macrophages, S. warneri infection induced caspase-1/gasdermin D (GSDMD)",
+      "journal": "The Journal of veterinary medical science",
+      "doi": "10.1292/jvms.26-0348",
+      "pmid": "43243946",
+      "first_author": "Xie H",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1292%2Fjvms.26-0348",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1292%2Fjvms.26-0348"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243946/"
+        }
+      ],
+      "summary": "This study characterizes macrophage inflammatory responses to a Staphylococcus warneri isolate obtained from porcine intermuscular abscesses. Necropsy and H&E staining showed multiple abscesses with marked inflammatory cell infiltration, and infection of RAW264.7 macrophages with the isolate induced caspase-1/gasdermin D (GSDMD) signaling, implicating macrophage GSDMD in host defense against this opportunistic pathogen.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "porcine"
+    },
+    {
+      "id": "86ca9066dd4b",
+      "title": "Inhibitory effect of nano-based root canal irrigant with different ratios on four different endodontic pathogens with cell viability analysis.",
+      "abstract": "The study examined the cytotoxicity and antimicrobial efficacy of a novel copper oxide nanoparticle (CuONP) irrigant. Three irrigant concentrations (0.1, 0.5, and 1.0 g/100 mL) were prepared and compared with sodium hypochlorite (NaOCl). The agar-well diffusion method assessed antimicrobial activity. The MTT test evaluated cytotoxicity. Fourier transform infrared spectroscopy (FTIR) identified the functional groups and chemical bonds in CuONP. The 1% CuONP showed a significantly greater inhibitory effect than 5.25% NaOCl for Staphylococcus aureus and Enterococcus faecalis (p<0.05), but not for",
+      "journal": "Dental materials journal",
+      "doi": "10.4012/dmj.2026-241",
+      "pmid": "43243915",
+      "first_author": "Alobaidy SS",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4012%2Fdmj.2026-241",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4012%2Fdmj.2026-241"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243915/"
+        }
+      ],
+      "summary": "This study evaluated a copper oxide nanoparticle (CuONP) root canal irrigant at three concentrations against four endodontic pathogens, comparing it with sodium hypochlorite (NaOCl) via agar-well diffusion, and assessed cytotoxicity using the MTT assay. FTIR was used to characterize the functional groups and chemical bonds of the CuONP. The 1% CuONP showed significantly greater antimicrobial inhibition than 5.25% NaOCl against Staphylococcus aureus and Enterococcus faecalis, though the abstract is truncated regarding the other pathogens.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f2ac1ee4d91",
+      "title": "Post-pandemic ecological reshaping of respiratory pathogen circulation: A six-year FilmArray®-based surveillance study in Tokyo, Japan (2020-2026).",
+      "abstract": "Although the COVID-19 pandemic substantially altered respiratory pathogen circulation, understanding of how post-pandemic changes differ by pathogen and age group and relate to pathogen co-detection patterns over time remains limited.",
+      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+      "doi": "10.1016/j.ijid.2026.109381",
+      "pmid": "43241913",
+      "first_author": "Takeuchi JS",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ijid.2026.109381",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ijid.2026.109381"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241913/"
+        }
+      ],
+      "summary": "This study uses six years of FilmArray-based multiplex surveillance data from Tokyo (2020-2026) to examine how respiratory pathogen circulation was reshaped after the COVID-19 pandemic. It aims to characterize post-pandemic changes by pathogen and age group and to relate these shifts to temporal patterns of pathogen co-detection.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eb177954c9e7",
+      "title": "Antibiotic trajectories and gut-lung recovery in respiratory infection.",
+      "abstract": "Antibiotics save lives in acute pneumonia, yet systemic treatment also delivers active drug to the intestine, leaving ecological and physiological effects that outlast clinical cure. Despite compelling mouse studies, randomized trials of probiotics, prebiotics, and microbiome-guided antibiotic escalation in respiratory care have repeatedly fallen short. In this review, we examine that translational gap through clinical pharmacology to explain why post-antibiotic lung vulnerability cannot be reduced to simple bacterial depletion. Effective colonic exposure reflects luminal drug kinetics, microb",
+      "journal": "Pharmacological research",
+      "doi": "10.1016/j.phrs.2026.109857",
+      "pmid": "43241852",
+      "first_author": "Yao T",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.phrs.2026.109857",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.phrs.2026.109857"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241852/"
+        }
+      ],
+      "summary": "This review examines why post-antibiotic lung vulnerability in respiratory infection cannot be explained simply by bacterial depletion, using a clinical pharmacology lens to analyze the translational gap between promising mouse studies and failed randomized trials of microbiome-targeted interventions. It highlights that effective colonic drug exposure depends on luminal drug kinetics and microbial factors, framing gut-lung recovery as a complex pharmacological and ecological problem.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "L4",
+      "confidence_cue": "randomized trial"
+    },
+    {
+      "id": "806abbb4d162",
+      "title": "[Gene editing strategies and translational challenges in human immunodeficiency virus cure research].",
+      "abstract": "Although antiretroviral therapy (ART) can durably suppress human immunodeficiency virus (HIV) replication, it fails to eliminate proviral copies or the latently infected cells that harbour the copies, typically resulting in rapid viral rebound upon ART interruption. A broadly applicable cure for HIV infection remains unavailable due to the persistent viral reservoirs, while gene editing offers two complementary routes for HIV cure research. One route targets host genomes to establish infection-resistant cell populations or strengthen antiviral immunity through the inactivation of co-receptors ",
+      "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+      "doi": "10.13345/j.cjb.260652",
+      "pmid": "43241329",
+      "first_author": "Yin W",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13345%2Fj.cjb.260652",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13345%2Fj.cjb.260652"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241329/"
+        }
+      ],
+      "summary": "This review discusses gene editing strategies for HIV cure research, noting that antiretroviral therapy suppresses but does not eliminate latent viral reservoirs, so viral rebound occurs after treatment interruption. It describes two complementary gene-editing routes, including targeting host genomes to create infection-resistant cells or enhance antiviral immunity by inactivating co-receptors, while also addressing translational challenges.",
+      "significance": "Low",
+      "tags": [
+        "CRISPR",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a87b3e516ea1",
+      "title": "[Establishment of an efficient genetic transformation system for Chinese cabbage (Brassica rapa) and its application in CRISPR/Cas12a gene editing].",
+      "abstract": "Stable and efficient genetic transformation system is vital for plant gene functional research and genetic breeding. However, Chinese cabbage (Brassica rapa) genetic transformation is still limited by strong genotype dependence and low transformation efficiency. To break through the existing transformation technology bottleneck and expand the applications of CRISPR editing tools in Chinese cabbage, we used Agrobacterium rhizogenes harboring expression vectors containing developmental regulators for genetic transformation of rootless seedling explants of flowering Chinese cabbage. After systema",
+      "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+      "doi": "10.13345/j.cjb.260593",
+      "pmid": "43241317",
+      "first_author": "Wang X",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13345%2Fj.cjb.260593",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13345%2Fj.cjb.260593"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241317/"
+        }
+      ],
+      "summary": "This study establishes an efficient Agrobacterium rhizogenes-mediated genetic transformation system for Chinese cabbage (Brassica rapa) using rootless seedling explants and developmental regulator expression vectors, addressing the genotype dependence and low efficiency that have limited transformation in this crop. The system was then applied to CRISPR/Cas12a gene editing, expanding the utility of editing tools in Chinese cabbage.",
+      "significance": "Medium",
+      "tags": [
+        "plants",
+        "CRISPR",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b3012de901a7",
+      "title": "Zn-MOF-Mediated Delivery of Eugenol for the Biocontrol of Tomato Vascular Wilt.",
+      "abstract": "Tomato production is strongly threatened by persistent fungal and bacterial pathogens, including Fusarium oxysporum f. sp. lycopersici (FOL), the causal agent of vascular wilt, and Pseudomonas syringae, both associated with substantial crop losses and difficult disease management. Here, the porous Zn-based metal-organic framework (MOF) ZnBDP was employed as a carrier for eugenol, achieving a loading of 21 wt % and sustained release under biologically and agriculturally relevant conditions. The resulting eugenol@ZnBDP_V formulation completely inhibited P. syringae growth and strongly suppressed",
+      "journal": "ACS applied materials & interfaces",
+      "doi": "10.1021/acsami.6c21365",
+      "pmid": "43241379",
+      "first_author": "Abán M",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsami.6c21365",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsami.6c21365"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241379/"
+        }
+      ],
+      "summary": "Researchers loaded the natural compound eugenol into a porous zinc-based metal-organic framework (ZnBDP) at 21 wt% loading, achieving sustained release under agriculturally relevant conditions. The resulting eugenol@ZnBDP_V formulation completely inhibited growth of the bacterial pathogen Pseudomonas syringae and strongly suppressed the fungal wilt pathogen Fusarium oxysporum, offering a potential biocontrol strategy for tomato vascular wilt.",
+      "significance": "Medium",
+      "tags": [
+        "plants",
+        "microbiology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5e46e9fb2207",
+      "title": "N6-methyladenosine modification in the CP transcript of a plant DNA virus accelerates its decay to restrict viral accumulation in wheat.",
+      "abstract": "N6-methyladenosine (m6A) is a pervasive regulator of RNA metabolism and an emerging layer of host-virus interactions, yet its role in plant DNA viruses remains largely unexplored. Here, we used glyoxal and nitrite-mediated deamination of unmethylated adenosines (GLORI)-seq calibrated with in vitro-transcribed (IVT) RNA controls to quantitatively map m6A at single-nucleotide resolution in transcripts of three representative plant DNA viruses: the geminiviruses wheat dwarf virus (WDV) and tomato yellow leaf curl virus (TYLCV), and the pararetrovirus cauliflower mosaic virus (CaMV). Under our det",
+      "journal": "Plant communications",
+      "doi": "10.1016/j.xplc.2026.102264",
+      "pmid": "43241332",
+      "first_author": "Pan F",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xplc.2026.102264",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xplc.2026.102264"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241332/"
+        }
+      ],
+      "summary": "Using quantitative single-nucleotide m6A mapping (GLORI-seq), the authors profiled N6-methyladenosine modification across transcripts of three plant DNA viruses (WDV, TYLCV, and CaMV). They found that m6A modification in the CP transcript of wheat dwarf virus accelerates its decay, thereby restricting viral accumulation in wheat.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "plants",
+        "microbiology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "4c6cd9fe9cd0",
+      "title": "Determinants of antibiotic prescription decision for tonsillopharyngitis in Kosovo: a conjoint analysis study protocol.",
+      "abstract": "Antibiotics are a cornerstone of treatment for bacterial upper respiratory tract infections, yet their inappropriate prescribing and use can lead to antimicrobial resistance. Numerous factors influence antibiotic prescribing patterns among healthcare providers. Furthermore, the primary care sector accounts for the largest share of antibiotics prescribed for human use. This study aims to understand the clinical and non-clinical factors that influence the antibiotic prescribing decisions for tonsillopharyngitis in primary care in Kosovo.",
+      "journal": "BMJ open",
+      "doi": "10.1136/bmjopen-2026-122676",
+      "pmid": "43240969",
+      "first_author": "Grezda K",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fbmjopen-2026-122676",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fbmjopen-2026-122676"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240969/"
+        }
+      ],
+      "summary": "This protocol describes a conjoint analysis study designed to identify the clinical and non-clinical factors that drive antibiotic prescribing decisions for tonsillopharyngitis among primary care providers in Kosovo. The work targets inappropriate antibiotic use, a key contributor to antimicrobial resistance, by examining how providers weigh different patient and contextual attributes when deciding to prescribe.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6e7890643d75",
+      "title": "Engineering Strategies for Antimicrobial Peptides: Overcoming Resistance in Gram-Positive and Gram-Negative Bacteria through Chemical Modification and Delivery Systems.",
+      "abstract": "Antimicrobial resistance (AMR) is a major global health threat, driving the need for antibiotic alternatives. Antimicrobial peptides (AMPs) offer broad-spectrum activity and resistance-limiting mechanisms. This review explores differential AMP resistance in Gram-positive versus Gram-negative bacteria, stemming from their distinct envelopes (thick peptidoglycan vs. LPS outer membrane) and mechanisms like charge modification, proteolysis, and efflux. Engineered strategies, including cyclization, D-amino-acid substitution, lipidation, glycosylation, hybrid designs, and nanocarriers, have demonstr",
+      "journal": "Protein and peptide letters",
+      "doi": "10.1016/j.ppl.2026.12.003",
+      "pmid": "43240796",
+      "first_author": "Khorzoughi SB",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ppl.2026.12.003",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ppl.2026.12.003"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240796/"
+        }
+      ],
+      "summary": "This review examines why antimicrobial peptides (AMPs) face different resistance mechanisms in Gram-positive versus Gram-negative bacteria, tied to their distinct cell envelopes (thick peptidoglycan versus LPS outer membrane) and defenses such as charge modification, proteolysis, and efflux. It surveys engineering strategies—cyclization, D-amino-acid substitution, lipidation, glycosylation, hybrid designs, and nanocarrier delivery—aimed at overcoming these resistance barriers as alternatives to conventional antibiotics.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c271fefa7300",
+      "title": "CCR2+ inflammatory monocytes support lymphoid IFN-γ production to orchestrate a spatially compartmentalized, dual-niche iNOS response during Salmonella infection.",
+      "abstract": "The host inflammatory response to Salmonella is a double-edged sword: while restricting pathogen invasion, it paradoxically yields respiratory substrates, including nitrate generated through inducible nitric oxide synthase (iNOS) activity, that fuel pathogen expansion within the gut lumen. Although CCR2+ inflammatory monocytes foster this nitrate-rich metabolic niche, the spatial and regulatory mechanisms governing this landscape have remained elusive. Here, we demonstrate that CCR2+ cells orchestrate a spatially compartmentalized, dual-niche iNOS response spanning both submucosal inflammatory",
+      "journal": "Mucosal immunology",
+      "doi": "10.1016/j.mucimm.2026.100446",
+      "pmid": "43240755",
+      "first_author": "Gautier NN",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mucimm.2026.100446",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mucimm.2026.100446"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240755/"
+        }
+      ],
+      "summary": "This study shows that CCR2+ inflammatory monocytes drive a spatially compartmentalized, dual-niche iNOS response during Salmonella infection by supporting lymphoid IFN-γ production. This monocyte-dependent regulation shapes the nitrate-rich metabolic environment that paradoxically fuels pathogen expansion in the gut lumen.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "spatial-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8f3c0f0fc59c",
+      "title": "The Role of Salicarinins A, B, and C from Lythrum salicaria L. in Mitigating Inflammatory Response of Intestinal Epithelial Cells.",
+      "abstract": "Overview of the antibacterial and anti-inflammatory activities of Lythrum salicaria L. herb extract and its ellagitannins, highlighting their effects on bacterial growth, IL-8 production, and MAPK/NF-κB signaling in intestinal epithelial cells. Source: Created in BioRender. Piwowarski, J. (2026) https://BioRender.com/lsn3d41. Diarrheal diseases remain a major global health challenge, affecting both humans and animals, and are commonly driven by a combination of enteric pathogen overgrowth and excessive intestinal inflammation. Rising antimicrobial resistance highlights the need for natural and",
+      "journal": "Planta medica",
+      "doi": "10.1055/a-3025-9063",
+      "pmid": "43240574",
+      "first_author": "Kostenko Y",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1055%2Fa-3025-9063",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1055%2Fa-3025-9063"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240574/"
+        }
+      ],
+      "summary": "This study examines the antibacterial and anti-inflammatory effects of Lythrum salicaria herb extract and its ellagitannins (salicarinins A, B, and C) on intestinal epithelial cells. The compounds were assessed for their impact on bacterial growth, IL-8 production, and MAPK/NF-κB signaling, in the context of addressing diarrheal disease and antimicrobial resistance.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "immunology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3af273566f04",
+      "title": "Do antibiotic transformation products behave as their parent compounds? Selective pressure and potential gene mobility.",
+      "abstract": "Antimicrobial transformation products (TPs) are often overlooked contaminants of emerging concern in environmental surface waters. Their impact on the aquatic resistome, as well as on clinically relevant bacteria, remains poorly understood. Using water microcosm setups combined with high-throughput qPCR and flow cytometry assessment, as well as minimum inhibitory concentration (MIC) assays and bacterial growth curve determination, we investigated the effects of selected TPs on aquatic microbial communities and clinical bacterial strains. 4-Epianhydrotetracycline exhibited MICs of 1 and 4 mg L-",
+      "journal": "Ecotoxicology and environmental safety",
+      "doi": "10.1016/j.ecoenv.2026.121232",
+      "pmid": "43240516",
+      "first_author": "Löffler P",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ecoenv.2026.121232",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ecoenv.2026.121232"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240516/"
+        }
+      ],
+      "summary": "This study investigated whether antibiotic transformation products (TPs) in surface waters exert selective pressure and promote resistance gene mobility similarly to their parent antibiotics. Using water microcosms with high-throughput qPCR, flow cytometry, MIC assays, and bacterial growth curves, the authors tested selected TPs against aquatic microbial communities and clinical bacterial strains. 4-Epianhydrotetracycline showed MIC values of 1 and 4 mg/L, indicating measurable antimicrobial activity of this transformation product.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d0fef54e216a",
+      "title": "New approaches to respiratory syncytial virus prevention in infants: Long-acting monoclonal antibodies and maternal immunization in Korea.",
+      "abstract": "Respiratory syncytial virus (RSV) is a leading cause of acute lower respiratory tract infection and hospitalization in infants, including healthy infants born at term with no recognized risk factors. Traditional risk-based prophylaxis with palivizumab, a short-acting monoclonal antibody (mAb), does not address this burden; however, long-acting mAbs and maternal vaccination offer broader protection against severe RSV disease. The approval of nirsevimab, clesrovimab, and the maternal bivalent prefusion F (RSVpreF) vaccine has expanded Korea's options for infant RSV prevention, raising practical ",
+      "journal": "Clinical and experimental pediatrics",
+      "doi": "10.3345/cep.2026.03342",
+      "pmid": "43243880",
+      "first_author": "Choi S",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3345%2Fcep.2026.03342",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3345%2Fcep.2026.03342"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243880/"
+        }
+      ],
+      "summary": "This review discusses how long-acting monoclonal antibodies (nirsevimab, clesrovimab) and maternal RSVpreF vaccination offer broader protection against severe RSV disease in infants than traditional risk-based palivizumab prophylaxis. It highlights the expanded prevention options now approved in Korea and the practical considerations these raise for infant RSV prevention.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "562a0c869899",
+      "title": "Mycoplasma-associated tumorigenesis: A hypothesis derived from therapeutic responses in cancer.",
+      "abstract": "Cancer exhibits sensitivity to most nonsteroidal anti-inflammatory drugs (NSAIDs), particularly selective cyclooxygenase-2 (COX-2) inhibitors, suggesting the potential presence of inflammation in cancer cells. Antibiotics targeting bacterial protein synthesis or other intracellular components, including macrolides, tetracyclines, and quinolones, can effectively suppress such inflammation in many cases. In contrast, β-lactam antibiotics, which exert potent antibacterial effects by targeting bacterial cell wall synthesis, have shown no corresponding therapeutic efficacy. These observations sugge",
+      "journal": "Cancer treatment and research communications",
+      "doi": "10.1016/j.ctarc.2026.101601",
+      "pmid": "43242908",
+      "first_author": "Jin X",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ctarc.2026.101601",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ctarc.2026.101601"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242908/"
+        }
+      ],
+      "summary": "The authors propose a hypothesis that Mycoplasma infection may contribute to tumorigenesis, based on the observation that cancer responds to NSAIDs/COX-2 inhibitors and to antibiotics targeting bacterial protein synthesis (macrolides, tetracyclines, quinolones), while β-lactam antibiotics targeting bacterial cell walls show no therapeutic efficacy. This pattern is interpreted as suggesting the presence of intracellular bacteria lacking cell walls, such as Mycoplasma, within cancer cells.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "microbiology",
+        "hypothesis"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "81095025c73d",
+      "title": "Listeria monocytogenes infections in cats: A case-series and genomic diversity of bacterial isolates.",
+      "abstract": "Listeria monocytogenes is a Gram-positive, saprophytic, facultative intracellular, zoonotic pathogen that is widespread in the environment, facilitating transmission through contaminated food or feed. Although many species are thought to be susceptible, documented infections in cats are rare, with reported manifestations including systemic disease and mesenteric lymphadenitis. Our veterinary diagnostic laboratory identified twelve feline listeriosis cases between 2016 and 2025, which are described in the current study. The affected cats mainly presented with nonspecific clinical signs and abdo",
+      "journal": "Veterinary microbiology",
+      "doi": "10.1016/j.vetmic.2026.111341",
+      "pmid": "43241718",
+      "first_author": "Gross N",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.vetmic.2026.111341",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.vetmic.2026.111341"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241718/"
+        }
+      ],
+      "summary": "This case series describes twelve feline listeriosis cases identified by a veterinary diagnostic laboratory between 2016 and 2025, with affected cats mainly showing nonspecific clinical signs and abdominal involvement. The study also characterizes the genomic diversity of the bacterial isolates from these cases, adding to the limited documentation of Listeria monocytogenes infections in cats.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c54fb7211da3",
+      "title": "Strong antimicrobial activity of Salvia blancoana essential oils in vitro and in a murine infection model against multidrug-resistant Streptococcus suis.",
+      "abstract": "Streptococcus suis is the major causal agent of porcine streptococcal disease, which represents a major health problem for the pig industry worldwide. Currently, there is no effective vaccine available to prevent this disease, and treatment relies mainly on antibiotics, which has promoted the emergence of multidrug-resistant isolates. Therefore, the development of alternative antimicrobial strategies is urgently needed.",
+      "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "doi": "10.1016/j.phymed.2026.159073",
+      "pmid": "43243712",
+      "first_author": "Jurado P",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.phymed.2026.159073",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.phymed.2026.159073"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243712/"
+        }
+      ],
+      "summary": "This study evaluates essential oils from Salvia blancoana as an alternative antimicrobial strategy against multidrug-resistant Streptococcus suis, a major cause of porcine streptococcal disease with no effective vaccine available. The authors report strong antimicrobial activity both in vitro and in a murine infection model, suggesting these essential oils could serve as a potential alternative to antibiotics for treating this pathogen.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "547eeed81772",
+      "title": "In silico selection of enzymatic targets and chimeric protein design for gliotoxin inactivation.",
+      "abstract": "Gliotoxin is a key virulence factor, potent immunosuppressive agent, and emerging mycotoxin of growing concern in food safety and public health. Because established enzymatic strategies for its complete two-step biodetoxification remain limited, in silico modeling offers a rapid and rational framework to screen candidate enzymes and design chimeric biocatalysts prior to experimental validation. Here, we computationally evaluated four oxidoreductases, protein disulfide-isomerase (PDI), dihydrolipoamide acetyltransferase (PDCE2), phosphoadenosine 5'-phosphosulfate reductase (P5PR), and phosphopa",
+      "journal": "Bioorganic chemistry",
+      "doi": "10.1016/j.bioorg.2026.110950",
+      "pmid": "43240350",
+      "first_author": "González-Jiménez A",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bioorg.2026.110950",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bioorg.2026.110950"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240350/"
+        }
+      ],
+      "summary": "This study uses in silico modeling to screen four oxidoreductase enzymes (PDI, PDCE2, P5PR, and an additional candidate) as potential biocatalysts for the two-step detoxification of the mycotoxin gliotoxin, and to design chimeric proteins combining promising candidates. The work provides a computational framework for rationally selecting enzymatic targets and engineering chimeric biocatalysts prior to experimental validation.",
+      "significance": "Low",
+      "tags": [
+        "protein-structure",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "9bde53e60014",
+      "title": "Transcriptomics combined with metabolomics revealed the effects of novel goose astrovirus infection on kidney inflammation and pyroptosis in goslings.",
+      "abstract": "Goose astrovirus (GoAstV), a newly emerged astrovirus with high lethality, is capable of causing serious gout‑like kidney damage in goslings. Currently, no effective prophylactic or therapeutic strategies are available for GoAstV infection. The pathogenesis of GoAstV‑triggered nephritis remains poorly defined, and the potential contributions of pyroptosis and inflammation to the viral pathogenic process have not been systematically investigated. This study integrated RNA‑seq, untargeted metabolomics and molecular biology techniques to systematically investigate the mechanism underlying renal i",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108262",
+      "pmid": "43242994",
+      "first_author": "Li H",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108262",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108262"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242994/"
+        }
+      ],
+      "summary": "This study combined RNA-seq, untargeted metabolomics, and molecular biology assays to investigate how novel goose astrovirus infection causes gout-like kidney damage in goslings. The integrated analysis points to kidney inflammation and pyroptosis as contributors to the viral pathogenesis, though the abstract is truncated and specific findings are not fully reported.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "af0ca49baad6",
+      "title": "Comparative genomic analysis reveals distinct whole-genome and accessory genome signatures of mucoid and nonmucoid Clostridium perfringens isolates.",
+      "abstract": "Clostridium perfringens is the causative agent of necrotic enteritis, one of the most economically important bacterial diseases of poultry worldwide. Although mucoid and nonmucoid colony phenotypes are frequently observed among poultry isolates, the genomic basis underlying these phenotypic differences remains poorly understood. Whole-genome sequencing and comparative genomic analyses were performed on 17 representative C. perfringens isolates (8 mucoid and 9 nonmucoid, including the Del1 reference) to identify genomic features associated with colony morphology. Whole-genome hierarchical clust",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108265",
+      "pmid": "43242921",
+      "first_author": "Li C",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108265",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108265"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242921/"
+        }
+      ],
+      "summary": "This study sequenced and compared the genomes of 17 Clostridium perfringens poultry isolates (8 mucoid, 9 nonmucoid) to identify genomic features linked to colony morphology, a phenotype relevant to necrotic enteritis. Comparative and hierarchical clustering analyses revealed distinct whole-genome and accessory genome signatures distinguishing mucoid from nonmucoid isolates. The findings provide a genomic basis for understanding phenotypic differences among poultry C. perfringens strains.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "metagenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7f53f6005846",
+      "title": "DuCV Rep antagonizes innate immunity by hijacking MARCHF5 to degrade cGAS.",
+      "abstract": "Duck circovirus (DuCV) is a globally prevalent immunosuppressive pathogen that causes significant economic losses in the waterfowl industry. However, the molecular mechanisms underlying its immune evasion remain poorly understood, largely due to the lack of an efficient in vitro culture system. In this study, we bypass this limitation by functionally screening DuCV-encoded proteins and identify the replication-associated protein (Rep) as a potent antagonist of the type I interferon (IFN-I) pathway. Mechanistically, Rep specifically targets the cytosolic DNA sensor cGAS, the apical initiator of",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108218",
+      "pmid": "43242999",
+      "first_author": "Yan J",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108218",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108218"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242999/"
+        }
+      ],
+      "summary": "This study identifies the duck circovirus (DuCV) replication-associated protein (Rep) as an antagonist of the type I interferon pathway, overcoming the lack of an in vitro culture system by functionally screening viral proteins. Mechanistically, Rep targets the cytosolic DNA sensor cGAS and hijacks the host E3 ubiquitin ligase MARCHF5 to promote cGAS degradation, thereby suppressing innate immune signaling.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "virology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "db2ba636ce47",
+      "title": "Long-Term Genomic Surveillance and Lineage Turnover of Human Respiratory Syncytial Virus in Children-Tianjin, China, 2012-2025.",
+      "abstract": "Long-term genomic surveillance data for human respiratory syncytial virus (HRSV) remain limited in northern China. We aimed to characterize the epidemiology and genomic features of HRSV circulating among children in Tianjin over a 14-year period.",
+      "journal": "Influenza and other respiratory viruses",
+      "doi": "10.1111/irv.70392",
+      "pmid": "43242347",
+      "first_author": "Ma Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Firv.70392",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Firv.70392"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242347/"
+        }
+      ],
+      "summary": "This study reports 14 years (2012-2025) of genomic surveillance of human respiratory syncytial virus (HRSV) in children in Tianjin, northern China, addressing a gap in long-term regional genomic data. The authors characterize the epidemiology and genomic features of circulating HRSV lineages and document lineage turnover over the study period.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "97808f9727bc",
+      "title": "Phosphorylation of VmSom1 by VmHog1 Mediates Crosstalk Between the MAPK and cAMP-PKA Signalling Network in Valsa mali.",
+      "abstract": "The mitogen-activated protein kinase (MAPK) and the cyclic adenosine monophosphate (cAMP) signalling pathways represent two evolutionarily conserved regulatory hubs that coordinately govern fungal development and stress adaptation. However, the molecular mechanisms underlying their functional crosstalk remain poorly defined. The transcription factor Som1 is a conserved downstream effector of the cAMP-PKA signalling pathway in filamentous fungi. In this study, we dissected the functional interplay between the MAPK-HOG and cAMP-PKA pathways in Valsa mali, the causal agent of apple canker, a glob",
+      "journal": "Molecular plant pathology",
+      "doi": "10.1111/mpp.70399",
+      "pmid": "43242319",
+      "first_author": "Wang C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fmpp.70399",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fmpp.70399"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242319/"
+        }
+      ],
+      "summary": "This study dissects how the MAPK-HOG and cAMP-PKA signalling pathways communicate in the apple canker fungus Valsa mali, showing that the MAPK VmHog1 phosphorylates the transcription factor VmSom1, a downstream effector of cAMP-PKA signalling. This phosphorylation event mediates crosstalk between the two conserved regulatory hubs that jointly control fungal development and stress adaptation.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "plants",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "14f0c811cf09",
+      "title": "What should clinicians know about vaccination and skin-associated infectious diseases?",
+      "abstract": "Skin-associated infectious diseases are among the most common infections globally, yet their relationship with vaccination and role for vaccination in preventing skin infections is often overlooked. Integrating perspectives from dermatology, infectious diseases and vaccinology reveals opportunities for prevention extending beyond the skin itself.",
+      "journal": "Expert review of vaccines",
+      "doi": "10.1080/14760584.2026.2784078",
+      "pmid": "43241338",
+      "first_author": "Thomas HMM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F14760584.2026.2784078",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F14760584.2026.2784078"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241338/"
+        }
+      ],
+      "summary": "This review highlights that skin-associated infectious diseases are among the most common infections worldwide, yet the role of vaccination in preventing them is often overlooked. By integrating dermatology, infectious disease, and vaccinology perspectives, the authors identify opportunities for vaccine-based prevention that extend beyond the skin itself.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "channel": "neuroscience-circuits",
+  "generated_at": "2026-12-29T02:18:59.045881",
+  "count": 30,
+  "papers": [
+    {
+      "id": "7266c3d2662d",
+      "title": "The neural basis of spatial exploration and decision-making.",
+      "abstract": "Understanding how animals encode movement strategies is a central challenge in behavioral research. Here, we model the connection between animal movement and the neural dynamics of ring attractors, a key architecture in navigational circuits. We derive a minimal ring attractor model from basic anatomical and functional postulates and use it to investigate how neural activity both shapes and is shaped by movement decisions, that is, how animals' time-varying goals are established. Our analysis reveals three regimes of neural dynamics: a) decision-making, enabling discrimination between the qual",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2521801123",
+      "pmid": "43222593",
+      "first_author": "Piskovsky V",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2521801123",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2521801123"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222593/"
+        }
+      ],
+      "summary": "This paper models how animal movement strategies relate to the neural dynamics of ring attractors, a circuit architecture central to navigation. Using a minimal ring attractor model derived from anatomical and functional postulates, the authors examine how neural activity both shapes and is shaped by movement decisions and time-varying goals. The analysis identifies three regimes of neural dynamics, including one supporting decision-making and discrimination.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "systems-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e172a4d55bb2",
+      "title": "Aging off the grid: selective age-dependent neuronal vulnerability in the entorhinal cortex.",
+      "abstract": "In a recent study, Cao and colleagues identified an age-associated reduction in Bglap3-positive entorhinal cortex neurons and showed that suppressing this population disrupts grid-cell coding in young mice. Their findings link molecular identity to circuit function, opening new questions about the mechanisms supporting navigational resilience during aging.",
+      "journal": "Trends in neurosciences",
+      "doi": "10.1016/j.tins.2026.12.003",
+      "pmid": "43243450",
+      "first_author": "Viana da Silva S",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tins.2026.12.003",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tins.2026.12.003"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243450/"
+        }
+      ],
+      "summary": "This commentary highlights a recent study by Cao and colleagues showing that a specific population of Bglap3-positive neurons in the entorhinal cortex declines with age, and that suppressing these neurons disrupts grid-cell coding in young mice. The findings connect molecular neuronal identity to spatial navigation circuit function and raise questions about mechanisms of navigational resilience during aging.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "aging"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "79581be8a876",
+      "title": "Dysregulation of H3K9 methylation in the hippocampus of the APPswe/PS1ΔE9 mouse model of Alzheimer's disease.",
+      "abstract": "Epigenetic dysregulation has emerged as a key contributor to the molecular pathogenesis of Alzheimer's disease (AD). Among the affected mechanisms, the repressive heterochromatin marks H3K9me2 and H3K9me3 (H3K9me2/3) are critical for genome stability, protection against DNA damage, and transcriptional repression. In AD patients and animal models, altered H3K9me2/3 levels have been associated with loss of cell identity, DNA damage, and genomic instability.",
+      "journal": "Neurobiology of disease",
+      "doi": "10.1016/j.nbd.2026.107734",
+      "pmid": "43240760",
+      "first_author": "Arredondo SB",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.nbd.2026.107734",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.nbd.2026.107734"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240760/"
+        }
+      ],
+      "summary": "This study examines dysregulation of the repressive heterochromatin marks H3K9me2 and H3K9me3 in the hippocampus of the APPswe/PS1ΔE9 mouse model of Alzheimer's disease. The authors frame these marks as critical for genome stability, DNA damage protection, and transcriptional repression, noting that altered H3K9me2/3 levels in AD patients and models have been linked to loss of cell identity, DNA damage, and genomic instability.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "neuroscience",
+        "aging"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "f9e443564166",
+      "title": "DPCRF-DMH pathway contributes to the ameliorative effect of PC6 electroacupuncture on stress-induced tachycardia in rats.",
+      "abstract": "Tachycardia is a risk factor for cardiovascular dysfunction. Our previous studies have confirmed that electroacupuncture (EA) at Neiguan acupoint (PC6) alleviates stress-induced tachycardia, and that this effect involves modulation of neuronal activity in the dorsomedial hypothalamus (DMH). However, the neural pathway through which the DMH mediates the effects of EA at PC6 on stress-induced tachycardia remains unclear. Here, we explored whether a pathway from the dorsal peduncular cortex (DP) to the DMH, via corticotropin-releasing factor (CRF) signaling, contributes to the ameliorative effect",
+      "journal": "Chinese medicine",
+      "doi": "10.1186/s13020-026-01549-z",
+      "pmid": "43235225",
+      "first_author": "Zhu L",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13020-026-01549-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13020-026-01549-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235225/"
+        }
+      ],
+      "summary": "This study investigates whether a neural pathway from the dorsal peduncular cortex (DP) to the dorsomedial hypothalamus (DMH), mediated by corticotropin-releasing factor (CRF) signaling, underlies the ability of electroacupuncture at the Neiguan acupoint (PC6) to reduce stress-induced tachycardia in rats. Building on prior work showing that PC6 electroacupuncture modulates DMH neuronal activity, the authors test the DPCRF-DMH pathway as a mechanistic link.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "2efc58e2f9f5",
+      "title": "An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron location.",
+      "abstract": "Transcribed nucleotide repeat expansions can contribute to disease by altering RNA structure and function. Spinocerebellar ataxia type 37 (SCA37) is a neurodegenerative disorder caused by a pathogenic ATTTC repeat insertion within a non-pathogenic ATTTT repeat, embedded in an Alu retrotransposon, located in the 5' untranslated region of DAB1. Although Alu elements are abundant modulators of gene expression, their role as a cradle of pathogenic repeat expansions is poorly understood. We have previously shown that the AUUUC repeat RNA, transcribed along with the AluJb, forms aberrant nuclear agg",
+      "journal": "RNA (New York, N.Y.)",
+      "doi": "10.1261/rna.081073.126",
+      "pmid": "43234582",
+      "first_author": "Figueiredo AS",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1261%2Frna.081073.126",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1261%2Frna.081073.126"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234582/"
+        }
+      ],
+      "summary": "This study shows that a pathogenic ATTTC repeat insertion within an Alu retrotransposon in the DAB1 5' UTR, which causes spinocerebellar ataxia type 37, produces an AUUUC repeat RNA that forms aberrant nuclear aggregates and sequesters the RNA-binding protein NOVA2. This sequestration impairs neurodevelopmental alternative splicing and disrupts cellular iron localization, linking repeat-expansion RNA toxicity to splicing dysregulation and metal homeostasis in neurodegeneration.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "neurodegeneration",
+        "RNA-binding proteins"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "221d7e0eecdf",
+      "title": "The application and advantages of avian models in the field of neuroscience.",
+      "abstract": "Birds, characterized by their distinctive brain structures, remarkable cognitive capabilities, and diverse behavioral patterns, have emerged as highly valuable model organisms in neuroscience research. Research in songbirds and parrots has identified contributions of auditory feedback, social experience, and molecular regulation to vocal learning and motor sequencing. Genetic and circuit-level manipulations offer approaches to examining vocal dysfunction and altered early social perception. Studies of food-caching birds reveal hippocampal spatial representations and event-specific activity ass",
+      "journal": "Experimental animals",
+      "doi": "10.1538/expanim.26-0134",
+      "pmid": "43234399",
+      "first_author": "Guo B",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1538%2Fexpanim.26-0134",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1538%2Fexpanim.26-0134"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234399/"
+        }
+      ],
+      "summary": "This review highlights birds as valuable neuroscience model organisms due to their distinctive brain structures, cognitive abilities, and diverse behaviors. It describes findings from songbirds and parrots on vocal learning and motor sequencing, including contributions of auditory feedback, social experience, and molecular regulation, as well as genetic and circuit-level manipulations for studying vocal dysfunction. It also notes that food-caching birds reveal hippocampal spatial representations and event-specific activity.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4f02d56208d6",
+      "title": "What Posner operations can and cannot measure, with an assessment of the quantum-brain programmes.",
+      "abstract": "Whether nuclear-spin correlations in calcium-phosphate (Posner) clusters could be prepared, controlled and read out in a neuron is open. For the Yunger Halpern-Crosson honeycomb network, every sequence of native operations preserving the molecular grouping, adaptive ones included, realizes only effects built from the molecular permutations, so none detects the phase a collective rotation writes, at any angle or lifetime. Its universality reduction therefore rests on measurements that demand regrouping, closing part of a problem the source leaves open. Regrouping reads the phase, and the source",
+      "journal": "Bio Systems",
+      "doi": "10.1016/j.biosystems.2026.106045",
+      "pmid": "43234330",
+      "first_author": "Tata R",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.biosystems.2026.106045",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.biosystems.2026.106045"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234330/"
+        }
+      ],
+      "summary": "This theoretical analysis examines what native operations on Posner clusters (calcium-phosphate molecular groupings) can and cannot measure, focusing on the Yunger Halpern-Crosson honeycomb network model. The author shows that any sequence of operations preserving molecular grouping—including adaptive ones—can only realize effects built from molecular permutations, and therefore cannot detect the phase written by a collective rotation at any angle or lifetime. Detecting that phase requires regrouping operations, which closes part of a problem left open in the source work and bears on quantum-brain proposals.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "review"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "433c604883e5",
+      "title": "Metformin can improve cognitive deficits in diabetes via neuronal eukaryotic translation initiation.",
+      "abstract": "Metformin represents a primary antidiabetic medication with glucose-lowering abilities, favourable safety profile, and clinical benefits. Additionally, it has been proposed to mitigate the cognitive impairments that are often comorbid with Type 2 Diabetes (T2D). Despite various proposed mechanisms of action, whether and how metformin acts in the brain remain unclear. Bridging this gap is essential for developing novel interventions. Herein, we aimed at identifying the brain mechanisms underlying the cognitive benefits of metformin in two converging T2D-like experimental models. We administered",
+      "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+      "doi": "10.1016/j.biopha.2026.120119",
+      "pmid": "43233730",
+      "first_author": "Pisa E",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.biopha.2026.120119",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.biopha.2026.120119"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43233730/"
+        }
+      ],
+      "summary": "This study investigates how metformin improves cognitive deficits associated with Type 2 Diabetes-like conditions in two experimental models. The authors propose that metformin's cognitive benefits are mediated through neuronal eukaryotic translation initiation in the brain, offering a potential mechanism beyond its glucose-lowering effects.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "090171db277e",
+      "title": "Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli.",
+      "abstract": "Perceptual decision behaviour is known to be well-captured by models based on sequential sampling and temporal integration, but doubts have been raised about the generality and identifiability of these operations. Here, we used neurally constrained modelling to probe their role and temporal extent in the uncertain case of perceptual judgments about long-duration stimuli with no physical noise but weak evidence. We found that accuracy steadily improved across four covertly manipulated evidence durations, indicating protracted sampling, but these delayed behavioural reports alone were insufficie",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.111167",
+      "pmid": "43231294",
+      "first_author": "Hajimohammadi H",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.111167",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.111167"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231294/"
+        }
+      ],
+      "summary": "This study uses neurally constrained modeling to test whether sequential sampling and temporal integration explain perceptual decisions about long-duration, noiseless stimuli with weak evidence. Accuracy improved steadily across four covertly manipulated evidence durations, indicating protracted sampling, but the delayed behavioral reports alone were insufficient to fully characterize the underlying decision process.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "25a41f858374",
+      "title": "How Occam's razor guides human decision-making.",
+      "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here, we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation, but the integral ove",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.109113",
+      "pmid": "43230957",
+      "first_author": "Piasini E",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.109113",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.109113"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230957/"
+        }
+      ],
+      "summary": "Using preregistered behavioral experiments, the authors show that people prefer simpler explanations for uncertain data, consistent with Occam's razor. These preferences quantitatively match formal model-selection theories that penalize excessive flexibility, with penalties emerging when integrating over explanations rather than considering only the best one.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cb0273ad9653",
+      "title": "Fast-ripples are emergent properties of neuronal networks.",
+      "abstract": "Fast-ripples (FRs; 250-500 Hz) have been proposed as a promising biomarker in epilepsy, but their specificity remains unclear. In particular, it is uncertain whether they reflect chance coincident neural activity or distinctly generated pathological entities. We combined in silico simulations, neuronal cultures, the intraperitoneal kainate rat model of mesial temporal lobe epilepsy, and human microwire recordings to investigate whether FRs occur more frequently than expected by the chance aggregation of action potentials. Our simulations showed that chance aggregation can generate FRs and that",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.110803",
+      "pmid": "43230627",
+      "first_author": "Sheybani L",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.110803",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.110803"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230627/"
+        }
+      ],
+      "summary": "This study investigates whether fast-ripples (250-500 Hz) in neural recordings represent distinct pathological entities or simply chance coincidences of action potentials. Using simulations, neuronal cultures, a rat epilepsy model, and human microwire recordings, the authors show that chance aggregation of neural activity can generate fast-ripples, suggesting they may be emergent network properties rather than specific biomarkers.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "971a8e43c19a",
+      "title": "Cerebellar induced VTA plasticity underlies chronic stress-induced depression-like behaviors.",
+      "abstract": "Synaptic regulation is a key mechanism underlying neural circuit homeostasis and plasticity. We previously showed that projections from the deep cerebellar nuclei (DCN) to the ventral tegmental area (DCN-VTAp neurons) contribute to depression-like behaviors following chronic restraint stress (RS) but the mechanisms by which these outputs induce downstream long-term functional changes remain unknown. Here, we show that chronic RS induces an activity-dependent reduction in vesicular glutamate transporter 2 (VGLUT2) expression in DCN-VTAp axons, resulting in decreased miniature excitatory postsyn",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118520",
+      "pmid": "43231575",
+      "first_author": "Kang S",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118520",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118520"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231575/"
+        }
+      ],
+      "summary": "This study shows that chronic restraint stress reduces VGLUT2 expression in cerebellar deep nuclei neurons projecting to the ventral tegmental area (DCN-VTAp), decreasing miniature excitatory postsynaptic currents. These activity-dependent synaptic changes in the DCN-VTA pathway underlie depression-like behaviors induced by chronic stress.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "epigenomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "df5b07398fad",
+      "title": "Morphological, molecular, and behavioral characterization of a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis.",
+      "abstract": "The emergence of centralized nervous systems reflects a major inflection point in evolution, enabling animals to integrate diverse inputs and coordinate complex behaviors. While neural centralization is typically associated with Bilateria, the sister taxon Cnidaria (jellyfish, sea anemones, and corals) possesses nerve nets that can nevertheless harbor localized neural specializations. Despite growing recognition of these specializations, an integrated understanding of their anatomical organization, molecular identity, and behavioral roles remains limited. Here, we show that the sea anemone Nem",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-79343-6",
+      "pmid": "43228734",
+      "first_author": "Zhong R",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-79343-6",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-79343-6"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228734/"
+        }
+      ],
+      "summary": "This study characterizes a ganglion-like oral nerve ring in the sea anemone Nematostella vectensis, combining morphological, molecular, and behavioral analyses. The authors show that this cnidarian nerve net contains a localized neural specialization with distinct anatomical organization and molecular identity that plays a role in coordinating behavior. The work suggests that neural centralization-like features may have evolved outside Bilateria.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "evolution",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c7dd56616569",
+      "title": "Protocol for large-scale electrophysiological recordings using Neuropixels-based deep-brain recoverable optoelectrophysiology system.",
+      "abstract": "Large-scale electrophysiological recordings are essential to investigate brain dynamics underlying behavior, but chronic implantation and recovery of high-density recording technologies remain technically challenging. To help address these challenges, in this protocol, we present the Neuropixels-based deep-brain recoverable optoelectrophysiology system (N-DROS). We detail steps for producing and implanting recoverable, 3D-printed housing that integrates Neuropixels probes with optical fibers. We further describe procedures to use this system in behaving mice, including analytical techniques to",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105042",
+      "pmid": "43227094",
+      "first_author": "Abdelaal MS",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105042",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105042"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227094/"
+        }
+      ],
+      "summary": "This protocol describes N-DROS, a Neuropixels-based system for large-scale deep-brain electrophysiological recordings in behaving mice that combines high-density probes with optical fibers in a recoverable, 3D-printed housing. It details fabrication, implantation, and analytical procedures, addressing the technical challenge of chronic implantation and recovery of high-density recording technologies.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "9414dafb82ae",
+      "title": "Cross-species strategies to uncover the circuit neuropathology of psychiatric disorders.",
+      "abstract": "Psychiatric disorders such as autism and schizophrenia can be viewed as brain circuit diseases, or \"connectopathies\"; however, the neural anatomy underlying imaging-defined dysconnectivity remains uncertain. This perspective examines how molecular guidance, developmental timing, and activity-dependent synaptic stabilization and pruning assemble complex circuits, and how disruption of these processes may produce abnormalities in brain functions. We organize connectopathy across four linked scales: synapses, local microcircuits, long-range projections, and distributed networks. Studying pathways",
+      "journal": "Brain research bulletin",
+      "doi": "10.1016/j.brainresbull.2026.112283",
+      "pmid": "43223266",
+      "first_author": "Nawa H",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.brainresbull.2026.112283",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.brainresbull.2026.112283"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223266/"
+        }
+      ],
+      "summary": "This perspective article argues that psychiatric disorders such as autism and schizophrenia can be understood as brain circuit diseases, or 'connectopathies,' whose underlying neural anatomy remains unclear despite imaging evidence of dysconnectivity. It reviews how molecular guidance cues, developmental timing, and activity-dependent synaptic stabilization and pruning assemble complex circuits, and how disruption of these processes may produce functional brain abnormalities. The authors organize connectopathy across four linked scales: synapses, local microcircuits, long-range projections, and distributed networks, and discuss cross-species strategies for studying these pathways.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "review",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f4131b06907b",
+      "title": "Evaluating caregiver-child neural synchrony using ambulatory near-infrared spectroscopy in the home: Best practices and implications for developmental affective neuroscience.",
+      "abstract": "Hyperscanning, the simultaneous recording of neural activity from two individuals, enables the study of biobehavioral synchrony in caregiver-child dyads, a process central to the development of children's emotional self-regulation. Near-infrared spectroscopy (NIRS) hyperscanning is particularly well-suited for developmental research because it allows dyadic neural activity to be captured during naturalistic social interactions. However, laboratory-based NIRS protocols restrict ecological validity relative to recordings conducted during caregiver-child interactions in the home. In contrast, amb",
+      "journal": "Developmental cognitive neuroscience",
+      "doi": "10.1016/j.dcn.2026.101877",
+      "pmid": "43222932",
+      "first_author": "Morgan JK",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dcn.2026.101877",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dcn.2026.101877"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222932/"
+        }
+      ],
+      "summary": "This paper discusses best practices for using ambulatory near-infrared spectroscopy (NIRS) hyperscanning to measure caregiver-child neural synchrony during naturalistic interactions in the home, rather than in laboratory settings. It argues that home-based recordings improve ecological validity for studying biobehavioral synchrony, which is central to children's emotional self-regulation development, and offers methodological guidance for developmental affective neuroscience.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "210bf79bee47",
+      "title": "Chronic sodium nitrite exposure disrupts neurodevelopment in offspring mice.",
+      "abstract": "Sodium nitrite (SN) is a ubiquitous food preservative and corrosion inhibitor; however, its potential neurodevelopmental toxicity remains poorly understood. Here, we demonstrate that continuous SN exposure causes disruptions in brain development. In primary neuronal cultures, SN exposure suppressed neuronal proliferation and neurite outgrowth while promoting apoptosis at high concentrations. SN exposure impaired radial migration of cortical neurons in the embryonic brain, disrupted cortical lamination, and reduced the expression of excitatory postsynaptic protein in adult offspring. In vitro m",
+      "journal": "Journal of hazardous materials",
+      "doi": "10.1016/j.jhazmat.2026.144520",
+      "pmid": "43222766",
+      "first_author": "Shin HS",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jhazmat.2026.144520",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jhazmat.2026.144520"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222766/"
+        }
+      ],
+      "summary": "Chronic exposure to sodium nitrite, a common food preservative, disrupted brain development in mice. In neuronal cultures, SN suppressed proliferation and neurite outgrowth and promoted apoptosis at high doses, while in embryonic brains it impaired cortical neuron migration and lamination and reduced excitatory postsynaptic protein expression in adult offspring.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development",
+        "toxicology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "82d1c2cce929",
+      "title": "Persistent developmental neurotoxicity following prenatal low-level methylmercury exposure involves TET1-linked neural stem cell dysfunction.",
+      "abstract": "Prenatal methylmercury (MeHg) exposure through maternal fish consumption remains a global concern in children's environmental health. Epidemiological cohorts have linked prenatal exposure to persistent neurodevelopmental alterations, although findings vary across populations, and the cellular mechanisms sustaining these effects after exposure ceases remain undefined. We addressed this using a gestation-restricted rat model benchmarked against measured offspring brain Hg burden. Pregnant rats received 1 or 5 ppm MeHg in drinking water from gestational day 0 until parturition. At postnatal day (",
+      "journal": "Environment international",
+      "doi": "10.1016/j.envint.2026.110660",
+      "pmid": "43222974",
+      "first_author": "Wakasugi T",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.envint.2026.110660",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.envint.2026.110660"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222974/"
+        }
+      ],
+      "summary": "This study uses a gestation-restricted rat model of low-level prenatal methylmercury exposure to investigate how neurodevelopmental effects persist after exposure ends. The authors link these persistent effects to TET1-associated dysfunction in neural stem cells, suggesting an epigenetic mechanism underlying lasting neurotoxicity.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "a304535c6c98",
+      "title": "Neuroimmune Synaptic Signaling in Cancer: Mechanisms of Tumor Innervation, Immune Escape, and Therapeutic Targeting.",
+      "abstract": "Cancer is increasingly recognized as a neuroimmune disease in which dynamic interactions among tumor cells, nerves, and immune cells shape disease progression. Recent advances in cancer neuroscience have revealed that tumors actively recruit and remodel neural networks, generating an innervated tumor microenvironment that promotes tumor growth, metastasis, therapeutic resistance, and immune evasion. This review synthesizes current evidence on neuroimmune synaptic signaling, a mechanistic framework describing structured communication between neural and immune compartments through neurotransmitt",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242262",
+      "pmid": "43238163",
+      "first_author": "Farzeen I",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242262",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242262"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238163/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that tumors actively recruit and remodel neural networks, creating an innervated tumor microenvironment that drives growth, metastasis, therapeutic resistance, and immune evasion. It frames these interactions through neuroimmune synaptic signaling—structured communication between neural and immune compartments via neurotransmitters—and discusses therapeutic targeting of these pathways.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology",
+        "neuroscience"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "e3ea392a9826",
+      "title": "Cross-species dendritic computation for biologically inspired decision-making.",
+      "abstract": "How can dendritic computation be incorporated into artificial neural networks? Biological evidence suggests that dendrites combine linear weighted integration with nonlinear input modulation to shape neuronal and network-level functions. Motivated by this principle, we constructed species-parameterized working-memory spiking recurrent networks using mouse, macaque, and human anatomical constraints. Within this model, macaque- and human-parameterized networks showed greater temporal persistence and stronger preservation of working-memory effects under stress-like perturbations than did the mous",
+      "journal": "Patterns (New York, N.Y.)",
+      "doi": "10.1016/j.patter.2026.101691",
+      "pmid": "43236716",
+      "first_author": "Du C",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.patter.2026.101691",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.patter.2026.101691"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236716/"
+        }
+      ],
+      "summary": "The authors built spiking recurrent neural networks with working memory whose dendritic properties were parameterized by anatomical constraints from mouse, macaque, and human brains. Macaque- and human-parameterized networks showed greater temporal persistence and better preservation of working-memory effects under stress-like perturbations than mouse-parameterized networks. This suggests species-specific dendritic anatomy shapes computational robustness in biologically inspired decision-making models.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "systems-biology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "8a5c4664c951",
+      "title": "Cellular and Transcriptional Differences Between Retinal Organoids and Optic Vesicle-Containing Brain Organoids.",
+      "abstract": "Retinal organoids have become important platforms for studying human retinal development and disease. Here, we compared human induced pluripotent stem cell-derived retinal organoids (ROs) and optic vesicle-containing brain organoids (OVBs) after three months of culture. We combined histology, immunofluorescence staining and single-cell RNA sequencing to characterize the two platforms. Transcriptomic analysis of 28,012 cells from one pooled sequencing sample per platform revealed shared retinal-lineage features and differences in cellular composition and transcriptional programmes between the t",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242256",
+      "pmid": "43238158",
+      "first_author": "Tao Y",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242256",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242256"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238158/"
+        }
+      ],
+      "summary": "This study compared human iPSC-derived retinal organoids (ROs) and optic vesicle-containing brain organoids (OVBs) after three months of culture using histology, immunofluorescence, and single-cell RNA sequencing of 28,012 cells. Both platforms shared retinal-lineage features but differed in cellular composition and transcriptional programmes. The work characterizes how these two organoid platforms diverge in modeling retinal development.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "45c343612c87",
+      "title": "Biological Neural Wiring as a Control Architecture: A Comparative Benchmark of the C. elegans Somatic Connectome, MLP, LSTM, and LQR Across Underactuated Dynamic Plants.",
+      "abstract": "A fundamental question in bio-inspired control is whether the wiring topologies evolved in biological nervous systems confer functional advantages over conventional control architectures when deployed on physical mechanisms. To investigate this, we present a continuous-time recurrent neural controller based on the anatomically reconstructed 279-neuron somatic connectome of the nematode Caenorhabditis elegans. The proposed architecture maps sensorimotor signals directly through the biological synaptic graph (1579 directed chemical synapses and autapses with 97.97% recurrent sparsity), combining",
+      "journal": "Biomimetics (Basel, Switzerland)",
+      "doi": "10.3390/biomimetics11120901",
+      "pmid": "43237817",
+      "first_author": "Slačka J",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiomimetics11120901",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiomimetics11120901"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237817/"
+        }
+      ],
+      "summary": "This paper builds a continuous-time recurrent neural controller from the anatomically reconstructed 279-neuron somatic connectome of C. elegans and benchmarks it against MLP, LSTM, and LQR controllers on underactuated dynamic plants. The work tests whether biologically evolved wiring topologies offer functional advantages over conventional control architectures.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "machine-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "777929088667",
+      "title": "The Functional Role of Astrocytes Under Normal and Pathological Conditions: A Narrative Review.",
+      "abstract": "Astroglia, one of the main cell types in the central nervous system, play a key role in physiological processes and various pathological conditions, including ischemic and traumatic injuries and neurodegeneration. The substantial morphological and phenotypic heterogeneity of astrocytes, which varies according to their anatomical location and environmental conditions, is of great significance for their functional performance and reflects the diversity of their roles. Furthermore, specific astrocyte populations may serve as neural stem cells under certain circumstances. At the same time, astrocy",
+      "journal": "Neurology international",
+      "doi": "10.3390/neurolint18120235",
+      "pmid": "43239161",
+      "first_author": "Payushina O",
+      "pub_date": "2026-12-02",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fneurolint18120235",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fneurolint18120235"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239161/"
+        }
+      ],
+      "summary": "This narrative review summarizes the diverse physiological and pathological roles of astrocytes in the central nervous system, emphasizing their morphological and phenotypic heterogeneity across anatomical locations and environmental conditions. It highlights that specific astrocyte populations can function as neural stem cells under certain circumstances and discusses their involvement in ischemic injury, trauma, and neurodegeneration.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "269799823d3d",
+      "title": "Hippocampal contribution to neural and neuroendocrine habituation following repeated stress in rats.",
+      "abstract": "The posterior/ventral hippocampal formation is an important regulator of stress responses and contributes to hypothalamic-pituitary-adrenal (HPA) axis inhibition through multisynaptic pathways. However, its contribution to stress habituation and sex-dependent neural adaptation remains incompletely understood. Therefore, this study aimed to examine how chemogenetic inhibition of CaMKIIα-expressing neurons in the posterior/ventral hippocampal formation affects neuroendocrine, body-weight, and neural responses to acute and repeated restraint stress in male and female rats. Plasma corticosterone l",
+      "journal": "Journal of neuroendocrinology",
+      "doi": "10.1111/jne.70359",
+      "pmid": "43227920",
+      "first_author": "Giatti LO",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fjne.70359",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fjne.70359"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227920/"
+        }
+      ],
+      "summary": "This study used chemogenetic inhibition of CaMKIIα-expressing neurons in the posterior/ventral hippocampal formation to test how this region contributes to habituation of neuroendocrine and neural stress responses across repeated restraint stress in male and female rats. The abstract indicates the work examines corticosterone, body-weight, and neural responses to acute versus repeated stress, though the specific findings are not reported in the available text.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "81acac5a06d5",
+      "title": "Narrative Training for Empathy in Healthcare: What Social Neuroscience Can Add to Its Design and Evaluation.",
+      "abstract": "Empathy is a fundamental component of effective healthcare delivery, yet healthcare professionals frequently experience erosion of empathic capacity throughout their training and practice. Functional magnetic resonance imaging research reveals that engagement with narrative activates a distributed network of brain regions centered on the default mode network and mentalizing systems. When healthy volunteers encounter the same narrative, their neural responses become similar, reflecting a shared story, but not empathic connection. The neuroscience of empathy distinguishes cognitive and affective",
+      "journal": "Brain and behavior",
+      "doi": "10.1002/brb3.72034",
+      "pmid": "43224970",
+      "first_author": "Dabash O",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fbrb3.72034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fbrb3.72034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224970/"
+        }
+      ],
+      "summary": "This paper reviews how narrative-based training may support empathy in healthcare professionals, drawing on fMRI evidence that narrative engagement activates the default mode network and mentalizing systems. It notes that shared neural responses to a story reflect a shared narrative rather than empathic connection, and distinguishes cognitive from affective empathy. The authors argue social neuroscience can inform the design and evaluation of narrative empathy training.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "104ad58b1a84",
+      "title": "Differentiation of Human Pluripotent Cell-Derived Neural Rosettes to Neurons with Dopaminergic Phenotypes by Small Molecules.",
+      "abstract": "A major challenge for regenerative medicine is differentiation of pluripotent cells to one of the hundreds of specialized cell types in the human body, without the introduction of animal traits or pathogens that would make them useless for transplantation. One approach to this problem is differentiation promoted by small molecules. In this work, a chemical library was prepared based on compounds that are neurotrophic for rat dopaminergic neurons and mimic some effects of glial cell-derived neurotrophic factor (GDNF). Members of a library of a N-(heteroarylsulfamoyl)-phenyl cinnamides were stud",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050106",
+      "pmid": "43238232",
+      "first_author": "Kochegarov A",
+      "pub_date": "2026-11-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050106",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050106"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238232/"
+        }
+      ],
+      "summary": "This study screened a chemical library of N-(heteroarylsulfamoyl)-phenyl cinnamides, designed to mimic GDNF neurotrophic effects, to promote differentiation of human pluripotent cell-derived neural rosettes into neurons with dopaminergic phenotypes. The approach aims to generate specialized cells for regenerative medicine without animal-derived components or pathogens.",
+      "significance": "Low",
+      "tags": [
+        "synthetic-biology",
+        "drug-discovery",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "cd6a90e40ce9",
+      "title": "The manifestation of small-world network organization in sleep brain.",
+      "abstract": "The small-world organizing principle, characterized by high local clustering and short global path lengths, provides a fundamental framework for understanding the organization and function of complex biological networks, particularly the brain. Growing evidence indicates that small-world topology enables an optimal balance between functional segregation and global integration, thereby supporting efficient information processing while minimizing wiring cost. This review provides a comprehensive overview of the theoretical foundations, analytical methodologies, and physiological significance of ",
+      "journal": "Frontiers in neuroinformatics",
+      "doi": "10.3389/fninf.2026.1930497",
+      "pmid": "43236423",
+      "first_author": "Sun H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffninf.2026.1930497",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffninf.2026.1930497"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236423/"
+        }
+      ],
+      "summary": "This review synthesizes the theoretical foundations, analytical methods, and physiological significance of small-world network organization in the sleeping brain. It highlights how small-world topology balances functional segregation and global integration, supporting efficient information processing while minimizing wiring cost during sleep.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "769ff2d7197e",
+      "title": "Gut microbial metabolites as sculptors of brain architecture: cellular and regional mechanisms of structural plasticity.",
+      "abstract": "The microbiota-gut-brain axis has emerged as an important regulator of neural development and function, yet its contribution to neuronal architecture remains incompletely understood. Growing evidence suggests that gut microbial metabolites may influence neuronal structural plasticity through metabolic, immune, epigenetic, and neurotrophic pathways. This review critically examines how short-chain fatty acids, tryptophan-derived metabolites, microbiota-modified bile acids, and other microbial-host co-metabolites relate to neurogenesis, dendritic arborization, dendritic-spine morphology, synaptic",
+      "journal": "Frontiers in neuroanatomy",
+      "doi": "10.3389/fnana.2026.2031384",
+      "pmid": "43236359",
+      "first_author": "Bhyri AA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnana.2026.2031384",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnana.2026.2031384"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236359/"
+        }
+      ],
+      "summary": "This review examines how gut microbial metabolites—including short-chain fatty acids, tryptophan-derived metabolites, and microbiota-modified bile acids—may influence neuronal structural plasticity via metabolic, immune, epigenetic, and neurotrophic pathways. It critically surveys evidence linking these metabolites to neurogenesis, dendritic arborization, dendritic-spine morphology, and synaptic organization across brain regions and cell types. The authors emphasize that the mechanisms by which the microbiota-gut-brain axis shapes neuronal architecture remain incompletely understood.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c7482443734b",
+      "title": "How natural image structure and spatial complexity shape visual recognition.",
+      "abstract": "Visual recognition is not guaranteed by the presence of familiar visual elements: images composed of locally meaningful features can become unintelligible, whereas others are recognized effortlessly. This dissociation suggests that successful recognition depends on multiple image properties beyond local feature content. Here, we ask how distinct image properties shape visual recognition and how they are represented across the visual system. Using AI-generated images, we dissociate two image properties that are typically confounded in natural scenes. Image naturalness reflects conformity to lea",
+      "journal": "Imaging neuroscience (Cambridge, Mass.)",
+      "doi": "10.1162/IMAG.a.1494",
+      "pmid": "43225429",
+      "first_author": "Hayashi K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1162%2FIMAG.a.1494",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1162%2FIMAG.a.1494"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225429/"
+        }
+      ],
+      "summary": "Using AI-generated images, the authors dissociate two image properties that are usually confounded in natural scenes—image naturalness (conformity to learned statistical structure) and spatial complexity—and examine how each shapes visual recognition and is represented across the visual system. The work shows that recognition depends on multiple image properties beyond local feature content, helping explain why images with meaningful local elements can still be unintelligible.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ba99b6fd5a10",
+      "title": "The therapeutic potential of psychoplastogens for auditory disorders.",
+      "abstract": "Research on the neuroscience of psychoplastogens (i.e., classic psychedelics, atypical psychedelics, and newly-developed non-hallucinogenic analogues) and their mental health applications is rapidly advancing. Psychoplastogens promote structural and functional neuroplasticity, potentially reopening critical periods of plasticity, thereby offering significant therapeutic potential for various psychiatric and neurological conditions. We propose a novel therapeutic avenue: leveraging psychoplastogens to help treat auditory disorders and enhance hearing restoration. Such disorders are prevalent wo",
+      "journal": "Frontiers in neuroscience",
+      "doi": "10.3389/fnins.2026.1968438",
+      "pmid": "43225161",
+      "first_author": "Deschamps SR",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnins.2026.1968438",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnins.2026.1968438"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43225161/"
+        }
+      ],
+      "summary": "This perspective article proposes that psychoplastogens—classic psychedelics, atypical psychedelics, and non-hallucinogenic analogues that promote structural and functional neuroplasticity—could be leveraged as a novel therapeutic avenue for auditory disorders and hearing restoration. The authors argue that by potentially reopening critical periods of plasticity, these compounds may offer therapeutic benefit for prevalent auditory conditions, though the abstract is truncated and does not report empirical data.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}
