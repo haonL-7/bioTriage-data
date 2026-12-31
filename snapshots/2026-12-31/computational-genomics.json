@@ -1,0 +1,1958 @@
+{
+  "channel": "computational-genomics",
+  "generated_at": "2026-12-31T00:02:12.065212",
+  "count": 59,
+  "papers": [
+    {
+      "id": "97ded9cd1898",
+      "title": "Microbiota and epigenetic regulation in breast cancer therapy response: A systematic review.",
+      "abstract": "Breast cancer (BC) is the most frequently diagnosed malignancy in women worldwide, with substantial heterogeneity in biological subtypes and therapeutic response. Estrogen receptor (ER) positive BC accounts for approximately 75% of BC cases, and endocrine therapy remains a cornerstone of its clinical management. Nevertheless, both primary and acquired endocrine resistance represent major therapeutic challenges. Increasing evidence suggests that the microbiota and epigenetic regulation may influence cancer progression and treatment response across BC subtypes, potentially contributing to variab",
+      "journal": "Critical reviews in oncology/hematology",
+      "doi": "10.1016/j.critrevonc.2026.105760",
+      "pmid": "43160338",
+      "first_author": "Aránega-Martín L",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105760",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105760"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160338/"
+        }
+      ],
+      "summary": "This systematic review examines evidence that the gut and tumor microbiota, together with epigenetic regulation, may influence breast cancer progression and response to endocrine therapy, particularly in ER-positive disease where primary and acquired resistance remain major clinical challenges. The authors synthesize findings across breast cancer subtypes to assess how these factors could contribute to variability in treatment outcomes.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "epigenomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "3ee0a61bfbba",
+      "title": "Liquid biopsy for minimal residual disease assessment in urological cancers: Current evidence, emerging biomarkers, and future perspectives.",
+      "abstract": "Liquid biopsy represents a promising minimally invasive approach for cancer detection, molecular characterization, and longitudinal monitoring. Among its emerging applications, molecular residual disease (MRD) assessment has gained increasing interest as a strategy to identify occult residual disease after curative-intent treatment and refine postoperative risk stratification. This review critically evaluates the current evidence supporting liquid biopsy-based MRD detection in major urological malignancies, including renal cell carcinoma, prostate cancer, bladder cancer, and upper tract urothe",
+      "journal": "Critical reviews in oncology/hematology",
+      "doi": "10.1016/j.critrevonc.2026.105745",
+      "pmid": "43144741",
+      "first_author": "Pisapia P",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105745",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.critrevonc.2026.105745"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43144741/"
+        }
+      ],
+      "summary": "This review critically evaluates the evidence for liquid biopsy-based molecular residual disease (MRD) detection in major urological cancers, including renal cell, prostate, bladder, and upper tract urothelial carcinoma. It covers current evidence, emerging biomarkers, and future perspectives for using MRD assessment to identify occult residual disease after curative-intent treatment and refine postoperative risk stratification.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4f377747530c",
+      "title": "Nuclear mechanotransduction: tools for mechanical perturbation and chromatin characterization.",
+      "abstract": "Mechanical cues, ranging from matrix mechanical properties to dynamic mechanical loading, can be transmitted via structural proteins and signaling molecules to the nucleus to reorganize nuclear architecture and modulate chromatin accessibility. This mechanical regulation plays an important role in tissue regeneration and disease development. To gain deeper insights into the mechanical regulation of chromatin organization, it is essential to develop technologies that can apply mechanical inputs and characterize the resulting changes in nuclear structure and chromatin organization. Here, we revi",
+      "journal": "Nucleus (Austin, Tex.)",
+      "doi": "10.1080/19491034.2026.2690847",
+      "pmid": "42411057",
+      "first_author": "Soto J",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19491034.2026.2690847",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19491034.2026.2690847"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42411057/"
+        }
+      ],
+      "summary": "This review discusses how mechanical cues from the cellular environment are transmitted to the nucleus, altering nuclear architecture and chromatin accessibility, with implications for tissue regeneration and disease. It surveys technologies for applying controlled mechanical inputs and for characterizing the resulting changes in nuclear structure and chromatin organization.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "epigenomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5ab210858dbd",
+      "title": "Differential DNA methylation clock ages across buffy coat (BC), peripheral blood mononuclear cells (PBMC), and saliva in individuals in early-to-mid adulthood.",
+      "abstract": "Epigenetic aging prior to midlife is gaining interest as an intervenable period to address health and cognitive aging. Epigenetic changes may index DNA methylation aging rates, but methylation profiles may not be substitutable across tissues. We compared DNA methylation clocks and age acceleration in saliva, buffy coat (BC), and peripheral blood mononuclear cells (PBMC) collected in 91 individuals (7 unpaired, 20 siblings, 64 twins; 18 monozygotic (MZ), 14 dizygotic (DZ) pairs) from the Colorado Adoption/Twin Study of Lifespan behavioral development and cognitive aging (CATSLife1; Mean age = 3",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2026.2653960",
+      "pmid": "41985071",
+      "first_author": "Bruellman R",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2026.2653960",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2026.2653960"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41985071/"
+        }
+      ],
+      "summary": "This study compared DNA methylation clocks and age acceleration across saliva, buffy coat, and PBMC samples from 91 individuals in early-to-mid adulthood, including twins and siblings. The authors found that epigenetic aging estimates differ by tissue type, indicating that methylation profiles are not interchangeable across these sample sources. The work highlights the need to account for tissue specificity when using epigenetic clocks to index aging rates.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "aging",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fda6069cf3f1",
+      "title": "A Rare CDCA7 Missense Variant Identified in Two Relatives with Hodgkin Lymphoma.",
+      "abstract": "Hodgkin lymphoma (HL) is a lymphoid malignancy with a complex genetic architecture involving inherited susceptibility and acquired somatic alterations. However, the contributions of rare germline variants to familial HL remain poorly understood. We investigated a family with multiple hematological malignancies, including two relatives affected by HL. Whole-exome sequencing (WES) was performed in a 56-year-old male diagnosed at age 31 and his niece, diagnosed at age 12. Both carried an extremely rare heterozygous missense variant in CDCA7 NM_031942.5:c.1244A>T (p.Asp415Val), classified as a var",
+      "journal": "Hematology reports",
+      "doi": "10.3390/hematolrep18060094",
+      "pmid": "43238732",
+      "first_author": "Ciccone MP",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fhematolrep18060094",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fhematolrep18060094"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238732/"
+        }
+      ],
+      "summary": "Whole-exome sequencing of a family with multiple hematological malignancies identified an extremely rare heterozygous missense variant in CDCA7 (c.1244A>T, p.Asp415Val) shared by two relatives with Hodgkin lymphoma diagnosed at ages 31 and 12. The finding suggests this rare germline variant may contribute to familial Hodgkin lymphoma susceptibility, though the abstract notes the variant's classification is incomplete.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "cancer",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ea9fe074f508",
+      "title": "Protocol for single-cell RNA sequencing analysis of placental-fetal liver immune interactions in a maternal obesity mouse model.",
+      "abstract": "Maternal obesity disrupts fetal immune system development. Here, we present a computational protocol to predict placental-fetal liver immune interactions in mouse maternal obesity using single-cell RNA sequencing. We detail data preprocessing, quality control, clustering, and cell-type annotation. We then classify maternal and fetal placental macrophages via machine learning, integrate cross-tissue datasets, and model intercellular communication using CellChat. For complete details on the use and execution of this protocol, please refer to Kou et al.1.",
+      "journal": "STAR protocols",
+      "doi": "10.1016/j.xpro.2026.105034",
+      "pmid": "43227087",
+      "first_author": "Kou Z",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xpro.2026.105034"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227087/"
+        }
+      ],
+      "summary": "This protocol describes a computational workflow for analyzing single-cell RNA sequencing data to study immune interactions between the placenta and fetal liver in a mouse model of maternal obesity. It covers preprocessing, quality control, clustering, cell-type annotation, machine-learning classification of maternal versus fetal placental macrophages, cross-tissue integration, and intercellular communication modeling with CellChat.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "a98444213fea",
+      "title": "HisTrader identifies nucleosome-free regions within ChIP-based profiling of histone post-translational modifications.",
+      "abstract": "Enhancers and promoters regulate cell identity through the binding of transcription factors (TFs) to specific DNA motifs within accessible chromatin. These regulatory regions are often identified using chromatin immunoprecipitation (ChIP)-based assays targeting histone modifications, such as ChIP sequencing (ChIP-seq), HiChIP, and proximity-ligation-assisted ChIP-seq (PLAC-seq). However, the large size of the enriched regions, or peaks, can make it difficult to pinpoint the precise DNA sequence where TFs act or where trait- or disease-associated variants exert their effects. We present HisTrad",
+      "journal": "Cell reports methods",
+      "doi": "10.1016/j.crmeth.2026.101607",
+      "pmid": "42759522",
+      "first_author": "Kirbizakis E",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101607",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101607"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42759522/"
+        }
+      ],
+      "summary": "HisTrader is a computational tool that identifies nucleosome-free regions within ChIP-based profiling data of histone post-translational modifications (such as ChIP-seq, HiChIP, and PLAC-seq). Because histone modification peaks are often large, they make it hard to pinpoint the exact DNA sequences where transcription factors bind or where disease-associated variants act; HisTrader addresses this by locating nucleosome-free regions within those peaks.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1b23f78dfa74",
+      "title": "Discovering additional genetic loci associated with six psychiatric disorders/traits via FDR regression model, leveraging external genetic and biological data.",
+      "abstract": "Common psychiatric disorders are highly heritable and polygenic, yet much of their genetic contribution remains unexplained. We sought to improve discovery of additional risk loci and genes by leveraging information from genetically correlated traits and biological annotations.",
+      "journal": "EBioMedicine",
+      "doi": "10.1016/j.ebiom.2026.106616",
+      "pmid": "43217902",
+      "first_author": "Rao ST",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106616",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ebiom.2026.106616"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217902/"
+        }
+      ],
+      "summary": "This study applies an FDR regression model to discover additional genetic risk loci for six psychiatric disorders/traits by incorporating information from genetically correlated traits and biological annotations. The approach aims to address the unexplained heritability of these highly polygenic conditions by leveraging external genetic and biological data to improve locus discovery.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "e06c79d5eea5",
+      "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover.",
+      "abstract": "Genome coordinate liftover is a fundamental task in bioinformatics, essential for integrating genomic data across different reference assembly versions. Existing tools suffer from performance bottlenecks (CrossMap), limited format support (liftOver), or inflexible thread control (FastRemap).",
+      "journal": "Bioinformatics (Oxford, England)",
+      "doi": "10.1093/bioinformatics/btag953",
+      "pmid": "43209843",
+      "first_author": "Wang Z",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag953",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbioinformatics%2Fbtag953"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43209843/"
+        }
+      ],
+      "summary": "The paper introduces FastCrossMap, a tool for converting genome coordinates between different reference assembly versions, a routine but essential bioinformatics task. The authors frame it as addressing performance bottlenecks in CrossMap, limited format support in liftOver, and inflexible thread control in FastRemap. The abstract describes the motivation and positioning of the tool but does not report specific benchmark results or performance numbers.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "tool",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3c34622eb21f",
+      "title": "Harnessing haplotype-resolved genome assemblies to unveil allelic imbalance in heterozygous plants.",
+      "abstract": "Allelic imbalance refers to the difference in chromatin state, mRNA or protein levels between the alleles at a locus. These differences are fundamental to the genetic issues and phenotypic diversities observed within and between species. Especially, allelic imbalance has important impacts in highly heterozygous, polyploid, and hybrid plants. However, our understanding of allelic imbalance remains incomplete, and the mechanisms underlying the formation of allele specificity, including allele-specific expression (ASE) are not fully elucidated. This is partly due to the historical challenges in d",
+      "journal": "Plant communications",
+      "doi": "10.1016/j.xplc.2026.102262",
+      "pmid": "43212745",
+      "first_author": "Tian P",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xplc.2026.102262",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xplc.2026.102262"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212745/"
+        }
+      ],
+      "summary": "This paper discusses how haplotype-resolved genome assemblies can be used to study allelic imbalance—differences in chromatin state, mRNA, or protein levels between alleles at a locus—in highly heterozygous, polyploid, and hybrid plants. It highlights that allelic imbalance, including allele-specific expression, contributes to genetic and phenotypic diversity, but its mechanisms remain poorly understood partly due to historical challenges in distinguishing alleles.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "plants",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3bef5eeca109",
+      "title": "Global landscape of Staphylococcus aureus prophages.",
+      "abstract": "Prophages integrated into Staphylococcus aureus genome contribute substantially to its plasticity and functional diversity, but their variation in integrase types, integration sites, taxonomy, and accessory gene content has not been characterized at global scale. Here, we present a comprehensive resource based on 774 complete S. aureus genomes. Using modern bioinformatics tools and manual curation, we defined a high-quality set of 1,353 prophages with refined boundaries. We confirmed the prevalence of known prophage integrase types (Sa1int-Sa9int and Sa12int) and described three additional typ",
+      "journal": "mSystems",
+      "doi": "10.1128/msystems.01433-26",
+      "pmid": "43202952",
+      "first_author": "Kornienko M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fmsystems.01433-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fmsystems.01433-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43202952/"
+        }
+      ],
+      "summary": "This study presents a comprehensive global resource of 1,353 high-quality prophages identified from 774 complete Staphylococcus aureus genomes using bioinformatics tools and manual curation. The authors confirmed known integrase types (Sa1int–Sa9int and Sa12int) and described three additional types, characterizing variation in integration sites, taxonomy, and accessory gene content at global scale.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "database"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bc19c882d840",
+      "title": "PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes.",
+      "abstract": "The rapid accumulation of bacterial genome sequences has created a need for scalable approaches to interpret individual genomes within a population-level genomic context. Conventional de novo pangenome approaches require large genome collections and substantial computational resources, and are not optimized for rapid analysis of newly sequenced genomes. Here, we present PanWSGA (PanWeb Single Genome Analyzer), a web-based framework for rapid reference-guided interpretation of bacterial genomes using standardized species-level pangenome references. The platform is supported by a curated databas",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79327",
+      "pmid": "43200668",
+      "first_author": "Asif GMSU",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79327",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79327"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200668/"
+        }
+      ],
+      "summary": "PanWSGA is a web-based platform that enables rapid, reference-guided contextualization of individual bacterial genomes against standardized species-level pangenome references. It addresses the limitations of conventional de novo pangenome approaches, which require large genome collections and heavy computational resources and are not optimized for quickly analyzing newly sequenced genomes.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "a1449209608f",
+      "title": "Short-read, long-read and hybrid assembly of avian pathogenic Escherichia coli: comparative performance and implementation of a dedicated Galaxy workflow.",
+      "abstract": "Short-read, long-read and hybrid assemblies offer different combinations of nucleotide accuracy and structural resolution, but their effects on downstream genomic characterization remain incompletely defined for avian pathogenic Escherichia coli (APEC). We compared the three strategies across 63 APEC isolates and developed an APEC-focused Galaxy workflow integrating identifier-verified Illumina-Oxford Nanopore Technologies read pairing, hybrid assembly, quality assessment, antimicrobial-resistance and virulence-gene detection, multilocus sequence typing and plasmid reconstruction. Sixty isolat",
+      "journal": "Journal of microbiological methods",
+      "doi": "10.1016/j.mimet.2026.107812",
+      "pmid": "43192868",
+      "first_author": "Laconi A",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mimet.2026.107812",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mimet.2026.107812"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43192868/"
+        }
+      ],
+      "summary": "This study compared short-read, long-read, and hybrid assembly strategies across 63 avian pathogenic E. coli isolates to assess their effects on downstream genomic characterization. The authors also developed an APEC-focused Galaxy workflow that integrates read pairing, hybrid assembly, quality assessment, antimicrobial-resistance and virulence-gene detection, multilocus sequence typing, and plasmid reconstruction.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c3e232086585",
+      "title": "Clinicopathological Features and Molecular Characterization of POLE Variants in Endometrial Cancer with Identification of Novel Alterations.",
+      "abstract": "To evaluate the clinical, pathological, and prognostic significance of POLE variants in endometrial cancer using single-center data and complementary bioinformatic analyses.",
+      "journal": "Medeniyet medical journal",
+      "doi": "10.4274/MMJ.galenos.2026.75460",
+      "pmid": "43190450",
+      "first_author": "Arslan O",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4274%2FMMJ.galenos.2026.75460",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4274%2FMMJ.galenos.2026.75460"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190450/"
+        }
+      ],
+      "summary": "This study evaluates the clinical, pathological, and prognostic significance of POLE variants in endometrial cancer using single-center patient data combined with bioinformatic analyses. The authors also report the identification of novel POLE alterations. The abstract does not report specific findings or outcomes.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "acdfcf9ce9e8",
+      "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson's disease.",
+      "abstract": "The Latin American Research Consortium on the Genetics of Parkinson's Disease (LARGE-PD) is a multicentre collaboration aimed at understanding the genetic architecture of Parkinson's disease (PD) in this under-represented population using data from 11 countries across the Americas and the Caribbean. Here, we conducted the largest genome-wide association study (GWAS) for PD susceptibility in Latin Americans. We analysed genotype data from LARGE-PD Phase 1 (P1; n = 1504) as the discovery cohort and Phase 2 (P2; n = 6071) for replication using an ancestry-aware genotype-phenotype framework. Given",
+      "journal": "Brain : a journal of neurology",
+      "doi": "10.1093/brain/awag357",
+      "pmid": "43186250",
+      "first_author": "Leal TP",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fbrain%2Fawag357",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fbrain%2Fawag357"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186250/"
+        }
+      ],
+      "summary": "This study reports the largest genome-wide association study of Parkinson's disease susceptibility in Latin American populations, using LARGE-PD Phase 1 (n=1504) as discovery and Phase 2 (n=6071) for replication within an ancestry-aware framework. The analysis, combined with admixture mapping, identified new genetic loci associated with Parkinson's disease in this under-represented population.",
+      "significance": "Medium",
+      "tags": [
+        "population-genetics",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "c29fb01e0571",
+      "title": "A Shift to a Permissive, Hypomethylated State Underlies Loss of Epithelial Identity in SWI/SNF-deficient Dedifferentiated Endometrial Carcinoma.",
+      "abstract": "Loss of the Switch/Sucrose Non-Fermentable (SWI/SNF) chromatin remodeling complex is a recurrent diagnostic hallmark of the aggressive undifferentiated component of dedifferentiated endometrial carcinomas (DDEC), which characteristically comprise both differentiated (DDECd) and undifferentiated (DDECu) tumor components. DNA methylation profiling has emerged as a powerful tool for classifying SWI/SNF-deficient tumors into distinct disease subtypes, yet the epigenetic changes that accompany the phenotypic transition within DDEC remain poorly defined. We sought to characterize the DNA methylation",
+      "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+      "doi": "10.1016/j.modpat.2026.101130",
+      "pmid": "43186726",
+      "first_author": "Akiki G",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.modpat.2026.101130",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.modpat.2026.101130"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186726/"
+        }
+      ],
+      "summary": "This study characterizes DNA methylation changes accompanying the transition from differentiated to undifferentiated tumor components in SWI/SNF-deficient dedifferentiated endometrial carcinoma. The authors report that loss of epithelial identity in the undifferentiated component is associated with a shift toward a permissive, hypomethylated epigenetic state.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "cancer",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "57739b5271be",
+      "title": "Genetic Regulation of Small RNAs Across Human Tissues and Its Contribution to Human Diseases.",
+      "abstract": "Small RNAs are key regulators of gene expression and have been implicated in many human diseases, yet how genetic variants regulate small RNA expression and subsequently contribute to disease remains largely unknown. Here, we leveraged 16,054 small RNA sequencing samples from 49 human tissues of 942 donors to systematically identify small RNAs associated with human complex traits and diseases. We mapped small RNA quantitative trait loci (sRNA-QTLs) to identify genetic effects across diverse small RNA classes and built tissue-specific small RNA transcriptome-wide association study (sRNA TWAS) p",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79362",
+      "pmid": "43182029",
+      "first_author": "Ye W",
+      "pub_date": "2026-12-13",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79362",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79362"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43182029/"
+        }
+      ],
+      "summary": "This study analyzed 16,054 small RNA sequencing samples from 49 human tissues across 942 donors to map small RNA quantitative trait loci (sRNA-QTLs) and characterize how genetic variants regulate small RNA expression across diverse small RNA classes. The authors then performed tissue-specific small RNA transcriptome-wide association studies (sRNA TWAS) to link genetically regulated small RNA expression to human complex traits and diseases.",
+      "significance": "High",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "799064fc7468",
+      "title": "Integrative functional annotation of GWAS-identified variants highlights NOD1/2 signaling as an enriched pathway in leprosy susceptibility.",
+      "abstract": "Leprosy is a chronic infectious disease caused by Mycobacterium leprae, with host genetic factors playing a central role in susceptibility. Although genome-wide association studies (GWAS) have identified multiple risk loci, functional interpretation of predominantly non-coding variants remains limited and has not been systematically integrated into a unified functional framework. Here, we performed an integrative in silico functional characterization of 56 genome-wide significant (p < 10⁻⁸) leprosy-associated variants derived from eight independent GWAS. Most variants were non-coding, includin",
+      "journal": "Molecular genetics and genomics : MGG",
+      "doi": "10.1007/s00438-026-02550-9",
+      "pmid": "43179327",
+      "first_author": "Lima ABM",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1007%2Fs00438-026-02550-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1007%2Fs00438-026-02550-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43179327/"
+        }
+      ],
+      "summary": "This study performed an integrative in silico functional annotation of 56 genome-wide significant leprosy-associated variants drawn from eight independent GWAS, most of which were non-coding. The analysis highlighted NOD1/2 signaling as an enriched pathway in leprosy susceptibility, providing a unified functional framework for interpreting these risk loci.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "dd4a06446bb2",
+      "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration.",
+      "abstract": "Natural products, also known as specialized metabolites or secondary metabolites, often confer a competitive advantage to the producing organism through specific and potent biological activities. The biosynthesis of these structurally and functionally diverse molecules can be leveraged for a wide variety of applications in drug discovery, biotechnology, and agriculture through increasingly sustainable and scalable methods. Natural product biosynthesis is frequently governed by sets of genes that are physically clustered, commonly known as biosynthetic gene clusters (BGCs). There is an ever-exp",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1161",
+      "pmid": "43177858",
+      "first_author": "Avalon NE",
+      "pub_date": "2026-12-12",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1161",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1161"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177858/"
+        }
+      ],
+      "summary": "MIBiG 5.0 is an updated version of the Minimum Information about a Biosynthetic Gene cluster database, which curates biosynthetic gene clusters (BGCs) that govern natural product biosynthesis. The release advances BGC curation through global collaborative efforts, supporting applications in drug discovery, biotechnology, and agriculture.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "genomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fc9014e2fee2",
+      "title": "Epigenetic programming via thermal manipulation and in ovo supplementation as an incubation strategy for enhancing climate resilience in poultry: a systematic review.",
+      "abstract": "Chick quality at hatching is a major determinant of subsequent performance and is strongly influenced by incubation conditions. In tropical and subtropical regions, heat stress (HS) is the primary constraint on poultry production. This systematic review was conducted through a systematic search of PubMed, Scopus, and Web of Science and critically evaluates the potential of epigenetic programming during embryogenesis to enhance chick quality and heat tolerance. We summarise current knowledge on chick quality assessment criteria, the physiological impacts of HS, and emerging embryonic strategies",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108238",
+      "pmid": "43171979",
+      "first_author": "Nadiedjoa Y",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108238",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108238"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171979/"
+        }
+      ],
+      "summary": "This systematic review evaluates whether epigenetic programming during embryogenesis—via thermal manipulation and in ovo supplementation—can improve chick quality and heat tolerance in poultry. It synthesizes current knowledge on chick quality assessment criteria, the physiological impacts of heat stress, and emerging embryonic intervention strategies, drawing on searches of PubMed, Scopus, and Web of Science. The review frames these incubation strategies as a potential approach for enhancing climate resilience in tropical and subtropical poultry production.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "development",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "5b64ac04067c",
+      "title": "CasNano: An ultracompact CRISPR-Cas12f with a GC-rich PAM for epigenome editing with therapeutic potential.",
+      "abstract": "Clinical use of CRISPR-Cas proteins for genome engineering is constrained by their large size, limiting in vivo delivery. To address this, we engineered an ultracompact and versatile platform from a minimally active, 400-amino acid Cas12f protein from Blautia lenta. A multi-stage strategy of structure-guided protein mutagenesis and systematic single guide RNA (sgRNA) optimization transformed BlCas12f into a \"CasNano\" as a potent genome targeting tool for mammalian cells. When a catalytically dead CasNano (dCasNano) is fused to a VPR domain, it activates endogenous genes with an efficiency and ",
+      "journal": "Molecular therapy. Nucleic acids",
+      "doi": "10.1016/j.omtn.2026.103106",
+      "pmid": "42890117",
+      "first_author": "Kim D",
+      "pub_date": "2026-12-08",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.omtn.2026.103106",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.omtn.2026.103106"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42890117/"
+        }
+      ],
+      "summary": "The authors engineered an ultracompact CRISPR-Cas12f platform, CasNano, from a minimally active 400-amino acid Cas12f protein from Blautia lenta using structure-guided mutagenesis and sgRNA optimization. CasNano targets mammalian genomes efficiently, and a catalytically dead version fused to a VPR domain activates endogenous genes, offering a small-size option for in vivo delivery and epigenome editing.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "epigenomics",
+        "methodology"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "crispr"
+    },
+    {
+      "id": "eca657ec1cc3",
+      "title": "Epigenetic Aging Biomarkers and Acute Illness: A Scoping Review of Evidence from the Emergency Department.",
+      "abstract": "Background: Biological aging measures may offer insights for emergency care and management. This scoping review explored emerging research on epigenetic age, a DNA methylation-based biomarker of aging, in the emergency department (ED). The aim was to summarize current findings, identify knowledge gaps, and highlight future directions. Methods: We conducted a structured literature search of studies assessing epigenetic age in ED populations across PubMed, Embase, Scopus, and Web of Science. Eligible articles were screened using PRISMA guidelines. Key data were extracted on study design, populat",
+      "journal": "Epigenomes",
+      "doi": "10.3390/epigenomes10040078",
+      "pmid": "43238695",
+      "first_author": "Nwanaji-Enwerem JC",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fepigenomes10040078",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fepigenomes10040078"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238695/"
+        }
+      ],
+      "summary": "This scoping review surveys existing research on epigenetic age—a DNA methylation-based biomarker of biological aging—in emergency department populations. It summarizes current findings, identifies knowledge gaps, and highlights future directions for using epigenetic aging measures in emergency care and management.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "aging",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "67907467968b",
+      "title": "H3S10 Phosphorylation Decouples Heterochromatin Protein 1 (HP1) Recognition of K9-Methylated Histone H3 Under Force.",
+      "abstract": "Posttranslational modification is a vital cellular mechanism of controlling epigenetic regulation. Heterochromatin Protein 1 (HP1) recognizes the Histone 3 methylated lysine 9 (H3K9me) and maintains heterochromatin formation and gene silencing. H3 Serine 10 phosphorylation (H3S10ph) next to K9me was initially thought of as a \"binary switch\" to dissociate HP1 from H3K9me. However, recent experimental and computational work has questioned the impact of H3S10ph on K9me-HP1 binding. Here, we used equilibrium and steered molecular dynamics simulations to examine how S10ph affects the mechanical res",
+      "journal": "Biophysical journal",
+      "doi": "10.1016/j.bpj.2026.12.003",
+      "pmid": "43140275",
+      "first_author": "Tsukamoto S",
+      "pub_date": "2026-12-04",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bpj.2026.12.003",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bpj.2026.12.003"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140275/"
+        }
+      ],
+      "summary": "Using equilibrium and steered molecular dynamics simulations, this study examines how phosphorylation of histone H3 serine 10 (H3S10ph) affects the mechanical resistance of the HP1–H3K9me interaction under force. The work addresses the debated 'binary switch' model, in which H3S10ph was thought to simply dissociate HP1 from methylated H3K9, and instead characterizes how S10ph modulates the mechanical stability of the complex.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "structural-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "42e9e7bea19c",
+      "title": "Detection of the MYBL1 Gene Expression in Individual Triple-Negative Breast Subtypes Associated with Clinical Patient Samples and Cell Lines.",
+      "abstract": "The MYBL1 gene is a strong transcriptional activator that is differentially expressed in various cancers. In an earlier study, we observed over-expression of the MYBL1 gene in triple-negative breast cancers following unsupervised bioinformatic analyses of Gene Expression Omnibus datasets. Here, the focus is to examine MYBL1 gene expression levels in the individual triple-negative breast cancer molecular subtypes available as patient samples and cell lines. Patient samples were extracted from The Cancer Genome Atlas and the Gene Expression Omnibus online resources and examined for MYBL1 express",
+      "journal": "Biotech (Basel (Switzerland))",
+      "doi": "10.3390/biotech15050107",
+      "pmid": "43238233",
+      "first_author": "Player A",
+      "pub_date": "2026-12-03",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fbiotech15050107",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fbiotech15050107"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238233/"
+        }
+      ],
+      "summary": "This study examines MYBL1 gene expression levels across individual triple-negative breast cancer molecular subtypes using patient samples from TCGA and GEO and cell line data. The work builds on prior findings of MYBL1 overexpression in triple-negative breast cancer identified through unsupervised bioinformatic analyses.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "database"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "d02fda608437",
+      "title": "Bioinformatics Prediction and Experimental Confirmation of a Novel miRNA in the Fibroblast Growth Factor Receptor 1 (FGFR1) Gene.",
+      "abstract": "MicroRNAs (miRNAs) are small non-coding RNAs that regulate multiple key cellular processes, including proliferation and differentiation. Since many miRNAs arise from cancer-related genomic regions, we examined the fibroblast growth factor receptor 1 (FGFR1) genomic region, a locus frequently altered in several cancers, to identify potential novel miRNAs.",
+      "journal": "Iranian journal of medical sciences",
+      "doi": "10.30476/ijms.2026.109524.4486",
+      "pmid": "43249149",
+      "first_author": "Parvaresh M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.30476%2Fijms.2026.109524.4486",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.30476%2Fijms.2026.109524.4486"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249149/"
+        }
+      ],
+      "summary": "This study used bioinformatics prediction followed by experimental confirmation to identify a novel miRNA encoded within the FGFR1 genomic region, a locus frequently altered in cancers. The work links a cancer-associated genomic locus to a previously uncharacterized non-coding RNA.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0a3ab9754d07",
+      "title": "Mechanism Triage for Noncoding Variants: Integrating Sequence-to-Function Prediction with Epigenomic Context.",
+      "abstract": "Noncoding variants are now discovered at scale, but their interpretation remains constrained by a persistent gap between statistical association, regulatory prediction and causal mechanism. Unified sequence-to-function models, exemplified by, but not limited to, AlphaGenome, shift this problem from isolated variant scoring toward mechanism triage, in which multimodal predictions are used to identify the most plausible regulatory layer, the most informative first experiment and the conditions under which a hypothesis should be revised. Here we argue that the value of such models lies not in rep",
+      "journal": "Epigenomes",
+      "doi": "10.3390/epigenomes10040076",
+      "pmid": "43238693",
+      "first_author": "Redfern L",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fepigenomes10040076",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fepigenomes10040076"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238693/"
+        }
+      ],
+      "summary": "This perspective argues that unified sequence-to-function models like AlphaGenome should be used for 'mechanism triage' of noncoding variants—identifying the most plausible regulatory layer, the most informative first experiment, and conditions for revising hypotheses—rather than isolated variant scoring. The authors frame the value of these models as shifting interpretation from statistical association toward causal mechanism by integrating multimodal predictions with epigenomic context.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "epigenomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1bf07d121df1",
+      "title": "Clinical and Molecular Characterization of Two Iranian Boys With Hemophilia: A Pathogenic F8 Frameshift Variant and an F9 Missense Variant of Uncertain Significance.",
+      "abstract": "Hemophilia A (HA) and B (HB) are X-linked bleeding disorders caused by deficiency of coagulation factors VIII (FVIII) and IX (FIX), encoded by F8 and F9, respectively. Reporting variants from under-represented populations strengthens international variant databases, but accurate classification requires rigorous, transparent application of the American College of Medical Genetics and Genomics/Association for Molecular Pathology (ACMG/AMP) framework, particularly when the available evidence is insufficient to reach a definitive classification.",
+      "journal": "Molecular genetics & genomic medicine",
+      "doi": "10.1002/mgg3.70376",
+      "pmid": "43203148",
+      "first_author": "Bakhtari N",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fmgg3.70376",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fmgg3.70376"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43203148/"
+        }
+      ],
+      "summary": "This case report describes two Iranian boys with hemophilia, one carrying a pathogenic frameshift variant in F8 (hemophilia A) and the other a missense variant of uncertain significance in F9 (hemophilia B). The authors emphasize the value of reporting variants from under-represented populations to strengthen international variant databases, while applying the ACMG/AMP framework rigorously and transparently, especially when evidence is insufficient for definitive classification.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "00335620abcb",
+      "title": "Development of a 5K liquid-phase capture trait-associated SNP chip for multi-trait genomic selection in pear (Pyrus).",
+      "abstract": "Pear (Pyrus spp.) is a globally important fruit crop whose conventional breeding is constrained by long generation times and low efficiency in trait improvement, creating demand for scalable molecular tools to accelerate genetic gain. Here, we phenotyped 33 fruit-related traits across 668 pear germplasm accessions and performed a genome-wide association study (GWAS) using whole-genome resequencing data. By integrating GWAS signals with previously reported gene variants, we identified 5616 core trait-associated SNPs and developed a 5K liquid-phase capture chip, achieving target-locus coverage o",
+      "journal": "The Plant journal : for cell and molecular biology",
+      "doi": "10.1111/tpj.71259",
+      "pmid": "43200633",
+      "first_author": "Zhang D",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Ftpj.71259",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Ftpj.71259"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43200633/"
+        }
+      ],
+      "summary": "The authors phenotyped 33 fruit-related traits across 668 pear accessions and combined GWAS from whole-genome resequencing with previously reported gene variants to identify 5,616 core trait-associated SNPs. They used these to develop a 5K liquid-phase capture SNP chip for multi-trait genomic selection in pear, achieving high target-locus coverage. The work provides a scalable molecular tool to accelerate genetic gain in a long-generation fruit crop.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "plants",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "e5ce09d41abd",
+      "title": "Whole-genome sequencing analysis of vancomycin-resistant Enterococcus faecium isolates from Catalonia, 2023.",
+      "abstract": "Introduction. Vancomycin-resistant Enterococcus faecium (VREfm) is a major nosocomial pathogen whose prevalence has increased across Europe, posing a significant challenge for infection prevention and control.Hypothesis/Gap Statement. Despite the growing burden of VREfm, data on the genomic diversity, resistance mechanisms and transmission dynamics of circulating strains in Catalonia are limited.Aim. To characterize the genomic epidemiology, resistance determinants and transmission patterns of VREfm isolates collected from hospitals across Catalonia, Spain.Methodology. Whole-genome sequencing ",
+      "journal": "Journal of medical microbiology",
+      "doi": "10.1099/jmm.0.002223",
+      "pmid": "43191696",
+      "first_author": "Rubio M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1099%2Fjmm.0.002223",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1099%2Fjmm.0.002223"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191696/"
+        }
+      ],
+      "summary": "This study uses whole-genome sequencing to characterize the genomic epidemiology, resistance determinants, and transmission patterns of vancomycin-resistant Enterococcus faecium isolates collected from hospitals across Catalonia in 2023. The work addresses a gap in regional genomic surveillance data for this major nosocomial pathogen.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7b1e7cda3b0",
+      "title": "From Conventional Wheat Breeding to Intelligent Precision Breeding: Technological Transition, Bottlenecks, and Future Pathways.",
+      "abstract": "Wheat (Triticum aestivum L.) is a staple food crop for a large share of the world's population, supplying roughly one-fifth of the calories consumed by humans. Sustaining further gains in wheat yield, grain quality, and resilience to climate change, shrinking arable land, and emerging pathogen pressure will require a fundamental transformation of breeding technologies. This review traces the development of wheat breeding, from empirical selection and systematic hybridisation, through the semi-dwarf varieties of the Green Revolution, to molecular marker-assisted selection (MAS), quantitative tr",
+      "journal": "Plants (Basel, Switzerland)",
+      "doi": "10.3390/plants15233779",
+      "pmid": "43174108",
+      "first_author": "Du C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fplants15233779",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fplants15233779"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43174108/"
+        }
+      ],
+      "summary": "This review traces the technological evolution of wheat breeding, from empirical selection and hybridization through Green Revolution semi-dwarf varieties to molecular marker-assisted selection and beyond. It outlines the bottlenecks in transitioning toward intelligent precision breeding and discusses future pathways for improving yield, grain quality, and climate resilience.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "review",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b74368b461f6",
+      "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+      "abstract": "Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 ",
+      "journal": "PLoS genetics",
+      "doi": "10.1371/journal.pgen.1012394",
+      "pmid": "43131195",
+      "first_author": "Li Z",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pgen.1012394",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pgen.1012394"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131195/"
+        }
+      ],
+      "summary": "DeHierTAD is a new algorithm that uses a hierarchical iterative strategy to decode deeply nested TAD structures from Hi-C contact matrices in a single run, outputting the full TAD hierarchy. Applied to the human genome across six cell lines, it identified 21,811–24,210 TADs reaching up to 14 levels of nesting. The work addresses the challenge of accurately resolving complex, deeply nested TAD architectures relevant to genome regulation.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "2636743fcc19",
+      "title": "DNA methylation signatures from tissue and cell-free DNA in alpha-1 antitrypsin deficiency mirror clinical pathologies providing a potential non-invasive tool to monitor liver disease progression.",
+      "abstract": "Alpha-1 antitrypsin deficiency (AATD) is a serpinopathy in which mutations in the SERPINA1 gene cause misfolding of alpha-1 antitrypsin (Z-AAT), leading to hepatic protein accumulation, proteotoxic stress, inflammation, fibrosis, and an increased risk of hepatocellular carcinoma. Despite a uniform genetic mutation in most affected individuals, liver disease severity varies, reflecting contributions from environmental exposures and epigenetic heterogeneity (e.g. DNA methylation). As RNA-interference therapy has emerged as a promising treatment, understanding how epigenetic variation relates to ",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2026.2760044",
+      "pmid": "43059419",
+      "first_author": "Hlady RA",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2026.2760044",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2026.2760044"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43059419/"
+        }
+      ],
+      "summary": "This study examines DNA methylation signatures in both liver tissue and cell-free DNA from patients with alpha-1 antitrypsin deficiency (AATD), a genetic condition causing protein misfolding and liver damage. The authors report that methylation patterns mirror clinical pathologies such as fibrosis and inflammation, suggesting cell-free DNA methylation could serve as a non-invasive biomarker for monitoring liver disease progression in AATD patients.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b93b916da98b",
+      "title": "Multi-omics approaches to unravel the biological effects of DNA-binding small molecules.",
+      "abstract": "DNA-targeting ligands comprise a diverse class of molecules that bind either canonical duplex DNA or non-canonical DNA structures such as G-quadruplexes. The recent shift towards combining distinct omics approaches, including epigenomics, transcriptomics, proteomics, and metabolomics, is significantly expanding the understanding of the biological effects induced by these small molecules, capturing complex cellular perturbations across multiple molecular layers. Here, we report representative examples from recent literature that illustrate how multi-omics approaches have helped to uncover previ",
+      "journal": "Current opinion in chemical biology",
+      "doi": "10.1016/j.cbpa.2026.102817",
+      "pmid": "43002799",
+      "first_author": "Iaccarino N",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cbpa.2026.102817",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cbpa.2026.102817"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43002799/"
+        }
+      ],
+      "summary": "This review highlights how combining multiple omics approaches—epigenomics, transcriptomics, proteomics, and metabolomics—is expanding understanding of the biological effects of DNA-binding small molecules that target canonical duplex DNA or non-canonical structures like G-quadruplexes. It presents representative recent examples showing how multi-omics captures complex cellular perturbations across molecular layers and uncovers previously unrecognized effects of these ligands.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "epigenomics",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "23206904578d",
+      "title": "A comprehensive evaluation of computational models for identifying methylation variability in DNA methylation arrays.",
+      "abstract": "DNA methylation (DNAm) is a key epigenetic modification that regulates gene expression and is involved in biological processes such as development, disease progression, and responses to environmental factors. While differential methylation analysis, which focuses on average methylation differences, is widely used in epigenome-wide association studies, variable methylation (VM) analysis is gaining recognition for its ability to uncover dynamic molecular processes underlying various phenotypic outcomes. VM analysis, which focuses on variability in methylation patterns, is particularly valuable f",
+      "journal": "Heredity",
+      "doi": "10.1038/s41437-026-00892-z",
+      "pmid": "42919922",
+      "first_author": "Meshram S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41437-026-00892-z",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41437-026-00892-z"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42919922/"
+        }
+      ],
+      "summary": "This paper presents a comprehensive evaluation of computational models used to identify methylation variability (VM) from DNA methylation array data, a complementary approach to standard differential methylation analysis. The authors benchmark existing methods for detecting variable methylation patterns, which can reveal dynamic epigenetic processes linked to development, disease, and environmental responses. The study provides guidance on the performance and suitability of these tools for epigenome-wide variability analyses.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "924738816d72",
+      "title": "Diverse patterns of transcriptional regulation and epigenetic reprogramming within PMDs contribute to ESCC progression by regulating EMT and immunosuppression.",
+      "abstract": "Partially methylated domains (PMDs) represent extensive genome-wide hypomethylated regions that drive genomic instability and proto-oncogene activation. However, their complex regulatory influence on tumor-specific transcriptional networks remains largely elusive. In this study, we developed a robust computational pipeline to characterize aberrant PMD landscapes across pan-cancer. We specifically focused on the epigenetic features associated with transcriptional dysregulation in esophageal squamous cell carcinoma (ESCC). By analyzing gene expression patterns, we classified PMDs into four disti",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2026.2745292",
+      "pmid": "42891659",
+      "first_author": "Huang Y",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2026.2745292",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2026.2745292"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42891659/"
+        }
+      ],
+      "summary": "The authors built a computational pipeline to characterize aberrant partially methylated domains (PMDs) across cancers and applied it to esophageal squamous cell carcinoma (ESCC). They classified PMDs into four distinct transcriptional regulation patterns and linked these epigenetic features to EMT and immunosuppression contributing to ESCC progression.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "cancer",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "49943b316a56",
+      "title": "Cell-free DNA fragmentomics and epigenomic profiling in hematologic malignancies: current evidence, translational limitations, and future directions.",
+      "abstract": "Mutation-based liquid biopsy supports diagnosis and disease monitoring in hematologic malignancies, but interpretation of plasma variants may be complicated by clonal hematopoiesis, treatment-related changes, and nonmalignant blood-cell turnover. This structured narrative review evaluates whether cell-free DNA (cfDNA) fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) provide complementary information beyond mutation detection. Direct plasma evidence is most developed for selected fragmentomic and 5hmC applications, although most studies remain retrospective, internally validat",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103080",
+      "pmid": "42887064",
+      "first_author": "El-Sehrawy AAMA",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103080",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103080"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42887064/"
+        }
+      ],
+      "summary": "This narrative review examines whether cell-free DNA fragmentomics, DNA methylation, and 5-hydroxymethylcytosine (5hmC) profiling add information beyond mutation-based liquid biopsy in hematologic malignancies, where plasma variant interpretation is complicated by clonal hematopoiesis and treatment-related changes. The authors find that direct plasma evidence is most developed for selected fragmentomic and 5hmC applications, but most studies remain retrospective and internally validated only.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "25031631c657",
+      "title": "Controlling for DNA dosage with whole-genome sequencing improves ATAC-seq peak calling.",
+      "abstract": "ATAC-seq is a powerful method for mapping chromatin accessibility and identifying cis-regulatory elements (CREs) across cell types. We reveal that ATAC-seq peak calling is compromised by local biases in DNA dosage, arising from copy number variations but also from DNA replication timing. As part of the FANTOM consortium's efforts, we propose enhancing the model-based analysis of ChIP-seq pipeline by integrating whole-genome sequencing (WGS) data, analogous to input controls in ChIP-seq analyses. This adjustment increases both the number and width of ATAC peaks, with improved proximity to trans",
+      "journal": "NAR genomics and bioinformatics",
+      "doi": "10.1093/nargab/lqag119",
+      "pmid": "42857253",
+      "first_author": "Vroland C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnargab%2Flqag119",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnargab%2Flqag119"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42857253/"
+        }
+      ],
+      "summary": "The authors show that ATAC-seq peak calling is biased by local DNA dosage differences caused by copy number variation and DNA replication timing. They propose integrating whole-genome sequencing data as an input control into the MACS pipeline, which increases the number and width of detected ATAC peaks and improves their proximity to transcription start sites.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "genomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a368511fd9ff",
+      "title": "Beyond molecular snapshots: Regulatory trajectories in dynamic epigenetic regulation.",
+      "abstract": "Epigenetic regulation is commonly interpreted through molecular markers measured at discrete timepoints. While such approaches have generated important biological insights, they primarily provide static representations of regulatory states and may therefore capture only a limited component of dynamic biological processes. Emerging evidence from chromatin biology, transcriptional regulation and genome organisation suggests that biological regulation unfolds through continuously evolving interactions across multiple molecular layers. This article presents a biological hypothesis and conceptual f",
+      "journal": "Bio Systems",
+      "doi": "10.1016/j.biosystems.2026.105984",
+      "pmid": "42843707",
+      "first_author": "Zegre Amorim M",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.biosystems.2026.105984",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.biosystems.2026.105984"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42843707/"
+        }
+      ],
+      "summary": "This conceptual article argues that epigenetic regulation is poorly captured by static molecular snapshots taken at discrete timepoints, and instead proposes a hypothesis in which regulation unfolds through continuously evolving interactions across multiple molecular layers, including chromatin, transcription, and genome organization. It is a hypothesis and conceptual framework piece rather than an empirical study.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0cf33298bdc4",
+      "title": "DUET-seq: An Open-Source Droplet Platform for High-Fidelity Joint Chromatin and Transcriptome Profiling Reveals Temporal Regulatory Decoupling in Single Cells.",
+      "abstract": "Joint profiling of chromatin accessibility and gene expression in the same cell enables direct linkage of regulatory elements to transcriptional output, but existing approaches remain limited by low co-capture sensitivity, proprietary platforms, and high costs. Here we present DUET-seq, an open-source droplet microfluidic platform for joint profiling of chromatin accessibility and gene expression from the same nucleus. DUET-seq combines programmable dissolvable dual-linker hydrogel beads with one-step intra-droplet RT-PCR to physically co-index RNA and transposed chromatin fragments, completin",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.77986",
+      "pmid": "42801560",
+      "first_author": "Cheng D",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.77986",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.77986"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42801560/"
+        }
+      ],
+      "summary": "DUET-seq is an open-source droplet microfluidic platform that jointly profiles chromatin accessibility and gene expression from the same nucleus, using programmable dissolvable dual-linker hydrogel beads and one-step intra-droplet RT-PCR to co-index RNA and transposed chromatin fragments. The authors report improved co-capture sensitivity over existing approaches and use the method to reveal temporal regulatory decoupling between chromatin state and transcription in single cells.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "epigenomics",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "102c570f84f8",
+      "title": "A multielement male nutritional supplement (AlphaSperm®) induces novel epigenetic changes in sperm DNA.",
+      "abstract": "Male fertility supplements reduce oxidative stress, but whether they improve fertility is controversial. Since sperm epigenetic patterns correlate with fertility potential, we investigated whether a male fertility supplement (AlphaSperm®) impacts semen parameters or sperm epigenetics. In a prospective, multi-institutional, within-subject study, 3 groups were evaluated: young healthy men < 25 years old (C, n = 11), young infertile men < 40 years old (YI, n = 10), and older infertile men > 40 years old (OI, n = 10). While on daily AlphaSperm® supplementation, subjects provided serial semen sampl",
+      "journal": "Systems biology in reproductive medicine",
+      "doi": "10.1080/19396368.2026.2722986",
+      "pmid": "42763908",
+      "first_author": "Parks S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19396368.2026.2722986",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19396368.2026.2722986"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42763908/"
+        }
+      ],
+      "summary": "This prospective within-subject study examined whether daily supplementation with a multielement male fertility supplement (AlphaSperm®) alters semen parameters or sperm DNA epigenetic patterns across young healthy men, young infertile men, and older infertile men. The authors report that supplementation induced novel epigenetic changes in sperm DNA, though the abstract does not specify the direction or magnitude of effects on semen parameters or fertility outcomes.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "1ab18a1399ed",
+      "title": "DNA methylome responses to biotic and abiotic stress in Arabidopsis thaliana: A multi-study analysis.",
+      "abstract": "Plants experience diverse biotic and abiotic stresses that can induce changes in DNA methylation. However, comparisons among existing studies are complicated by differences in analytical methods and experimental designs. We aimed to identify shared and stress-specific DNA methylation responses across studies.",
+      "journal": "Plant biology (Stuttgart, Germany)",
+      "doi": "10.1111/plb.70291",
+      "pmid": "42734610",
+      "first_author": "Behl R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fplb.70291",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fplb.70291"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42734610/"
+        }
+      ],
+      "summary": "This multi-study analysis compares DNA methylation responses to biotic and abiotic stress in Arabidopsis thaliana across existing studies, aiming to identify shared and stress-specific methylation patterns. The authors note that comparisons are complicated by differences in analytical methods and experimental designs, and the abstract does not report specific findings.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "plants",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2e51c7f56626",
+      "title": "Epigenetic regulation of vertebrate limb development: from field specification to tissue morphogenesis.",
+      "abstract": "Vertebrate limb development provides an excellent model for understanding how epigenetic mechanisms coordinate the integration of positional information and temporal signals to generate complex three-dimensional structures. An increasing body of evidence shows that chromatin-based mechanisms, including DNA methylation, histone modifications, and higher-order chromatin organization, define the competence of progenitor cells to respond to morphogenetic signals with spatial and temporal precision during limb development. This review explores how epigenetic mechanisms orchestrate and regulate the ",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2026.2695477",
+      "pmid": "42402925",
+      "first_author": "Vallejo-De Lira CM",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2026.2695477",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2026.2695477"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42402925/"
+        }
+      ],
+      "summary": "This review synthesizes evidence that chromatin-based mechanisms—DNA methylation, histone modifications, and higher-order chromatin organization—control how progenitor cells in the developing vertebrate limb become competent to respond to morphogenetic signals. It traces epigenetic regulation across the progression from limb field specification to tissue morphogenesis, emphasizing spatial and temporal precision in integrating positional information.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "development",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "aacc72c8d267",
+      "title": "The role of R-loops-mediated epigenetic regulation in genome stability maintenance and disease pathogenesis: a systematic review.",
+      "abstract": "This systematic review synthesizes current evidence linking R-loops - associated processes with epigenetic regulation, genome stability, and human disease, integrating findings across DNA/RNA/protein modifications and 3D genome organization, and highlighting key mechanistic and technical gaps relevant to future studies, including longer-term translational exploration. Following PRISMA guidelines (Registration No.: INPLASY202560055), PubMed and ScienceDirect databases were searched through 18 January 2026. Two independent reviewers conducted blinded screening via the Rayyan platform. From 1290 ",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2026.2653959",
+      "pmid": "41972847",
+      "first_author": "Jiang ZH",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2026.2653959",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2026.2653959"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41972847/"
+        }
+      ],
+      "summary": "This systematic review synthesizes evidence on how R-loops (three-stranded DNA:RNA hybrid structures) intersect with epigenetic regulation, genome stability maintenance, and human disease pathogenesis. It integrates findings across DNA, RNA, and protein modifications and 3D genome organization, while identifying mechanistic and technical gaps for future translational research.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "genomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "9acf3fa2b8a6",
+      "title": "A cell type enrichment analysis tool for brain DNA methylation data (CEAM).",
+      "abstract": "DNA methylation (DNAm) signatures are highly cell type-specific, yet most epigenome-wide association studies (EWAS) are performed on bulk tissue, potentially obscuring critical cell type-specific patterns. Existing computational tools for detecting cell type-specific DNAm changes are often limited by the accuracy of cell type deconvolution algorithms. Here, we introduce CEAM (Cell-type Enrichment Analysis for Methylation), a robust and interpretable framework for cell type enrichment analysis in DNA methylation data. CEAM applies over-representation analysis with cell type-specific CpG panels ",
+      "journal": "Epigenetics",
+      "doi": "10.1080/15592294.2025.2604360",
+      "pmid": "41428862",
+      "first_author": "Müller J",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F15592294.2025.2604360",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F15592294.2025.2604360"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41428862/"
+        }
+      ],
+      "summary": "CEAM is a new computational framework for detecting cell type-specific DNA methylation patterns in bulk brain tissue data, addressing the problem that EWAS on bulk tissue can obscure cell type-specific signals. It uses over-representation analysis with cell type-specific CpG panels, offering a robust and interpretable alternative to existing tools that depend on deconvolution accuracy.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "genome-wide association"
+    },
+    {
+      "id": "e001c8a1a40d",
+      "title": "Integrating single-cell, spatial, and bulk multi-omics in the next era of oncology.",
+      "abstract": "What does a molecular discovery in one tumor cell mean for patient care? Cancer multi-omics now profiles tumors at unprecedented resolution, yet no single assay captures genetic variation, cell states, protein function, tissue architecture, and clinical behavior at once. This Review presents a practical framework for connecting bulk, single-cell, and spatial multi-omics across these scales. We examine how single-cell RNA sequencing identifies malignant and microenvironmental states; single-cell DNA and chromatin accessibility assays link clonal variation to regulatory programs; proteomics test",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.2019347",
+      "pmid": "43249622",
+      "first_author": "Buzdin A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.2019347",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.2019347"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249622/"
+        }
+      ],
+      "summary": "This review presents a practical framework for integrating bulk, single-cell, and spatial multi-omics data in cancer research, addressing the gap between molecular discoveries at cellular resolution and clinical application. It examines how single-cell RNA sequencing identifies malignant and microenvironmental cell states, while single-cell DNA and chromatin accessibility assays connect clonal variation to regulatory programs, and proteomics provides functional validation. The review emphasizes that no single assay captures genetic variation, cell states, protein function, tissue architecture, and clinical behavior simultaneously, motivating multi-scale integration.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bc3579cafde9",
+      "title": "Assembly and comparative analysis of the mitochondrial genome of Bouteloua dactyloides (Nutt.) Columbus.",
+      "abstract": "Bouteloua dactyloides (Nutt.) Columbus is a perennial, low-growing herbaceous plant of the Poaceae family. As an important warm-season turfgrass and ecological restoration species, it is known for its excellent stress tolerance, including drought resistance, tolerance to poor soil conditions, and salt-alkali tolerance. Analyzing the mitochondrial genome of B. dactyloides provides supplementary data for investigating phylogenetic relationships within Poaceae and offers sequence resources for future related studies. In this study, we assembled the mitochondrial genome of B. dactyloides using a h",
+      "journal": "Frontiers in plant science",
+      "doi": "10.3389/fpls.2026.1907288",
+      "pmid": "43247725",
+      "first_author": "Liu X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpls.2026.1907288",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpls.2026.1907288"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247725/"
+        }
+      ],
+      "summary": "This study assembled the mitochondrial genome of Bouteloua dactyloides, a stress-tolerant warm-season turfgrass and ecological restoration species in the Poaceae family. The authors performed a comparative analysis of the mitogenome to provide supplementary data for phylogenetic studies within Poaceae and sequence resources for future research.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "plants",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "57ef13af1042",
+      "title": "Endometrial carcinoma arising in one hemi-uterus of a uterus didelphys: a case report with whole-genome sequencing analysis.",
+      "abstract": "Endometrial carcinoma arising in a didelphys uterus is exceedingly rare. We report such a case with carcinoma in the right hemi-uterus and perform whole-genome sequencing (WGS) on matched tumor, para-tumor, and contralateral normal endometrium.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2002950",
+      "pmid": "43247136",
+      "first_author": "Wang S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2002950",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2002950"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247136/"
+        }
+      ],
+      "summary": "This case report describes an exceedingly rare endometrial carcinoma arising in one hemi-uterus of a uterus didelphys, with whole-genome sequencing performed on matched tumor, para-tumor, and contralateral normal endometrium. The study provides genomic characterization of this unusual anatomical presentation.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a8bb982368f0",
+      "title": "Recommendations for building genetic variant databases to boost diagnosis and research in rare diseases. A perspective from the bioinformatics working group of the Spanish rare diseases community.",
+      "abstract": "The growing use of high-throughput sequencing in disease diagnosis has generated increasing volumes of genomic data for diagnostic and research purposes, which are not always available for secondary use. Appropriate standardization, integration and management of these data could add value beyond their primary purpose. This is particularly important for rare genetic diseases Rare diseases, where patient cohorts are small and geographically dispersed. Identifying variants in additional individuals, whether they present with similar or distinct phenotypes, together with accurate variant frequency",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.1959515",
+      "pmid": "43246099",
+      "first_author": "Perez-Florido J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.1959515",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.1959515"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246099/"
+        }
+      ],
+      "summary": "This perspective from the Spanish rare diseases bioinformatics working group outlines recommendations for building genetic variant databases to improve diagnosis and research in rare diseases. It argues that high-throughput sequencing generates large volumes of genomic data that are often unavailable for secondary use, and that better standardization, integration, and management could add value beyond the primary diagnostic purpose. This is especially important for rare diseases, where patient cohorts are small and geographically dispersed, making the identification of variants in additional individuals and accurate variant frequency estimation critical.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "database",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "4e781c4693a9",
+      "title": "Diagnostic value of long-read sequencing in unexplained mismatch repair deficient (dMMR) cancer cases.",
+      "abstract": "Lynch syndrome (LS), a hereditary colorectal cancer (CRC) syndrome, is caused by pathogenic germline alterations affecting the DNA mismatch repair (MMR) pathway. Although diagnostic workflows incorporating germline and somatic testing determine the cause of most MMR-deficient tumors (dMMR), a small subset remain unexplained, which complicates genetic counseling, risk assessment, and clinical management. Long-read sequencing (LRS) enables comprehensive detection of the structural, non-coding, and epigenetic alterations missed by conventional diagnostic approaches.",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.2020344",
+      "pmid": "43246085",
+      "first_author": "van Dijk-Bos KK",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.2020344",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.2020344"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246085/"
+        }
+      ],
+      "summary": "This study examines whether long-read sequencing can resolve unexplained mismatch repair deficient (dMMR) cancer cases, such as those in suspected Lynch syndrome, where conventional germline and somatic testing fails to identify a cause. The authors highlight that long-read sequencing can detect structural, non-coding, and epigenetic alterations missed by standard diagnostic workflows, potentially improving genetic counseling and clinical management.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5f35ae311c3e",
+      "title": "Identification of a Novel CYP2B6 Variant and Multiple CYP Gene Variants in Iranian Breast Cancer Patients with Recurrence Following Tamoxifen Therapy.",
+      "abstract": "Tamoxifen is widely used to treat estrogen receptor-positive breast cancer; however, interindividual variability in its metabolism may influence therapeutic exposure. Although pharmacogenetic research has primarily focused on CYP2D6, variants in other cytochrome P450 (CYP) genes may also contribute to metabolic variability. This study aimed to identify and characterize CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy.",
+      "journal": "Pharmacogenomics and personalized medicine",
+      "doi": "10.2147/PGPM.S628129",
+      "pmid": "43230249",
+      "first_author": "Taj Mehrabi Namini P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FPGPM.S628129",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FPGPM.S628129"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230249/"
+        }
+      ],
+      "summary": "This study aimed to identify CYP gene variants in Iranian breast cancer patients who experienced recurrence during or after tamoxifen therapy, focusing beyond the commonly studied CYP2D6. The abstract reports the identification of a novel CYP2B6 variant along with multiple other CYP gene variants in this patient group, suggesting that variation in additional cytochrome P450 genes may contribute to interindividual variability in tamoxifen metabolism.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "population-genetics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4980469500ab",
+      "title": "Unraveling the potential of short and long read sequencing for human genome profiling.",
+      "abstract": "Short read sequencing technologies have dominated the field of human whole genome sequencing in the past years in terms of cost, throughput, and accuracy. However, thanks to recent technological evolution, long read approaches have become increasingly competitive and complementary to short reads. With the gap in the cost per genome closing slowly between both approaches, long reads might replace short read sequencing in future research and clinical applications. Still, comprehensive evaluation is necessary to conclude on the performance and general advantages of each technology. In this study,",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0363564",
+      "pmid": "43227385",
+      "first_author": "Leduc A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0363564",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0363564"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227385/"
+        }
+      ],
+      "summary": "This study evaluates and compares short-read and long-read sequencing technologies for human whole-genome profiling, noting that long reads are becoming increasingly competitive and complementary as cost-per-genome gaps narrow. The authors argue that comprehensive evaluation is still needed before concluding on the performance and general advantages of each technology.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e0a886f9dc5b",
+      "title": "Outbreak of Serratia marcescens linked to a neonatal intensive care unit at a Mexico city hospital.",
+      "abstract": "Serratia marcescens is a notable opportunistic pathogen frequently associated with severe nosocomial outbreaks, particularly in immunocompromised neonatal populations.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1969143",
+      "pmid": "43207863",
+      "first_author": "Alvarez-Hernández L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1969143",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1969143"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43207863/"
+        }
+      ],
+      "summary": "This paper reports an outbreak of the opportunistic pathogen Serratia marcescens associated with a neonatal intensive care unit at a hospital in Mexico City. The abstract frames S. marcescens as a notable cause of severe nosocomial outbreaks, especially among immunocompromised neonates.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "276d929cc4c3",
+      "title": "Artificial intelligence in inherited cardiovascular genomics: a critical review of variant-interpretation tools, benchmarking resources and risk-stratification models.",
+      "abstract": "Inherited cardiovascular diseases are clinically and genetically heterogeneous disorders in which rare variants, incomplete penetrance, variable expressivity, polygenic background and environmental influences collectively shape disease manifestation and progression. Although next-generation sequencing has substantially improved the identification of potentially relevant genetic variants, clinical interpretation remains challenging because of the high prevalence of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases. Recent advances ",
+      "journal": "Frontiers in digital health",
+      "doi": "10.3389/fdgth.2026.1927629",
+      "pmid": "43195434",
+      "first_author": "Provaznik V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffdgth.2026.1927629",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffdgth.2026.1927629"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195434/"
+        }
+      ],
+      "summary": "This critical review examines artificial intelligence approaches for interpreting genetic variants, benchmarking resources, and risk-stratification models in inherited cardiovascular disease. It highlights persistent challenges including the high burden of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases that complicate clinical interpretation despite next-generation sequencing advances.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "73fb579d3531",
+      "title": "Long-read whole-genome sequencing reveals antimicrobial resistance, virulence determinants, plasmid architechture and pangenome diversity in extensively drug-resistant Klebsiella pneumoniae.",
+      "abstract": "The emergence of multidrug-resistant Klebsiella pneumoniae worldwide poses a major threat to treatment of hospital-acquired infections. To resolve the genomic basis of resistance in Indian clinical settings, we performed long-read whole-genome sequencing and closed genome assembly of six extensively drug-resistant (XDR) urinary isolates. Our objectives were to characterize AMR, virulence, and mobile genetic elements; place these isolates within the global phylogenetic framework of K. pneumoniae; and determine unique genomic signatures that may drive XDR phenotypes in Indian clinical settings.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1916209",
+      "pmid": "43195104",
+      "first_author": "Pardeshi H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1916209",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1916209"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195104/"
+        }
+      ],
+      "summary": "This study used long-read whole-genome sequencing to produce closed genome assemblies of six extensively drug-resistant Klebsiella pneumoniae urinary isolates from Indian clinical settings. The authors characterized antimicrobial resistance genes, virulence determinants, plasmid architecture, and mobile genetic elements, and placed the isolates within the global phylogeny of K. pneumoniae to identify genomic signatures associated with XDR phenotypes.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5354fc2fd21a",
+      "title": "Method- and tissue source-related variation in mtDNA detection: a comparative pilot study informing a potential assay-selection framework for mitochondrial diseases.",
+      "abstract": "Mitochondrial diseases, partly caused by mutations in mitochondrial DNA (mtDNA), present diagnostic challenges due to variable heteroplasmy, tissue-specific distribution, and the diversity of variant types. To address this, we performed a comparative pilot study to evaluate the performance of four mtDNA sequencing strategies.",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.1961173",
+      "pmid": "43190258",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.1961173",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.1961173"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43190258/"
+        }
+      ],
+      "summary": "This pilot study compares four mitochondrial DNA sequencing strategies to assess how detection of mtDNA variants varies by method and tissue source. The work aims to inform a potential framework for selecting assays in the diagnosis of mitochondrial diseases, which are complicated by variable heteroplasmy and tissue-specific variant distribution.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6bfc374973b6",
+      "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment.",
+      "abstract": "Fertility-preserving treatment of endometrial cancer requires suppression of malignant cells while retaining an endometrium capable of responding to hormones. Why apparently similar tumours differ in progestin response, and why histological remission does not ensure reproductive recovery, remain unresolved regulatory questions. This critical narrative review examines artificial intelligence (AI) and related computational methods in literature published from 2020 through 22 November 2026 on reconstructing and experimentally testing gene regulatory networks relevant to these outcomes. We disting",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.2045684",
+      "pmid": "43230323",
+      "first_author": "Liang K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.2045684",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.2045684"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230323/"
+        }
+      ],
+      "summary": "This narrative review examines AI and computational approaches published from 2020 to 2026 for reconstructing and experimentally testing gene regulatory networks relevant to endometrial cancer and fertility-preserving (progestin) treatment. It focuses on unresolved regulatory questions, including why similar tumours differ in progestin response and why histological remission does not guarantee reproductive recovery. The abstract is truncated, so specific conclusions or findings beyond the review's scope are not reported.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "network-analysis",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "102a3a861d51",
+      "title": "Multi-Omics and Artificial Intelligence in Breast Cancer Biomarker Discovery: A Narrative Review.",
+      "abstract": "Breast cancer remains the leading cause of malignancy-related death among women worldwide, and the limitations of static receptor-based subtyping (ER, PR, HER2) are increasingly recognized as receptor status converts in up to 40% of metastatic cases and after neoadjuvant therapy. This narrative review synthesizes the evidence for emerging breast cancer biomarkers across genomic, epigenetic, proteomic, metabolomic and liquid-biopsy domains, and critically appraises each according to the maturity of its clinical validation. Three tiers of evidence are distinguished. First, multigene expression a",
+      "journal": "Breast cancer (Dove Medical Press)",
+      "doi": "10.2147/BCTT.S661109",
+      "pmid": "43146213",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FBCTT.S661109",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FBCTT.S661109"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146213/"
+        }
+      ],
+      "summary": "This narrative review surveys emerging breast cancer biomarkers across genomic, epigenetic, proteomic, metabolomic, and liquid-biopsy domains, motivated by the limitations of static ER/PR/HER2 receptor subtyping, which can change in up to 40% of metastatic or post-neoadjuvant cases. It critically appraises each biomarker class by the maturity of its clinical validation and organizes the evidence into three tiers, with multigene expression assays among the most mature. The review also considers the role of multi-omics integration and artificial intelligence in biomarker discovery.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "multi-omics",
+        "machine-learning",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "e2be0a0e124f",
+      "title": "An Epigenetic-Oxidative-Inflammatory Framework for PD: Insights from Global Bibliometric Analysis.",
+      "abstract": "Parkinson's disease (PD) epigenetics is a rapidly evolving field, yet its global research landscape, thematic evolution, and intellectual structure have not been systematically characterized.",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S643509",
+      "pmid": "43146096",
+      "first_author": "Liu M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S643509",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S643509"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43146096/"
+        }
+      ],
+      "summary": "This paper presents a global bibliometric analysis of Parkinson's disease epigenetics research, aiming to characterize the field's research landscape, thematic evolution, and intellectual structure. The authors frame their analysis around an epigenetic-oxidative-inflammatory framework for PD. The abstract indicates that this systematic characterization had not previously been done.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f4c12de9639f",
+      "title": "Computational Strategies for Enhancer Target Gene Identification and Their Applications in Cancer.",
+      "abstract": "Enhancers are regulatory DNA elements that control gene expression in specific cell types and cellular states. In cancer, changes in enhancer activity and regulatory relationships can sustain oncogene expression and treatment resistance. Identifying their target genes is therefore central to understanding malignant transcriptional programs and the regulatory dependencies of cancer cells. Advances in epigenomic profiling, chromatin interaction assays, single-cell and spatial technologies, and computational modeling have expanded the approaches available for connecting enhancers to their targets",
+      "journal": "Computational and structural biotechnology journal",
+      "doi": "10.34133/csbj.0301",
+      "pmid": "43134677",
+      "first_author": "Huang H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fcsbj.0301",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fcsbj.0301"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134677/"
+        }
+      ],
+      "summary": "This review surveys computational strategies for linking enhancer elements to their target genes, a central challenge in understanding gene regulation. It covers approaches enabled by epigenomic profiling, chromatin interaction assays, single-cell and spatial technologies, and computational modeling, with a focus on how these methods apply to cancer, where altered enhancer activity can drive oncogene expression and treatment resistance.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "methodology",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "channel": "developmental-stem-cells",
+  "generated_at": "2026-12-31T00:14:04.054442",
+  "count": 30,
+  "papers": [
+    {
+      "id": "6879aa37aa1e",
+      "title": "From autologous skeletal myoblast sheets to induced pluripotent stem cell-derived cardiomyocyte sheets: Insights from the HeartSheet experience for evaluating regenerative medicine products.",
+      "abstract": "Despite advances in the treatment of severe heart failure, many patients continue to deteriorate even with optimal medical and surgical interventions. Heart transplantation and mechanical circulatory support remain insufficient to address the full spectrum of patient needs. In Japan, the autologous skeletal myoblast sheet (HeartSheet®) became the first cell-based product for heart failure to enter routine clinical use, receiving conditional and time-limited marketing approval in 2015. However, post-marketing evaluation did not demonstrate superiority over an external control for the primary en",
+      "journal": "Regenerative therapy",
+      "doi": "10.1016/j.reth.2026.101235",
+      "pmid": "43249339",
+      "first_author": "Miyagawa S",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.reth.2026.101235",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.reth.2026.101235"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249339/"
+        }
+      ],
+      "summary": "This paper reviews Japan's experience with HeartSheet®, the first autologous skeletal myoblast sheet product approved for heart failure under conditional, time-limited approval in 2015. Post-marketing evaluation failed to show superiority over an external control for the primary endpoint, and the authors draw lessons from this experience for evaluating emerging induced pluripotent stem cell-derived cardiomyocyte sheets.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "15e06f70ef4b",
+      "title": "Asymmetric IGF1 signaling for targeted stem cell niche intervention in adolescent idiopathic scoliosis.",
+      "abstract": "Adolescent idiopathic scoliosis (AIS) is a complex three-dimensional spinal deformity with limited early intervention measures. Here, we propose that an intrinsic imbalance within the paraspinal muscle stem cell (MuSC) niche is a primary driver of AIS pathogenesis. Single-nucleus RNA sequencing revealed that this asymmetry stems from disrupted crosstalk between fibro-adipogenic progenitors (FAPs) and MuSCs. Specifically, FAPs on the concave side secrete significantly less IGF1, leading to reduced expression of IGF1R and impaired activation of the downstream MEK/ERK-ELK1-MYH1 axis in MuSCs, the",
+      "journal": "Cell reports. Medicine",
+      "doi": "10.1016/j.xcrm.2026.103239",
+      "pmid": "43250680",
+      "first_author": "Yang J",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103239",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103239"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250680/"
+        }
+      ],
+      "summary": "This study proposes that adolescent idiopathic scoliosis (AIS) is driven by an intrinsic imbalance in the paraspinal muscle stem cell niche. Using single-nucleus RNA sequencing, the authors found that fibro-adipogenic progenitors on the concave side of the spine secrete less IGF1, which reduces IGF1R expression and impairs the MEK/ERK-ELK1-MYH1 axis in muscle stem cells. This asymmetric IGF1 signaling suggests a potential targeted intervention for early AIS.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7e8fdc297ab8",
+      "title": "Transcriptomic analysis of radio-resistant A549 cells provides preliminary evidence for stemness gene signature to predict radiotherapy response in lung adenocarcinoma.",
+      "abstract": "The prediction of radiotherapy (RT) clinical outcomes remains a major challenge for radiation oncologists due to the lack of reliable predictive biomarkers. Identifying gene signatures using biologically relevant in vitro models and validating them in patient-derived datasets may facilitate the development of promising biomarkers for predicting RT response. This strategy overcomes the challenges associated with biomarker discovery in tumor biopsy specimens, which are often complicated by intra-tumoral heterogeneity and the limited availability of matched pre- and post-irradiation clinical samp",
+      "journal": "Journal of radiation research",
+      "doi": "10.1093/jrr/rrag111",
+      "pmid": "43244092",
+      "first_author": "Balla MMS",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fjrr%2Frrag111",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fjrr%2Frrag111"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244092/"
+        }
+      ],
+      "summary": "The authors performed transcriptomic profiling of radio-resistant A549 lung adenocarcinoma cells to identify a stemness-related gene signature, then tested it in patient-derived datasets as a predictor of radiotherapy response. The work offers preliminary evidence that such a signature could serve as a biomarker for RT outcomes, though the abstract notes the approach is preliminary and the abstract text is truncated.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "d37f510c3d3b",
+      "title": "[Research progress on the mechanism of acupuncture promoting neurogenesis in the treatment of ischemic stroke].",
+      "abstract": "Acupuncture has demonstrated significant therapeutic efficacy in the treatment and rehabilitation of ischemic stroke, effectively improving patients' neurological function and daily living abilities. However, the underlying mechanisms by which it promotes neural repair have not yet been fully elucidated. This article systematically reviews and summarizes the research progress on acupuncture promoting neurogenesis after ischemic stroke. It elaborates on the biological basis of neurogenesis following ischemic stroke and its crucial role in functional recovery. The molecular mechanisms through wh",
+      "journal": "Zhen ci yan jiu = Acupuncture research",
+      "doi": "10.13702/j.1000-0607.20251170",
+      "pmid": "43251242",
+      "first_author": "Zhang S",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13702%2Fj.1000-0607.20251170",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13702%2Fj.1000-0607.20251170"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251242/"
+        }
+      ],
+      "summary": "This review article summarizes research progress on how acupuncture promotes neurogenesis after ischemic stroke. It describes the biological basis of neurogenesis following stroke and its role in functional recovery, and outlines the molecular mechanisms through which acupuncture may act. The abstract is truncated, so specific mechanisms are not detailed here.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "08eb9ddfa8c4",
+      "title": "NRSN2 cooperates with primate-specific APOL2 to regulate human neural stem cell proliferation.",
+      "abstract": "Developmental processes differ among species through changes in gene regulation. How conserved genes cooperate with lineage-specific genes to generate these differences remains incompletely understood. Here, we investigate the roles of the conserved vertebrate gene NRSN2 and the primate-specific gene APOL2 in neural stem/progenitor cells (NSCs/NPCs). Comparative transcriptomic and epigenomic analyses revealed higher NRSN2 expression in human than in mouse NSCs/NPCs. This difference was associated with greater promoter accessibility and enrichment of active histone marks in human cells, whereas",
+      "journal": "The Journal of reproduction and development",
+      "doi": "10.1262/jrd.2026-150",
+      "pmid": "43243897",
+      "first_author": "Tokunaga M",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1262%2Fjrd.2026-150",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1262%2Fjrd.2026-150"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243897/"
+        }
+      ],
+      "summary": "This study examines how the conserved gene NRSN2 and the primate-specific gene APOL2 jointly regulate neural stem/progenitor cell proliferation in humans versus mice. Comparative transcriptomic and epigenomic analyses showed higher NRSN2 expression in human NSCs/NPCs than in mouse cells, linked to greater promoter accessibility and active histone marks in human cells. The findings suggest that conserved genes cooperate with lineage-specific genes to drive species differences in neural development.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "development",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "78c0e40ce104",
+      "title": "CDH6 Functions as a Macrophage-Responsive Regulator That Transduces Macrophage-Derived Paracrine Signals to Drive Endometrial Stem Cell Regeneration.",
+      "abstract": "Macrophage polarization critically regulates tissue repair; however, the stem cell-intrinsic mechanisms that translate immune-derived cues into coordinated regenerative programs remain incompletely defined. We identified cadherin-6 (CDH6) as a macrophage-responsive regulator that mediates polarization-dependent regenerative reprogramming of human endometrial stem cells. Transcriptomic profiling identified CDH6 as the principal macrophage-responsive regulator induced by M2 macrophage-derived paracrine signals. M2 macrophage-derived secretory factors enhanced self-renewal, migration, and multili",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79427",
+      "pmid": "43241998",
+      "first_author": "Min EK",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79427",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79427"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241998/"
+        }
+      ],
+      "summary": "This study identifies cadherin-6 (CDH6) as a stem cell-intrinsic regulator through which M2 macrophage-derived paracrine signals reprogram human endometrial stem cells toward regeneration. Transcriptomic profiling showed CDH6 is the principal macrophage-responsive factor induced by M2 macrophage secretions, which enhanced stem cell self-renewal, migration, and multilineage capacity. The work links immune polarization cues to stem cell regenerative programs in the endometrium.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8cccf6d34efa",
+      "title": "Primate-Specific microRNA-1202 Regulates Dopaminergic Neurogenesis by Targeting APC2 and Modulates Wnt/β-Catenin Signaling Pathway in Midbrain Organoid.",
+      "abstract": "MicroRNAs (miRNAs) are generally evolutionarily conserved, but a small number of them are found exclusively in primates. miR-1202 is a primate-specific miRNA that was previously revealed to be involved in major depressive disorder (MDD). Moreover, the genomic locus harboring miR-1202 (6q25.3) is strongly associated with recurrent early-onset MDD and neurodevelopmental disorders. We hypothesize that miR-1202 plays a unique role in the brain in fine-tuning the transcriptional network that governs neurogenesis. Here, we report that microdeletion of miR-1202 reduces organoid growth but enhances do",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79399",
+      "pmid": "43241993",
+      "first_author": "Long X",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79399",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79399"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241993/"
+        }
+      ],
+      "summary": "This study characterizes miR-1202, a primate-specific microRNA linked to major depressive disorder, showing that it regulates dopaminergic neurogenesis by targeting APC2 and modulating Wnt/β-catenin signaling in midbrain organoids. Microdeletion of miR-1202 reduced organoid growth while enhancing dopaminergic differentiation, suggesting a fine-tuning role in neurodevelopmental transcriptional networks.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development",
+        "epigenomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoid"
+    },
+    {
+      "id": "8be60b9a5e68",
+      "title": "EGFR-Ras signaling in stem cells and cancer: Lessons from the fly.",
+      "abstract": "The EGFR-Ras pathway is a critical signaling pathway with numerous functions in stem cell biology, differentiation, and disease contexts. EGFR and Ras are among the most frequently mutated oncogenes causing human cancer; therefore, consistent efforts are undertaken to unravel the underlying mechanisms of EGFR-Ras signaling. The fruit fly Drosophila melanogaster has been used as a highly conserved, genetically tractable, and rapid model organism to study basic principles underlying stem cell regulation and tumorigenesis and offers a wide range of different genetic tumor models targeting the EGF",
+      "journal": "Current opinion in cell biology",
+      "doi": "10.1016/j.ceb.2026.102715",
+      "pmid": "43240249",
+      "first_author": "Anschütz S",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ceb.2026.102715",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ceb.2026.102715"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43240249/"
+        }
+      ],
+      "summary": "This review discusses how the EGFR-Ras signaling pathway functions in stem cell biology, differentiation, and cancer, drawing on lessons from the fruit fly Drosophila melanogaster. It highlights that EGFR and Ras are among the most frequently mutated oncogenes in human cancer and argues that Drosophila offers a conserved, genetically tractable, and rapid model for studying stem cell regulation and tumorigenesis.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "562a0c869899",
+      "title": "Mycoplasma-associated tumorigenesis: A hypothesis derived from therapeutic responses in cancer.",
+      "abstract": "Cancer exhibits sensitivity to most nonsteroidal anti-inflammatory drugs (NSAIDs), particularly selective cyclooxygenase-2 (COX-2) inhibitors, suggesting the potential presence of inflammation in cancer cells. Antibiotics targeting bacterial protein synthesis or other intracellular components, including macrolides, tetracyclines, and quinolones, can effectively suppress such inflammation in many cases. In contrast, β-lactam antibiotics, which exert potent antibacterial effects by targeting bacterial cell wall synthesis, have shown no corresponding therapeutic efficacy. These observations sugge",
+      "journal": "Cancer treatment and research communications",
+      "doi": "10.1016/j.ctarc.2026.101601",
+      "pmid": "43242908",
+      "first_author": "Jin X",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ctarc.2026.101601",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ctarc.2026.101601"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242908/"
+        }
+      ],
+      "summary": "The authors propose a hypothesis that Mycoplasma infection may contribute to tumorigenesis, based on the observation that cancers respond to NSAIDs/COX-2 inhibitors and to antibiotics that target intracellular bacterial components (macrolides, tetracyclines, quinolones), while β-lactam antibiotics targeting bacterial cell walls show no therapeutic effect. This pattern is interpreted as suggesting the presence of inflammation in cancer cells potentially driven by wall-less bacteria such as Mycoplasma.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "microbiology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "81fc47608bac",
+      "title": "Bioprinting Microtissues Into a Methacrylate Xanthan Gum (XG-MA) Support Bath.",
+      "abstract": "Engineering grafts that mimic the structural and cellular complexity of biological tissues remain a major challenge. Conventional biofabrication techniques, including molding, casting, and the seeding of cells within or onto hydrogels and scaffolds, have been widely investigated for tissue engineering (TE) applications. Although these methods can support the deposition of tissue-specific extracellular matrix (ECM), they provide limited control over spatial organization and construct geometry. Bioprinting is a powerful biofabrication approach for generating cell-laden constructs with controlled",
+      "journal": "Bio-protocol",
+      "doi": "10.21769/BioProtoc.5940",
+      "pmid": "43249846",
+      "first_author": "Spagnuolo FD",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21769%2FBioProtoc.5940",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21769%2FBioProtoc.5940"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249846/"
+        }
+      ],
+      "summary": "This protocol describes bioprinting cell-laden microtissues into a methacrylate xanthan gum (XG-MA) support bath, addressing the limited spatial control and geometry achievable with conventional molding, casting, and scaffold-seeding methods. The approach is presented as a biofabrication strategy for generating cell-laden constructs with controlled spatial organization for tissue engineering applications.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e74a16f88519",
+      "title": "Nutrient Restriction Alters Trophoblast Stem Cell Extracellular Vesicle miRNA Cargo and Highlights miR-141-3p as a Candidate Regulator of Endothelial Angiogenesis.",
+      "abstract": "Fetal growth restriction (FGR) affects approximately 10% of pregnancies worldwide and is commonly associated with placental insufficiency and impaired angiogenesis. The molecular mechanisms linking metabolic stress to defective placental vascular development remain unclear. We modeled metabolic stress by culturing human trophoblast stem cells (hTSCs) under 50% nutrient restriction and investigated extracellular vesicle (EV)-associated microRNA (miRNA) signaling to endothelial cells. Broad media restriction reduced hTSC metabolic activity and proliferation, as evidenced by decreased Ki67 expres",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242311",
+      "pmid": "43238213",
+      "first_author": "Eason CR",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242311",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242311"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238213/"
+        }
+      ],
+      "summary": "This study models fetal growth restriction by culturing human trophoblast stem cells under 50% nutrient restriction and examining how the microRNA cargo of their extracellular vesicles changes. Nutrient restriction reduced trophoblast metabolic activity and proliferation and altered EV-associated miRNA content, with miR-141-3p highlighted as a candidate regulator of endothelial angiogenesis.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "development",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ee07cbd0d26b",
+      "title": "Optimizing Cardiomyocyte Purification: A Comparison of Fluorescent-Activated Cell Sorting (FACS) and Magnetic-Activated Cell Sorting (MACS) from Human Induced Pluripotent Stem Cell (hiPSC)-Derived 3D Embryoid Bodies (EBs) and Cardiac Organoids.",
+      "abstract": "Efficient purification of cardiomyocytes derived from human induced pluripotent stem cells (hiPSCs) is essential for reliable downstream applications in disease modeling, drug discovery, and cardiac tissue engineering, yet differentiation protocols typically yield heterogeneous populations containing non-myocyte contaminating cell types. This study directly compared Fluorescence-Activated Cell Sorting (FACS) and Magnetic-Activated Cell Sorting (MACS) as surface protein-based enrichment strategies for isolating cardiomyocytes from hiPSC-derived three-dimensional (3D) cardiac organoids and embry",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060185",
+      "pmid": "43238951",
+      "first_author": "Devendran A",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060185",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060185"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238951/"
+        }
+      ],
+      "summary": "This study directly compares FACS and MACS as surface-protein-based enrichment methods for purifying cardiomyocytes from hiPSC-derived 3D embryoid bodies and cardiac organoids. The work addresses the heterogeneity of standard differentiation protocols, which yield contaminating non-myocyte populations that complicate downstream disease modeling, drug discovery, and tissue engineering applications.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool",
+        "single-cell"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "810100b50fb6",
+      "title": "Loss of Dystrophin Dp71 Expression Affects the Differentiation and Function of Macrophages.",
+      "abstract": "Background: Mutations in the DMD gene encoding dystrophins cause progressive muscle degeneration accompanied by severe sterile inflammation. Although macrophages are the predominant muscle-infiltrating immune cells and play central roles in both tissue damage and regeneration, they are not known to express specific dystrophin proteoforms. However, we recently observed specific dystrophin transcript expression correlating with tumour-infiltrating macrophages. Methods: To address proteome complexity, we combined proteomics, immunoblotting and immunolocalization with molecular (qPCR, transcriptom",
+      "journal": "Proteomes",
+      "doi": "10.3390/proteomes14040065",
+      "pmid": "43239392",
+      "first_author": "Chira N",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fproteomes14040065",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fproteomes14040065"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239392/"
+        }
+      ],
+      "summary": "This study shows that macrophages express the dystrophin proteoform Dp71, and that loss of Dp71 expression alters macrophage differentiation and function. The findings link dystrophin deficiency to macrophage dysfunction, offering a potential explanation for the sterile inflammation seen in Duchenne muscular dystrophy.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "immunology",
+        "transcriptomics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "2813f87ac889",
+      "title": "Comparative Analysis of HBEC3-KT Differentiation in 2D, 3D Organoid, and Air-Liquid Interface Cultures Highlights Method-Specific Features of Multilineage Airway Epithelial Maturation.",
+      "abstract": "The immortalized human bronchial epithelial cell line HBEC3-KT is widely used to study airway epithelial biology, but its differentiation potential under different culture conditions remains incompletely characterized. This study compared differentiation in 2D monolayer, 3D Matrigel organoid, and air-liquid interface (ALI) cultures. ALI differentiation was evaluated using PneumaCult™-ALI medium or Airway Epithelial Cell Basal Medium supplemented with the synthetic retinoid EC23. Epithelial maturation was assessed by histology, transepithelial electrical resistance, Reverse transcription quanti",
+      "journal": "Methods and protocols",
+      "doi": "10.3390/mps9060181",
+      "pmid": "43238947",
+      "first_author": "Salkhordeh Z",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fmps9060181",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fmps9060181"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238947/"
+        }
+      ],
+      "summary": "This study compared how the immortalized human bronchial epithelial cell line HBEC3-KT differentiates across three culture formats: 2D monolayers, 3D Matrigel organoids, and air-liquid interface (ALI) cultures, with ALI tested using two different media formulations including the synthetic retinoid EC23. Epithelial maturation was assessed by histology, transepithelial electrical resistance, and gene expression, revealing method-specific features of multilineage airway epithelial maturation. The work provides a comparative characterization of HBEC3-KT differentiation potential across culture systems.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "8ef2997018d1",
+      "title": "Development of human vaginal epithelial organoids as a model for epithelial homeostasis and host-microbe interactions.",
+      "abstract": "While the vaginal epithelium is essential for female reproductive health, the mechanisms governing its homeostasis and diseases have remained elusive, in part due to the lack of model systems that recapitulate the stem cell niche of the native tissue. Here, we establish human vaginal epithelial organoids (hVEOs) guided by single-cell RNA-sequencing (scRNA-seq) of primary tissue. hVEOs faithfully recapitulate key in vivo characteristics, including a stratified squamous epithelium, estrogen response, and cellular lineage consistency. The transcriptional consistency between hVEOs and native tissu",
+      "journal": "Life medicine",
+      "doi": "10.1093/lifemedi/lnag043",
+      "pmid": "43245699",
+      "first_author": "Chen R",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Flifemedi%2Flnag043",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Flifemedi%2Flnag043"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245699/"
+        }
+      ],
+      "summary": "Researchers developed human vaginal epithelial organoids (hVEOs) guided by single-cell RNA-sequencing of primary vaginal tissue, creating a model that recapitulates the native stem cell niche. The organoids reproduce key in vivo features including a stratified squamous epithelium, estrogen responsiveness, and cellular lineage consistency, with transcriptional profiles matching native tissue. This provides a new platform for studying vaginal epithelial homeostasis and host-microbe interactions.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "microbiome"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "4b3f12a1841b",
+      "title": "The evolution of iPSC reprogramming and culture systems: impact on metabolism and epigenetic memory.",
+      "abstract": "Induced pluripotent stem cells (iPSCs) hold considerable promise for regenerative medicine, providing a potentially autologous alternative to embryonic stem cells (ESCs). Although advances in reprogramming technology have largely addressed concerns surrounding viral integration, achieving complete molecular and functional equivalence between iPSCs and the embryonic state remains challenging. One of the major obstacles is the persistence of epigenetic memory derived from the somatic tissue of origin, which can influence cellular identity and bias subsequent differentiation. In this review, the ",
+      "journal": "The Malaysian journal of pathology",
+      "doi": "",
+      "pmid": "43244108",
+      "first_author": "Khoo TS",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244108/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244108/"
+        }
+      ],
+      "summary": "This review examines how the evolution of iPSC reprogramming and culture systems affects cellular metabolism and the persistence of epigenetic memory from the somatic tissue of origin. It highlights that despite advances addressing viral integration concerns, achieving full molecular and functional equivalence between iPSCs and embryonic stem cells remains difficult, with epigenetic memory biasing cellular identity and differentiation.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2548163fea61",
+      "title": "Hotspots and Trends of Microglia in Hypoxic-Ischemic Encephalopathy: A Bibliometric Analysis from 2000 to 2025.",
+      "abstract": "Hypoxic-ischemic encephalopathy (HIE) is a severe neurological condition that occurs in both neonates and adults but differs substantially in etiology, pathophysiology, and therapeutic context. Microglia are core regulatory cells of neuroinflammation and critically modulate HIE pathological progression and neural repair in both settings. This study aimed to systematically sort out the research status, hotspots, evolution trends, and existing deficiencies of global research on microglia in HIE from 2000 to 2025, so as to provide novel perspectives and reliable evidence for subsequent basic rese",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S653061",
+      "pmid": "43252172",
+      "first_author": "Wu C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S653061",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S653061"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252172/"
+        }
+      ],
+      "summary": "This bibliometric analysis maps the global research landscape on microglia in hypoxic-ischemic encephalopathy (HIE) from 2000 to 2025, covering both neonatal and adult settings. It characterizes research hotspots, evolutionary trends, and existing gaps to inform future basic research directions.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "bibliometrics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "93ec265476b3",
+      "title": "Genetics of osteopetrosis: pathogenesis, clinical heterogeneity, and emerging therapies.",
+      "abstract": "Osteopetrosis comprises inherited disorders in which impaired osteoclast differentiation or bone resorption leads to osteosclerosis. Retention of primary bone and disruption of normal bone architecture help explain why elevated bone mineral density can coexist with skeletal fragility. Recurrent fractures and delayed healing are major clinical concerns in adults with autosomal dominant osteopetrosis (ADO), whereas severe infantile autosomal recessive osteopetrosis (ARO) may present with marrow failure, cranial nerve compression, and calcium-phosphate disturbances such as osteopetrorickets. This",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2018331",
+      "pmid": "43252004",
+      "first_author": "Zhong K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2018331",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2018331"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252004/"
+        }
+      ],
+      "summary": "This review covers inherited osteopetrosis disorders, in which defective osteoclast differentiation or bone resorption causes osteosclerosis despite skeletal fragility. It contrasts autosomal dominant osteopetrosis (recurrent fractures, delayed healing) with severe infantile autosomal recessive forms (marrow failure, cranial nerve compression, osteopetrorickets), and discusses emerging therapies.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c265a4da3825",
+      "title": "Machine learning-based modeling and molecular dynamics simulations reveal a potential post-transcriptional mechanism of SOX2 autoregulation and suggest competition with HuR.",
+      "abstract": "SRY-box transcription factor 2 (SOX2) is a master regulator of development, stem cell identity, and pluripotency. Abnormal levels of SOX2 have been linked to numerous cancers as well as neurodegenerative diseases such as Alzheimer's and Parkinson's disease. While SOX2's transcriptional regulation of gene expression is well established, less is understood about its ability to bind RNA.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1969805",
+      "pmid": "43249635",
+      "first_author": "Doherty CF",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249635/"
+        }
+      ],
+      "summary": "This study uses machine learning-based modeling and molecular dynamics simulations to investigate a potential post-transcriptional mechanism by which SOX2 autoregulates its own expression and may compete with the RNA-binding protein HuR. The work highlights SOX2's less-understood ability to bind RNA, connecting it to development, stem cell identity, and diseases including cancer and neurodegeneration.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "1e99679e3f76",
+      "title": "From resistance mechanism to formulation design: engineering polymeric and lipid-polymer hybrid nanoparticles for cancer resensitization.",
+      "abstract": "Therapeutic resistance is the principal cause of failure in cancer chemotherapy, and several major resistance mechanisms create a delivery barrier as well as a biological one. Polymeric nanoparticles are widely proposed as a solution, yet the literature is generally organized by platform, cancer type or resistance pathway, leaving the relationship between a specific barrier and the formulation characteristics required to overcome it insufficiently defined. This review examines four resistance-associated barriers in depth, namely transporter-mediated efflux, altered intracellular trafficking, s",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2034279",
+      "pmid": "43249490",
+      "first_author": "Eltaib L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2034279",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2034279"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249490/"
+        }
+      ],
+      "summary": "This review examines four resistance-associated barriers in cancer chemotherapy—transporter-mediated efflux, altered intracellular trafficking, and two others—and maps each barrier to the formulation characteristics of polymeric and lipid-polymer hybrid nanoparticles needed to overcome it. Rather than organizing the literature by platform or cancer type, it explicitly links specific resistance mechanisms to design requirements for resensitization.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3755757b142f",
+      "title": "Dynamic interplay between breast cancer stem cell plasticity and immune evasion: mechanistic evidence and therapeutic implications.",
+      "abstract": "Therapeutic resistance and disease recurrence remain major challenges in breast cancer treatment, and breast cancer stem cells (BCSCs) may contribute to these processes through their capacity for self-renewal, phenotypic plasticity, and interaction with the tumor immune microenvironment. This review first outlines the biological basis of BCSC plasticity and the major mechanisms of tumor immune evasion, including immunosuppressive signaling, impaired antigen presentation, and remodeling of the tumor immune microenvironment. We then examine the dynamic interplay between BCSC plasticity and immun",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2034574",
+      "pmid": "43248260",
+      "first_author": "Liu Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2034574",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2034574"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248260/"
+        }
+      ],
+      "summary": "This review examines how breast cancer stem cells (BCSCs) contribute to treatment resistance and recurrence through their self-renewal capacity, phenotypic plasticity, and interactions with the tumor immune microenvironment. It outlines the biological basis of BCSC plasticity alongside major immune evasion mechanisms—including immunosuppressive signaling, impaired antigen presentation, and microenvironment remodeling—and discusses the dynamic interplay between the two, with implications for therapy.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6caea04db6d8",
+      "title": "Sustained epithelial ID2 drives hair follicle degeneration and progressive alopecia.",
+      "abstract": "The ID (Inhibitor of DNA binding) proteins regulate epithelial progenitor cell proliferation and differentiation, yet their roles at the level of the entire organ, such as hair follicle, remain incompletely defined. Here, we examined the effects of epithelial overexpression of ID2, a downstream effector of BMP signaling, on hair follicle development and long-term maintenance. Epithelial-driven ID2 activation in transgenic mice resulted in a striking phenotype marked by decreased hair density, aberrant hair shafts and early-onset alopecia. Although many mutant follicles completed morphogenesis ",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1859509",
+      "pmid": "43248218",
+      "first_author": "Olczak-Cossu A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1859509",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1859509"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248218/"
+        }
+      ],
+      "summary": "This study shows that sustained overexpression of ID2, a downstream effector of BMP signaling, in the hair follicle epithelium of transgenic mice causes decreased hair density, abnormal hair shafts, and early-onset alopecia. The findings indicate that epithelial ID2 activity disrupts normal hair follicle development and long-term maintenance, linking BMP signaling effectors to progressive hair loss.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "epigenomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "40c530ced4e9",
+      "title": "Advances in chemotherapy and immunotherapy for small-cell lung cancer.",
+      "abstract": "Small-cell lung cancer (SCLC) is an aggressive neuroendocrine malignancy characterized by rapid growth, early dissemination, and almost universal relapse after initial therapy. Platinum plus etoposide remains the cytotoxic backbone, but its durability is restricted by profound intratumoral heterogeneity, lineage plasticity, and rapid acquisition of multidrug resistance. Immune checkpoint inhibition has changed the first-line treatment of extensive-stage disease and, more recently, consolidation durvalumab has extended immunotherapy into limited-stage SCLC. Nevertheless, the absolute survival i",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2042200",
+      "pmid": "43248187",
+      "first_author": "Jiao J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2042200",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2042200"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248187/"
+        }
+      ],
+      "summary": "This review summarizes the current state of chemotherapy and immunotherapy for small-cell lung cancer, noting that platinum-etoposide remains the cytotoxic backbone while immune checkpoint inhibitors have reshaped first-line treatment of extensive-stage disease and, with consolidation durvalumab, limited-stage disease. It highlights that survival gains remain modest due to intratumoral heterogeneity, lineage plasticity, and rapid multidrug resistance.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "dc9beb1d921c",
+      "title": "Biomaterials and high-throughput biofabrication for human-relevant 3D cancer models: towards functional precision oncology.",
+      "abstract": "Conventional two-dimensional cultures and animal models often provide limited prediction of how human tumours respond to therapy. Three-dimensional (3D) cancer models offer a more physiologically relevant alternative by reproducing important features of the tumour microenvironment, including extracellular matrix (ECM) interactions, mechanical cues, multicellular organisation and transport gradients. However, their value for drug development depends not only on biological relevance, but also on whether they can be generated reproducibly, at useful scale and with appropriate quality control. In ",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "doi": "10.3389/fbioe.2026.2037977",
+      "pmid": "43248056",
+      "first_author": "Paxinou A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbioe.2026.2037977",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbioe.2026.2037977"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248056/"
+        }
+      ],
+      "summary": "This review argues that 3D cancer models better reproduce tumour microenvironment features—ECM interactions, mechanical cues, multicellular organisation and transport gradients—than conventional 2D cultures or animal models, which poorly predict human therapy response. It emphasises that the value of these models for drug development depends on reproducible, scalable generation with appropriate quality control, highlighting biomaterials and high-throughput biofabrication as enabling technologies for functional precision oncology.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "eaaee878cfaf",
+      "title": "Epigenetic encoding of inflammatory memory: reversible regulation of osteogenic-immune function in dental pulp and periodontal ligament stem cells.",
+      "abstract": "Dental pulp stem cells (DPSCs) and periodontal ligament stem cells (PDLSCs) are the most accessible mesenchymal stem cell populations of the oral cavity and are increasingly used for dentine-pulp, periodontal and craniofacial bone regeneration. Both cell types are exquisitely sensitive to their inflammatory surroundings: transient exposure to bacterial lipopolysaccharide, tumour necrosis factor-α (TNF-α) or interleukin (IL)-1β leaves them with a durable functional bias that outlasts the stimulus-blunted osteogenic and odontogenic potential coupled to an amplified pro-inflammatory secretory and",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2055885",
+      "pmid": "43248032",
+      "first_author": "Xu H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2055885",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2055885"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248032/"
+        }
+      ],
+      "summary": "This paper examines how transient inflammatory exposure (LPS, TNF-α, IL-1β) leaves dental pulp and periodontal ligament stem cells with a lasting functional bias, including reduced osteogenic/odontogenic potential and amplified pro-inflammatory secretion. The authors frame this as an epigenetic encoding of inflammatory memory that is potentially reversible, though the abstract is truncated and does not report specific mechanistic or experimental results.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "stem-cells",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ac11db553dca",
+      "title": "Context-dependent notch signaling in colitis: epithelial lineage control, barrier repair, and therapeutic implications.",
+      "abstract": "Ulcerative colitis (UC) arises from reciprocal disruption of epithelial barrier integrity, host-microbial homeostasis, and immune regulation. Notch signaling is positioned at this interface because it governs intestinal stem/progenitor maintenance, epithelial lineage allocation, and selected immune-cell programs. Its effects are not uniformly protective or pathogenic. In homeostasis and early regeneration, canonical Notch activity supports Lgr5+ stem/progenitor cells and absorptive-lineage allocation. During established inflammation, however, the consequences of changing Notch activity depend ",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1937598",
+      "pmid": "43247555",
+      "first_author": "Liu BY",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1937598",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1937598"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247555/"
+        }
+      ],
+      "summary": "This review examines how Notch signaling influences ulcerative colitis through its control of intestinal stem/progenitor maintenance, epithelial lineage allocation, and immune-cell programs. The authors emphasize that Notch effects are context-dependent: canonical Notch activity supports Lgr5+ stem/progenitor cells and absorptive-lineage allocation during homeostasis and early regeneration, but its consequences during established inflammation vary. The paper discusses implications for barrier repair and therapy.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "24729b82a5a3",
+      "title": "Decoding neural stem cell fate after ischemic stroke through single-cell, spatial, and artificial intelligence-enabled multi-omics.",
+      "abstract": "In rodent models, ischemic stroke activates neural stem and progenitor cells in the adult ventricular-subventricular zone (V-SVZ) and alters the response of the subgranular zone (SGZ) niche, which is anatomically and functionally distinct. Nevertheless, endogenous neurogenesis replaces few lost neurons. In experimental stroke, V-SVZ progenitors may proliferate and migrate toward injured tissue, but cell-cycle arrest, neuroblast loss, glial differentiation, and limited neuronal maturation constrain repair. Bulk measurements obscure where these bottlenecks occur and which cells experience them. ",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2039861",
+      "pmid": "43247289",
+      "first_author": "Chen Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2039861",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2039861"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247289/"
+        }
+      ],
+      "summary": "This review discusses how single-cell, spatial, and AI-enabled multi-omics approaches can decode neural stem cell fate after ischemic stroke, focusing on the ventricular-subventricular zone and subgranular zone niches in rodent models. It highlights that endogenous neurogenesis replaces few lost neurons due to bottlenecks such as cell-cycle arrest, neuroblast loss, glial differentiation, and limited neuronal maturation, which bulk measurements cannot resolve.",
+      "significance": "Low",
+      "tags": [
+        "single-cell",
+        "spatial-omics",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4c816937b900",
+      "title": "Development and validation of a nomogram for predicting progression of disease within 24 months in newly diagnosed multiple myeloma: a retrospective cohort study.",
+      "abstract": "Multiple myeloma remains incurable for most patients, and those who progress within 24 months of starting first-line therapy (POD24) have a markedly worse survival. Current staging systems rely only on features present at diagnosis and were not designed to flag these patients, leaving clinicians without a simple way to identify them early.",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2023047",
+      "pmid": "43247121",
+      "first_author": "Liu H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2023047",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2023047"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247121/"
+        }
+      ],
+      "summary": "This retrospective cohort study develops and validates a nomogram for predicting POD24 (progression of disease within 24 months) in newly diagnosed multiple myeloma patients, addressing a gap in current staging systems that rely only on diagnostic features and do not specifically flag early progressors. The tool aims to give clinicians a simple way to identify high-risk patients early.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "741e02db4191",
+      "title": "Inceptor in pancreatic beta-cell signalling and insulin turnover: implications for function and repair.",
+      "abstract": "Inceptor regulates receptor trafficking and intracellular hormone turnover in pancreatic beta cells. This review compares direct perturbation studies by model, intervention timing and measured endpoint to assess how these functions contribute to beta-cell recovery and repair. Experimental evidence supports an adaptor protein complex 2 (AP2)-dependent role for Inceptor in the internalisation of insulin receptor (INSR) and insulin-like growth factor 1 receptor (IGF1R) complexes, as well as a role in endolysosomal proinsulin disposal. Adult beta-cell-specific deletion improves glucose control in ",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2025878",
+      "pmid": "43246768",
+      "first_author": "Ji Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2025878",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2025878"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246768/"
+        }
+      ],
+      "summary": "This review examines how Inceptor regulates receptor trafficking and intracellular hormone turnover in pancreatic beta cells, comparing direct perturbation studies across models, intervention timing, and measured endpoints. Evidence supports an AP2-dependent role for Inceptor in internalising INSR and IGF1R complexes and in endolysosomal proinsulin disposal, with adult beta-cell-specific deletion improving glucose control.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6955126ec431",
+      "title": "The role of 5-hydroxytryptamine and its receptor in malignant tumors and its research progress.",
+      "abstract": "5-Hydroxytryptamine (5-HT), also known as serotonin, is a multifunctional signaling molecule synthesized from tryptophan and widely distributed in both the central nervous system and peripheral tissues. It participates in neurotransmission, gastrointestinal motility, vascular regulation, and platelet function. Accumulating evidence suggests that the 5-HT signaling system is also involved in several aspects of cancer biology. Depending on the tumor type, receptor subtype, cellular context, and experimental conditions, 5-HT may influence tumor-cell proliferation, apoptosis, cancer stem-cell self",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.1962817",
+      "pmid": "43246719",
+      "first_author": "Feng J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.1962817",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.1962817"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246719/"
+        }
+      ],
+      "summary": "This review summarizes evidence that serotonin (5-HT) signaling, beyond its classical roles in neurotransmission and vascular regulation, also influences cancer biology. Depending on tumor type, receptor subtype, cellular context, and experimental conditions, 5-HT may affect tumor-cell proliferation, apoptosis, and cancer stem-cell self-renewal.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

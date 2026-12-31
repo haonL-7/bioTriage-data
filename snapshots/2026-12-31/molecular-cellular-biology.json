@@ -1,0 +1,1001 @@
+{
+  "channel": "molecular-cellular-biology",
+  "generated_at": "2026-12-31T00:09:00.747974",
+  "count": 30,
+  "papers": [
+    {
+      "id": "081c701e96d9",
+      "title": "Microbial epigenetic memory: how early-life microbiota shape long-term host function.",
+      "abstract": "Early-life microbial exposures can shape host physiology long after the initiating microbial communities have changed, but the underlying mechanisms remain poorly understood. Epigenetic regulation of transcription may allow transient microbial signals to become embedded in host tissues. In this review, we introduce the concept of microbial epigenetic memory, a cell-intrinsic regulatory state induced by past microbial exposure that persists beyond the original signal and reshapes later cellular or tissue responses. We examine evidence linking the early-life microbiota to intestinal, immune, met",
+      "journal": "Gut microbes",
+      "doi": "10.1080/19490976.2026.2784555",
+      "pmid": "43254375",
+      "first_author": "Yang L",
+      "pub_date": "2027-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19490976.2026.2784555",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19490976.2026.2784555"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254375/"
+        }
+      ],
+      "summary": "This review introduces the concept of 'microbial epigenetic memory,' proposing that transient early-life microbial exposures can be encoded into persistent, cell-intrinsic epigenetic states that reshape later host cellular and tissue responses. It examines evidence linking early-life microbiota to long-term intestinal and immune function, arguing that epigenetic regulation of transcription allows transient microbial signals to become embedded in host tissues.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "epigenomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "904188964b59",
+      "title": "Cytotoxic activity of a fenretinide ternary nanocomplex in neuroblastoma spheroids.",
+      "abstract": "Neuroblastoma is one of the most aggressive pediatric solid tumors and remains associated with poor outcomes and significant treatment-related toxicity in high-risk patients. Fenretinide, a synthetic derivative of all-trans retinoic acid, has demonstrated promising antitumor activity in neuroblastoma and other malignancies; however, its clinical application is limited by poor aqueous solubility and low bioavailability. To address these limitations, we developed a ternary nanocomplex composed of fenretinide, human serum albumin, and hydroxypropyl-β-cyclodextrin (HSAF) and evaluated its physicoc",
+      "journal": "International journal of pharmaceutics: X",
+      "doi": "10.1016/j.ijpx.2026.100729",
+      "pmid": "43249063",
+      "first_author": "Anconelli L",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ijpx.2026.100729",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ijpx.2026.100729"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249063/"
+        }
+      ],
+      "summary": "This study develops a ternary nanocomplex (HSAF) combining fenretinide with human serum albumin and hydroxypropyl-β-cyclodextrin to overcome the drug's poor solubility and low bioavailability, and evaluates its physicochemical properties and cytotoxic activity in neuroblastoma spheroids. The work addresses a formulation limitation of a promising antitumor agent for an aggressive pediatric cancer.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1326f7ae8674",
+      "title": "E2F1-driven RBBP7 promotes hepatocellular carcinoma progression via Wnt/β-catenin and MAPK signaling.",
+      "abstract": "Retinoblastoma-binding protein 7 (RBBP7), a highly conserved WD-repeat domain-containing protein, demonstrates elevated expression across multiple malignancies. However, its functional significance and regulatory mechanisms in hepatocellular carcinoma (HCC) remain elusive. This study aimed to systematically investigate the pathological role and molecular basis of RBBP7 in HCC pathogenesis through integrated experimental approaches. Bioinformatic analysis of public databases coupled with clinical specimen validation revealed significant RBBP7 upregulation in HCC tissues compared to adjacent non",
+      "journal": "Biochemistry and biophysics reports",
+      "doi": "10.1016/j.bbrep.2026.102941",
+      "pmid": "43248943",
+      "first_author": "You K",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102941",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102941"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248943/"
+        }
+      ],
+      "summary": "This study reports that RBBP7, a WD-repeat protein, is significantly upregulated in hepatocellular carcinoma tissues compared to adjacent normal tissue, based on bioinformatic analysis and clinical specimen validation. The authors propose that E2F1 drives RBBP7 expression and that RBBP7 promotes HCC progression through Wnt/β-catenin and MAPK signaling pathways.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "08e993ba3ee4",
+      "title": "ITGB6 promotes oral squamous cell carcinoma progression via TβRI/c-Myc-mediated WISP1 activation.",
+      "abstract": "Oral squamous cell carcinoma (OSCC) is characterized by aggressive local invasion and poor clinical prognosis, highlighting the need to identify actionable molecular drivers. This study investigated the regulatory relationship between integrin β6 (ITGB6) and WNT1-inducible signaling pathway protein 1 (WISP1) during OSCC progression. Stable ITGB6 overexpression promoted epithelial-mesenchymal transition (EMT) and enhanced migration and invasion in OSCC cells. Transcriptomic screening and subsequent molecular validation identified WISP1 as a downstream effector of ITGB6. Concurrent upregulation ",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118552",
+      "pmid": "43249232",
+      "first_author": "Xu M",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118552",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118552"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249232/"
+        }
+      ],
+      "summary": "This study shows that integrin β6 (ITGB6) drives oral squamous cell carcinoma progression by promoting epithelial-mesenchymal transition and enhancing cell migration and invasion. Transcriptomic screening and molecular validation identified WISP1 as a downstream effector of ITGB6, acting through TβRI/c-Myc signaling.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7562f6c7e28e",
+      "title": "Serotonin receptor HTR6 in human osteocytes correlates with bone mineral density and Wnt-associated gene expression.",
+      "abstract": "Serotonergic pathways influence multiple bone cell types, yet their functions in human bone remain poorly characterized. We analyzed transcriptomic profiles from 84 transiliac biopsies of clinically well-characterized postmenopausal women with varying bone mineral density (BMD), assessing associations between serotonin pathway-related transcripts, BMD, Wnt pathway genes, and bone cell markers. Immunohistochemistry was used for cellular localization. BMD was strongly associated with HTR6 mRNA, bone cell marker transcripts, and Wnt-related genes. SLC6A2 and HTR6 expression levels were positively",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118486",
+      "pmid": "43249120",
+      "first_author": "Samara A",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118486",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118486"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249120/"
+        }
+      ],
+      "summary": "This study analyzed transcriptomic profiles from 84 transiliac bone biopsies of postmenopausal women to examine how serotonin pathway genes relate to bone mineral density (BMD). HTR6 mRNA expression was strongly associated with BMD, bone cell markers, and Wnt-related genes, and immunohistochemistry localized the receptor to bone cells. These findings suggest serotonin receptor HTR6 may play a role in human bone regulation and Wnt signaling.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "e5f03d300de4",
+      "title": "An 840 kb upstream enhancer expands the regulatory landscape of Bdnf in rodent neurons.",
+      "abstract": "Transcriptional regulation of the neurotrophin BDNF involves a complex interplay between cis-regulatory elements. Beyond the characterization of BDNF promoters, increasing attention has been given to identify and define the enhancer regions to gain a comprehensive overview of the BDNF transcriptional regulation. Here, we investigated a regulatory region located 840 kb upstream of Bdnf, which was previously reported to control the catecholamine-dependent regulation of Bdnf in astrocytes, and for which indirect evidence of its neuronal functions has emerged from genome-wide studies. By integrati",
+      "journal": "The Journal of biological chemistry",
+      "doi": "10.1016/j.jbc.2026.113904",
+      "pmid": "43254271",
+      "first_author": "Avarlaid A",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jbc.2026.113904",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jbc.2026.113904"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254271/"
+        }
+      ],
+      "summary": "This study investigates a cis-regulatory enhancer located 840 kb upstream of the Bdnf gene, previously linked to catecholamine-dependent Bdnf regulation in astrocytes, to determine its role in rodent neurons. By integrating genomic and experimental approaches, the authors show that this distant enhancer contributes to the neuronal regulatory landscape of Bdnf, expanding the known cis-regulatory repertoire controlling this neurotrophin.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "epigenomics",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "171c415bfc76",
+      "title": "PICSAR-associated renin-angiotensin system remodeling links inflammatory and metabolic reprogramming in lung adenocarcinoma.",
+      "abstract": "Lung adenocarcinoma (LUAD) features pronounced molecular heterogeneity. The renin-angiotensin system (RAS) is implicated in inflammation and metabolism, yet its associations with long noncoding RNAs and inflammatory-metabolic remodeling in LUAD remain undefined.",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103162",
+      "pmid": "43253874",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103162",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103162"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43253874/"
+        }
+      ],
+      "summary": "This study investigates whether the renin-angiotensin system (RAS) is associated with long noncoding RNAs and inflammatory-metabolic remodeling in lung adenocarcinoma, a cancer type with pronounced molecular heterogeneity. The abstract frames the question but does not report specific findings, so the key contribution cannot be determined from the available text.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "830367ea50c7",
+      "title": "Establishment, histopathological, and molecular characterization of an orthotopic gastric cancer model that mimics human tumor architecture for cancer research.",
+      "abstract": "Preclinical mouse models are essential platforms in cancer research, and the type of model development technique deeply influences the fundamentals of tumor biology and preclinical translational relevance.",
+      "journal": "Animal models and experimental medicine",
+      "doi": "10.1002/ame2.70340",
+      "pmid": "43252848",
+      "first_author": "Sachdeva P",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fame2.70340",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fame2.70340"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252848/"
+        }
+      ],
+      "summary": "This paper reports the establishment and characterization of an orthotopic gastric cancer mouse model, including histopathological and molecular profiling. The authors emphasize that the model mimics human tumor architecture, aiming to improve preclinical translational relevance compared with other model development techniques.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "1ecb9446e356",
+      "title": "Predicting cell type-specific coverage profiles from DNA sequence.",
+      "abstract": "Predicting RNA-seq expression profiles directly from DNA sequence provides a powerful approach for universal variant effect prediction, enabling researchers to score variants that affect total gene expression and relative isoform abundances. While these models can be repurposed for new prediction tasks through transfer learning, current base models train primarily on bulk RNA-seq profiles derived from tissues and cell lines, overlooking the wealth of single-cell 3'-seq data that capture cell type-specific gene regulation. Here, we extend the capabilities of our recently developed Borzoi model ",
+      "journal": "Genome research",
+      "doi": "10.1101/gr.281028.125",
+      "pmid": "43251218",
+      "first_author": "Linder J",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1101%2Fgr.281028.125",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1101%2Fgr.281028.125"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251218/"
+        }
+      ],
+      "summary": "The authors extend their Borzoi sequence-to-expression model to predict cell type-specific RNA-seq coverage profiles by incorporating single-cell 3'-seq data, which captures cell type-specific gene regulation that bulk RNA-seq training data overlooks. This enables more granular prediction of how DNA variants affect gene expression and isoform abundance across distinct cell types.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "single-cell",
+        "deep-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "47be2f64bd13",
+      "title": "Targeting LRRK2 Kinase and p38 MAPK Pathway: The Neuroprotective Effect of Apigenin in a Drosophila Model of Parkinson's Disease.",
+      "abstract": "Currently, there are no treatments available that modify the progression of Parkinson's disease (PD). The hyperactive Leucine-rich repeat kinase 2 (LRRK2) is a significant genetic contributor to PD pathogenesis, making its inhibition a potential therapeutic strategy. Apigenin, a naturally occurring flavonoid, exhibits antioxidant and anti-inflammatory properties; however, its efficacy and mechanism in LRRK2-driven PD models remain insufficiently explored.",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN50529",
+      "pmid": "43252597",
+      "first_author": "Liu J",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN50529",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN50529"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252597/"
+        }
+      ],
+      "summary": "This study investigates whether apigenin, a natural flavonoid with antioxidant and anti-inflammatory properties, can protect against Parkinson's disease pathology in a Drosophila model driven by hyperactive LRRK2. The authors frame LRRK2 inhibition as a therapeutic strategy and examine apigenin's effects in relation to LRRK2 kinase and the p38 MAPK pathway. The abstract introduces the rationale but does not report specific results.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "drug-discovery",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3d725d6229b3",
+      "title": "Engineering Deinococcus: Advances in Deinoxanthin Production and Prospects for Synthetic Biology.",
+      "abstract": "Deinococcus species are extremophilic bacteria renowned for their exceptional resistance to ionizing radiation, oxidative stress, ultraviolet irradiation, and desiccation. Among their distinctive metabolic features, the production of deinoxanthin, a characteristic monocyclic xanthophyll carotenoid, contributes to cellular antioxidant defense. Deinoxanthin has emerged as a candidate bioactive compound with antioxidant, anticancer, and photoprotective potential. Elucidation of deinoxanthin biosynthesis has identified the major enzymatic steps from the methylerythritol phosphate pathway to termin",
+      "journal": "Journal of microbiology and biotechnology",
+      "doi": "10.4014/jmb.2609.09044",
+      "pmid": "43251207",
+      "first_author": "Lim SR",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4014%2Fjmb.2609.09044",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4014%2Fjmb.2609.09044"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251207/"
+        }
+      ],
+      "summary": "This review summarizes the extremophilic bacterium Deinococcus and its production of deinoxanthin, a monocyclic xanthophyll carotenoid that contributes to its antioxidant defense and has potential antioxidant, anticancer, and photoprotective bioactivity. The authors describe the elucidated biosynthetic pathway from the methylerythritol phosphate pathway onward and discuss engineering and synthetic biology prospects for improving deinoxanthin production.",
+      "significance": "Low",
+      "tags": [
+        "synthetic-biology",
+        "microbiology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a599f57bac13",
+      "title": "Petroleum Ether Extract of Ficus carica Leaves Promotes Melanogenesis in a Monobenzone-Induced Depigmentation Model via Activation of the Akt/GSK3β Pathway.",
+      "abstract": "Vitiligo is an acquired depigmenting disease characterized by melanocyte loss and impaired melanogenesis. Traditionally, Ficus carica leaves have been used to address pigmentary disorders, but their mechanism of action remains unclear. Notably, there is no broad consensus on the optimal animal model for vitiligo. Therefore, this study employed a monobenzone-induced depigmentation model to evaluate the melanogenic effects of PEE rather than to strictly model human vitiligo. We investigated the melanogenesis-promoting effects of PEE and the underlying molecular mechanisms in this depigmentation ",
+      "journal": "Frontiers in bioscience (Landmark edition)",
+      "doi": "10.31083/FBL57463",
+      "pmid": "43252696",
+      "first_author": "Zhang K",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FFBL57463",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FFBL57463"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252696/"
+        }
+      ],
+      "summary": "This study tested a petroleum ether extract of Ficus carica leaves (PEE) in a monobenzone-induced depigmentation animal model, finding that it promotes melanogenesis. The authors report that the pigment-restoring effect is mediated through activation of the Akt/GSK3β signaling pathway. The work offers mechanistic support for the traditional use of Ficus carica leaves in pigmentary disorders, though the model is explicitly framed as a depigmentation model rather than a strict model of human vitiligo.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "0fbe92e122d0",
+      "title": "Dysregulation of miR-30a-5p and lncRNA NORAD Expression and Their Association with Autophagy Genes ATG5 and Beclin1 in Chronic Lymphocytic Leukemia: A Case-Control Study.",
+      "abstract": "Chronic lymphocytic leukemia (CLL), a prevalent hematologic malignancy in adults, is marked by the pathological accumulation of impaired mature B lymphocytes. Non-coding RNAs, especially microRNAs and long non-coding RNAs (lncRNAs), serve as master regulators of fundamental cellular processes in CLL, from cell proliferation and death to the autophagy pathway, directly influencing disease development. This study aimed to investigate the association between microRNA-30a-5p (miR-30a-5p) and lncRNA noncoding RNA activated by DNA damage (NORAD) expression and the autophagy-related genes, including ",
+      "journal": "Iranian journal of medical sciences",
+      "doi": "10.30476/ijms.2026.110337.4591",
+      "pmid": "43249091",
+      "first_author": "Ghiassi S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.30476%2Fijms.2026.110337.4591",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.30476%2Fijms.2026.110337.4591"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249091/"
+        }
+      ],
+      "summary": "This case-control study examined expression of the microRNA miR-30a-5p and the long non-coding RNA NORAD in chronic lymphocytic leukemia (CLL) patients versus controls, along with their association with the autophagy-related genes ATG5 and Beclin1. The work frames these non-coding RNAs as potential regulators of autophagy in CLL pathogenesis, though the abstract provided is truncated and does not report the specific expression or correlation results.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "case-control"
+    },
+    {
+      "id": "14ce10c868e7",
+      "title": "Molecular regulation and recurrent evolution of fungal bet-hedging conidiation.",
+      "abstract": "Bet hedging (BH) mitigates risk in fluctuating environments by promoting phenotypic diversity within a single genotype. Fungi exhibit remarkable phenotypic plasticity, such as conidiation polymorphism. Here, we show that entomopathogenic Metarhizium species produce either monomorphic or dimorphic conidia, which exhibit marked size variation to support different BH strategies. The large cylindrical and small ovoid conidia produced by the same species possess complementary advantages that facilitate adaptation to different conditions. Large conidia are heavily pigmented, ultraviolet-resistant an",
+      "journal": "National science review",
+      "doi": "10.1093/nsr/nwag731",
+      "pmid": "43248680",
+      "first_author": "Wang X",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnsr%2Fnwag731",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnsr%2Fnwag731"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248680/"
+        }
+      ],
+      "summary": "This study shows that entomopathogenic Metarhizium fungi produce either monomorphic or dimorphic conidia, with large cylindrical and small ovoid spores offering complementary advantages for adapting to different environments. The authors identify the molecular regulation underlying this bet-hedging conidiation polymorphism and show that it has evolved recurrently across fungal lineages.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "evolution",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b0b32ecffb47",
+      "title": "Integrated genomic analysis of nitrogen use efficiency-associated genes reveals natural promoter variation in HATS-2.4 as a potential regulator of nitrogen uptake in maize.",
+      "abstract": "Nitrogen (N) is an essential macronutrient regulating maize growth and productivity. Excessive application of N fertilisers reduce the nitrogen use efficiency (NUE) and decreases environmental sustainability. Improving NUE depends upon a complete understanding of molecular determinants governing it.",
+      "journal": "Frontiers in plant science",
+      "doi": "10.3389/fpls.2026.1982130",
+      "pmid": "43252175",
+      "first_author": "Sethi M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpls.2026.1982130",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpls.2026.1982130"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252175/"
+        }
+      ],
+      "summary": "This paper presents an integrated genomic analysis of genes associated with nitrogen use efficiency (NUE) in maize, identifying natural promoter variation in the high-affinity transporter gene HATS-2.4 as a potential regulator of nitrogen uptake. The work links genetic variation in a nitrogen transporter promoter to NUE, offering a candidate for improving nitrogen uptake and reducing excessive fertilizer use.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "plants",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cdc6307aa3d2",
+      "title": "Mitophagy in the tumor microenvironment: receptor networks and therapeutic implications.",
+      "abstract": "Mitophagy selectively removes dysfunctional or excess mitochondria to maintain cellular homeostasis. Its dysregulation is closely linked to the progression of multiple malignancies and therapeutic resistance. The tumor microenvironment (TME) is a dynamic ecosystem composed of tumor cells, immune cells, fibroblasts, and other components that profoundly influences tumor growth and treatment response. Accumulating evidence suggests that mitophagy contributes to TME remodeling by regulating cellular adaptation to metabolic and oxidative stress, as well as inflammatory signaling and immune response",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2019779",
+      "pmid": "43252090",
+      "first_author": "Zhao Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2019779",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2019779"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252090/"
+        }
+      ],
+      "summary": "This review examines how mitophagy—the selective removal of dysfunctional mitochondria—shapes the tumor microenvironment by helping tumor and immune cells adapt to metabolic and oxidative stress and by modulating inflammatory and immune signaling. The authors link dysregulated mitophagy to cancer progression and therapy resistance, and discuss receptor networks and potential therapeutic implications.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "de229cd1d092",
+      "title": "Are we ready for artificial intelligence in laryngeal cancer? A review of validation, generalisability, and clinical implementation.",
+      "abstract": "Artificial intelligence (AI) is increasingly proposed as a means of addressing the diagnostic, prognostic and therapeutic challenges of laryngeal squamous cell carcinoma, a malignancy characterised by non-specific early symptoms, discordant clinical and pathological staging, and outcomes that vary markedly with stage at presentation. Over the past decade, a rapidly expanding body of literature has reported AI models, predominantly convolutional neural networks, applied to laryngoscopic imaging, voice recordings, histopathological specimens and radiotherapy planning, alongside emerging prognost",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2006783",
+      "pmid": "43252068",
+      "first_author": "Patel PK",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2006783",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2006783"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252068/"
+        }
+      ],
+      "summary": "This review examines the state of artificial intelligence applications in laryngeal squamous cell carcinoma, covering models applied to laryngoscopic imaging, voice recordings, histopathology, and radiotherapy planning. It focuses on validation practices, generalisability of reported models, and barriers to clinical implementation, highlighting that the field is expanding rapidly but faces challenges in translating models to real-world clinical use.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "machine-learning",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "ab33c65fb88c",
+      "title": "RNA-binding proteins and non-coding RNAs in B-cell homeostasis and lymphomagenesis: regulatory networks, genome integrity and therapeutic opportunities.",
+      "abstract": "B-cell development and humoral immune responses require coordinated control of proliferation, differentiation and genome maintenance. RNA-binding proteins (RBPs) and non-coding RNAs (ncRNAs), including microRNAs, long non-coding RNAs and small nucleolar RNAs, participate in these processes by regulating RNA processing, stability, localization, modification and translation. Their functions vary across developmental stages and cellular contexts. Here, we review how RBPs and ncRNAs regulate early B-cell development, peripheral homeostasis, activation, germinal-centre responses and effector differ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2046805",
+      "pmid": "43252041",
+      "first_author": "Wu W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2046805",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2046805"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252041/"
+        }
+      ],
+      "summary": "This review examines how RNA-binding proteins and non-coding RNAs (microRNAs, long non-coding RNAs, small nucleolar RNAs) coordinate B-cell development, peripheral homeostasis, activation, germinal-centre responses and effector differentiation. It highlights their roles in RNA processing, stability, localization, modification and translation, and discusses links to genome integrity and lymphomagenesis as well as therapeutic opportunities.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "immunology",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4a05b17642f8",
+      "title": "Sarcopenia at the crossroads of inflammaging and metabolic dysregulation: an integrative narrative from molecular degeneration to comorbid disease networks.",
+      "abstract": "Sarcopenia is an age-associated condition characterized by progressive and systemic reduction in skeletal muscle mass and strength, which is closely linked to declines in physical function, increased risk of falls and fractures, and elevated all-cause mortality. This has emerged as a significant public health concern in geriatric medicine. Nevertheless, several diagnostic frameworks co-exist for sarcopenia, including those proposed by the European Working Group on Sarcopenia in Older People 2 (EWGSOP2), the International Working Group on Sarcopenia (IWGS), the Foundation for the National Insti",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1975906",
+      "pmid": "43251922",
+      "first_author": "Liu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1975906",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1975906"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251922/"
+        }
+      ],
+      "summary": "This narrative review examines sarcopenia, an age-related loss of skeletal muscle mass and strength linked to falls, fractures, and mortality, through the lens of inflammaging and metabolic dysregulation. It traces the condition from molecular degeneration to its connections with comorbid disease networks and notes the coexistence of multiple diagnostic frameworks such as EWGSOP2 and IWGS.",
+      "significance": "Low",
+      "tags": [
+        "aging",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7edb9869dea",
+      "title": "Protein lactylation serves as the metabolic nexus for intercellular dialogue and homeostasis in the central nervous system.",
+      "abstract": "In the central nervous system, lactate is widely involved in metabolic regulation and functional modulation of various neural cells. Lactylation is a novel type of post-translational modification. It is directly driven by lactate and is dynamically reversible. In recent years, lactylation has emerged as a bridge linking cellular energy status to functional remodeling, and its roles in the nervous system are increasingly being uncovered. In this review, we focus on the precise and differential regulation of central nervous system cellular network functions by lactylation. We then discuss elabor",
+      "journal": "Frontiers in cellular neuroscience",
+      "doi": "10.3389/fncel.2026.2009879",
+      "pmid": "43249909",
+      "first_author": "Xiong Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffncel.2026.2009879",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffncel.2026.2009879"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249909/"
+        }
+      ],
+      "summary": "This review examines protein lactylation, a reversible post-translational modification directly driven by lactate, as a link between cellular energy status and functional remodeling in the central nervous system. It focuses on how lactylation differentially regulates neural cell network functions and discusses its role in intercellular communication and homeostasis.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e1f6c2bb836e",
+      "title": "Application of fecal microbiota transplantation in chronic diabetic skin lesions: mechanisms, clinical evidence, and translational prospects based on the gut-skin axis.",
+      "abstract": "Diabetic chronic wound, exemplified by diabetic foot ulcers (DFUs), are associated with high disability and mortality rates. Conventional local interventions often yield unsatisfactory long-term outcomes, highlighting an urgent need to explore novel therapeutic strategies targeting systemic pathologies. Based on the gut-skin axis, this article systematically describes the pathological cascade through which diabetes-associated gut dysbiosis progressively aggravates the cutaneous wound microenvironment via disruption of the intestinal barrier, metabolic endotoxemia, and systemic low-grade inflam",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2014311",
+      "pmid": "43249651",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2014311",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2014311"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249651/"
+        }
+      ],
+      "summary": "This review article examines how fecal microbiota transplantation (FMT) could be applied to chronic diabetic skin lesions, particularly diabetic foot ulcers, through the gut-skin axis. It describes how diabetes-associated gut dysbiosis worsens the wound microenvironment via intestinal barrier disruption, metabolic endotoxemia, and systemic low-grade inflammation, and reviews clinical evidence and translational prospects for FMT as a therapeutic strategy.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c265a4da3825",
+      "title": "Machine learning-based modeling and molecular dynamics simulations reveal a potential post-transcriptional mechanism of SOX2 autoregulation and suggest competition with HuR.",
+      "abstract": "SRY-box transcription factor 2 (SOX2) is a master regulator of development, stem cell identity, and pluripotency. Abnormal levels of SOX2 have been linked to numerous cancers as well as neurodegenerative diseases such as Alzheimer's and Parkinson's disease. While SOX2's transcriptional regulation of gene expression is well established, less is understood about its ability to bind RNA.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1969805",
+      "pmid": "43249635",
+      "first_author": "Doherty CF",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249635/"
+        }
+      ],
+      "summary": "This study uses machine learning modeling and molecular dynamics simulations to investigate a potential post-transcriptional mechanism by which SOX2 autoregulates its own expression and competes with the RNA-binding protein HuR. The work suggests a previously underappreciated RNA-binding role for SOX2 beyond its well-established transcriptional functions.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "transcriptomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "7176fef8afab",
+      "title": "Exploring the potential target identification and mechanism hypothesis of Causonis japonica Decoction in the treatment of ischemic stroke based on transcriptomics and network pharmacology.",
+      "abstract": "Causonis japonica Decoction (CJD) is a traditional herbal prescription of the Dong ethnic group in China. The active ingredients in this decoction have been demonstrated to promote blood circulation, resolve blood stasis, exert anti-inflammatory effects, indicating its potential application value in the treatment of cerebrovascular diseases.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1991741",
+      "pmid": "43249581",
+      "first_author": "Pan T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1991741",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1991741"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249581/"
+        }
+      ],
+      "summary": "This study uses transcriptomics and network pharmacology to explore potential targets and mechanisms by which Causonis japonica Decoction, a traditional Dong ethnic herbal prescription, might treat ischemic stroke. The abstract notes that the decoction's active ingredients are known to promote blood circulation, resolve stasis, and exert anti-inflammatory effects, suggesting potential value for cerebrovascular disease.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "network-analysis",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8c86b734330d",
+      "title": "Genomic dissection of loci governing plant architecture in lentil (Lens culinaris Medik.) using QTL-Seq approach.",
+      "abstract": "Plant architectural optimization in lentil is important for improving photosynthetic efficiency, facilitating mechanical harvesting, and enhancing yield potential.",
+      "journal": "Frontiers in plant science",
+      "doi": "10.3389/fpls.2026.2024815",
+      "pmid": "43249579",
+      "first_author": "Rath B",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpls.2026.2024815",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpls.2026.2024815"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249579/"
+        }
+      ],
+      "summary": "This study applies a QTL-Seq approach to dissect the genomic loci controlling plant architecture traits in lentil (Lens culinaris). The work aims to identify genetic regions underlying architectural features that influence photosynthetic efficiency, mechanical harvesting, and yield potential.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "plants",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "39289cc578a7",
+      "title": "From Myeloid Uptake to Functional Precision: Engineering RNA Nanomedicines for Cell-State Reprogramming in Cancer.",
+      "abstract": "Tumor-associated myeloid cells are attractive targets for RNA nanomedicine because of their abundant presence, phagocytic properties, and significant roles in tumor immune suppression, therapeutic resistance, and tumor progression. However, preferential nanoparticle uptake does not necessarily translate into productive intracellular RNA delivery or functional cell-state reprogramming. This disconnect between cellular internalization and molecular pharmacology is influenced by endolysosomal sequestration, receptor heterogeneity, spatial context, and cell-state heterogeneity across macrophages, ",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S651535",
+      "pmid": "43249463",
+      "first_author": "Thapa R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S651535",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S651535"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249463/"
+        }
+      ],
+      "summary": "This review examines why tumor-associated myeloid cells readily take up RNA-loaded nanoparticles yet often fail to undergo productive RNA delivery and functional reprogramming. It highlights endolysosomal sequestration, receptor heterogeneity, spatial context, and cell-state heterogeneity as key barriers separating cellular internalization from actual molecular pharmacology. The authors frame this as a design challenge for engineering RNA nanomedicines that achieve functional precision in reprogramming myeloid cells in cancer.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1d63b26a8c70",
+      "title": "Bidirectional Regulation of Autophagy by MSC-Derived Extracellular Vesicles in Multi-Organ Ischemia-Reperfusion Injury.",
+      "abstract": "Ischemic diseases such as myocardial infarction and ischemic stroke are leading causes of global mortality and disability, imposing a heavy burden on public health systems worldwide. These disorders share a common pathological basis of ischemia-reperfusion (I/R) injury, in which dysregulated cellular homeostasis drives progressive tissue damage and functional impairment. Autophagy, an evolutionarily conserved intracellular recycling system, plays a critical dual role in ischemic injury: moderate autophagy clears damaged organelles and maintains energy metabolism to support cell survival, where",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S657289",
+      "pmid": "43249202",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S657289",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S657289"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249202/"
+        }
+      ],
+      "summary": "This review examines how extracellular vesicles derived from mesenchymal stem cells (MSC-EVs) regulate autophagy in ischemia-reperfusion injury across multiple organs. It highlights autophagy's dual role in ischemic injury—moderate levels promote cell survival by clearing damaged organelles, while excessive or insufficient autophagy worsens tissue damage—and discusses how MSC-EVs can bidirectionally modulate this process.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6245482c64b5",
+      "title": "Nanomedicine for Modulating Extracellular Purine Metabolism: From ATP Removal to Adenosine Signaling.",
+      "abstract": "Extracellular adenosine triphosphate (ATP) and adenosine connect tissue damage, immune regulation and repair through a metabolically coupled signaling network. Excessive or sustained ATP exposure can promote inflammation, whereas conversion to adenosine can support tissue protection in selected disease settings. Nanomedicine offers strategies to hydrolyze extracellular nucleotides, organize enzyme cascades, deliver adenosine and control receptor-active exposure. However, ATP depletion, adenosine production and receptor-mediated therapeutic activity represent distinct mechanistic claims. This r",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S668552",
+      "pmid": "43249177",
+      "first_author": "Du Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S668552",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S668552"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249177/"
+        }
+      ],
+      "summary": "This review examines nanomedicine strategies for modulating extracellular purine metabolism, spanning ATP hydrolysis, enzyme cascade organization, adenosine delivery, and control of receptor-active exposure. It emphasizes that ATP depletion, adenosine production, and receptor-mediated therapeutic activity are distinct mechanistic claims that should not be conflated when interpreting nanomedicine interventions.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "40f605589eab",
+      "title": "Extracellular Vesicles in Viral Myocarditis: Biological Function, Diagnostic and Therapeutic Potential.",
+      "abstract": "Viral Myocarditis (VMC) is an inflammatory condition of the myocardium caused by viral infection. The pathogenesis of VMC is complex, and its clinical diagnosis and treatment remain challenging. In recent years, extracellular vesicles(EVs), which are critical mediators of intercellular communication, have attracted growing attention because of their potential roles in the pathogenesis and progression of VMC and their emerging translational relevance. EVs can contribute to viral dissemination, cardiomyocyte injury, immune regulation, and myocardial fibrosis through diverse mechanisms. Moreover,",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S644470",
+      "pmid": "43248470",
+      "first_author": "Ma M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S644470",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S644470"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248470/"
+        }
+      ],
+      "summary": "This review examines the roles of extracellular vesicles (EVs) in viral myocarditis, an inflammatory heart condition caused by viral infection. It describes how EVs contribute to viral spread, cardiomyocyte injury, immune regulation, and myocardial fibrosis, and highlights their emerging potential as diagnostic biomarkers and therapeutic targets.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e8da5f440446",
+      "title": "Nanomedicine for Atherosclerotic Plaque Repair: Integrating Efferocytosis, Lipid Clearance, and Fibrous Cap Remodeling.",
+      "abstract": "Atherosclerotic cardiovascular disease remains a major cause of morbidity and mortality despite advances in lipid-lowering, anti-inflammatory and antithrombotic treatment. The vulnerability of advanced plaques reflects interconnected defects in apoptotic cell clearance, cholesterol handling, endothelial homeostasis and fibrous cap maintenance. These processes provide a rationale for therapeutic approaches aimed not only at slowing lesion progression but also at improving plaque composition and function. In this Review, we examine nanomedicine strategies for restoring macrophage efferocytosis t",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S668308",
+      "pmid": "43248455",
+      "first_author": "Cai C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S668308",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S668308"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248455/"
+        }
+      ],
+      "summary": "This review examines nanomedicine strategies aimed at repairing atherosclerotic plaques rather than merely slowing their progression. It focuses on restoring macrophage efferocytosis, improving lipid and cholesterol clearance, and remodeling the fibrous cap to reduce plaque vulnerability.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "183be58f7871",
+      "title": "The role and mechanisms of β-hydroxybutyrate in musculoskeletal diseases.",
+      "abstract": "With advancing age, The musculoskeletal system undergoes a series of progressive degenerative changes accompanied by functional impairment, which ultimately lead to age-related musculoskeletal disorders, including sarcopenia, osteoporosis (OP), and osteoarthritis (OA). These disorders pose a substantial threat to the health and well-being of the elderly. Sarcopenia is a prevalent degenerative skeletal muscle disorder among the elderly, characterized by a progressive loss of skeletal muscle mass and deterioration of muscle function. OP is characterized by reduced bone mass and impaired bone mic",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1992383",
+      "pmid": "43248310",
+      "first_author": "Zhao Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1992383",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1992383"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248310/"
+        }
+      ],
+      "summary": "This review examines how β-hydroxybutyrate (BHB), a ketone body, may influence age-related musculoskeletal disorders such as sarcopenia, osteoporosis, and osteoarthritis. The abstract outlines the degenerative changes of the aging musculoskeletal system and the health burden these disorders place on older adults, framing BHB as a potential modulator of these conditions.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "aging",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}
