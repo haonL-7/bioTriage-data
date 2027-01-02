@@ -1,0 +1,1818 @@
+{
+  "channel": "microbiology-infectious-disease",
+  "generated_at": "2027-01-02T00:25:19.782930",
+  "count": 55,
+  "papers": [
+    {
+      "id": "4240b39dbef0",
+      "title": "Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.",
+      "abstract": "Vibrio parahaemolyticus is a major seafood-borne pathogen causing gastroenteritis and severe invasive disease worldwide. Although the pandemic O3:K6 serotype has dominated global infections for decades, the emerging O10:K4 serotype has raised increasing public health concern. In this study, we investigated a large foodborne outbreak in Zhuhai, southern China, and identified O10:K4 as a prominent outbreak-associated serotype. Whole-genome sequencing revealed that O10:K4 isolates belonged to pandemic ST3 and carried key virulence genes, including tlh, tdh, and T3SS2 components. Screening 17,043 ",
+      "journal": "Emerging microbes & infections",
+      "doi": "10.1080/22221751.2026.2783515",
+      "pmid": "43256719",
+      "first_author": "Lun H",
+      "pub_date": "2027-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F22221751.2026.2783515",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F22221751.2026.2783515"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256719/"
+        }
+      ],
+      "summary": "This study characterizes an emerging O10:K4 serotype of Vibrio parahaemolyticus identified in a large foodborne outbreak in southern China. Whole-genome sequencing showed these isolates belong to the pandemic ST3 lineage and carry key virulence genes (tlh, tdh, and T3SS2 components), suggesting increased virulence potential. The work combines genomic and phenotypic analysis to assess the public health threat posed by this serotype.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ded778f9e7f3",
+      "title": "High-level fluoroquinolone resistance and genomic relatedness to human clinical strains in Acinetobacter baumannii from the broiler production chain in Korea.",
+      "abstract": "Acinetobacter baumannii is an opportunistic pathogen associated with healthcare-associated infections, but its occurrence in food-animal production systems raises One Health concerns. This study investigated the prevalence, antimicrobial resistance (AMR), and genetic characteristics of A. baumannii across the broiler production chain in Korea. Of 1376 samples collected from farms, slaughterhouses, and retail markets, 156 (11.3%) yielded A. baumannii. Isolation rates were low at farms (0.31%) but higher at slaughterhouses (30.1%) and retail markets (56.1%), highlighting post-farm stages as pote",
+      "journal": "One health (Amsterdam, Netherlands)",
+      "doi": "10.1016/j.onehlt.2026.101704",
+      "pmid": "43260816",
+      "first_author": "Cho H",
+      "pub_date": "2027-06-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.onehlt.2026.101704",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.onehlt.2026.101704"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260816/"
+        }
+      ],
+      "summary": "This study surveyed 1,376 samples across the Korean broiler production chain and found Acinetobacter baumannii in 11.3% of them, with isolation rates rising sharply from farms (0.31%) to slaughterhouses (30.1%) and retail markets (56.1%). The isolates showed high-level fluoroquinolone resistance and genomic relatedness to human clinical strains, pointing to post-farm stages as key points for contamination and a One Health concern.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3ffbaf0684ae",
+      "title": "Longitudinally-extensive myelitis and hepatitis B virus infection: cause, trigger, or coincidence?",
+      "abstract": "",
+      "journal": "Arquivos de neuro-psiquiatria",
+      "doi": "10.1055/s-0046-1830075",
+      "pmid": "43263132",
+      "first_author": "Câmara MCC",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1055%2Fs-0046-1830075",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1055%2Fs-0046-1830075"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263132/"
+        }
+      ],
+      "summary": "The abstract is not available, so the key finding cannot be determined from the provided title and abstract alone. The title poses a question about whether hepatitis B virus infection is a cause, trigger, or coincidence in longitudinally-extensive myelitis, but no results or conclusions are reported.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eb7fed9c63e1",
+      "title": "One-pot assembly of a glucose-triggered cascade nanozyme carrying Csf3-targeting siRNA for infected diabetic wound repair.",
+      "abstract": "Diabetic chronic wounds are characterized by persistent hyperglycemia, bacterial infection, biofilm formation, and excessive inflammation, which together create a self-perpetuating cycle of impaired healing. Although glucose-responsive nanozymes show promise for antibacterial therapy, integrating this activity with targeted local gene regulation remains challenging. Herein, we develop a multifunctional nanosystem, Cu-Csf3siRNA@GOx (CSiG), through a facile one-pot copper-mediated coordination self-assembly strategy using only three functional components: Cu2+, glucose oxidase (GOx), and Csf3 si",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103953",
+      "pmid": "43261476",
+      "first_author": "Tan Y",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103953",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103953"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261476/"
+        }
+      ],
+      "summary": "The authors report a one-pot, copper-mediated coordination self-assembly strategy that builds a multifunctional nanosystem (CSiG) from just three components: Cu2+, glucose oxidase, and Csf3-targeting siRNA. The system is designed to combine glucose-triggered cascade nanozyme antibacterial activity with local siRNA-mediated gene silencing to address the hyperglycemia, infection, biofilm, and inflammation cycle in diabetic chronic wounds.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f6919af7ae5d",
+      "title": "NIR-programmable nanozyme with phase-change gating for staged immunomodulation in diabetic wound therapy.",
+      "abstract": "Infected diabetic wounds are characterised by a hyperglycaemic microenvironment that promotes bacterial colonisation and excessive reactive oxygen species (ROS) accumulation, thereby disrupting wound healing. We developed a near-infrared (NIR)-programmable phase-change-gated nanozyme system (P@ACV) comprising vancomycin-loaded AuCD nanozymes encapsulated in a thermosensitive phase-change material (PCM) layer, which enabled controlled drug release and ROS modulation. Under NIR irradiation, the photothermal effect of AuCD melts the PCM, triggering vancomycin release and enabling glucose to acces",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103955",
+      "pmid": "43261361",
+      "first_author": "Zhao G",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103955",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103955"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261361/"
+        }
+      ],
+      "summary": "The authors developed a near-infrared-programmable nanozyme system (P@ACV) in which vancomycin-loaded AuCD nanozymes are encapsulated in a thermosensitive phase-change material layer. NIR irradiation heats the AuCD, melting the PCM to trigger vancomycin release and allow glucose access, enabling staged immunomodulation and ROS modulation in infected diabetic wounds.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a11f5d1bdf41",
+      "title": "Acquisition and transfer of multiple carbapenemase-encoding plasmids in Enterobacter hormaechei ST1877 isolates from a hospital setting in Spain.",
+      "abstract": "E. cloacae complex, including E. hormaechei, is a growing concern in hospital outbreaks due to the rise in antibiotic resistance mediated by the spread of plasmids carrying carbapenemases. This study characterize three E. hormaechei that acquired several plasmids carrying carbapenemase and to describe an isolate that co-produced three different plasmids harboring carbapenemases.",
+      "journal": "New microbes and new infections",
+      "doi": "10.1016/j.nmni.2026.101904",
+      "pmid": "43261350",
+      "first_author": "Perez-Palacios P",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.nmni.2026.101904",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.nmni.2026.101904"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261350/"
+        }
+      ],
+      "summary": "This study characterizes three Enterobacter hormaechei isolates from a Spanish hospital that acquired multiple carbapenemase-encoding plasmids, including one isolate co-producing three distinct carbapenemase-harboring plasmids. The findings document plasmid acquisition and transfer events contributing to multidrug resistance in this clinically important E. cloacae complex member.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ed4ea5844856",
+      "title": "Substrate-Centred N6-Methyladenosine Regulation in Swine and Avian Viral Infections: Mechanisms, Evidence Levels and Future Directions.",
+      "abstract": "N6-methyladenosine (m6A) regulates RNA stability, translation and innate immune recognition via writer, eraser and reader proteins. This narrative review evaluates direct experimental evidence from six economically relevant swine and avian viruses: porcine reproductive and respiratory syndrome virus, pseudorabies virus, porcine epidemic diarrhoea virus, transmissible gastroenteritis virus, Newcastle disease virus and avian leukosis virus subgroup J. Viral RNA and host mRNA are assessed separately. Mechanistic claims are graded using a four-tier framework: descriptive (L1), regulator-level func",
+      "journal": "Veterinary medicine and science",
+      "doi": "10.1002/vms3.71407",
+      "pmid": "43261900",
+      "first_author": "Wen L",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fvms3.71407",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fvms3.71407"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261900/"
+        }
+      ],
+      "summary": "This narrative review evaluates direct experimental evidence on how N6-methyladenosine (m6A) RNA modification regulates swine and avian viral infections, covering six economically important viruses and treating viral RNA and host mRNA separately. Mechanistic claims are graded using a four-tier evidence framework ranging from descriptive to regulator-level functional evidence. The review highlights mechanisms involving writer, eraser, and reader proteins and outlines future research directions.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "epigenomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "14fec9bed676",
+      "title": "HlyF/CprA Modulate Bacterial Extracellular Vesicle Properties and Mediate Efficient Host Cell Cargo Delivery.",
+      "abstract": "HlyF, a cytoplasmic short-chain dehydrogenase/reductase encoded by ColV-like virulence plasmids in Escherichia coli, and its ortholog CprA, encoded on the chromosome of Pseudomonas aeruginosa, drive the production of a distinct population of bacterial outer membrane vesicles (OMVs). These vesicles were previously shown to disrupt autophagic flux and amplify host inflammatory responses, underscoring their functional divergence from canonical OMVs. Here, we demonstrate that HlyF/CprA-dependent OMVs also display enhanced cargo delivery efficiency through a dynamin-independent internalization path",
+      "journal": "Journal of extracellular vesicles",
+      "doi": "10.1002/jev2.70444",
+      "pmid": "43254709",
+      "first_author": "Taieb F",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fjev2.70444",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fjev2.70444"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254709/"
+        }
+      ],
+      "summary": "This study shows that HlyF in E. coli and its ortholog CprA in P. aeruginosa drive production of a distinct population of outer membrane vesicles (OMVs) that deliver cargo into host cells more efficiently than canonical OMVs. These HlyF/CprA-dependent vesicles enter host cells via a dynamin-independent internalization pathway, building on prior findings that they disrupt autophagy and amplify inflammation.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4a3b7d76403d",
+      "title": "Genome-editing to select single variant Plasmodium falciparum lines and enable reverse genetic studies of adhesion in live parasites.",
+      "abstract": "Adhesion interactions between Plasmodium falciparum infected erythrocytes (IEs) and human cells bring about microvascular sequestration and contribute to severe malaria pathology. Parasite adhesion molecules on the IE surface are members of the P. falciparum erythrocyte membrane protein 1 (PfEMP1) family, encoded by var genes, which interact with receptors on human cells. Progress in understanding PfEMP1-host receptor interaction is hindered by the lack of tools for reverse genetic studies in live parasites and the spontaneous switching of var gene transcription in culture leading to changes i",
+      "journal": "PNAS nexus",
+      "doi": "10.1093/pnasnexus/pgag436",
+      "pmid": "43249837",
+      "first_author": "Otoboh SE",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fpnasnexus%2Fpgag436",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fpnasnexus%2Fpgag436"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249837/"
+        }
+      ],
+      "summary": "The authors developed a genome-editing approach to generate Plasmodium falciparum parasite lines expressing a single, defined PfEMP1 variant, overcoming the spontaneous var gene switching that complicates adhesion studies in culture. This enables reverse genetic investigation of PfEMP1-host receptor interactions in live parasites, a key step toward understanding microvascular sequestration and severe malaria pathology.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "genomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "102819a8aeee",
+      "title": "Respiratory infection risk among clients receiving HIV care: a stratified observational study in health facilities in Kenya and Zambia.",
+      "abstract": "People living with HIV face elevated risks of infections from endemic, seasonal and emerging airborne pathogens. Routine visits for essential HIV services may increase respiratory exposure. We aimed to improve understanding of respiratory infection risk in HIV care by modelling infection risk along care pathways in Kenya and Zambia.",
+      "journal": "BMJ open",
+      "doi": "10.1136/bmjopen-2025-115129",
+      "pmid": "43263530",
+      "first_author": "Saravis A",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fbmjopen-2025-115129",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fbmjopen-2025-115129"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263530/"
+        }
+      ],
+      "summary": "This observational study models respiratory infection risk along HIV care pathways in health facilities in Kenya and Zambia, where people living with HIV face elevated risks from endemic, seasonal, and emerging airborne pathogens. The authors aim to improve understanding of how routine HIV service visits may increase respiratory exposure by stratifying infection risk along care pathways.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "observational"
+    },
+    {
+      "id": "2bb4570534d2",
+      "title": "Paired Env-antibody representation learning predicts HIV-1 neutralization and traces antibody escape across viral evolution.",
+      "abstract": "Broadly neutralizing antibodies (bNAbs) are a leading strategy against HIV-1. Their effective use requires matching antibodies to susceptible viruses and anticipating escape. Both tasks are constrained by sparse neutralization data and high envelope (Env) variability. Many existing predictors use antibody-specific models, limiting prediction beyond their training panels. We present UniCAV, a paired Env-antibody model that encodes Env with the protein language model ESM-C and antibody VH/VL sequences with AntiBERTa2 and combines pooled features with cross-attention to predict neutralization sen",
+      "journal": "Cell reports methods",
+      "doi": "10.1016/j.crmeth.2026.101703",
+      "pmid": "43263147",
+      "first_author": "Hu S",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101703",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.crmeth.2026.101703"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263147/"
+        }
+      ],
+      "summary": "The authors present UniCAV, a paired Env-antibody deep learning model that encodes HIV-1 envelope sequences with the protein language model ESM-C and antibody VH/VL sequences with AntiBERTa2, combining pooled features with cross-attention to predict neutralization sensitivity. Unlike antibody-specific predictors, this paired representation is designed to generalize beyond training panels despite sparse neutralization data and high Env variability, and it is also applied to tracing antibody escape across viral evolution.",
+      "significance": "Medium",
+      "tags": [
+        "deep-learning",
+        "protein-structure",
+        "immunology",
+        "LLM"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a951cc01f212",
+      "title": "Global landscape of human kinase motifs in viral proteomes.",
+      "abstract": "Although viruses are classically viewed as the targets of host sensing, defining how they sense the host could reveal an unappreciated layer of virus-host interactions. Here, we systematically interrogated human kinase recognition motifs in 1,426 viral proteomes and discovered an enrichment of motifs linked to stress and inflammatory signaling. Mapping kinase motifs onto 21,606 viral protein structures and integrating with phosphoproteomics of infected cells revealed that surface-accessible residues were preferentially phosphorylated, showed greater kinase selectivity, and were under positive ",
+      "journal": "Cell genomics",
+      "doi": "10.1016/j.xgen.2026.101481",
+      "pmid": "43263139",
+      "first_author": "Alba K",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xgen.2026.101481",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xgen.2026.101481"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263139/"
+        }
+      ],
+      "summary": "This study systematically scanned 1,426 viral proteomes for human kinase recognition motifs and found enrichment of motifs tied to stress and inflammatory signaling. Mapping these motifs onto 21,606 viral protein structures and integrating infected-cell phosphoproteomics showed that surface-accessible residues are preferentially phosphorylated, display greater kinase selectivity, and are under positive selection. The work suggests viruses may actively sense host signaling through kinase motifs, revealing an underappreciated layer of virus-host interaction.",
+      "significance": "High",
+      "tags": [
+        "proteomics",
+        "structural-biology",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f21d62d6d1ba",
+      "title": "Plasma bacterial receptors orchestrate potent pathogen clearance in the lungs.",
+      "abstract": "The lungs continuously inhale diverse bacteria, yet only a small number of bacteria cause severe pneumonia. This indicates that the lower airway possesses uneven innate immunity toward different bacteria but the precise mechanisms of this immune selectivity remain poorly defined. Here, we show that pattern-recognition receptors from the blood circulation orchestrate serotype-specific neutrophil immunity against encapsulated bacteria in the lungs. In a mouse pneumonia model, plasma capsule-binding receptors selectively bind distinct sets of capsular polysaccharides or serotypes of Streptococcus",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118580",
+      "pmid": "43262363",
+      "first_author": "Fang Y",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118580",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118580"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262363/"
+        }
+      ],
+      "summary": "This study shows that pattern-recognition receptors circulating in blood plasma selectively bind specific capsular polysaccharide serotypes of encapsulated bacteria, thereby directing serotype-specific neutrophil responses in the lungs. In a mouse pneumonia model, these plasma receptors orchestrate targeted pathogen clearance, helping explain why only certain inhaled bacteria cause severe pneumonia.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "03412e3774ad",
+      "title": "Ultrafast microfluidic real-time PCR for direct detection of Escherichia coli and fluoroquinolone-resistant ST131 from urine samples.",
+      "abstract": "Urinary tract infections (UTIs) are common bacterial infections worldwide, and the diagnostic delay imposed by conventional urine culture (24-72 h) frequently leads to empirical antibiotic prescribing. Escherichia coli is the predominant uropathogen, and the globally disseminated ST131 lineage is strongly associated with fluoroquinolone resistance and extended-spectrum β-lactamase production. Here we developed an ultrafast microfluidic on-chip real-time PCR assay capable of detecting E. coli and the ST131 lineage directly from urine specimens. Primer sets targeting uidA (E. coli) and mntH (ST1",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02965-26",
+      "pmid": "43262008",
+      "first_author": "Tohyama M",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02965-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02965-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262008/"
+        }
+      ],
+      "summary": "This study developed an ultrafast microfluidic on-chip real-time PCR assay that directly detects E. coli and the fluoroquinolone-resistant ST131 lineage from urine samples, bypassing the 24-72 h delay of conventional urine culture. The assay uses primer sets targeting uidA for E. coli and mntH for ST131, offering a rapid diagnostic approach to guide antibiotic prescribing for urinary tract infections.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "957ff9c684e4",
+      "title": "Susceptibility of Klebsiella pneumoniae clinical isolates in biofilms to antibiotics and assessment of secondary drug effects.",
+      "abstract": "Biofilms pose a significant challenge to antimicrobial therapy. Bacteria in biofilms differ from their planktonic counterparts in their altered metabolism, collective behavior, the protective role of the extracellular matrix, and diversified microbial subpopulations. These attributes significantly influence the bioavailability and activity of antibiotics. The presence of bacterial aggregates during acute infections expands the problem to many other conditions previously not discussed in the biofilm context. Klebsiella pneumoniae is a leading cause of life-threatening hospital-acquired infectio",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.01800-26",
+      "pmid": "43262001",
+      "first_author": "Burmistrova DA",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.01800-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.01800-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262001/"
+        }
+      ],
+      "summary": "This study examines how Klebsiella pneumoniae clinical isolates grown in biofilms respond to antibiotics compared with planktonic bacteria, and assesses secondary drug effects. The authors highlight that biofilm-associated traits—altered metabolism, extracellular matrix protection, and diversified subpopulations—reduce antibiotic bioavailability and activity, extending the clinical problem beyond classic biofilm infections to acute infections involving bacterial aggregates.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ff60dfed244d",
+      "title": "The guanidine fungicide dodine potentiates functionally diverse fungicides in phytopathogenic fungi.",
+      "abstract": "Fungicide combinations are widely used to improve crop protection against fungal pathogens. However, the determinants that govern positive fungicide interactions, and the extent to which these interactions are conserved across fungal phytopathogens, remain poorly understood. Here, we performed an in vitro fungicide combination screen against two plant-pathogenic fungi, Fusarium graminearum and Botrytis cinerea, and identified dodine as a potentiator of diverse fungicides in both species. Although dodine has been previously suggested to disrupt biological membranes, we observed that its activit",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03304-26",
+      "pmid": "43261937",
+      "first_author": "Laflamme B",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03304-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03304-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261937/"
+        }
+      ],
+      "summary": "This study screened fungicide combinations against two plant-pathogenic fungi, Fusarium graminearum and Botrytis cinerea, and found that the guanidine fungicide dodine potentiates a range of functionally diverse fungicides in both species. The authors also examined dodine's mechanism, noting that although it was previously suggested to disrupt biological membranes, its activity appears to involve more than that.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "plants",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "40d48af6fb47",
+      "title": "Pre-analytical apolipoprotein H-based pathogen capture for bloodstream infection: a prospective clinical study.",
+      "abstract": "The diagnosis of bloodstream infections (BSIs) remains challenging because of low pathogen burden, host-derived inhibitors, and prior antimicrobial exposure. We prospectively evaluated an apolipoprotein H-based microbial capture assay (mApoH-CA) designed to concentrate microorganisms from whole blood before downstream identification. In this single-center study, 301 patients with suspected BSIs provided 307 evaluable samples. Five milliliters of whole blood was processed by mApoH-CA followed by culture and, in a selected subset, polymerase chain reaction (PCR) coupled with Nanopore sequencing.",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.03145-26",
+      "pmid": "43261916",
+      "first_author": "Lucarz E",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.03145-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.03145-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261916/"
+        }
+      ],
+      "summary": "This prospective single-center clinical study evaluated an apolipoprotein H-based microbial capture assay (mApoH-CA) that concentrates microorganisms from whole blood prior to downstream identification, addressing challenges like low pathogen burden and host-derived inhibitors in bloodstream infection diagnosis. Across 307 evaluable samples from 301 patients with suspected BSIs, 5 mL of whole blood was processed by mApoH-CA followed by culture and, in a subset, PCR with Nanopore sequencing.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d828ae5f5a79",
+      "title": "Escherichia coli phage Polydectes is a Tlsvirus targeting FhuA instead of TolC as the host receptor.",
+      "abstract": "For bacteriophages infecting enterobacteria, host range is primarily determined by their recognition of specific receptors on the hosts' cell surfaces. Small siphoviruses in the family Drexlerviridae characteristically use a central tail fiber featuring a dedicated receptor-binding protein (RBP) to engage one of several outer-membrane proteins as a terminal host receptor. Phages of the Tlsvirus genus within this family had so far been thought to be exceptional for lacking a separate RBP. Instead, these phages were described to carry an extended central tail fiber with a distal receptor-binding",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02060-26",
+      "pmid": "43261915",
+      "first_author": "Keller AP",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02060-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02060-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261915/"
+        }
+      ],
+      "summary": "This study characterizes the E. coli phage Polydectes, a member of the Tlsvirus genus, and shows that it uses the outer-membrane protein FhuA as its host receptor rather than TolC, which was previously thought to be the receptor for Tlsviruses. The finding challenges the assumption that Tlsviruses lack a dedicated receptor-binding protein and expands understanding of host-range determinants in Drexlerviridae siphoviruses.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "genomics",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a04fe4237ac5",
+      "title": "Seasonal, environmental, and developmental factors shape resistome dynamics and CAZyme functional adaptation in the gut microbiome of Northern pike (Esox lucius).",
+      "abstract": "Antibiotic resistance genes (ARGs) and carbohydrate-active enzymes (CAZymes) are critical functional components of the gut microbiota, playing pivotal roles in mediating microbial environmental adaptation and host nutritional metabolism, respectively. However, how these functional features of the gut microbiome vary with multiple factors in Esox lucius remains poorly understood. Metagenomic sequencing was employed to elucidate the dynamics of gut microbiota, ARGs, and CAZymes in E. lucius under seasonal, environmental, and developmental factors. Our results showed that multidrug and tetracycli",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.01593-26",
+      "pmid": "43261926",
+      "first_author": "Zheng Y",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.01593-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.01593-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261926/"
+        }
+      ],
+      "summary": "This metagenomic study characterizes how antibiotic resistance genes (ARGs) and carbohydrate-active enzymes (CAZymes) in the gut microbiome of Northern pike vary across seasons, environments, and developmental stages. The authors report that multidrug and tetracycline resistance genes were prominent among ARGs, and that these functional features shift with the studied factors, indicating that resistome and CAZyme profiles are shaped by seasonal, environmental, and developmental context.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4ceaf10cf3af",
+      "title": "Alterations in alpha-ketoglutarate metabolism modulate the growth and metabolic profiles of Toxoplasma gondii.",
+      "abstract": "Toxoplasma gondii is an obligate intracellular parasite with a wide host range that can cause toxoplasmosis, a disease of significant clinical and zoonotic importance worldwide. T. gondii uses both glucose and glutamine as energy sources, but when glucose is scarce, it specifically upregulates glutamine catabolism. This process converts glutamine to glutamate, which then enters the tricarboxylic acid (TCA) cycle via either α-ketoglutarate (α-KG) or the γ-aminobutyric acid (γ-GABA) shunt. Here, we found that α-KG is a critical molecule within a flexible metabolic pathway, enabling T. gondii to ",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02373-26",
+      "pmid": "43261918",
+      "first_author": "Zeng A",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02373-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02373-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261918/"
+        }
+      ],
+      "summary": "This study shows that α-ketoglutarate (α-KG) is a critical hub in the flexible metabolic network of Toxoplasma gondii, which can use both glucose and glutamine as energy sources and upregulates glutamine catabolism when glucose is scarce. Alterations in α-KG metabolism were found to modulate parasite growth and metabolic profiles, highlighting the importance of this pathway for the parasite's metabolic adaptability.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "141fc41f524f",
+      "title": "Isolation Characteristics and Antimicrobial Resistance of Streptococcus pneumoniae in Patients From the Maternal and Child Health Hospital of Hubei Province From 2016 to 2024: Cross-Sectional Study.",
+      "abstract": "Streptococcus pneumoniae is a major pathogen responsible for morbidity and mortality in children and older adults.",
+      "journal": "JMIR public health and surveillance",
+      "doi": "10.2196/94367",
+      "pmid": "43258066",
+      "first_author": "Wang YT",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2196%2F94367",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2196%2F94367"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258066/"
+        }
+      ],
+      "summary": "This cross-sectional study characterizes the isolation patterns and antimicrobial resistance profiles of Streptococcus pneumoniae among patients at a maternal and child health hospital in Hubei Province, China, over a nine-year period (2016–2024). The abstract provided contains only background information on S. pneumoniae as a major pathogen in children and older adults, with no reported findings on isolation characteristics or resistance rates.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "54495cb361b1",
+      "title": "Antibiotic resistance profile of Staphylococcus aureus recovered from Portuguese regional sausages.",
+      "abstract": "Artisanal production of fermented meats in Portugal has often been associated with non-standardized manufacturing practices, which may favor contamination by foodborne pathogens and the dissemination of antimicrobial resistance (AMR). In this study, sixty-two Staphylococcus aureus isolates from ready-to-eat (RTE; n=25) and non-RTE (n=37) traditional meat products were tested against 14 antibiotics by disk diffusion following EUCAST guidelines. Data were analyzed by descriptive statistics and principal component analysis (PCA) using the AMR package implemented in R. Resistance to at least one a",
+      "journal": "Italian journal of food safety",
+      "doi": "10.4081/ijfs.2026.16427",
+      "pmid": "43257555",
+      "first_author": "Berrached YM",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4081%2Fijfs.2026.16427",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4081%2Fijfs.2026.16427"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257555/"
+        }
+      ],
+      "summary": "This study tested 62 Staphylococcus aureus isolates from Portuguese traditional fermented sausages (both ready-to-eat and non-ready-to-eat) against 14 antibiotics using disk diffusion per EUCAST guidelines. Resistance to at least one antibiotic was detected, and the data were analyzed with descriptive statistics and PCA using the AMR package in R. The work highlights the potential for artisanal meat products to harbor antibiotic-resistant foodborne pathogens.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "population-genetics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a671ed556cab",
+      "title": "Lactonase-Functionalized Titanium Surfaces: A Strategy to Inhibit Biofilm Formation and Virulence in Multidrug-Resistant Bacteria.",
+      "abstract": "The emergence of antimicrobial resistance (AMR) represents a major challenge for biomedical implants, as infections can compromise both device performance and patient safety. Quorum quenching (QQ), which disrupts bacterial quorum sensing (QS) without exerting selective pressure, has emerged as a promising strategy to mitigate bacterial virulence. In this study, Ti6Al4V alloy surfaces were functionalized with ST1-YtnP, a recombinant lactonase capable of degrading QS signaling molecules. Surface functionalization involved chemical treatment, calcium ion pre-adsorption, and enzyme immobilization.",
+      "journal": "ACS applied bio materials",
+      "doi": "10.1021/acsabm.6c01969",
+      "pmid": "43252448",
+      "first_author": "Rossanese A",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsabm.6c01969",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsabm.6c01969"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252448/"
+        }
+      ],
+      "summary": "This study functionalizes Ti6Al4V titanium alloy implant surfaces with ST1-YtnP, a recombinant lactonase enzyme, to degrade bacterial quorum sensing signaling molecules. The approach uses chemical treatment, calcium ion pre-adsorption, and enzyme immobilization to achieve quorum quenching on the surface, aiming to inhibit biofilm formation and virulence in multidrug-resistant bacteria without imposing selective pressure that drives antimicrobial resistance.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "recombinant"
+    },
+    {
+      "id": "cb3bbcfb3533",
+      "title": "A bean bug salivary effector recruits PUB33 to disrupt host ABA-SnRK2 hub for suppressing leaf senescence and promoting insect feeding in soybean.",
+      "abstract": "The \"Zhengqing\" or stay-green syndrome (SGS) in soybean, characterized by delayed leaf senescence and severe pod abortion, poses a catastrophic threat to global soybean production. While the bean bug Riptortus pedestris is recognized as the primary driver of SGS, the molecular mechanisms by which this pest manipulates host physiology to suppress senescence remain largely unknown. Here, we identify the salivary effector RP402 as a key virulence factor that delays leaf senescence in soybean. Mechanistically, RP402 physically interacts with the evolutionarily conserved Subclass III SnRK2 kinases,",
+      "journal": "Plant communications",
+      "doi": "10.1016/j.xplc.2026.102266",
+      "pmid": "43251706",
+      "first_author": "Zhou J",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xplc.2026.102266",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xplc.2026.102266"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251706/"
+        }
+      ],
+      "summary": "This study identifies a salivary effector, RP402, from the bean bug Riptortus pedestris as a key virulence factor that delays leaf senescence in soybean, contributing to stay-green syndrome. Mechanistically, RP402 physically interacts with evolutionarily conserved Subclass III SnRK2 kinases, disrupting the host ABA-SnRK2 signaling hub to suppress senescence and promote insect feeding.",
+      "significance": "Medium",
+      "tags": [
+        "plants",
+        "microbiology",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "efcad42a43bb",
+      "title": "Antibiotic Stewardship in Sub-Saharan African Burn Care: A Scoping Review of Implementation Gaps and a Proposed Phased Roadmap.",
+      "abstract": "Burn units in sub-Saharan Africa have a high need for antibiotic stewardship. There is little evidence that stewardship is practised in the region in a form adapted to burn care. This scoping review mapped the published literature to establish what stewardship activity has been reported in the region's burn units, what those units report about prescribing and antimicrobial resistance, and what determinants shape implementation. We searched PubMed, African Journals OnLine, African Index Medicus and Google Scholar in English and French for records published between January 2010 and July 2026. A ",
+      "journal": "Annals of African medicine",
+      "doi": "10.4103/aam.aam_1398_26",
+      "pmid": "43250011",
+      "first_author": "Ibrahim A",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4103%2Faam.aam_1398_26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4103%2Faam.aam_1398_26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250011/"
+        }
+      ],
+      "summary": "This scoping review maps the published literature on antibiotic stewardship in sub-Saharan African burn units, examining reported stewardship activity, prescribing and antimicrobial resistance patterns, and the determinants shaping implementation. The authors find little evidence that stewardship is practised in a form adapted to burn care in the region and propose a phased roadmap to address these implementation gaps.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "79ba0246c4e2",
+      "title": "Vibrational Probe-Enabled Metabolic Imaging with MIP.",
+      "abstract": "Mid infrared photothermal (MIP) imaging is an exciting new tool for investigating metabolism as it is well resolved in time and space and is compatible with small, non-disruptive vibrational probes which can be used to follow metabolic pathways. Researchers have successfully employed MIP imaging with both isotopic and bioorthogonal labels to follow lipogenesis and protein synthesis. Isotope labels rely on mass differences to shift vibrational modes of newly synthesized biomolecules. Bioorthogonal probes with triple-bond character make use of the cell silent region to track metabolic pathways w",
+      "journal": "ArXiv",
+      "doi": "",
+      "pmid": "43255321",
+      "first_author": "Shuster SO",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255321/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255321/"
+        }
+      ],
+      "summary": "This paper reviews mid-infrared photothermal (MIP) imaging as a tool for studying metabolism with high spatial and temporal resolution, using small vibrational probes to trace metabolic pathways. It describes how both isotopic labels (which shift vibrational modes via mass differences) and bioorthogonal triple-bond probes (which exploit the cell-silent region) have been used to follow processes such as lipogenesis and protein synthesis.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "00480804e93d",
+      "title": "Triatoma dimidiata gut bacteriome variation and its association with Trypanosoma cruzi: A multifactorial 16S rRNA metabarcoding study in the Yucatán Peninsula.",
+      "abstract": "The gut bacteriome of arthropod vectors plays key roles in vector biology and can modulate vector competence by facilitating or impeding pathogen establishment and transmission. Alternatively, the presence of the pathogen can modify the composition and diversity of the bacteriome. In the Yucatán Peninsula, Triatoma dimidiata is the main vector of Trypanosoma cruzi, the causative agent of Chagas disease. However, the contribution of biological factors and environmental context to gut bacteriome variation remains unclear in this vector species.",
+      "journal": "PLoS neglected tropical diseases",
+      "doi": "10.1371/journal.pntd.0014960",
+      "pmid": "43262455",
+      "first_author": "Amblard-Rambert A",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pntd.0014960",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pntd.0014960"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262455/"
+        }
+      ],
+      "summary": "This study uses 16S rRNA metabarcoding to characterize gut bacteriome variation in Triatoma dimidiata, the main Chagas disease vector in the Yucatán Peninsula, and examines its association with Trypanosoma cruzi infection. The work investigates how biological factors and environmental context contribute to bacteriome composition and diversity in this vector species.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "130b849e8094",
+      "title": "Breaking the transmission chain of the 2026 Bundibugyo virus disease outbreak in DR Congo: The AMADIRA model for partner alignment in resource-limited, conflict-affected settings (Report #4).",
+      "abstract": "The effectiveness of outbreak response in resource-limited and conflict-affected settings depends not only on the availability of responding partners but also on how their capabilities are matched to evolving epidemiological and operational needs. In the 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo, where no vaccine or therapeutic is licensed for orthoebolavirus bundibugyoense, transmission control relies heavily on coordinated implementation of surveillance, case management, infection prevention and control, community engagement, laboratory capacity, and safe",
+      "journal": "PLoS neglected tropical diseases",
+      "doi": "10.1371/journal.pntd.0014949",
+      "pmid": "43262428",
+      "first_author": "Belizaire MRD",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pntd.0014949",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pntd.0014949"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262428/"
+        }
+      ],
+      "summary": "This report describes the AMADIRA model, an approach for aligning responding partners' capabilities with evolving epidemiological and operational needs during the 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo. In a setting with no licensed vaccine or therapeutic, transmission control depended on coordinated surveillance, case management, infection prevention and control, community engagement, laboratory capacity, and safe practices. The work highlights how partner alignment, not just partner availability, shapes outbreak response effectiveness in resource-limited, conflict-affected settings.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "methodology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e3329acbad77",
+      "title": "Downregulation of lnc161 coordinates a dual ceRNA network to restrain lipid droplet catabolism and enhance antibacterial defense.",
+      "abstract": "Lipid droplets (LDs) have emerged as important immunometabolic platforms in innate defense, yet the regulatory mechanisms underlying infection-induced LD accumulation remain poorly understood. Here, we identify the long noncoding RNA lnc161 as an infection-responsive regulator linking a multi-branched competitive endogenous RNA (ceRNA) network to LD retention and antibacterial defense in yellow catfish (Pelteobagrus fulvidraco) during Aeromonas veronii infection. A. veronii challenge markedly downregulated lnc161, shifting two ceRNA branches toward enhanced miRNA-mediated suppression of ACOX1 ",
+      "journal": "PLoS pathogens",
+      "doi": "10.1371/journal.ppat.1014871",
+      "pmid": "43262413",
+      "first_author": "Liu X",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.ppat.1014871",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.ppat.1014871"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262413/"
+        }
+      ],
+      "summary": "This study identifies the long noncoding RNA lnc161 as an infection-responsive regulator in yellow catfish during Aeromonas veronii infection. Downregulation of lnc161 shifts a multi-branched ceRNA network toward miRNA-mediated suppression of ACOX1, restraining lipid droplet catabolism and thereby enhancing antibacterial defense.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e6f62edba0ae",
+      "title": "Hepatitis C elimination in Australia: a national, retrospective clinical cohort study.",
+      "abstract": "Australia was one of the first countries to scale-up access to direct-acting antiviral (DAA) therapy for hepatitis C virus (HCV) through subsidisation and expansion of prescribers as a strategy to achieve HCV elimination. We examined changes in HCV RNA prevalence between 2015 and 2025 following scale-up of DAA access in Australia.",
+      "journal": "The Lancet regional health. Western Pacific",
+      "doi": "10.1016/j.lanwpc.2026.102058",
+      "pmid": "43261455",
+      "first_author": "Stewart AC",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.lanwpc.2026.102058",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.lanwpc.2026.102058"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261455/"
+        }
+      ],
+      "summary": "This retrospective national cohort study examines how hepatitis C virus (HCV) RNA prevalence in Australia changed between 2015 and 2025, a period following the country's early scale-up of subsidised direct-acting antiviral (DAA) therapy and expanded prescriber access. The study evaluates whether these elimination strategies translated into measurable reductions in HCV prevalence at the population level.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "population-genetics",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "589e32eba464",
+      "title": "Characterization of Antimicrobial Resistance Among Pediatric Uropathogens in a Ghanaian Tertiary Care Facility.",
+      "abstract": "Urinary tract infections (UTIs) among pediatric patients remain a public health concern, particularly in low- and middle-income countries, including Ghana. Compounded by the increasing prevalence of antimicrobial resistance (AMR), UTIs could pose a substantial threat to effective treatment. This study aimed to determine the prevalence and AMR patterns of uropathogenic bacteria. A retrospective cross-sectional study was conducted at Tamale Teaching Hospital (TTH), Ghana. Data were extracted from urine cultures and antimicrobial sensitivity (AMS) records of uropathogens in children from March 20",
+      "journal": "Pediatric discovery",
+      "doi": "10.1002/pdi3.70085",
+      "pmid": "43255588",
+      "first_author": "Walana W",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fpdi3.70085",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fpdi3.70085"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255588/"
+        }
+      ],
+      "summary": "This retrospective cross-sectional study examined urine culture and antimicrobial sensitivity records from pediatric patients at a Ghanaian tertiary care hospital to determine the prevalence and resistance patterns of uropathogenic bacteria. The abstract is truncated, so specific prevalence figures and resistance rates are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "7501f289b5a4",
+      "title": "Integrated transcriptomic meta-analysis and consensus co-expression networks reveal reproducible immune gene modules and candidate master regulators in bovine mastitis.",
+      "abstract": "Bovine mastitis is a costly inflammatory disease of the mammary gland caused by diverse bacterial pathogens. Despite numerous transcriptomic studies that have characterized infection-induced gene expression changes, identifying conserved co-expression patterns across studies remains challenging because of differences in pathogens, tissue sources, and experimental designs. We therefore integrated transcriptomic meta-analysis with consensus weighted gene co-expression network analysis (WGCNA) to identify conserved gene modules and upstream regulators associated with bovine mastitis. Three public",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364674",
+      "pmid": "43262568",
+      "first_author": "Jawad M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364674",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364674"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262568/"
+        }
+      ],
+      "summary": "This study integrates multiple public transcriptomic datasets from bovine mastitis using meta-analysis and consensus WGCNA to identify gene co-expression modules that are reproducible across studies despite differences in pathogens, tissues, and experimental designs. The authors report conserved immune-related gene modules and candidate master regulators associated with the disease.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "network-analysis",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "b4f29240c148",
+      "title": "Predictors of clinical recovery in adults and children with probable bacterial acute sinusitis treated with antibiotics: A prognostic review.",
+      "abstract": "Acute bacterial sinusitis (ABS) is a common complication of upper respiratory tract infections and if not treated well can result into severe complications. It is important to judge the prognosis of this condition early in the course so that appropriate antimicrobial therapy can be provided. The present systematic review aims to identify prognostic clinical and laboratory markers associated with recovery or deterioration in adults and children with ABS treated with antibiotics.",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0353855",
+      "pmid": "43262489",
+      "first_author": "Nimkar R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0353855",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0353855"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262489/"
+        }
+      ],
+      "summary": "This systematic review aims to identify clinical and laboratory prognostic markers associated with recovery or deterioration in adults and children with probable bacterial acute sinusitis treated with antibiotics. The abstract describes the rationale for early prognosis assessment to guide appropriate antimicrobial therapy but does not report any findings.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "fa5fd6f036d5",
+      "title": "Colony-eliminating efficacy of Beauveria bassiana bait with sugarcane bagasse as carrier against Odontotermes formosanus.",
+      "abstract": "Odontotermes formosanus (Shiraki) (Blattodea: Termitidae) severely threatens water conservancy projects, leading to excessive use of chemical insecticides that pose ecological risks. This study aimed to develop an efficient, lower-impact biological control approach using the entomopathogenic fungus Beauveria bassiana. Four organic materials were screened as bait carriers through feeding preference assays. B. bassiana strains were evaluated for virulence against workers and reproductive individuals. Conidial concentration effects on sugarcane bagasse palatability were analyzed using the prefere",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364925",
+      "pmid": "43262409",
+      "first_author": "Lin Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364925",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364925"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262409/"
+        }
+      ],
+      "summary": "This study screened four organic materials as bait carriers and evaluated Beauveria bassiana strains for virulence against Odontotermes formosanus termites, finding sugarcane bagasse to be a preferred carrier. Conidial concentration effects on bagasse palatability were also assessed to develop a lower-impact biological control bait for this pest of water conservancy projects.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7939bef4afbf",
+      "title": "Ecological and epidemiological drivers shape highly pathogenic avian influenza H5 virus dispersal across the wild bird-poultry interface in the Republic of Korea.",
+      "abstract": "Highly pathogenic avian influenza (HPAI) viruses from clade 2.3.4.4 have caused recurrent outbreaks in poultry since 2014. In the Republic of Korea, clade 2.3.4.4b viruses have driven five epidemic waves, yet the factors underlying HPAI introduction and farm-to-farm spread remain poorly understood. We compiled hemagglutinin gene sequences of clade 2.3.4.4b viruses from wild birds and poultry in the Republic of Korea (October 2016-March 2024) and reconstructed dispersal dynamics using Bayesian phylogeography. Dispersal patterns suggest that domestic duck farms in the western provinces likely fo",
+      "journal": "Virus evolution",
+      "doi": "10.1093/ve/veag076",
+      "pmid": "43261441",
+      "first_author": "Chang T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fve%2Fveag076",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fve%2Fveag076"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261441/"
+        }
+      ],
+      "summary": "This study used Bayesian phylogeography on hemagglutinin gene sequences of clade 2.3.4.4b HPAI H5 viruses collected from wild birds and poultry in the Republic of Korea between 2016 and 2024 to reconstruct how the virus spread. The analysis suggests that domestic duck farms in the western provinces likely played a central role in dispersal across the wild bird-poultry interface, with ecological and epidemiological factors shaping introduction and farm-to-farm transmission.",
+      "significance": "Medium",
+      "tags": [
+        "evolution",
+        "genomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a2210a212ece",
+      "title": "Outer Membrane Remodeling in Gram-Negative Bacterial Adaptation to Antimicrobial Nanomaterials: Evidence, Limitations, and Design Implications.",
+      "abstract": "Antimicrobial nanomaterials are widely considered promising alternatives to conventional antibiotics, but growing evidence shows that Gram-negative bacteria can adapt to repeated or sublethal nanoparticle exposure. This narrative review examines whether remodeling of the Gram-negative outer membrane can serve as an integrative framework for explaining reduced susceptibility to antimicrobial nanomaterials, and critically appraises the evidence behind it. Literature on metallic nanoparticles, metal oxides, carbon-based nanomaterials, dendrimers and lipid-based systems was analyzed, and each prop",
+      "journal": "Nanotechnology, science and applications",
+      "doi": "10.2147/NSA.S642084",
+      "pmid": "43261357",
+      "first_author": "Ciepluch K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FNSA.S642084",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FNSA.S642084"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261357/"
+        }
+      ],
+      "summary": "This narrative review examines whether remodeling of the Gram-negative bacterial outer membrane can explain reduced susceptibility to antimicrobial nanomaterials after repeated or sublethal exposure. It analyzes literature across metallic nanoparticles, metal oxides, carbon-based nanomaterials, dendrimers, and lipid-based systems, critically appraising the evidence and its limitations while discussing design implications for antimicrobial nanomaterials.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "review",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "82e7f97b24c7",
+      "title": "The Modulatory Effect of Selenium/Chitosan Nanostructure on Virulence Gene Expression in Multidrug-Resistant Vibrio Cholerae and on Bacterial Interaction With Human Colorectal Adenocarcinoma (Caco-2) Cells.",
+      "abstract": "The rise of antibiotic-resistant Vibrio cholerae necessitates novel therapeutic strategies. This study synthesized and characterized selenium-chitosan nanoparticles (SeCsNPs) and evaluated their antibacterial, antivirulence, antiattachment, and immunomodulatory effects against multidrug-resistant (MDR) V. cholerae El Tor isolates. SeCsNPs (size: 117 ± 0.16 nm; zeta potential: 3.2 ± 0.54 mV) demonstrated significantly enhanced antibacterial activity with a minimum inhibitory concentration (MIC) of 12.5 ± 1.25 μg/mL, compared to SeNPs (100 μg/mL) and CsNPs (1000 μg/mL). Time-kill assays revealed",
+      "journal": "The Canadian journal of infectious diseases & medical microbiology = Journal canadien des maladies infectieuses et de la microbiologie medicale",
+      "doi": "10.1155/cjid/8339337",
+      "pmid": "43261345",
+      "first_author": "Dhumad BQ",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fcjid%2F8339337",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fcjid%2F8339337"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261345/"
+        }
+      ],
+      "summary": "This study synthesized selenium-chitosan nanoparticles (SeCsNPs) and tested them against multidrug-resistant Vibrio cholerae El Tor isolates, finding a minimum inhibitory concentration of 12.5 μg/mL—substantially lower than selenium nanoparticles alone (100 μg/mL) or chitosan nanoparticles alone (1000 μg/mL). The authors also evaluated the nanoparticles' antivirulence, antiattachment, and immunomodulatory effects on bacterial interaction with human Caco-2 colorectal adenocarcinoma cells.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "14cba57f015e",
+      "title": "Cell Membrane - Based Strategies for Neutralizing Pathogens: Bridging Mechanistic Insights with Toxicological and Preclinical Evaluation.",
+      "abstract": "Infections caused by bacteria and viruses still pose significant challenges worldwide owing to various resistance strategies exhibited by pathogens. The low efficiency of conventional therapies, which rely on pathogen viability rather than virulence, necessitates an alternative approach. Biomimetic cellular nanosponges play a crucial role in combating infections by harnessing the natural interactions between hosts and pathogens to inhibit pathogen activity through a hijacking strategy. This review provides comprehensive insight into the classification, design, fabrication strategies, and under",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S660755",
+      "pmid": "43261323",
+      "first_author": "Shet N",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S660755",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S660755"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261323/"
+        }
+      ],
+      "summary": "This review examines biomimetic cell membrane-based nanosponges as an alternative strategy for neutralizing bacterial and viral pathogens by hijacking host-pathogen interactions rather than targeting pathogen viability. It covers the classification, design, and fabrication of these nanosponges, along with toxicological and preclinical evaluation considerations. The approach is motivated by the limitations of conventional therapies that rely on pathogen viability and face resistance mechanisms.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "824519bb2b3a",
+      "title": "Duck-associated Cyathocotyle caecumalis: biology and transmission ecology with perspectives on pathogenicity and future research.",
+      "abstract": "Cyathocotyle caecumalis is a cyathocotylid digenean associated with duck cecum enlargement and necrosis syndrome (DCENS), primarily affecting grazing ducks in rice-growing regions of southern China. Since its description in 2011, studies have documented its adult morphology, experimental infectivity, complete life cycle, epidemiology, preliminary genetic differentiation, and field control measures. Experimental work has identified the freshwater snail Parafossarulus striatulus as the first intermediate host, the loach Misgurnus anguillicaudatus as the second intermediate host, and domestic duc",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2010958",
+      "pmid": "43261136",
+      "first_author": "Lin L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2010958",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2010958"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261136/"
+        }
+      ],
+      "summary": "This review summarizes current knowledge on Cyathocotyle caecumalis, a digenean trematode linked to duck cecum enlargement and necrosis syndrome (DCENS) in grazing ducks in southern China. It covers the parasite's adult morphology, experimental infectivity, complete life cycle (with Parafossarulus striatulus as first intermediate host and Misgurnus anguillicaudatus as second intermediate host), epidemiology, preliminary genetic differentiation, and field control measures. The authors also discuss perspectives on pathogenicity and future research directions.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "review",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a7fa8c98d33c",
+      "title": "Andes virus: molecular biology, epidemiology, and evidence for human-to-human transmission in the context of the 2026 MV Hondius outbreak.",
+      "abstract": "Andes virus (ANDV) is the only hantavirus for which human-to-human (H2H) transmission has been documented. It has been recorded in several outbreaks over the past 30 years in Argentina and Chile and H2H was first documented in 1996. In April 2026, ANDV caused an outbreak in an unusual setting when a cluster of cases was detected on board the expedition cruise ship Motor Vessel (MV) Hondius, departing from Ushuaia, Argentina. This review covers the molecular virology, the ecology, the dynamics of transmission, the clinical spectrum, diagnostic approaches, and public-health implications of ANDV ",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1995198",
+      "pmid": "43261122",
+      "first_author": "Chokkakula S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1995198",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1995198"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261122/"
+        }
+      ],
+      "summary": "This review synthesizes current knowledge on Andes virus (ANDV), the only hantavirus with documented human-to-human transmission, covering its molecular virology, ecology, transmission dynamics, clinical spectrum, diagnostics, and public-health implications. It contextualizes this knowledge against the April 2026 outbreak aboard the MV Hondius cruise ship departing Ushuaia, Argentina, an unusual setting for ANDV transmission.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f1e7c05dcd1d",
+      "title": "Nocardia farcinica knee joint infection in an immunocompetent patient: a case report and focused literature review.",
+      "abstract": "Nocardia farcinica is an opportunistic pathogen that predominantly affects immunocompromised individuals, whereas osteoarticular infections caused by this organism are exceedingly rare. Here, we report a case of N. farcinica knee infection in a 66-year-old immunocompetent man who presented with persistent left knee pain and joint effusion for nearly 5 months. The diagnosis was ultimately established by culture of synovial fluid and identification using matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS). The patient had no underlying immunosuppressive co",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.1987376",
+      "pmid": "43260971",
+      "first_author": "Cai C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.1987376",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.1987376"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260971/"
+        }
+      ],
+      "summary": "This case report describes a rare Nocardia farcinica knee joint infection in a 66-year-old immunocompetent man with persistent knee pain and effusion for nearly five months, diagnosed via synovial fluid culture and MALDI-TOF MS identification. The authors also provide a focused literature review of this uncommon osteoarticular presentation.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "684803641b7e",
+      "title": "Viral infections in atopic dermatitis: pathogenesis, clinical manifestations, and management.",
+      "abstract": "Atopic dermatitis (AD) is a chronic inflammatory skin disease whose compromised epidermal barrier and dysregulated type 2 immune milieu create a highly permissive environment for cutaneous viral infections. Herpes simplex virus, varicella-zoster virus, molluscum contagiosum virus, human papillomavirus, coxsackievirus A6, and mpox each exploit these defects to produce distinctive clinical manifestations - from potentially severe infections such as eczema herpeticum to the emerging syndrome of eczema monkeypoxicum. This review synthesises current evidence on the pathogenesis of viral susceptibil",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1987092",
+      "pmid": "43260955",
+      "first_author": "Lee KWA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1987092",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1987092"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260955/"
+        }
+      ],
+      "summary": "This review synthesizes evidence on how atopic dermatitis's compromised epidermal barrier and type 2 immune dysregulation increase susceptibility to cutaneous viral infections, including herpes simplex, varicella-zoster, molluscum contagiosum, HPV, coxsackievirus A6, and mpox. It describes the distinct clinical manifestations these viruses produce, from severe eczema herpeticum to the emerging syndrome of eczema monkeypoxicum, and covers management considerations.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7824c62f127",
+      "title": "Beyond species-level detection: strain heterogeneity and context-dependent roles of Bacteroides fragilis in digestive system cancers.",
+      "abstract": "Bacteroides fragilis comprises strains with different effects on mucosal homeostasis, tumor biology, and cancer treatment. Enterotoxigenic B. fragilis (ETBF) carries the toxin gene bft, but toxin carriage alone does not establish its expression or activity in a particular tissue. This narrative review examines four complementary dimensions of the evidence: microbial identity, virulence potential, functional activity, and spatial localization and viability. Colorectal cancer provides the strongest experimental basis for connecting B. fragilis toxin (BFT)-mediated epithelial injury to inflammato",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1996958",
+      "pmid": "43260950",
+      "first_author": "Zheng Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1996958",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1996958"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260950/"
+        }
+      ],
+      "summary": "This narrative review argues that Bacteroides fragilis should not be treated as a single functional unit in digestive system cancer research, since strains differ in their effects on mucosal homeostasis, tumor biology, and treatment response. It examines four complementary dimensions of evidence—microbial identity, virulence potential, functional activity, and spatial localization and viability—noting that carriage of the toxin gene bft alone does not establish toxin expression or activity in a given tissue. Colorectal cancer provides the strongest experimental basis for linking BFT-mediated epithelial injury to inflammatory processes.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "12a6100a482f",
+      "title": "Antibiotic use across human, veterinary, and agricultural sectors: benefits, challenges, and antimicrobial resistance implications from a One Health perspective.",
+      "abstract": "Antibiotics have been crucial in contemporary medicine, transforming the management of bacterial infections and markedly decreasing death rates. This review thoroughly examines antibiotic utilization in several contexts, encompassing medicinal and agricultural applications as well as worldwide consumption patterns. This text introduces antibiotics, examining their discovery and historical evolution while emphasizing significant milestones contributing to their extensive application. The categorization of antibiotics is analyzed according to several criteria, including their mode of action, ran",
+      "journal": "Frontiers in antibiotics",
+      "doi": "10.3389/frabi.2026.1973773",
+      "pmid": "43260567",
+      "first_author": "Kohli S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffrabi.2026.1973773",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffrabi.2026.1973773"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260567/"
+        }
+      ],
+      "summary": "This review examines antibiotic use across human medicine, veterinary practice, and agriculture, covering their discovery, historical development, classification by mode of action, and global consumption patterns. It highlights the benefits of antibiotics alongside the challenges of antimicrobial resistance from a One Health perspective linking human, animal, and environmental sectors.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2a8e05b7bf06",
+      "title": "Distribution of intI1 and Characterization of ESBL-Producing Fecal Escherichia coli From Human and Bovine Sources in Southwestern Iran.",
+      "abstract": "Class 1 integron-associated intI1 and extended-spectrum β-lactamase (ESBL)-producing Escherichia coli are relevant to antimicrobial resistance at the human-animal interface. This secondary cross-sectional analysis evaluated 309 fecal E. coli isolates (104 human and 205 bovine) collected in four areas of Khuzestan Province, southwestern Iran, during 2015-2016. intI1 was detected in 85/309 (27.5%) isolates and was more frequent in the sampled human than bovine collections (51.9% vs. 15.1%; proportion ratio [PR], 3.43; 95% CI, 2.36-4.99; p < 0.001). Within the bovine collection, intI1 carriage wa",
+      "journal": "Veterinary medicine international",
+      "doi": "10.1155/vmi/5326683",
+      "pmid": "43260516",
+      "first_author": "Gharibi D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fvmi%2F5326683",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fvmi%2F5326683"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260516/"
+        }
+      ],
+      "summary": "This cross-sectional study of 309 fecal E. coli isolates from humans and cattle in southwestern Iran found that the class 1 integron marker intI1 was present in 27.5% of isolates overall and was significantly more common in human-derived isolates (51.9%) than bovine ones (15.1%). The work characterizes ESBL-producing E. coli and intI1 distribution at the human-animal interface, highlighting differences in resistance marker carriage between sources.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "metagenomics",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "4adffdc2bff6",
+      "title": "PlasTree: a tree-based pipeline for clustering complete plasmids from long-read assemblies.",
+      "abstract": "Plasmids play an important role in bacterial evolution by mediating the horizontal transfer of antimicrobial resistance, virulence, and other adaptive traits. Long-read sequencing now enables the routine reconstruction of complete plasmid sequences, revealing structural features such as rearrangements and multimeric forms that fragmented assemblies cannot capture. However, because plasmids are often modular and mosaic, no single marker or similarity metric can fully describe their relationships, and existing methods may therefore fail to resolve novel or structurally complex plasmids. Here, we",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1960213",
+      "pmid": "43260463",
+      "first_author": "Vitkova H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1960213",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1960213"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260463/"
+        }
+      ],
+      "summary": "PlasTree is a tree-based pipeline for clustering complete plasmid sequences reconstructed from long-read assemblies. It addresses the difficulty that plasmids are modular and mosaic, so no single marker or similarity metric can fully capture their relationships, and existing methods may fail on novel or structurally complex plasmids.",
+      "significance": "Medium",
+      "tags": [
+        "tool",
+        "methodology",
+        "genomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "193334a3e171",
+      "title": "Artificial intelligence-driven discovery of antibacterial agents against multidrug resistance, target mining, molecular generation and pharmaceutical translational challenges.",
+      "abstract": "Antimicrobial resistance is one of the most serious public health threats of the twenty-first century, while conventional antibacterial discovery remains expensive, slow and unproductive; artificial intelligence can speed up target identification, lead optimization and the design of compounds active against multidrug-resistant pathogens.",
+      "journal": "Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques",
+      "doi": "10.3389/jpps.2026.18049",
+      "pmid": "43260096",
+      "first_author": "Sun C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Fjpps.2026.18049",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Fjpps.2026.18049"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260096/"
+        }
+      ],
+      "summary": "This review discusses how artificial intelligence can accelerate antibacterial drug discovery against multidrug-resistant pathogens, covering target identification, lead optimization, and molecular generation. It also addresses pharmaceutical translational challenges facing AI-driven antibacterial development.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "752f87e7cc77",
+      "title": "Carbapenem-Resistant Hypervirulent Klebsiella pneumoniae: A Definition-Centered and Evidence-Stratified Review.",
+      "abstract": "Klebsiella pneumoniae is a major Gram-negative pathogen responsible for pneumonia, bloodstream infections, urinary tract infections, intra-abdominal infections, wound infections, liver abscesses, and device-associated infections. Historically, classical K. pneumoniae was linked mainly to healthcare-associated antimicrobial-resistant infections, whereas hypervirulent K. pneumoniae was associated with community-onset invasive disease. This distinction has become increasingly blurred with the emergence of strains that combine carbapenem resistance and hypervirulence-associated traits. These conve",
+      "journal": "Infection and drug resistance",
+      "doi": "10.2147/IDR.S655323",
+      "pmid": "43256302",
+      "first_author": "Wang L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIDR.S655323",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIDR.S655323"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256302/"
+        }
+      ],
+      "summary": "This review examines carbapenem-resistant hypervirulent Klebsiella pneumoniae (CR-hvKp), a pathogen combining antimicrobial resistance with hypervirulence traits that was historically seen as two separate lineages. It focuses on how these strains are defined and stratifies the available evidence, noting that the classical distinction between healthcare-associated resistant strains and community-onset hypervirulent strains has become blurred.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1804cf8e97ca",
+      "title": "Resistance breakdown in spinach downy mildew: linking race dynamics, pathogen genome evolution, and host immunity.",
+      "abstract": "Spinach downy mildew, caused by the obligate biotroph Peronospora effusa, remains a major challenge to resistance-based disease management because newly emerging virulence phenotypes can overcome previously effective cultivars. Race identification documents changes in host compatibility, but race designations do not consistently correspond to pathogen genetic lineages or reveal how resistance is lost. This review integrates evidence from differential host assays, population and comparative genomics, spinach resistance genetics, and field evaluations to examine the basis and consequences of res",
+      "journal": "Frontiers in plant science",
+      "doi": "10.3389/fpls.2026.2046151",
+      "pmid": "43256267",
+      "first_author": "Lin X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpls.2026.2046151",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpls.2026.2046151"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256267/"
+        }
+      ],
+      "summary": "This review integrates differential host assays, population and comparative genomics, spinach resistance genetics, and field evaluations to examine how new virulence phenotypes of Peronospora effusa overcome previously effective spinach cultivars. It highlights that race designations do not consistently correspond to pathogen genetic lineages or explain how resistance is lost, linking race dynamics, pathogen genome evolution, and host immunity.",
+      "significance": "Medium",
+      "tags": [
+        "plants",
+        "genomics",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2ca8ba872593",
+      "title": "Whole genome sequencing and pangenomic analysis of Ralstonia solanacearum phylotype II strains from Ecuador associated with Moko disease.",
+      "abstract": "Plantain (Musa AAB) cultivation is fundamental to food security and the economy of Ecuador, supporting thousands of small-scale farmers. However, this crop faces severe phytosanitary threats, with Moko disease caused by Ralstonia solanacearum phylotype II (RS-II) representing one of the most destructive bacterial diseases in the region. This soil-borne pathogen colonizes the xylem, inducing vascular collapse, wilting, and fruit rot, ultimately compromising the entire plant. First reported in Ecuador in 2014, Moko has rapidly spread across more than fifteen provinces, destroying thousands of he",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1962520",
+      "pmid": "43255637",
+      "first_author": "Paredes Salgado E",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1962520",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1962520"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255637/"
+        }
+      ],
+      "summary": "This study reports whole-genome sequencing and pangenomic analysis of Ralstonia solanacearum phylotype II strains from Ecuador associated with Moko disease, a destructive bacterial wilt affecting plantain crops. The work characterizes the genomic diversity of these strains to better understand the pathogen responsible for the disease's rapid spread across more than fifteen provinces since 2014.",
+      "significance": "Low",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fb6dc4ba49b1",
+      "title": "Comparative genomics of Hoylesella timonensis provide insights into genomic plasticity, functional divergence, and adaptation to human niches.",
+      "abstract": "Hoylesella timonensis has gained increasing attention owing to its associations with several human health-related conditions, including bacterial vaginosis, HIV-1 susceptibility, endometrial cancer and other diseases. The higher abundance of H. timonensis was believed to be associated with the replacement of health-associated Lactobacillus species during BV, and be responsible for the mucin-degrading sialidase activity in vaginal microbiome. However, these associations were primarily inferred from abundance differences based on 16S rRNA gene sequencing, leaving its genomic landscape largely un",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2022182",
+      "pmid": "43255575",
+      "first_author": "Wang S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2022182",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2022182"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255575/"
+        }
+      ],
+      "summary": "This study presents a comparative genomic analysis of Hoylesella timonensis, a bacterium increasingly linked to bacterial vaginosis, HIV-1 susceptibility, and endometrial cancer. The authors characterize its genomic landscape, revealing genomic plasticity, functional divergence, and adaptations to human niches that were previously inferred only from 16S rRNA abundance data.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "832e2ecb594b",
+      "title": "Advancing pediatric infection diagnosis: a systematic review of host-response biomarkers for bacterial-viral discrimination.",
+      "abstract": "Fever is one of the most common reasons for pediatric medical consultation. Differentiating bacterial from viral infections based on clinical presentation alone is challenging, often leading to unnecessary antibiotic use and contributing to antimicrobial resistance. This systematic review aims to evaluate the diagnostic performance of conventional and host-response biomarkers in children with acute febrile illness or suspected acute infection and their potential contribution to antibiotic stewardship.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1882787",
+      "pmid": "43255460",
+      "first_author": "Coman MD",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1882787",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1882787"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255460/"
+        }
+      ],
+      "summary": "This systematic review evaluates conventional and host-response biomarkers for distinguishing bacterial from viral infections in children presenting with acute febrile illness. It assesses their diagnostic performance and potential to support antibiotic stewardship by reducing unnecessary antibiotic use.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "a0a788718153",
+      "title": "Engineering P4 satellite phage particles with single and dual antimicrobial actions.",
+      "abstract": "Novel strategies for treating bacterial infections are needed to combat the growing threat of antibiotic resistance. Here we engineered P4-like particles for bacterial-culture proof-of-concept experiments in two antimicrobial modes: a single-action design intended to deliver model payloads into bacteria without programmed lysis, and a dual-action design intended to lyse target bacteria while releasing a secondary antigenic payload, exemplified here by model antigens. Using a P2 helper-free P4-like particle production platform, we designed, produced and tested P4-mediated single- and dual-actio",
+      "journal": "Scientific reports",
+      "doi": "10.1038/s41598-026-69914-4",
+      "pmid": "43252775",
+      "first_author": "Ababi M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41598-026-69914-4",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41598-026-69914-4"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252775/"
+        }
+      ],
+      "summary": "The authors engineered P4-like satellite phage particles as antimicrobial delivery vehicles in two designs: a single-action version that delivers model payloads into bacteria without causing lysis, and a dual-action version that lyses target bacteria while releasing a secondary antigenic payload. Using a P2 helper-free production platform, they designed, produced, and tested these particles in bacterial-culture proof-of-concept experiments.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "microbiology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "eb086315f5c0",
+      "title": "Southern blight in medicinal plants: pathogen biology, host defense, medicinal quality and integrated management.",
+      "abstract": "Southern blight, caused by Agroathelia rolfsii and closely related species, is a destructive soilborne disease with a broad host range. In medicinal plants, roots, rhizomes, tubers and pseudobulbs often serve both as infection sites and harvested organs, so disease development can affect yield, tissue integrity and the accumulation of quality-relevant constituents. This review synthesizes evidence on host range, disease cycles, pathogen biology, infection processes and virulence factors, together with structural, chemical and immune defense in medicinal hosts. Particular attention is given to ",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2052318",
+      "pmid": "43249962",
+      "first_author": "Bao Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2052318",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2052318"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249962/"
+        }
+      ],
+      "summary": "This review synthesizes current knowledge on southern blight, a destructive soilborne disease caused by Agroathelia rolfsii and related species, in medicinal plants. It covers pathogen biology, host range, disease cycles, infection processes, and virulence factors, alongside host structural, chemical, and immune defenses. The authors also address how disease affects the accumulation of quality-relevant medicinal constituents and discuss integrated management approaches.",
+      "significance": "Low",
+      "tags": [
+        "plants",
+        "microbiology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "14473cbd87e1",
+      "title": "Effects of N-acetylcysteine on antibiotic susceptibility and resistance gene profiles of gut microbiota during DSS-induced colitis: association with oxidative stress.",
+      "abstract": "Ulcerative colitis (UC) is a chronic inflammatory disease with an increasing incidence. Administration of dextran sulfate sodium (DSS) can induce acute experimental intestinal inflammation and is widely used in UC modeling. This study employed RT-qPCR, metagenomic sequencing, and other techniques to investigate the effects of different doses of DSS-induced intestinal inflammation on the enrichment of antibiotic-resistant bacteria and resistance genes in the gut microbiota, and the potential role of oxidative stress in these changes. The results showed that both the 2% DSS model group and the 3",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1982660",
+      "pmid": "43249821",
+      "first_author": "Lin X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1982660",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1982660"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249821/"
+        }
+      ],
+      "summary": "This study used RT-qPCR and metagenomic sequencing to examine how DSS-induced intestinal inflammation affects the enrichment of antibiotic-resistant bacteria and resistance genes in the gut microbiota, and whether oxidative stress plays a role. The abstract is truncated, but it reports that both 2% and 3% DSS model groups showed effects on antibiotic susceptibility and resistance gene profiles, with N-acetylcysteine examined in relation to oxidative stress.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

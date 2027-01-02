@@ -1,0 +1,1919 @@
+{
+  "channel": "immunology-host-microbe",
+  "generated_at": "2027-01-02T00:19:21.211502",
+  "count": 58,
+  "papers": [
+    {
+      "id": "081c701e96d9",
+      "title": "Microbial epigenetic memory: how early-life microbiota shape long-term host function.",
+      "abstract": "Early-life microbial exposures can shape host physiology long after the initiating microbial communities have changed, but the underlying mechanisms remain poorly understood. Epigenetic regulation of transcription may allow transient microbial signals to become embedded in host tissues. In this review, we introduce the concept of microbial epigenetic memory, a cell-intrinsic regulatory state induced by past microbial exposure that persists beyond the original signal and reshapes later cellular or tissue responses. We examine evidence linking the early-life microbiota to intestinal, immune, met",
+      "journal": "Gut microbes",
+      "doi": "10.1080/19490976.2026.2784555",
+      "pmid": "43254375",
+      "first_author": "Yang L",
+      "pub_date": "2027-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F19490976.2026.2784555",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F19490976.2026.2784555"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43254375/"
+        }
+      ],
+      "summary": "This review introduces the concept of 'microbial epigenetic memory,' proposing that early-life microbial exposures can induce persistent, cell-intrinsic epigenetic states in host tissues that outlast the original microbial signal and reshape later cellular and tissue responses. The authors examine evidence linking early-life microbiota to long-term intestinal and immune outcomes, framing epigenetic transcriptional regulation as the mechanism by which transient microbial signals become embedded in host biology.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "epigenomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4240b39dbef0",
+      "title": "Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.",
+      "abstract": "Vibrio parahaemolyticus is a major seafood-borne pathogen causing gastroenteritis and severe invasive disease worldwide. Although the pandemic O3:K6 serotype has dominated global infections for decades, the emerging O10:K4 serotype has raised increasing public health concern. In this study, we investigated a large foodborne outbreak in Zhuhai, southern China, and identified O10:K4 as a prominent outbreak-associated serotype. Whole-genome sequencing revealed that O10:K4 isolates belonged to pandemic ST3 and carried key virulence genes, including tlh, tdh, and T3SS2 components. Screening 17,043 ",
+      "journal": "Emerging microbes & infections",
+      "doi": "10.1080/22221751.2026.2783515",
+      "pmid": "43256719",
+      "first_author": "Lun H",
+      "pub_date": "2027-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F22221751.2026.2783515",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F22221751.2026.2783515"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256719/"
+        }
+      ],
+      "summary": "This study characterizes the emerging O10:K4 serotype of Vibrio parahaemolyticus, identified as the cause of a large foodborne outbreak in Zhuhai, southern China. Whole-genome sequencing showed these isolates belong to the pandemic ST3 lineage and carry key virulence genes (tlh, tdh, and T3SS2 components), suggesting increased virulence potential. The authors also screened 17,043 isolates to assess the serotype's broader distribution.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "microbiology",
+        "population-genetics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f6919af7ae5d",
+      "title": "NIR-programmable nanozyme with phase-change gating for staged immunomodulation in diabetic wound therapy.",
+      "abstract": "Infected diabetic wounds are characterised by a hyperglycaemic microenvironment that promotes bacterial colonisation and excessive reactive oxygen species (ROS) accumulation, thereby disrupting wound healing. We developed a near-infrared (NIR)-programmable phase-change-gated nanozyme system (P@ACV) comprising vancomycin-loaded AuCD nanozymes encapsulated in a thermosensitive phase-change material (PCM) layer, which enabled controlled drug release and ROS modulation. Under NIR irradiation, the photothermal effect of AuCD melts the PCM, triggering vancomycin release and enabling glucose to acces",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103955",
+      "pmid": "43261361",
+      "first_author": "Zhao G",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103955",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103955"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261361/"
+        }
+      ],
+      "summary": "The authors developed a near-infrared-programmable nanozyme system (P@ACV) that encapsulates vancomycin-loaded AuCD nanozymes in a thermosensitive phase-change material layer. NIR irradiation heats the AuCD, melting the PCM to trigger vancomycin release and allow glucose access, enabling controlled drug release and ROS modulation for staged immunomodulation in infected diabetic wounds.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "synthetic-biology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cbe7d3e7e54f",
+      "title": "Targeted colonic delivery and multi-dimensional prophylactic intervention of ulcerative colitis with carrier-free Phellodendri Chinensis Cortex nanoparticles.",
+      "abstract": "Ulcerative colitis (UC) remains a formidable challenge, demanding innovative, safe, and effective oral therapies. We introduce novel carrier-free self-assembled nanoparticles (PCC-NPs) derived from Phellodendri Chinensis Cortex (PCC), formed spontaneously via non-covalent interactions between its alkaloids and organic acids. These PCC-NPs, with an optimal size (125.5 ± 1.81 nm) and superior gastrointestinal stability, exhibit remarkable targeting to inflamed colonic tissues and prolonged retention. In vivo studies confirm their potent efficacy in ameliorating DSS-induced UC. Multi-omics analys",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103952",
+      "pmid": "43260817",
+      "first_author": "Shen F",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103952",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103952"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260817/"
+        }
+      ],
+      "summary": "Researchers developed carrier-free self-assembled nanoparticles (PCC-NPs) from Phellodendri Chinensis Cortex, formed via non-covalent interactions between its alkaloids and organic acids, with an optimal size of ~125 nm and good gastrointestinal stability. These nanoparticles targeted inflamed colonic tissue, showed prolonged retention, and effectively ameliorated DSS-induced ulcerative colitis in vivo, with multi-omics analysis used to characterize the intervention.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "03a14e56e84b",
+      "title": "Metabolic adaptation of T cells following surgical tissue injury in humans.",
+      "abstract": "Surgery induces lymphocyte immunosuppression, contributing to postoperative morbidity. Metabolism is central to immune cell function, and T cell mitochondrial function, migration, and survival mechanisms are perturbed in response to surgery. Here we characterized the T cell metabolic response to surgery in elective surgery patients and identified metabolic pathways associated with postoperative T cell migration and patient-related outcomes. We showed that reduced preoperative T cell frequencies and elevated postoperative CXCR4 expression were associated with an increased risk of postoperative ",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118529",
+      "pmid": "43260741",
+      "first_author": "Schroth J",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118529",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118529"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260741/"
+        }
+      ],
+      "summary": "This study characterizes how T cells metabolically adapt after elective surgery in humans, linking metabolic pathways to postoperative T cell migration and patient outcomes. It finds that lower preoperative T cell frequencies and higher postoperative CXCR4 expression are associated with increased risk of postoperative complications.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7920ee9bd9fc",
+      "title": "Spatial transcriptomic profiling of pulmonary host responses in COVID-19 and H1N1 infection.",
+      "abstract": "Respiratory viral infection produces regional host-response patterns that can be missed by tissue-wide averages. We reanalyzed 60 areas of illumination (AOIs) from human lung tissue, including 47 COVID-19, 8 H1N1, and 5 control AOI samples, using expression-derived features with fold-internal preprocessing and repeated stratified cross-validation. The graph-informed classifier achieved accuracy 0.875 ± 0.103, macro-averaged area under the receiver operating characteristic curve (AUROC) 0.940 ± 0.086, and macro-averaged area under the precision-recall curve (AUPRC) 0.881 ± 0.150. A matched no-n",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118399",
+      "pmid": "43260705",
+      "first_author": "Wang B",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118399",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118399"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260705/"
+        }
+      ],
+      "summary": "This study reanalyzed spatial transcriptomic data from 60 regions of interest in human lung tissue (47 COVID-19, 8 H1N1, and 5 control samples) to classify pulmonary host responses to respiratory viral infection. A graph-informed classifier using expression-derived features achieved 0.875 accuracy, 0.940 macro-AUROC, and 0.881 macro-AUPRC under repeated stratified cross-validation. The work highlights regional host-response patterns that tissue-wide averages can miss.",
+      "significance": "Medium",
+      "tags": [
+        "spatial-omics",
+        "transcriptomics",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9e3aea25bb6c",
+      "title": "Upd-like/JAK-STAT signaling promotes regeneration and tolerance to bacterial infection in the Aedes aegypti midgut.",
+      "abstract": "The mosquito midgut must control ingested microbes while maintaining a functional epithelium, yet the signals coordinating these responses remain incompletely understood. We characterized transcriptional responses of the Aedes aegypti midgut to enteric bacterial infection and identified JAK-STAT among the infection-responsive pathways. Infection increased STAT phosphorylation, while JAK-STAT pathway knockdown impaired infection-induced epithelial proliferation and reduced host survival without detectably increasing bacterial burden, consistent with a contribution to infection tolerance. We ide",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2529895124",
+      "pmid": "43257987",
+      "first_author": "Vieira PH",
+      "pub_date": "2027-01-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2529895124",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2529895124"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257987/"
+        }
+      ],
+      "summary": "This study characterizes transcriptional responses of the Aedes aegypti mosquito midgut to enteric bacterial infection and identifies JAK-STAT signaling as an infection-responsive pathway. Infection increased STAT phosphorylation, and knocking down JAK-STAT impaired infection-induced epithelial proliferation and reduced host survival without detectably increasing bacterial burden, suggesting the pathway promotes tolerance to infection rather than direct bacterial clearance.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "13d55d4f69de",
+      "title": "Lysophosphatidylcholine attenuates intestinal damage by regulating Teff and Treg homeostasis following lipopolysaccharide challenge in pigs.",
+      "abstract": "Effector T cell (Teff) and regulatory T cell (Treg) homeostasis has been demonstrated to play a crucial role in maintaining intestinal health. Lysophosphatidylcholine (LPC) has demonstrated benefits for intestinal health. This study aimed to explore whether LPC relieved lipopolysaccharide (LPS)-induced intestinal injury through modulating Teff and Treg homeostasis in the intestine in weaned pigs. A total of 100 crossbred weaned barrows (Duroc × Large White × Landrace), weaned at 28 ± 1 d of age with an initial body weight of 8.62 ± 0.63 kg, were randomly and evenly allocated into two groups ba",
+      "journal": "Animal nutrition (Zhongguo xu mu shou yi xue hui)",
+      "doi": "10.1016/j.aninu.2026.06.008",
+      "pmid": "43261273",
+      "first_author": "Chen S",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.aninu.2026.06.008",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.aninu.2026.06.008"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261273/"
+        }
+      ],
+      "summary": "This study investigated whether lysophosphatidylcholine (LPC) protects the intestine from lipopolysaccharide (LPS)-induced injury in weaned pigs by modulating the balance between effector T cells (Teff) and regulatory T cells (Treg). The abstract describes an experiment with 100 crossbred weaned barrows randomly assigned to two groups, but the reported results are truncated and no specific findings are stated.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "metabolomics",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "54d0b4eb00d7",
+      "title": "When histoplasmosis reveals hidden disease: A case report of disseminated histoplasmosis in an adolescent with a POLG-related mitochondrial disorder.",
+      "abstract": "Disseminated histoplasmosis typically occurs in individuals with impaired cell-mediated immunity and is uncommon in otherwise healthy adolescents. We report a 15-year-old previously healthy male who presented with fever, cough, diarrhea, weight loss, cytopenias, and elevated inflammatory markers. Despite initially normal chest imaging, he rapidly developed multisystem disease, septic shock, and severe respiratory failure requiring venovenous extracorporeal membrane oxygenation (VV-ECMO). Immunologic evaluation revealed marked CD3 and CD4 T-cell lymphopenia. Disseminated histoplasmosis was diag",
+      "journal": "IDCases",
+      "doi": "10.1016/j.idcr.2026.e02850",
+      "pmid": "43260740",
+      "first_author": "Ramanan P",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.idcr.2026.e02850",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.idcr.2026.e02850"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260740/"
+        }
+      ],
+      "summary": "This case report describes a 15-year-old previously healthy male who developed severe disseminated histoplasmosis with septic shock and respiratory failure requiring ECMO, and was found to have marked CD3 and CD4 T-cell lymphopenia. Immunologic workup ultimately revealed an underlying POLG-related mitochondrial disorder, suggesting the infection unmasked a hidden immunodeficiency.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7213fce09e10",
+      "title": "Aborted Seroconversion Following Immediate Antiretroviral Therapy in Acute HIV Infection: Diagnostic Challenges.",
+      "abstract": "We report the case of a 19-year-old man who presented for screening after recent high-risk sexual exposures. His initial human immunodeficiency virus (HIV) serology was negative despite detectable low-level plasma HIV-1 RNA (336 copies/mL), prompting the immediate initiation of postexposure prophylaxis (PEP) with bictegravir/emtricitabine/tenofovir alafenamide. HIV-1 viremia was confirmed at day 7 (180 copies/mL), with genotyping identifying subtype A6 and the E138A mutation. However, HIV serology, plasma viral load, and proviral DNA remained negative during follow-up. At week 51, no HIV-speci",
+      "journal": "Open forum infectious diseases",
+      "doi": "10.1093/ofid/ofag815",
+      "pmid": "43255950",
+      "first_author": "Maylin S",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fofid%2Fofag815",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fofid%2Fofag815"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255950/"
+        }
+      ],
+      "summary": "This case report describes a 19-year-old man who had detectable low-level HIV-1 RNA (336 copies/mL) despite negative serology after high-risk exposure, and was immediately started on postexposure prophylaxis. Viremia was confirmed at day 7 with subtype A6 and the E138A mutation, but serology, viral load, and proviral DNA all remained negative through follow-up, indicating aborted seroconversion. The case highlights diagnostic challenges when immediate antiretroviral therapy prevents standard serological confirmation of acute HIV infection.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a04fe4237ac5",
+      "title": "Seasonal, environmental, and developmental factors shape resistome dynamics and CAZyme functional adaptation in the gut microbiome of Northern pike (Esox lucius).",
+      "abstract": "Antibiotic resistance genes (ARGs) and carbohydrate-active enzymes (CAZymes) are critical functional components of the gut microbiota, playing pivotal roles in mediating microbial environmental adaptation and host nutritional metabolism, respectively. However, how these functional features of the gut microbiome vary with multiple factors in Esox lucius remains poorly understood. Metagenomic sequencing was employed to elucidate the dynamics of gut microbiota, ARGs, and CAZymes in E. lucius under seasonal, environmental, and developmental factors. Our results showed that multidrug and tetracycli",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.01593-26",
+      "pmid": "43261926",
+      "first_author": "Zheng Y",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.01593-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.01593-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261926/"
+        }
+      ],
+      "summary": "This metagenomic study characterizes how the gut microbiome of Northern pike (Esox lucius) varies in antibiotic resistance genes (ARGs) and carbohydrate-active enzymes (CAZymes) across seasons, environments, and developmental stages. The authors report that multidrug and tetracycline resistance genes are prominent components of the resistome, and that these functional features shift with the factors examined. The work highlights the gut microbiome as a dynamic reservoir of resistance and metabolic functions in a wild fish host.",
+      "significance": "Low",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c202d00f51da",
+      "title": "Multi-omics analysis identified core fucosylation glycosyltransferase FUT8 as a key regulator linked to B7-H3-mediated immune evasion in HPV-positive oropharyngeal squamous cell carcinoma.",
+      "abstract": "Human papillomavirus (HPV)-positive oropharyngeal squamous cell carcinoma (HPV(+) OPSCC) often presents an immune cell-infiltrated tumor microenvironment, yet clinical responses to immunotherapy remain limited, suggesting the existence of potent immunosuppressive mechanisms.",
+      "journal": "Journal for immunotherapy of cancer",
+      "doi": "10.1136/jitc-2026-016742",
+      "pmid": "43263587",
+      "first_author": "Lu W",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1136%2Fjitc-2026-016742",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1136%2Fjitc-2026-016742"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263587/"
+        }
+      ],
+      "summary": "This study uses multi-omics analysis to identify the core fucosylation glycosyltransferase FUT8 as a key regulator linked to B7-H3-mediated immune evasion in HPV-positive oropharyngeal squamous cell carcinoma. The work addresses why HPV(+) OPSCC tumors, despite being immune cell-infiltrated, show limited immunotherapy responses, pointing to FUT8 as a potential immunosuppressive mechanism.",
+      "significance": "Medium",
+      "tags": [
+        "multi-omics",
+        "immunology",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a367cb3e44b9",
+      "title": "Alterations in the predicted metabolic potential of the oral microbiota in newly diagnosed rheumatoid arthritis: a metagenome-assembled genome study.",
+      "abstract": "Dysbiosis of the oral microbiota has been linked to mucosal immune dysregulation preceding rheumatoid arthritis (RA), but its functional consequences remain poorly characterized. We performed shotgun metagenomic sequencing of oral lavage samples from treatment-naïve patients with new-onset RA (n = 47) and matched controls (n = 47). β-diversity differed significantly between groups, although RA status explained little of the variance (R2 = 0.037). Among individual taxa, Prevotella tended to be enriched, and oxygen-utilizing taxa such as Neisseria and Haemophilus depleted in patients with RA, bu",
+      "journal": "Immunological medicine",
+      "doi": "10.1080/25785826.2026.2781335",
+      "pmid": "43259423",
+      "first_author": "Koshiba K",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1080%2F25785826.2026.2781335",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1080%2F25785826.2026.2781335"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259423/"
+        }
+      ],
+      "summary": "This study used shotgun metagenomic sequencing of oral lavage samples from 47 treatment-naïve new-onset rheumatoid arthritis patients and 47 matched controls to characterize oral microbiota differences. Beta-diversity differed significantly between groups, though RA status explained only a small fraction of variance (R2 = 0.037), with Prevotella tending to be enriched and oxygen-utilizing taxa such as Neisseria and Haemophilus depleted in RA patients. The work uses metagenome-assembled genomes to examine predicted metabolic potential of the oral microbiome in early RA.",
+      "significance": "Medium",
+      "tags": [
+        "metagenomics",
+        "microbiome",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0c27d995791b",
+      "title": "Consensus Document of the Romanian Association for Crohn Disease and Ulcerative Colitis (RCCC) Regarding the Role of Rifaximin-α in the Management of Inflammatory Bowel Disease Associated Chronic Diarrhea due to Intestinal Dysbiosis.",
+      "abstract": "Chronic diarrhea is a frequent and relevant manifestation of inflammatory bowel diseases (IBD), influencing patient outcomes and therapeutic decisions. We aimed to establish an expert consensus document on gut dysbiosis-associated chronic diarrhea in IBD and its adequate management, which may consider Rifaximin-α as a beneficial add-on therapeutic option.",
+      "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+      "doi": "10.15403/jgld-7647",
+      "pmid": "43258082",
+      "first_author": "Diculescu MM",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.15403%2Fjgld-7647",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.15403%2Fjgld-7647"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258082/"
+        }
+      ],
+      "summary": "This consensus document from the Romanian Association for Crohn Disease and Ulcerative Colitis addresses the management of chronic diarrhea in inflammatory bowel disease (IBD) patients when it is associated with intestinal dysbiosis. The expert panel proposes that Rifaximin-α may be considered a beneficial add-on therapeutic option for this specific clinical scenario.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d815944934df",
+      "title": "Microbiota composition tunes systemic immunity to blood-stage Plasmodium berghei malaria.",
+      "abstract": "The gut microbiota shapes systemic immunity, yet how specific microbial communities influence host defense against malaria remains poorly understood. Microbiota-dependent protection involved coordinated innate and adaptive responses, including altered inflammatory cytokine production, myeloid cell activation, and enhanced humoral immunity. Remarkably, gnotobiotic mice colonized with a defined 12-member microbial consortium developed superior protection compared to conventionally colonized animals and mounted pronounced parasite-reactive IgM responses associated with reduced parasitemia. Simpli",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118524",
+      "pmid": "43257711",
+      "first_author": "Schmid M",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118524",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118524"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257711/"
+        }
+      ],
+      "summary": "This study shows that gut microbiota composition influences host defense against blood-stage Plasmodium berghei malaria, with protection involving coordinated innate and adaptive immune responses such as altered inflammatory cytokine production, myeloid cell activation, and enhanced humoral immunity. Notably, gnotobiotic mice colonized with a defined 12-member microbial consortium were better protected than conventionally colonized animals and mounted pronounced parasite-reactive IgM responses linked to reduced parasitemia.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "gnotobiotic"
+    },
+    {
+      "id": "1a943fbe3dbc",
+      "title": "Septins regulate hematopoiesis and balance myeloid and erythroid lineage output in zebrafish.",
+      "abstract": "Hematopoiesis and differentiation of immune cells from hematopoietic stem and progenitor cells (HSPCs) are essential to core aspects of immunity. A key player in hematopoiesis is the cytoskeleton, which governs cell division and lineage bias, yet the regulation of hematopoiesis by the septin cytoskeleton remains largely unknown. Septins are filament-forming proteins known for roles in cell division and host defense. To investigate septin-mediated host defense in vivo, we generated septin-deficient zebrafish and infected them with Mycobacterium marinum. Unexpectedly, septin-deficient larvae wer",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118530",
+      "pmid": "43257714",
+      "first_author": "Wright K",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118530",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118530"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257714/"
+        }
+      ],
+      "summary": "The authors generated septin-deficient zebrafish to study septin function in host defense during Mycobacterium marinum infection. Unexpectedly, septin deficiency disrupted hematopoiesis, revealing that septins regulate hematopoietic stem and progenitor cell differentiation and balance myeloid versus erythroid lineage output.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "4d2d23cc60e4",
+      "title": "Diet-dependent microbiota and diet-independent immunometabolic responses to probiotic supplementation in broiler chickens.",
+      "abstract": "Probiotics are widely used in food animal production to support gut health and immune function, but the indicators of probiotic efficacy and the conditions under which they translate to host benefit remain unclear. Microbiota composition, most commonly profiled by 16S rRNA sequencing, is the most accessible data supporting probiotic effects, but it captures only one aspect of the host-microbe dynamic, and whether compositional change reliably predicts host outcomes is not well understood. We investigated this question in broiler chickens fed two starter basal diets, with or without a commercia",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108306",
+      "pmid": "43262887",
+      "first_author": "Anderson LE",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108306",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108306"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262887/"
+        }
+      ],
+      "summary": "This study examined how probiotic supplementation in broiler chickens affects gut microbiota and host immunometabolic responses under two different starter diets. The authors found that microbiota composition changes were diet-dependent, whereas immunometabolic responses to the probiotic were diet-independent, suggesting that 16S rRNA-based compositional profiling alone may not reliably predict host outcomes.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "78fa178f7e83",
+      "title": "Rubber seed oil mitigates heat stress-induced intestinal injury in broilers: Associations with HSF1, HSP60, Wnt/β-catenin signaling, and the cecal microbiota.",
+      "abstract": "Heat stress impairs intestinal integrity and production efficiency in broilers. This study investigated whether replacing dietary soybean oil with rubber seed oil (RSO) affects growth performance, jejunal stress responses, and the cecal microbiota in broilers exposed to heat stress (HS). Broilers were assigned to a 2 × 2 factorial design with environmental temperature (23°C or 32°C) and dietary oil source (4% soybean oil or 4% RSO) as the main factors. Across the two diets, HS reduced body weight, feed intake, and average daily gain and increased the feed-to-gain ratio. Across the two temperat",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108275",
+      "pmid": "43262886",
+      "first_author": "Huang Y",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108275",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108275"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262886/"
+        }
+      ],
+      "summary": "This study tested whether replacing dietary soybean oil with rubber seed oil (RSO) protects broilers from heat stress-induced intestinal injury. Using a 2×2 factorial design (23°C vs 32°C; soybean oil vs RSO), heat stress reduced body weight, feed intake, and average daily gain and worsened feed efficiency, while the work examined associations with HSF1, HSP60, Wnt/β-catenin signaling, and the cecal microbiota. The abstract is truncated, so the specific effects of RSO on these stress markers and microbial composition are not fully reported here.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a682882ce504",
+      "title": "Toll-like receptor 4 deficiency reshapes uptake mode-dependent Salmonella clearance and immune-metabolic programming in chicken macrophages.",
+      "abstract": "Salmonella infection remains an important challenge for poultry health and food safety. Macrophages are key cellular targets during infection, and Salmonella can survive and replicate within these cells by evading host immune defenses and adapting to the intracellular environment. Although toll-like receptor (TLR) signaling has been implicated in host defense against Salmonella, the roles of TLRs in avian macrophage immunity, bacterial handling, and metabolic regulation remain poorly understood. In addition, whether bacterial uptake mode shapes TLR-dependent macrophage responses remains poorly",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108294",
+      "pmid": "43258169",
+      "first_author": "Yu K",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108294",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108294"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258169/"
+        }
+      ],
+      "summary": "This study examines how Toll-like receptor 4 (TLR4) deficiency in chicken macrophages affects the clearance of Salmonella and the immune-metabolic programming of these cells, with attention to whether the mode of bacterial uptake influences these responses. The findings indicate that TLR4 deficiency reshapes Salmonella clearance in a manner dependent on uptake mode and alters immune-metabolic programming in avian macrophages.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9de02a6227c1",
+      "title": "Acne therapy, probiotics and their influence on the microbiota.",
+      "abstract": "Many drugs that affect the skin microbiota are used in acne therapy. In recent years, many studies have proved that different groups of drugs change the composition of the microbiota in different ways. The aim of the study is to compare the impact of individual groups of drugs on the microbiota.",
+      "journal": "Annals of agricultural and environmental medicine : AAEM",
+      "doi": "10.26444/aaem/209977",
+      "pmid": "43256846",
+      "first_author": "Olszak K",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.26444%2Faaem%2F209977",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.26444%2Faaem%2F209977"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256846/"
+        }
+      ],
+      "summary": "This study compares how different groups of acne medications affect the composition of the skin microbiota. The authors note that many drugs used in acne therapy influence skin microbiota in different ways, and the work aims to systematically compare these effects across drug classes.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b29ca0ea7281",
+      "title": "Developmental regulation of the NE-ADRA2A axis shapes sex-specific susceptibility to intestinal inflammation.",
+      "abstract": "Background Inflammatory bowel disease frequently emerges during adolescence and early adulthood, yet the neuroimmune mechanisms that shape susceptibility to intestinal inflammation across developmental stages and biological sex remain poorly understood. Sympathetic signaling regulates mucosal immunity, but whether its inflammatory effects vary across development is unknown. Main: Here, we investigated how increased adrenergic signaling influences experimental colitis across age and biological sex. Pharmacological elevation of catecholaminergic tone selectively exacerbated chemically induced co",
+      "journal": "Research square",
+      "doi": "10.21203/rs.3.rs-11600402/v1",
+      "pmid": "43255315",
+      "first_author": "Herrera G",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21203%2Frs.3.rs-11600402%2Fv1",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21203%2Frs.3.rs-11600402%2Fv1"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255315/"
+        }
+      ],
+      "summary": "This study examines how elevated adrenergic (catecholaminergic) signaling affects chemically induced colitis across different developmental stages and biological sexes. The authors report that pharmacologically increasing catecholaminergic tone selectively worsened intestinal inflammation in a development- and sex-dependent manner, implicating a NE-ADRA2A signaling axis in shaping sex-specific susceptibility to colitis.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8c231909e039",
+      "title": "Kupffer Cells: Sentinels of Liver Immunity.",
+      "abstract": "Kupffer cells (KCs) are liver-resident macrophages strategically positioned within the hepatic sinusoids, where they act as sentinels that integrate metabolic, microbial, and inflammatory cues to coordinate local and systemic immune homeostasis. Embryonically derived KCs seed the liver during fetal development, self-renew within specialized sinusoidal niches, and coexist with monocyte-derived KC-like subsets that accumulate during injury, collectively forming a heterogeneous compartment whose spatial organization and transcriptional states critically influence liver tolerance, host defense, an",
+      "journal": "Frontiers in bioscience (Landmark edition)",
+      "doi": "10.31083/FBL50570",
+      "pmid": "43252691",
+      "first_author": "Ismail AH",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FFBL50570",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FFBL50570"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252691/"
+        }
+      ],
+      "summary": "This review describes Kupffer cells as liver-resident macrophages positioned in hepatic sinusoids that integrate metabolic, microbial, and inflammatory signals to maintain local and systemic immune homeostasis. It covers their embryonic origin, self-renewal in sinusoidal niches, and coexistence with monocyte-derived KC-like subsets that arise during injury, forming a heterogeneous compartment whose spatial organization and transcriptional states shape liver tolerance and host defense.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "single-cell"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "cc8457aa59e7",
+      "title": "Cumulative antibiotic burden before CAR T-cell therapy is associated with inferior outcomes and immune toxicity.",
+      "abstract": "Pre-infusion antibiotic exposure has been associated with adverse outcomes after CAR T-cell therapy (CAR-T), potentially because disruption of the intestinal microbiome alters immune signaling by microbial metabolites and antigens. We retrospectively analyzed adults receiving CAR-T for acute lymphoblastic leukemia, non-Hodgkin lymphoma, chronic lymphocytic leukemia, and multiple myeloma between July 2013 and December 2024. We classified intravenous vancomycin, third/fourth-generation cephalosporins, piperacillin-tazobactam, and carbapenems as broad-spectrum antibiotics and incorporated into an",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "doi": "10.64898/2026.12.08.26369980",
+      "pmid": "43259665",
+      "first_author": "Flaherty P",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.12.08.26369980",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.12.08.26369980"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259665/"
+        }
+      ],
+      "summary": "This retrospective study of adults receiving CAR T-cell therapy for hematologic malignancies found that cumulative exposure to broad-spectrum antibiotics before infusion was associated with inferior treatment outcomes and immune-related toxicity. The authors suggest this may be mediated by disruption of the intestinal microbiome, which alters immune signaling via microbial metabolites and antigens.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "immunology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "retrospective"
+    },
+    {
+      "id": "e421dcfdc8bf",
+      "title": "Evaluating the antibacterial activity of emulsified cinnamaldehyde essential oil against Clostridium perfringens.",
+      "abstract": "The prohibition of antibiotic growth promoters (AGPs) has exacerbated bacterial disease burdens in the poultry industry, with Clostridium perfringens (C. perfringens) infections causing substantial economic losses. Essential oils are promising AGP alternatives due to their potent antibacterial activity. This study investigated the antimicrobial mechanisms of emulsified cinnamaldehyde (ECA) against C. perfringens in vitro and its protective effects on broilers challenged with the bacterium in vivo. The effects of ECA on bacterial growth, membrane integrity (nucleic acid, ATP leakage; conductivi",
+      "journal": "Poultry science",
+      "doi": "10.1016/j.psj.2026.108241",
+      "pmid": "43258167",
+      "first_author": "Sun X",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.psj.2026.108241",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.psj.2026.108241"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258167/"
+        }
+      ],
+      "summary": "This study evaluated emulsified cinnamaldehyde essential oil (ECA) as an antibiotic growth promoter alternative against Clostridium perfringens, testing its antibacterial mechanisms in vitro and protective effects in broilers challenged with the bacterium in vivo. The abstract reports effects on bacterial growth and membrane integrity, including nucleic acid and ATP leakage and conductivity changes, though the full results are truncated.",
+      "significance": "Low",
+      "tags": [
+        "microbiology",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "98835b91fa0d",
+      "title": "Discovery of Cell-Intrinsic Regulators of Epstein-Barr Virus Infection via Targeted CRISPR Screening.",
+      "abstract": "Epstein-Barr Virus (EBV) is a ubiquitous B-lymphotropic human herpesvirus linked to numerous malignancies and, more recently, multiple sclerosis. Human genetic variation leading to inborn errors of immunity has explained cell-extrinsic control of EBV infection in vivo . However, cell-intrinsic control of EBV remains incompletely understood. Here, employing a Cas9-ribonucleoprotein-based screen in primary B cells, we identified 11 new host factors that promote and 35 that restrict EBV-driven outgrowth. Restriction factors included BCR signaling regulators such as the phosphatases DUSP2 and PTEN",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "doi": "10.64898/2026.12.03.26368792",
+      "pmid": "43259680",
+      "first_author": "Reinoso-Vizcaino NM",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.12.03.26368792",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.12.03.26368792"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259680/"
+        }
+      ],
+      "summary": "Using a Cas9-ribonucleoprotein CRISPR screen in primary human B cells, the authors identified 11 new host factors that promote and 35 that restrict EBV-driven B-cell outgrowth. Among the restriction factors were BCR signaling regulators such as the phosphatases DUSP2 and PTEN, pointing to cell-intrinsic control of EBV infection.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "genomics",
+        "immunology"
+      ],
+      "confidence": "L3",
+      "confidence_cue": "crispr"
+    },
+    {
+      "id": "6079ea727fc2",
+      "title": "Administration Route and Immune Responses to Nanomedicines in Cancer and Autoimmune Disease: A Narrative Review and Exploratory Evidence Map.",
+      "abstract": "Administration route can change where and for how long tissues encounter a nanomedicine. The implications for immune function remain less clear. This narrative review examines initial tissue exposure, local immune signals and exposure kinetics using an exploratory map of 53 reports drawn from PubMed, reference lists, targeted searches and prior reading. Within-study comparisons found that delivery and immune readouts varied by formulation, endpoint and timepoint. Two mouse comparisons in experimental autoimmune encephalomyelitis matched administered particle mass. Direct comparisons found lowe",
+      "journal": "International journal of nanomedicine",
+      "doi": "10.2147/IJN.S662284",
+      "pmid": "43261408",
+      "first_author": "Ge Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FIJN.S662284",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FIJN.S662284"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261408/"
+        }
+      ],
+      "summary": "This narrative review examines how the route of nanomedicine administration shapes tissue exposure, local immune signals, and exposure kinetics, using an exploratory evidence map of 53 reports. Within-study comparisons showed that delivery and immune readouts varied by formulation, endpoint, and timepoint, with two mouse EAE studies matching administered particle mass finding lower responses. The authors highlight that the immunological implications of administration route remain incompletely characterized.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "immunology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "39766737175e",
+      "title": "Dupilumab treatment in inborn errors of immunity.",
+      "abstract": "Inborn errors of immunity (IEI) have traditionally been viewed through the lens of infection susceptibility; however, severe atopy is increasingly recognized as an intrinsic component of immune dysregulation in a growing number of monogenic disorders. This shift has therapeutic implications, because genetically distinct diseases may converge on IL-4/IL-13-driven type 2 inflammation, epithelial barrier dysfunction, eosinophilia, and altered host-microbiome interactions, all of which are directly or indirectly targeted by dupilumab. Herein, we discuss the mechanistic rationale, emerging clinical",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1954896",
+      "pmid": "43261253",
+      "first_author": "Consonni F",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1954896",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1954896"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261253/"
+        }
+      ],
+      "summary": "This review discusses the mechanistic rationale and emerging clinical evidence for using dupilumab, an IL-4/IL-13 pathway inhibitor, to treat severe atopic manifestations in inborn errors of immunity (IEI). It highlights that genetically distinct monogenic immune disorders can converge on type 2 inflammation, epithelial barrier dysfunction, eosinophilia, and altered host-microbiome interactions that dupilumab targets.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "01ac2adfd642",
+      "title": "The epithelial-immune interface in oral lichen planus: integrating cell states, spatial organization and functional evidence.",
+      "abstract": "Oral lichen planus (OLP) is a chronic immune-mediated mucosal disease in which inflammation concentrates at the epithelial-connective tissue junction and basal keratinocytes are injured. The classical cytotoxic-interface model remains the most durable account, but keratinocytes also produce chemokines, regulate adhesion and participate in local inflammatory signalling. Single-cell, spatial and perturbational studies resolve T-cell states that histology could not separate, place them within defined anatomical compartments and, for a few pathways, test whether altering an interaction changes a l",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2047748",
+      "pmid": "43260888",
+      "first_author": "Yan S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2047748",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2047748"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260888/"
+        }
+      ],
+      "summary": "This review examines oral lichen planus (OLP), a chronic immune-mediated mucosal disease, focusing on the epithelial-immune interface where inflammation concentrates at the epithelial-connective tissue junction. It integrates single-cell, spatial, and perturbational evidence to resolve T-cell states that histology alone could not distinguish, placing them in defined anatomical compartments and testing whether altering specific interactions changes disease outcomes. The work highlights that keratinocytes are not passive targets but actively produce chemokines, regulate adhesion, and participate in local inflammatory signalling.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "single-cell",
+        "spatial-omics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2882a4c437dd",
+      "title": "Spatial responses of proton-secreting clear cells and mononuclear phagocytes orchestrate virus-like epididymal inflammation.",
+      "abstract": "Viral-associated epididymitis remains underrecognized despite its potential to compromise male fertility, highlighting the need to understand how the epididymis balances immune tolerance to sperm with effective antiviral defense. Here, we used the viral double-stranded RNA mimic polyinosinic-polycytidylic acid (Poly I:C) to investigate how epithelial and immune compartments respond to inflammatory stimuli along the mouse epididymis. By administering Poly I:C through interstitial or intravasal injections, we also examined how the route of exposure influences region-specific inflammatory respons",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.1988963",
+      "pmid": "43260744",
+      "first_author": "Da Silva AAS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.1988963",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.1988963"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260744/"
+        }
+      ],
+      "summary": "This study uses the viral dsRNA mimic Poly I:C, delivered via interstitial or intravasal injection, to model virus-like epididymitis in mice and examine how epithelial and immune compartments respond along the epididymis. The authors report that proton-secreting clear cells and mononuclear phagocytes mount spatially distinct responses, and that the route of exposure shapes region-specific inflammation. The work highlights the epididymis's need to balance immune tolerance toward sperm with antiviral defense, a balance relevant to male fertility.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "spatial-omics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "add810dba9fe",
+      "title": "Dual roles of TAM receptors in airway inflammation and tissue remodeling: implications for CRSwNP pathogenesis.",
+      "abstract": "Chronic rhinosinusitis with nasal polyps (CRSwNP) is a heterogeneous inflammatory disease characterized by persistent mucosal inflammation, epithelial barrier disruption and abnormal tissue remodeling. The TAM receptor family (TYRO3, AXL and MerTK) regulates efferocytosis, innate immune signaling, macrophage state and tissue repair in multiple inflammatory settings. Here, we synthesize evidence relevant to the potential roles of TAM receptors in CRSwNP, with particular attention to inflammatory endotypes and the balance between resolution and maladaptive repair. Human studies have associated T",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1927020",
+      "pmid": "43260727",
+      "first_author": "Chen S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1927020",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1927020"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260727/"
+        }
+      ],
+      "summary": "This review synthesizes evidence on the TAM receptor family (TYRO3, AXL, MerTK) and their potential dual roles in chronic rhinosinusitis with nasal polyps (CRSwNP), a disease marked by persistent mucosal inflammation, epithelial barrier disruption, and abnormal tissue remodeling. The authors focus on how these receptors, which regulate efferocytosis, innate immune signaling, macrophage state, and tissue repair, may influence inflammatory endotypes and the balance between resolution and maladaptive repair. Human studies linking TAM receptors to CRSwNP are discussed.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ae2608cb0f76",
+      "title": "Decoding the Microbiota-Gut-Immune-Brain Axis: Dietary Modulation, Microbial Therapies, and Neurobehavioral Health Across the Lifespan.",
+      "abstract": "Anxiety and depressive disorders are among the leading causes of global disability and remain inadequately managed in a substantial proportion of patients. Growing evidence implicates the microbiota-gut-immune-brain axis as a key regulator of mental health through complex bidirectional interactions between the gastrointestinal tract, immune system, and central nervous system. This review synthesizes current findings on the mechanistic links between gut microbiota dysbiosis and mood disorders, with a particular focus on dietary influences and microbiota-targeted therapeutic strategies. Preclini",
+      "journal": "Scientifica",
+      "doi": "10.1155/sci5/1458965",
+      "pmid": "43260522",
+      "first_author": "Farahani HE",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1155%2Fsci5%2F1458965",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1155%2Fsci5%2F1458965"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260522/"
+        }
+      ],
+      "summary": "This review synthesizes evidence on how the microbiota-gut-immune-brain axis contributes to anxiety and depressive disorders, emphasizing bidirectional interactions among the gut, immune system, and central nervous system. It focuses on mechanistic links between gut microbiota dysbiosis and mood disorders, along with dietary influences and microbiota-targeted therapeutic strategies across the lifespan.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "review",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "37c16adc83ae",
+      "title": "Biotransformation of human lactoferrin by healthy adult donor microbiota enhances epithelial barrier function in a Caco-2/THP-1 co-culture model.",
+      "abstract": "Lactoferrin is a multifunctional iron-binding glycoprotein that supports intestinal barrier function, immune regulation, and a favorable gut microbial environment, but the contribution of gut microbial biotransformation to its gastrointestinal activity remains poorly understood. Here, we investigated whether effera®, a precision fermentation-derived human lactoferrin, supports intestinal barrier function. effera® underwent simulated upper gastrointestinal digestion followed by ex vivo colonic fermentation using the validated Systemic Intestinal Fermentation Research (SIFR)® technology pipeline",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.2006156",
+      "pmid": "43260294",
+      "first_author": "Kaplan N",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.2006156",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.2006156"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260294/"
+        }
+      ],
+      "summary": "This study tested whether a precision fermentation-derived human lactoferrin (effera®) supports gut barrier function after being digested and fermented by microbiota from healthy adult donors. Using a simulated upper gastrointestinal digestion followed by ex vivo colonic fermentation (SIFR® pipeline), the authors assessed effects in a Caco-2/THP-1 co-culture model of the intestinal epithelium. The work examines how microbial biotransformation of lactoferrin contributes to its gastrointestinal activity.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metagenomics",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "8709fb5650f6",
+      "title": "Body mass index is associated with the intratumoral microbiota and host transcriptional landscape of endometrial cancer: a cross-sectional observational study.",
+      "abstract": "Obesity is a major modifiable risk factor for endometrial cancer (EC), yet whether Body Mass Index (BMI) is associated with the tumour-resident microbiota and its relationship with host tumour transcription remains unclear. We investigated whether EC tumours from Lean and Overweight_Obese (Ow_Ob) postmenopausal women harbour distinct microbial and molecular profiles.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2027682",
+      "pmid": "43260210",
+      "first_author": "Aránega-Martín L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2027682",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2027682"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260210/"
+        }
+      ],
+      "summary": "This cross-sectional observational study examines whether BMI is associated with differences in the intratumoral microbiota and host tumour gene expression in postmenopausal women with endometrial cancer. The authors compare tumours from lean versus overweight/obese women to test for distinct microbial and molecular profiles.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "3186bb7ecdf8",
+      "title": "Porphyromonadaceae-propionate-TFF1 axis is associated with postoperative recurrence in Crohn's disease.",
+      "abstract": "Crohn's disease (CD) is a chronic inflammatory disorder of the gastrointestinal tract with postoperative recurrence (POR) rates of up to 90% within one year. The molecular mechanisms linking mucosal microbial communities to epithelial and immune pathways underlying POR remain poorly understood. We applied an integrative multi-omic strategy to identify host-microbiota interactions associated with this complication.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2042833",
+      "pmid": "43260175",
+      "first_author": "Suau R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2042833",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2042833"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260175/"
+        }
+      ],
+      "summary": "This study uses an integrative multi-omic approach to investigate host-microbiota interactions underlying postoperative recurrence in Crohn's disease. The authors identify a Porphyromonadaceae-propionate-TFF1 axis associated with recurrence, linking a specific bacterial family and its metabolite to an epithelial pathway.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e9bdc916a2af",
+      "title": "Effect of probiotic and synbiotic supplementation on intestinal colonization with antimicrobial-resistant bacteria in people living with HIV: an exploratory sub-analysis of a double-blind randomized controlled trial.",
+      "abstract": "People living with HIV (PLWH) may be at increased risk for colonization and infection by antimicrobial-resistant bacteria (ARB) due to factors such as HIV-associated immunosuppression, frequent hospitalizations, dysbiosis, and prolonged antibiotic prophylaxis. The intestinal microbiota plays a critical role in immune regulation and provides colonization resistance against ARB. Probiotic and/or synbiotic treatments could contribute to restoring the microbiota balance, potentially by displacing ARB or preventing colonization. This exploratory sub-analysis aimed to investigate whether probiotic o",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1954541",
+      "pmid": "43260149",
+      "first_author": "Sellarès-Crous A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1954541",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1954541"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260149/"
+        }
+      ],
+      "summary": "This exploratory sub-analysis of a double-blind randomized controlled trial examined whether probiotic or synbiotic supplementation affects intestinal colonization with antimicrobial-resistant bacteria in people living with HIV, a population at elevated risk due to immunosuppression, dysbiosis, and frequent antibiotic exposure. The rationale is that probiotics/synbiotics may restore microbiota balance and provide colonization resistance against resistant organisms. The abstract is truncated, so the actual findings and outcomes are not reported here.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L4",
+      "confidence_cue": "randomized controlled trial"
+    },
+    {
+      "id": "2825fc44145e",
+      "title": "Unveiling the role of PLOD3 in cancer progression: pan-cancer bioinformatics analysis and experimental validation in gastric cancer.",
+      "abstract": "Procollagen-Lysine, 2-Oxoglutarate 5-Dioxygenase 3 (PLOD3) plays an important role in the post-translational modification of collagen. Being part of the PLOD family, it is essential for remodeling the extracellular matrix and cross-linking collagen. Emerging data suggest that PLOD3 is linked to various cancer processes, such as cancer cell growth, metastasis, epithelial-mesenchymal transition (EMT), and the restructuring of the immune microenvironment. Its upregulation has been observed across various malignancies and is associated with unfavorable clinical outcomes, highlighting its potential",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2029070",
+      "pmid": "43259768",
+      "first_author": "Zhang H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2029070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2029070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259768/"
+        }
+      ],
+      "summary": "This study uses pan-cancer bioinformatics analysis combined with experimental validation in gastric cancer to characterize PLOD3, an enzyme involved in collagen post-translational modification and extracellular matrix remodeling. The authors report that PLOD3 is upregulated across multiple malignancies and is associated with unfavorable clinical outcomes, and they link it to cancer cell growth, metastasis, EMT, and immune microenvironment restructuring.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "genomics",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "82ccba231d80",
+      "title": "Polyphenol-mediated reprogramming of ferroptosis, pyroptosis, and autophagy crosstalk in oral squamous cell carcinoma.",
+      "abstract": "Oral squamous cell carcinoma (OSCC) has shown little prognostic improvement, and its resistance to chemotherapy, radiotherapy, and immunotherapy is grounded in an apoptosis-resistant molecular network: near-universal TP53 loss-of-function in human papillomavirus-negative disease, overexpression of BCL-2-family and inhibitor-of-apoptosis proteins, and occasional CASP8 inactivation. Ferroptosis, pyroptosis, and autophagy-dependent death are frequently described as apoptosis-independent, but this is an oversimplification: they share executioner components with apoptosis-most directly caspase-3 cl",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2007753",
+      "pmid": "43256207",
+      "first_author": "Xiong M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2007753",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2007753"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256207/"
+        }
+      ],
+      "summary": "This review examines how polyphenols may reprogram the crosstalk among ferroptosis, pyroptosis, and autophagy in oral squamous cell carcinoma, a cancer with limited prognostic improvement and resistance to standard therapies rooted in an apoptosis-resistant molecular network. The authors argue that these non-apoptotic death pathways are not truly independent of apoptosis, since they share executioner components such as caspase-3.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a8777a90d6ec",
+      "title": "Diet and inflammatory bowel disease: a comprehensive review of the mechanistic links between nutrients and immunity.",
+      "abstract": "Inflammatory bowel disease (IBD) refers to a range of chronic intestinal conditions, with Crohn's disease (CD) and ulcerative colitis (UC) as the main types, and these disorders are characterized by immune system dysfunction. The precise causes and mechanisms behind IBD remain elusive, yet it is clear that immune system dysfunction and disruptions to the gut microbiome play pivotal roles. With the global incidence of IBD on the rise, dietary interventions, including the Mediterranean diet (MD), the specific carbohydrate diet (SCD), the exclusive enteral nutrition (EEN), etc., have garnered att",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1952903",
+      "pmid": "43256059",
+      "first_author": "Ding B",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1952903",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1952903"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256059/"
+        }
+      ],
+      "summary": "This review examines the mechanistic links between dietary nutrients and immune function in inflammatory bowel disease (IBD), covering Crohn's disease and ulcerative colitis. It highlights the roles of immune dysfunction and gut microbiome disruption in IBD and discusses dietary interventions such as the Mediterranean diet, specific carbohydrate diet, and exclusive enteral nutrition.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "immunology",
+        "microbiome"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0dfce693ed4d",
+      "title": "Gut microbiota-lipid metabolism cross talk in radiation-induced intestinal injury: mechanisms and therapeutic opportunities.",
+      "abstract": "Ionizing radiation disrupts intestinal homeostasis through epithelial and endothelial injury, oxidative stress, immune dysregulation, stem-cell loss, and progressive fibrosis. The gut microbiota is an active modifier of these responses, and lipid metabolism provides a mechanistic bridge between microbial ecology and radiation pathobiology. Irradiation remodels microbial functions and host fatty acids, phospholipids, bile acids, sphingolipids, and oxylipins, thereby altering membrane integrity, inflammatory signaling, regeneration, and susceptibility to lipid peroxidation and ferroptosis. A sin",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1988498",
+      "pmid": "43256041",
+      "first_author": "Zou Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1988498",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1988498"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256041/"
+        }
+      ],
+      "summary": "This review examines how ionizing radiation disrupts intestinal homeostasis and how the gut microbiota and host lipid metabolism interact to modify radiation-induced intestinal injury. It describes how irradiation remodels microbial functions and host lipids—including fatty acids, phospholipids, bile acids, sphingolipids, and oxylipins—affecting membrane integrity, inflammatory signaling, regeneration, and susceptibility to lipid peroxidation and ferroptosis. The authors frame this microbiota-lipid axis as a source of potential therapeutic opportunities.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "46c71b31de86",
+      "title": "Immune escape and checkpoint blockade in esophageal cancer: from clinical evidence to a proposed mechanism-matched framework.",
+      "abstract": "Immune checkpoint inhibitors have become standard of care in selected advanced esophageal cancer settings and as adjuvant nivolumab after neoadjuvant chemoradiotherapy and margin-negative (R0) resection with residual pathological disease; neoadjuvant immunotherapy remains investigational. Most patients do not achieve an objective response to single-agent blockade, and resistance remains common with chemoimmunotherapy. Recent clinical findings, including sustained disease-free survival without a statistically significant overall survival benefit in CheckMate 577, motivate investigation of resis",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2011848",
+      "pmid": "43255983",
+      "first_author": "Song D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2011848",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2011848"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255983/"
+        }
+      ],
+      "summary": "This review examines immune escape mechanisms and checkpoint blockade in esophageal cancer, noting that while checkpoint inhibitors are standard of care in selected advanced settings and as adjuvant nivolumab after neoadjuvant chemoradiotherapy with residual disease, most patients do not respond to single-agent blockade and resistance is common with chemoimmunotherapy. The authors highlight recent clinical findings, including sustained disease-free survival without a statistically significant overall survival benefit in CheckMate 577, and propose a mechanism-matched framework to guide investigation of resistance.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "03dbc4bbe34c",
+      "title": "The oral immune-microbiome interface in COVID-19: a susceptibility-trigger-amplification framework.",
+      "abstract": "The oral cavity integrates host immunity, microbial ecology, epithelial barriers, and local physicochemical regulation. Although oral manifestations occur during and after coronavirus disease 2019 (COVID-19), the mechanisms underlying persistent oral inflammation remain incompletely understood. In particular, interactions among microbial metabolism, extracellular vesicle (EV) signalling, and extracellular calcium-phosphate regulation have not been adequately integrated or directly investigated in the context of oral COVID-19. This review introduces the Oral Immune-Microbiome Interface through ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1946358",
+      "pmid": "43255955",
+      "first_author": "Shetty J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1946358",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1946358"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255955/"
+        }
+      ],
+      "summary": "This review proposes an 'Oral Immune-Microbiome Interface' framework for understanding COVID-19 oral manifestations, integrating host immunity, microbial ecology, epithelial barriers, and local physicochemical regulation. It highlights under-investigated interactions among microbial metabolism, extracellular vesicle signalling, and extracellular calcium-phosphate regulation as contributors to persistent oral inflammation. The framework is organized around a susceptibility-trigger-amplification model of oral COVID-19.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "microbiome",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "69f176f4b2de",
+      "title": "PD-L1 upregulation by inflammatory mediators: a possible dual impact on the oral mucosa.",
+      "abstract": "Both wound healing and tumor growth are accompanied by an inflammatory reaction which, ideally, would clear the area of cellular debris where these events occur. In physiology, for proper wound healing, inflammation must be transient. In pathology, persistent inflammation can accelerate tumor progression. Here, we have discussed published articles suggesting that inflammation may upregulate the expression of programmed cell death-ligand 1 (PD-L1), an immune checkpoint molecule that reduces both the pro-inflammatory and the anti-tumor activities of cytotoxic immune cells. Furthermore, we have e",
+      "journal": "Exploration of targeted anti-tumor therapy",
+      "doi": "10.37349/etat.2026.1002417",
+      "pmid": "43255909",
+      "first_author": "Pomella S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.37349%2Fetat.2026.1002417",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.37349%2Fetat.2026.1002417"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255909/"
+        }
+      ],
+      "summary": "This review discusses published evidence suggesting that inflammatory mediators can upregulate PD-L1 expression in the oral mucosa, an immune checkpoint molecule that dampens both pro-inflammatory and anti-tumor cytotoxic immune activity. The authors propose that this PD-L1 upregulation may have a dual impact, potentially affecting both wound healing and tumor progression in the oral cavity.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9acd03926d0c",
+      "title": "Oral administration of Lactoplantibacillus plantarum Hw266 alleviates complete freund adjuvant-induced rheumatoid arthritis.",
+      "abstract": "Rheumatoid arthritis (RA) is a systemic autoimmune disorder that has been increasingly associated with gut microbiota dysbiosis and disturbances in immune homeostasis. This study aimed to investigate RA-associated gut microbial alterations and evaluate the effects of the food-derived strain Lactoplantibacillus plantarum Hw266 in experimental arthritis.",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1940628",
+      "pmid": "43255740",
+      "first_author": "Wu T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1940628",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1940628"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255740/"
+        }
+      ],
+      "summary": "This study examines gut microbial alterations associated with rheumatoid arthritis and tests whether oral administration of the food-derived strain Lactoplantibacillus plantarum Hw266 can alleviate complete Freund's adjuvant-induced arthritis in an experimental model. The abstract frames the work around the link between RA, gut microbiota dysbiosis, and immune homeostasis disturbances.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "837f7953c9c7",
+      "title": "Probiotic supplementation in very low birth weight infants modulates systemic and mucosal immune responses: a randomized controlled trial.",
+      "abstract": "Breast-fed infants are more resistant to infections early in life than are formula-fed infants, in part, related to effects of human milk on neonatal intestinal maturation. Probiotic supplementation studies in preterm infants have established safety and proven benefit in reducing two of the most common, severe complications in preterm infants: necrotizing enterocolitis and late onset sepsis. Nevertheless, despite known benefits and established safety for certain probiotic formulations in preterm infants, the mechanisms underlying probiotic-mediated immune modulation are not well understood. In",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1991566",
+      "pmid": "43255512",
+      "first_author": "Reznikov EA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1991566",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1991566"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255512/"
+        }
+      ],
+      "summary": "This randomized controlled trial examines how probiotic supplementation in very low birth weight infants affects systemic and mucosal immune responses, building on established evidence that certain probiotics reduce necrotizing enterocolitis and late-onset sepsis. The study aims to clarify the poorly understood mechanisms of probiotic-mediated immune modulation in preterm infants.",
+      "significance": "Medium",
+      "tags": [
+        "microbiome",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "L4",
+      "confidence_cue": "randomized controlled trial"
+    },
+    {
+      "id": "d28213d431b8",
+      "title": "Protein lactylation in rheumatoid arthritis: substrate-specific effects, evidence strength, and therapeutic selectivity.",
+      "abstract": "Protein lactylation links the lactate-rich synovial environment in rheumatoid arthritis (RA) to chromatin regulation and protein function. Its functional effects vary across substrates and cellular contexts, creating a need to distinguish disease-promoting mechanisms from inflammation-restraining responses. This critical narrative review synthesizes evidence from patient samples, RA-related cellular systems, and experimental arthritis, evaluating modification identity, mechanistic specificity, and disease relevance. Histone lactylation-associated programs connect transcriptional regulation to ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2002461",
+      "pmid": "43260787",
+      "first_author": "Hu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2002461",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2002461"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260787/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on protein lactylation in rheumatoid arthritis, linking the lactate-rich synovial environment to chromatin regulation and protein function. It evaluates substrate-specific effects across patient samples, cellular systems, and experimental arthritis models, distinguishing disease-promoting mechanisms from inflammation-restraining responses. The review emphasizes the need to assess modification identity, mechanistic specificity, and disease relevance when interpreting lactylation findings.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "5cdb8084ef3f",
+      "title": "Cordycepin attenuates bleomycin-induced pulmonary fibrosis: gut microbiota alterations and AMPK-associated protective effects of Bacteroides acidifaciens.",
+      "abstract": "Cordycepin has anti-inflammatory properties, but the contribution of gut-associated factors to its effects on pulmonary fibrosis remains unclear. This study investigated the effects of early cordycepin administration on bleomycin-induced pulmonary fibrosis and explored associated microbial, metabolic, and host signaling changes.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1979226",
+      "pmid": "43260446",
+      "first_author": "He Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1979226",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1979226"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260446/"
+        }
+      ],
+      "summary": "This study investigates whether early administration of cordycepin, an anti-inflammatory compound, reduces bleomycin-induced pulmonary fibrosis in a mouse model. The authors examine associated changes in gut microbiota composition, metabolic profiles, and host signaling, highlighting the bacterium Bacteroides acidifaciens and AMPK-associated protective effects.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "metabolomics",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "364fc2738be2",
+      "title": "Siglec-E upregulation is associated with M1-to-M2 macrophage polarization and chronic Brucella infection.",
+      "abstract": "Brucellosis establishes chronicity through macrophage polarization imbalance. Sialic acid-binding immunoglobulin-like lectins (Siglecs) expressed on macrophages regulate macrophage polarization and immune homeostasis. Although the sialic acid (SA)-Siglec axis mediates pathogen immune evasion, its role in Brucella infection remains poorly defined. We previously observed elevated Siglec-9 expression on circulating monocytes and myeloid-derived suppressor cells of patients with chronic brucellosis; however, the expression and function of its murine ortholog Siglec-E on macrophages during Brucella",
+      "journal": "Frontiers in microbiology",
+      "doi": "10.3389/fmicb.2026.1996008",
+      "pmid": "43260422",
+      "first_author": "Qi X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmicb.2026.1996008",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmicb.2026.1996008"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260422/"
+        }
+      ],
+      "summary": "This study investigates the murine Siglec-E receptor, an ortholog of human Siglec-9, in the context of chronic Brucella infection. The authors report that Siglec-E upregulation is associated with a shift from pro-inflammatory M1 to anti-inflammatory M2 macrophage polarization, suggesting the sialic acid-Siglec axis may contribute to Brucella immune evasion and chronicity.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "94a01da65078",
+      "title": "Obacunone alleviates blood-brain barrier disruption and bacterial infection after ischemic brain injury in mice.",
+      "abstract": "Blood-brain barrier (BBB) breakdown is one of the hallmarks of stroke characterized by brain capillary endothelial cell (EC) death and intercellular junction disassembly. Damaged BBB allows peripheral pathogen and immune cell entry from the blood, resulting in inflammation and infection and consequently worsens brain injury. However, a few targeted treatments are applicable. Obacunone (Oba) is a highly oxygenated triterpenoid with significant potential in combating infections and cell injury. We herein investigated whether Oba mitigates EC barrier damage and brain infection after ischemic stro",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1821012",
+      "pmid": "43260063",
+      "first_author": "Li SS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1821012",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1821012"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260063/"
+        }
+      ],
+      "summary": "This study investigates whether obacunone, a highly oxygenated triterpenoid, can protect the blood-brain barrier after ischemic stroke in mice. The authors report that obacunone mitigates brain capillary endothelial cell death and intercellular junction disassembly, thereby reducing peripheral pathogen and immune cell entry, inflammation, and brain infection following ischemic injury.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "immunology",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "acb087fe7dff",
+      "title": "Cervicovaginal β-Lactamase activity and its associations with nugent-defined vaginal microbiota status, IL-8 levels, and high-risk HPV infection: a cross-sectional study.",
+      "abstract": "High-risk human papillomavirus (hr-HPV) infection is associated with alterations in the cervicovaginal microenvironment; however, functional microbial features associated with hr-HPV positivity remain insufficiently characterized. This study investigated the associations of cervicovaginal β-lactamase activity, Nugent-defined vaginal microbiota status, and inflammatory cytokine levels with hr-HPV infection.",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.2034123",
+      "pmid": "43260017",
+      "first_author": "Chu L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.2034123",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.2034123"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260017/"
+        }
+      ],
+      "summary": "This cross-sectional study examined whether cervicovaginal β-lactamase activity, Nugent-defined vaginal microbiota status, and inflammatory cytokine (IL-8) levels are associated with high-risk HPV infection. The work characterizes functional microbial features of the cervicovaginal microenvironment in relation to hr-HPV positivity.",
+      "significance": "Low",
+      "tags": [
+        "microbiome",
+        "clinical",
+        "microbiology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cross-sectional"
+    },
+    {
+      "id": "3ef30f5cc8ea",
+      "title": "Macrophage-derived extracellular vesicle-associated miR-186-5p attenuates virus-induced pulmonary inflammation by modulating the NR5A2/MARK4/NLRP3 axis in bronchial epithelial cells.",
+      "abstract": "Viral pneumonia caused by SARS-CoV-2, influenza, or other respiratory viruses is characterized by dysregulated host hyperinflammation driven by macrophage-epithelial crosstalk; however, the conserved molecular mediators governing this process remain elusive.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2001336",
+      "pmid": "43259993",
+      "first_author": "Yan Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2001336",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2001336"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259993/"
+        }
+      ],
+      "summary": "This study investigates how macrophage-derived extracellular vesicles carrying miR-186-5p influence virus-induced lung inflammation. The title indicates that this microRNA attenuates pulmonary inflammation by modulating the NR5A2/MARK4/NLRP3 axis in bronchial epithelial cells, suggesting a conserved macrophage-epithelial crosstalk mechanism relevant to viral pneumonia.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "48189af27b6a",
+      "title": "Computational design of a novel dengue vaccine focusing on eliminating antibody-dependent enhancement.",
+      "abstract": "Dengue is a rapidly spreading, mosquito-borne viral disease with no specific treatment. The primary safety concern with dengue vaccines is antibody-dependent enhancement (ADE), which leads to severe dengue infection, including dengue hemorrhagic fever and dengue shock syndrome. ADE is caused by preexisting antibodies from a vaccination that are cross-reactive and non-neutralizing. Therefore, an ideal vaccine design should eliminate the ADE-causing antigenic parts. So far, the existing dengue vaccine approaches have not comprehensively considered and removed ADE-causing regions in their vaccine",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1942726",
+      "pmid": "43259910",
+      "first_author": "Ray P",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1942726",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1942726"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259910/"
+        }
+      ],
+      "summary": "This paper describes a computational approach to designing a dengue vaccine that removes antigenic regions responsible for antibody-dependent enhancement (ADE), a phenomenon where cross-reactive, non-neutralizing antibodies worsen subsequent infections. The authors frame ADE as the primary safety concern for dengue vaccines and argue that existing vaccine approaches have not comprehensively eliminated these ADE-causing regions.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "2238f670aa93",
+      "title": "Immunogenicity after SARS-CoV-2 infection and vaccination in severe asthma patients treated with biologics: insights from a prospective cohort.",
+      "abstract": "Biologics targeting interleukin (IL)-5, the IL-5 receptor (IL-5R) and the IL-4 receptor-alpha (IL-4Rα) are established therapies for severe asthma (SA). Because these cytokines also sustain plasma-cell survival, antibody class-switching and T-cell memory, they could blunt durable immunity to SARS-CoV-2. Evidence in the early phase after primary vaccination suggests a reduced response, but residual immunity long after the last antigenic challenge has not been characterized.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2010360",
+      "pmid": "43259866",
+      "first_author": "Costanzo G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2010360",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2010360"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259866/"
+        }
+      ],
+      "summary": "This prospective cohort study examines whether severe asthma patients treated with biologics targeting IL-5, IL-5R, or IL-4Rα maintain durable immunity to SARS-CoV-2 long after infection or vaccination. The rationale is that these cytokines support plasma-cell survival, antibody class-switching, and T-cell memory, so blocking them could impair long-term immune responses. The abstract describes the study's aim and context but does not report results.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "clinical",
+        "population-genetics"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "cohort"
+    },
+    {
+      "id": "899c924bc12e",
+      "title": "A two-scale model of Legionnaires' disease to predict incubation periods and risk of symptomatic disease.",
+      "abstract": "Legionella pneumophila is an intracellular pathogen that causes Legionnaires' disease, a severe pneumonia acquired primarily through contaminated water systems. Public health interventions rely on accurate estimates of the incubation period and dose-response (DR) relationship, yet currently used approaches in the literature underestimate incubation periods by assuming Markovian rupture times for infected macrophages. Here, we develop the first non-Markovian, two-scale within-host framework for Legionnaires' disease, coupling stochastic intracellular replication in individual macrophages with e",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364542",
+      "pmid": "43257858",
+      "first_author": "Jamieson N",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364542",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364542"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257858/"
+        }
+      ],
+      "summary": "The authors present the first non-Markovian, two-scale within-host model of Legionnaires' disease that couples stochastic intracellular replication of Legionella pneumophila in individual macrophages with population-level dynamics. They show that prior approaches assuming Markovian rupture times underestimate incubation periods, and use the model to predict incubation periods and the dose-response relationship for symptomatic disease.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "microbiology",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "507c909896e8",
+      "title": "Mechanisms of IL-10 in atherosclerotic inflammation and its therapeutic potential.",
+      "abstract": "Atherosclerosis (AS) is a chronic inflammatory disease of the arterial wall in which immune cells and their cytokines contribute to plaque development and clinical complications. Interleukin-10 (IL-10) is a pleiotropic immunoregulatory cytokine with well-established anti-inflammatory effects in experimental models of atherosclerosis. This review examines the cellular sources and IL-10R/JAK1-TYK2/STAT3 signaling of IL-10, and evaluates its effects on macrophage function, adaptive immunity, lipid handling, intestinal immune interactions, and plaque extracellular-matrix remodeling. We distinguish",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1993428",
+      "pmid": "43256070",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1993428",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1993428"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256070/"
+        }
+      ],
+      "summary": "This review examines the cellular sources and IL-10R/JAK1-TYK2/STAT3 signaling pathway of interleukin-10 and evaluates its anti-inflammatory effects in atherosclerosis, including impacts on macrophage function, adaptive immunity, lipid handling, intestinal immune interactions, and plaque extracellular-matrix remodeling. It highlights IL-10's pleiotropic immunoregulatory role in experimental atherosclerosis models and discusses its therapeutic potential.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "666d4196252c",
+      "title": "Plant-derived alkaloids: molecular mechanisms and targeted therapy in atherosclerosis.",
+      "abstract": "Cardiovascular disease attributable to atherosclerosis (AS) ranks first among causes of death worldwide. Although lipid-lowering therapies such as statins markedly reduce event risk, residual risk and adverse effects continue to limit therapeutic benefit, which has drawn attention to plant-derived alkaloids with multitarget actions that combine lipid-lowering, anti-inflammatory and antioxidant effects; among them, colchicine has already been approved for the prevention of cardiovascular disease. Based on studies published in the past 5 years, this review summarizes recent progress in research ",
+      "journal": "Frontiers in cardiovascular medicine",
+      "doi": "10.3389/fcvm.2026.2025330",
+      "pmid": "43255965",
+      "first_author": "Tang Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcvm.2026.2025330",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcvm.2026.2025330"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255965/"
+        }
+      ],
+      "summary": "This review summarizes recent research (past 5 years) on plant-derived alkaloids as multi-target therapies for atherosclerosis, combining lipid-lowering, anti-inflammatory, and antioxidant effects. It highlights that colchicine has already been approved for cardiovascular disease prevention, while noting that residual risk and adverse effects of statins motivate interest in these natural compounds.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ca9a04dc4700",
+      "title": "A head-to-head comparison of dorzagliatin and imeglimin reveals distinct liver-gut-pancreas responses in type 2 diabetic db/db mice.",
+      "abstract": "Type 2 diabetes is a complex, chronic, and progressive disease. Dorzagliatin (DOR; a glucokinase activator) and imeglimin (IME; a mitochondrial modulator) are two recently approved antidiabetic agents with distinct mechanisms of action, yet no head-to-head comparison has been conducted.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2004591",
+      "pmid": "43255712",
+      "first_author": "Liu C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2004591",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2004591"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255712/"
+        }
+      ],
+      "summary": "This study reports a head-to-head comparison of two recently approved antidiabetic drugs, dorzagliatin (a glucokinase activator) and imeglimin (a mitochondrial modulator), in type 2 diabetic db/db mice. The title indicates the comparison reveals distinct liver-gut-pancreas responses between the two agents, though the abstract provides no further detail on the specific findings.",
+      "significance": "Low",
+      "tags": [
+        "metabolomics",
+        "clinical",
+        "microbiome"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "50ddd8e456ee",
+      "title": "Molecular mimicry generates autoreactive B cells via somatic hypermutation despite undetectable autoreactive CD4 T-cell responses.",
+      "abstract": "Autoimmune diseases can be triggered by infections through molecular mimicry between pathogen-derived antigens and self-antigens. However, the cellular mechanisms by which molecular mimicry disrupts immune tolerance remain poorly understood. To investigate this process, we employed an experimental autoimmune myasthenia gravis (EAMG) rat model, in which myasthenia gravis (MG)-like symptoms develop 5-6 weeks after a single immunization with fish nicotinic acetylcholine receptor (AChR), a protein highly homologous to rat AChR. This cross-reactivity between fish and rat AChR simulates the molecula",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1979888",
+      "pmid": "43255711",
+      "first_author": "Okada W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1979888",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1979888"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255711/"
+        }
+      ],
+      "summary": "Using an experimental autoimmune myasthenia gravis rat model immunized with fish acetylcholine receptor (AChR), which is highly homologous to rat AChR, the authors show that molecular mimicry can generate autoreactive B cells through somatic hypermutation even when autoreactive CD4 T-cell responses are undetectable. This suggests B-cell-intrinsic diversification mechanisms can break immune tolerance without detectable autoreactive T-cell help.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "evolution"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "5378c9dd46d2",
+      "title": "Dynamic modeling of the macrophage-lymphocyte interaction in the immune response to SARS-CoV-2.",
+      "abstract": "The balance between innate and adaptive immune responses to SARS-CoV-2 is the primary factor that determines whether infection is resolved or progresses to severe disease. Regulatory-network models can help integrate the abundant immunological evidence and reveal emergent, system-level dynamics.",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1981885",
+      "pmid": "43255581",
+      "first_author": "Villarreal C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1981885",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1981885"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255581/"
+        }
+      ],
+      "summary": "This paper presents a regulatory-network model of the interaction between macrophages and lymphocytes during the immune response to SARS-CoV-2, aiming to capture how the balance between innate and adaptive immunity determines whether infection resolves or progresses to severe disease. The authors argue that such dynamic modeling can integrate existing immunological evidence and reveal emergent, system-level dynamics.",
+      "significance": "Low",
+      "tags": [
+        "systems-biology",
+        "network-analysis",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

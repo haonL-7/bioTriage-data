@@ -1,0 +1,1850 @@
+{
+  "channel": "neuroscience-circuits",
+  "generated_at": "2027-01-02T00:20:48.288459",
+  "count": 56,
+  "papers": [
+    {
+      "id": "7ff54793d444",
+      "title": "Sensory nerve regulation of bone regeneration: A material-driven perspective on bone-nerve interactions.",
+      "abstract": "Biomaterial-mediated bone regeneration has traditionally been evaluated through mechanical stability, biocompatibility, osteoblastic differentiation, angiogenesis, and immunomodulation. Emerging evidence indicates that peripheral sensory nerves actively regulate skeletal repair and are reciprocally shaped by bone-derived signals. This narrative review examines bone-sensory nerve crosstalk from a materials-driven perspective. The anatomical distribution and neurochemical heterogeneity of skeletal sensory innervation are summarized, with an emphasis on overlapping peptidergic and mechanosensitiv",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103938",
+      "pmid": "43260762",
+      "first_author": "He X",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103938",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103938"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260762/"
+        }
+      ],
+      "summary": "This narrative review examines how peripheral sensory nerves actively regulate bone regeneration and how bone-derived signals reciprocally shape these nerves, moving beyond traditional biomaterial evaluation criteria like mechanical stability and biocompatibility. It summarizes the anatomical distribution and neurochemical heterogeneity of skeletal sensory innervation, emphasizing overlapping peptidergic and mechanosensitive populations. The review frames bone-nerve crosstalk from a materials-driven perspective, highlighting how biomaterial design could engage sensory nerve signaling to improve bone repair.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "synthetic-biology",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "ce09972287b2",
+      "title": "Early-life phthalate exposure and effects on imaging- and performance-based measures of motor and visual development in the UNC Baby Connectome Project.",
+      "abstract": "Prenatal exposure to phthalates has been linked with changes in motor and visual development. Studies examining exposure during early life are more limited, and no studies have used resting-state functional magnetic resonance imaging.",
+      "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+      "doi": "10.1097/EE9.0000000000000548",
+      "pmid": "43256594",
+      "first_author": "Thistle JE",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1097%2FEE9.0000000000000548",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1097%2FEE9.0000000000000548"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256594/"
+        }
+      ],
+      "summary": "This study examines whether early-life phthalate exposure is associated with motor and visual development in infants, using both performance-based assessments and resting-state functional MRI for the first time in this context. The abstract notes that prenatal phthalate exposure has been linked to motor and visual changes, but early-life exposure studies are limited and none have used resting-state fMRI.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3e3799d54521",
+      "title": "Decoding intended actions and targets using large language models in a multimodal brain-computer interface.",
+      "abstract": "Brain-computer interface (BCI) control enables direct communication between the brain and external devices. However, decoding from unstable neural signals remains challenging, even when data-driven approaches are used to personalize neural decoders. Here, we propose a knowledge-driven framework for decoding user actions and their targets using large language models (LLMs), which can incorporate prior knowledge about human behavior, neural activity, and task context. We developed an LLM-based agent that integrates neural and oculomotor signals with contextual information. In a cue-based task wh",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118551",
+      "pmid": "43260768",
+      "first_author": "Shiinoki S",
+      "pub_date": "2027-01-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118551",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118551"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260768/"
+        }
+      ],
+      "summary": "The authors propose a knowledge-driven brain-computer interface framework that uses large language model agents to decode intended user actions and targets by integrating neural and eye-movement signals with contextual information. The approach leverages LLM prior knowledge about human behavior, neural activity, and task context to address the instability of neural signals in BCI decoding.",
+      "significance": "Medium",
+      "tags": [
+        "LLM",
+        "neuroscience",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "df9a15727871",
+      "title": "Fine-tuning of neuronal activity mediated by a GPCR voltage sensor in the locus coeruleus.",
+      "abstract": "Locus coeruleus noradrenergic (LC-NA) neurons exhibit tonic or phasic firing patterns that play essential roles in encoding a variety of behavioral decisions. However, the mechanisms by which these neurons precisely control and maintain activity homeostasis during physiological and behavioral transitions remain unclear. Here, by combining optogenetics and amperometric recordings of NA release in LC slices, we show that: 1) the contrast of NA release between phasic and tonic firing is mediated by the α2A adrenergic receptor in LC-NA neurons (α2A-ARNA); 2) the D145 residue of α2A-AR is critical ",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2609675124",
+      "pmid": "43253364",
+      "first_author": "Li J",
+      "pub_date": "2027-01-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2609675124",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2609675124"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43253364/"
+        }
+      ],
+      "summary": "Using optogenetics and amperometric recordings in locus coeruleus slices, the authors show that the α2A adrenergic receptor on noradrenergic neurons mediates the contrast in noradrenaline release between phasic and tonic firing patterns. They further identify residue D145 of the α2A receptor as critical for this voltage-sensing function, suggesting a GPCR-based mechanism for fine-tuning neuronal activity homeostasis.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "da8b179840b0",
+      "title": "Hidden hearing loss still hides in humans: A Systematic Review and Meta-analysis of envelope following responses as a biomarker for cochlear synaptopathy.",
+      "abstract": "For more than one and a half decades, cochlear synaptopathy has reshaped auditory neuroscience, redefining how the field conceptualizes hearing loss, driving a surge of research into 'hidden hearing loss', and raising the possibility that millions of individuals with clinically normal audiograms may suffer from degraded synaptic and cochlear nerve integrity. Central to this paradigm shift is the envelope-following response (EFR), proposed as a non-invasive biomarker for detecting selective loss of low- and medium-spontaneous-rate auditory nerve fibers that conventional threshold-based audiomet",
+      "journal": "Clinical and translational medicine",
+      "doi": "10.1002/ctm2.70976",
+      "pmid": "43251516",
+      "first_author": "Aryal S",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fctm2.70976",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fctm2.70976"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251516/"
+        }
+      ],
+      "summary": "This systematic review and meta-analysis evaluates whether the envelope-following response (EFR) reliably serves as a non-invasive biomarker for cochlear synaptopathy ('hidden hearing loss') in humans. The authors synthesize existing evidence to assess whether EFR can detect selective loss of low- and medium-spontaneous-rate auditory nerve fibers in individuals with clinically normal audiograms.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "bb167147e399",
+      "title": "Diverse visual experience promotes integrated and human-aligned face representations in deep neural networks.",
+      "abstract": "Humans are experts at recognizing faces, yet this expertise is not uniform: people perceive faces from familiar facial groups more accurately than those from unfamiliar ones-a phenomenon known as the other-race effect (ORE). Diverse facial exposure mitigates this bias, but how it reorganizes face representations to support cross-group recognition remains unclear. To address this question, we combined controlled training variation in deep convolutional neural networks (CNNs) with representational similarity analyses, causal lesioning, and comparisons with human face-recognition behavior. CNNs t",
+      "journal": "PNAS nexus",
+      "doi": "10.1093/pnasnexus/pgag402",
+      "pmid": "43256156",
+      "first_author": "Akbari E",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fpnasnexus%2Fpgag402",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fpnasnexus%2Fpgag402"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256156/"
+        }
+      ],
+      "summary": "This study trained deep convolutional neural networks on controlled variations of facial exposure diversity and used representational similarity analysis, causal lesioning, and comparisons to human behavior to examine how diverse visual experience reshapes face representations. The findings suggest that diverse training exposure promotes more integrated and human-aligned face representations, offering a computational account of how experience mitigates the other-race effect.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "deep-learning"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "d81802ad7a55",
+      "title": "Cortical-subcortical resting-state network alterations and mild behavioral impairment in older adults without dementia: Warning signs of behavior in the brain.",
+      "abstract": "The cortical-subcortical circuit patterns underlying mild behavioral impairment (MBI) remain largely unexplored. We investigated the associations between MBI severity and cortical-subcortical resting-state functional connectivity (RSFC), and the moderating effects of cerebral small vessel disease (CSVD) and Alzheimer's disease-related pathology.",
+      "journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+      "doi": "10.1002/dad2.70453",
+      "pmid": "43255785",
+      "first_author": "Liao Y",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fdad2.70453",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fdad2.70453"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255785/"
+        }
+      ],
+      "summary": "This study investigates how the severity of mild behavioral impairment (MBI) in older adults without dementia relates to resting-state functional connectivity between cortical and subcortical brain regions. It also examines whether cerebral small vessel disease and Alzheimer's disease-related pathology moderate these brain-behavior associations.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "aging",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "f8b7910006dd",
+      "title": "Protective Effects of Quercetin on Anxiety-Like Behavior, Learning, Memory, and Hippocampal Alterations in Sodium Salicylate-Exposed Rats.",
+      "abstract": "This study investigated the effects of quercetin on anxiety-related behavior, spatial learning and memory, and hippocampal alterations following sodium salicylate (SS) exposure in rats.",
+      "journal": "Brain and behavior",
+      "doi": "10.1002/brb3.72047",
+      "pmid": "43252787",
+      "first_author": "Kılınç S",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fbrb3.72047",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fbrb3.72047"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252787/"
+        }
+      ],
+      "summary": "This study examined whether quercetin protects against anxiety-like behavior, spatial learning and memory deficits, and hippocampal alterations caused by sodium salicylate exposure in rats. The abstract provides only the study's aim, with no results or conclusions reported.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "16276d93cb3c",
+      "title": "Individual Differences in Infant Fear Memory Expression and Anxiety-Like Behavior: An Examination of Sex Differences and Potential Neural Biomarkers.",
+      "abstract": "Infants forget more rapidly than adults, a phenomenon referred to as infantile amnesia. However, past research has reported that some male infant rats exhibit better memory than others (as indicated by greater learned fear expression at a 6-day retention interval), and that these males also exhibit heightened anxiety-like behavior in adulthood. Here we examined if individual differences in infant fear memory expression are related to anxiety-like behavior in juvenility, in both male and female rats. Males and females exhibited equivalent average levels of fear memory at the 6-day interval, but",
+      "journal": "Developmental psychobiology",
+      "doi": "10.1002/dev.70234",
+      "pmid": "43251595",
+      "first_author": "Lim AW",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fdev.70234",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fdev.70234"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251595/"
+        }
+      ],
+      "summary": "This study examined whether individual differences in infant fear memory expression relate to anxiety-like behavior in juvenile rats of both sexes. Males and females showed equivalent average fear memory levels at a 6-day retention interval, though the abstract is truncated and does not report the full findings on sex differences or neural biomarkers.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "7251f92ef40a",
+      "title": "Enhancing Explainability in Artificial Intelligence for Glaucoma Detection: Application of the ERIC Explainable Artificial Intelligence Framework.",
+      "abstract": "Artificial intelligence (AI) has demonstrated significant potential in medical image analysis, including detecting eye diseases. However, limited adoption in clinical practice highlights barriers such as trust and the need for explainable models. Our objective is to evaluate the explainability and reliability of the \"Extracting Relations Inferred from Convolutions\" (ERIC) method in a convolutional neural network (CNN; a type of AI model) for detecting referable glaucoma from fundus images.",
+      "journal": "Ophthalmology science",
+      "doi": "10.1016/j.xops.2026.101467",
+      "pmid": "43249096",
+      "first_author": "Townsend J",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xops.2026.101467",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xops.2026.101467"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249096/"
+        }
+      ],
+      "summary": "This study evaluates the ERIC (Extracting Relations Inferred from Convolutions) explainability framework applied to a CNN for detecting referable glaucoma from fundus images. The work addresses trust and explainability barriers to clinical adoption of AI in medical image analysis by assessing the reliability of ERIC-generated explanations.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "ab90bba35810",
+      "title": "Neural coupling reorganization after stroke: from multi-scale decoupling to neuromodulator-oscillation constrained recovery.",
+      "abstract": "Stroke is increasingly understood as a perturbation of whole-brain network coupling rather than a localized lesion. This review synthesizes evidence that acute focal damage propagates via diaschisis and structural-functional uncoupling, producing a characteristic coexistence of large-scale decoupling and pathological hypercoupling across cortical, cerebellar, and spinal motor pathways. Recovery is then reconceptualized not as a binary \"good versus poor\" outcome but as a spectrum of reorganization phenotypes-ipsilesional cohesion reconstruction and small-world topology restoration in favorable ",
+      "journal": "Reviews in the neurosciences",
+      "doi": "10.1515/revneuro-2026-0242",
+      "pmid": "43256814",
+      "first_author": "Cao Y",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1515%2Frevneuro-2026-0242",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1515%2Frevneuro-2026-0242"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256814/"
+        }
+      ],
+      "summary": "This review reframes stroke as a whole-brain network coupling disorder rather than a localized lesion, synthesizing evidence that acute focal damage spreads through diaschisis and structural-functional uncoupling. It describes a characteristic mix of large-scale decoupling and pathological hypercoupling across cortical, cerebellar, and spinal motor pathways, and reconceptualizes recovery as a spectrum of reorganization phenotypes rather than a binary outcome.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "aa38d6547e00",
+      "title": "Domain-specific localization and format-invariant dynamics of elementary mathematical concepts.",
+      "abstract": "Theories of semantic representations propose that word meanings are encoded by vectors of neural activation whose similarities reflect semantic relationships. We tested this for elementary mathematics. Combining behavioral ratings, 7 Tesla fMRI, magnetoencephalography (MEG) and representational similarity analysis, we probed the neural encoding of fifteen concepts including integers, fractions and geometric shapes. Subjective ratings revealed categorical distinctions, numerical distance effects, and correspondences between items sharing a number (three, third, triangle). A bilateral math-respo",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118503",
+      "pmid": "43257712",
+      "first_author": "Debray S",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118503",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118503"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257712/"
+        }
+      ],
+      "summary": "This study tested whether elementary mathematical concepts (integers, fractions, geometric shapes) are encoded as neural activation vectors whose similarities reflect semantic relationships, using behavioral ratings, 7T fMRI, MEG, and representational similarity analysis. Subjective ratings showed categorical distinctions, numerical distance effects, and correspondences among items sharing a number (e.g., three, third, triangle). The abstract is truncated, so the full neural findings on domain-specific localization and format-invariant dynamics are not reported here.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fbdf36b6bf49",
+      "title": "Neural similarity when viewing social interactions differs by age and relates to social behavior.",
+      "abstract": "Theory of mind, the ability to infer others' mental or emotional states, is critical for navigating social interactions, but impaired in healthy aging. However, there is limited understanding of the neural mechanisms underlying these deficits. We examined whether older adults (N = 88; mean = 73.19 years) had lower neural similarity than young adults (N = 106; mean = 21.71 years) when viewing a mockumentary-style television show that spontaneously engaged theory of mind. We related participants' neural similarity to out-of-scanner behavioral measures of theory of mind: a dynamic behavioral simi",
+      "journal": "Social cognitive and affective neuroscience",
+      "doi": "10.1093/scan/nsag104",
+      "pmid": "43257733",
+      "first_author": "French RC",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fscan%2Fnsag104",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fscan%2Fnsag104"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257733/"
+        }
+      ],
+      "summary": "This study compared neural similarity between older adults (N=88) and young adults (N=106) while they watched a mockumentary-style television show designed to spontaneously engage theory of mind. The authors tested whether older adults showed lower neural similarity than young adults and related participants' neural similarity to out-of-scanner behavioral measures of theory of mind. The abstract is truncated, so the specific findings and direction of the relationship are not fully reported.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "aging",
+        "cognitive-neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4b0ebf21543a",
+      "title": "Precise extraction of neural motifs reveals multiscale, parallel encoding schemes of task variables.",
+      "abstract": "Information in the brain can be represented at the single neurons or population scales. Here we study the codes carried by neural motifs (stereotyped and recurring neural population activity patterns) and single neurons in a two-alternative forced choice (2AFC) tone discrimination task. We develop motif detection algorithms to achieve high temporal precision, and identify widespread stimulus-encoding motifs and a small number of motifs jointly encoding stimulus and choice in layer 2/3 of primary auditory cortex (A1). Interestingly, the encoding properties of active neurons only partly match th",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118527",
+      "pmid": "43253244",
+      "first_author": "Xiang L",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118527",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118527"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43253244/"
+        }
+      ],
+      "summary": "The authors develop high-temporal-precision algorithms to detect neural motifs—stereotyped, recurring population activity patterns—in layer 2/3 of primary auditory cortex during a tone discrimination task. They find widespread motifs encoding stimulus and a small number jointly encoding stimulus and choice, and show that the encoding properties of active single neurons only partly match those of the motifs they participate in. This reveals multiscale, parallel encoding schemes of task variables in the brain.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "systems-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "algorithm"
+    },
+    {
+      "id": "5eed9081b6d3",
+      "title": "Interpersonal neural synchrony in preschool peers is related to lower cooperative task performance.",
+      "abstract": "Human social interaction relies on the dynamic alignment of behavior and neural activity between individuals, a process described as interpersonal neural synchrony. Although robust evidence demonstrates that cooperative interactions elicit heightened interpersonal neural synchrony in adults and in child-caregiver dyads, far less is known about how neural synchrony emerges in early peer interactions. The present study addresses this gap by investigating neural synchrony in unfamiliar same‑sex dyads using functional near-infrared spectroscopy hyperscanning during a cooperative problem‑solving ta",
+      "journal": "Developmental cognitive neuroscience",
+      "doi": "10.1016/j.dcn.2026.101887",
+      "pmid": "43262941",
+      "first_author": "Pfatrisch NM",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.dcn.2026.101887",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.dcn.2026.101887"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262941/"
+        }
+      ],
+      "summary": "This study used fNIRS hyperscanning to measure interpersonal neural synchrony in unfamiliar same-sex preschool peer dyads during a cooperative problem-solving task. Contrary to findings in adults and child-caregiver dyads, higher neural synchrony between peers was associated with lower cooperative task performance.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e6b44775f49a",
+      "title": "Geometry-Based Atomic Representations for Reactive Combustion Chemistry.",
+      "abstract": "Reactive combustion trajectories contain atomic configurations in which bonds continuously stretch, break and form. This behavior challenges molecular representations based on fixed covalent graphs. Here, we present CombNetPack, a geometry-based deep learning framework based on local atomic environments. CombNetPack combines graph-atomic features, attention-enhanced continuous-filter convolutions and a Koopman autoencoder module to encode transient local interactions in reactive trajectories. We further constructed the HAC database, which contains 96,000 ab initio molecular dynamics (AIMD) sna",
+      "journal": "Precision chemistry",
+      "doi": "10.1021/prechem.6c00072",
+      "pmid": "43261369",
+      "first_author": "Si Z",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Fprechem.6c00072",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Fprechem.6c00072"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261369/"
+        }
+      ],
+      "summary": "The authors introduce CombNetPack, a geometry-based deep learning framework that represents atomic configurations using local atomic environments rather than fixed covalent bond graphs, enabling modeling of bonds that continuously stretch, break, and form during reactive combustion trajectories. The framework combines graph-atomic features, attention-enhanced continuous-filter convolutions, and a Koopman autoencoder module. They also constructed the HAC database containing 96,000 ab initio molecular dynamics snapshots.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "deep-learning",
+        "database",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "b009ce6269d6",
+      "title": "[Research progress on the mechanism of acupuncture-mediated regulation of neuronal synaptic plasticity for treating vascular dementia].",
+      "abstract": "Vascular dementia (VaD) is a cognitive impairment disorder caused by cerebrovascular factors, with synaptic plasticity impairment serving as its core pathological mechanism. Acupuncture, as an effective non-pharmacological therapy, demonstrates unique advantages in improving cognitive function in VaD. This paper systematically expounds the molecular and cellular mechanisms by which acupuncture treats VaD through regulating neural synaptic plasticity. Research indicates that acupuncture directly improves synaptic ultrastructure, restores the balance between long-term potentiation/long-term depr",
+      "journal": "Zhen ci yan jiu = Acupuncture research",
+      "doi": "10.13702/j.1000-0607.20251361",
+      "pmid": "43251243",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13702%2Fj.1000-0607.20251361",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13702%2Fj.1000-0607.20251361"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251243/"
+        }
+      ],
+      "summary": "This review summarizes the molecular and cellular mechanisms by which acupuncture regulates neuronal synaptic plasticity to treat vascular dementia (VaD). It reports that acupuncture directly improves synaptic ultrastructure and restores the balance between long-term potentiation and long-term depression, which are central to VaD pathology.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f3ec23c783a",
+      "title": "[Analysis on key scientific issues of acupuncture under the paradigm of modern neural circuit research].",
+      "abstract": "With the wide spread of acupuncture therapy in the international community, it is now imperative to establish a clinical research paradigm that conforms to its unique characteristics and to build a modern framework for acupuncture medicine. To achieve this goal, the necessary prerequisite lies in solving the key scientific problems existing in the development process of acupuncture and moxibustion. These issues include meridians, acupoints, needling and moxibustion techniques, as well as the mechanisms in the treatment of diseases. In recent years, some advanced neurobiological techniques, suc",
+      "journal": "Zhen ci yan jiu = Acupuncture research",
+      "doi": "10.13702/j.1000-0607.20251207",
+      "pmid": "43251245",
+      "first_author": "Qin K",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13702%2Fj.1000-0607.20251207",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13702%2Fj.1000-0607.20251207"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251245/"
+        }
+      ],
+      "summary": "This paper discusses key scientific issues in acupuncture research—including meridians, acupoints, needling and moxibustion techniques, and mechanisms of disease treatment—and argues that establishing a modern research framework requires solving these problems. It highlights the potential of advanced neurobiological techniques, framed within the paradigm of modern neural circuit research, to address these questions.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c1b4545aa61d",
+      "title": "Benchmarking Empirical and Machine-Learned Interatomic Potentials Using Phase Diagram Predictions for Lead.",
+      "abstract": "We compare the predicted phase behavior of lead (Pb) using three different interatomic potential models, including an embedded atom method (EAM), a modified embedded atom method (MEAM), and a neural network-based machine-learned model in the form of an ephemeral data-derived potential (EDDP). Using nested sampling and replica-exchange nested sampling simulations, we computed thermodynamic and structural properties at pressures up to 60 GPa, mapping both melting behavior and solid-phase stability. Both the EAM and MEAM models predict the face-centered cubic (FCC) phase to remain stable up to ap",
+      "journal": "The journal of physical chemistry. C, Nanomaterials and interfaces",
+      "doi": "10.1021/acs.jpcc.6c05462",
+      "pmid": "43256256",
+      "first_author": "Hellyar T",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jpcc.6c05462",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jpcc.6c05462"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256256/"
+        }
+      ],
+      "summary": "This study benchmarks three interatomic potential models—EAM, MEAM, and a neural-network-based machine-learned potential (EDDP)—by predicting the phase diagram of lead up to 60 GPa using nested sampling and replica-exchange nested sampling. The authors compare predicted melting behavior and solid-phase stability across the models, finding that both EAM and MEAM predict the FCC phase to remain stable up to the pressures studied. The work evaluates how well empirical versus machine-learned potentials reproduce phase behavior.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "1b7de1373b12",
+      "title": "Prenatal Exposure to Nicotine, THC, or Their Combination Alters Brain Function in a Drug-Dependent Manner Across Several Regions in Female Rats, Including Those Involved in Sensory Processing, Motor Control, and Reward Pathways.",
+      "abstract": "Previous studies have examined how prenatal exposure to nicotine or tetrahydrocannabinol (THC) affects offspring development and health. Far less is known about combined exposure, and no study has detailed how it alters brain function. Our objective is to bridge this clear research gap by studying all three.",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN55337",
+      "pmid": "43252593",
+      "first_author": "Roeder N",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN55337",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN55337"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252593/"
+        }
+      ],
+      "summary": "This study examines how prenatal exposure to nicotine, THC, or their combination affects brain function in female rat offspring across multiple brain regions, including those involved in sensory processing, motor control, and reward pathways. The authors frame the work as addressing a gap in knowledge about combined exposure and its region-specific effects on brain function.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rats"
+    },
+    {
+      "id": "739f749ff875",
+      "title": "A hypothalamus-to-midbrain circuit drives postoperative hyperalgesia after preoperative sleep disturbance in mice.",
+      "abstract": "Preoperative sleep disturbance increases the risk of postoperative hyperalgesia, yet the underlying neural mechanisms remain elusive. Here, using activity-dependent neuronal labeling and microendoscopic calcium imaging, we found that ventrolateral periaqueductal gray GABAergic (vlPAGGABA) neurons were hyperactivated in a mouse model combining acute sleep deprivation with plantar incision. We further identified a key neural circuit from the medial preoptic area (mPOA) to the vlPAG that mediates sleep disturbance-induced postoperative hyperalgesia (SIH) in this model. Specifically, elevated nore",
+      "journal": "The Journal of clinical investigation",
+      "doi": "10.1172/JCI205156",
+      "pmid": "43258026",
+      "first_author": "Li J",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2FJCI205156",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2FJCI205156"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258026/"
+        }
+      ],
+      "summary": "Using activity-dependent labeling and calcium imaging in mice, the authors show that GABAergic neurons in the ventrolateral periaqueductal gray become hyperactivated in a model combining acute sleep deprivation with plantar incision. They identify a medial preoptic area-to-vlPAG circuit that mediates sleep disturbance-induced postoperative hyperalgesia, with elevated norepinephrine implicated in the process.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "circuit-mapping",
+        "pain"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "bb7ec3644fa1",
+      "title": "Peripheral-Brain Axes in Systemic Homeostasis: Focus on the Epileptic Brain.",
+      "abstract": "In this review article we explore the intricate bidirectional communication within the peripheral-brain axes and their essential role in maintaining systemic homeostasis. We focus on the pathophysiology of the epileptic brain, and how the coordinated interaction between peripheral organs and the central nervous system takes place through two global networks: the brain-to-body and body-to-brain axes. These axes encompass various tissue-specific subsystems, and the brain actively regulates systemic metabolism through neural, autonomic, and neuroendocrine pathways. It also relies on metabolic sig",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN58480",
+      "pmid": "43252595",
+      "first_author": "Gulyaeva N",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN58480",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN58480"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252595/"
+        }
+      ],
+      "summary": "This review examines the bidirectional communication networks linking peripheral organs and the brain, termed brain-to-body and body-to-brain axes, and their role in maintaining systemic homeostasis. It focuses on how these axes are disrupted in the epileptic brain, covering neural, autonomic, and neuroendocrine pathways as well as metabolic signaling between the CNS and peripheral tissues.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "systems-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "4ff5d933b19f",
+      "title": "Maresin-1 Reverses Demyelination-induced depression-like Behavior via Metabolic Reprogramming of Oligodendrocytes in the Nucleus Accumbens.",
+      "abstract": "Depression is one of the most common and disabling neuropsychiatric comorbidities in multiple sclerosis (MS), affecting nearly half of patients and often emerging before motor dysfunction. These affective disturbances are increasingly linked to neuroinflammation and metabolic impairment in cortico-accumbal circuits, particularly within the nucleus accumbens (NAc), a key hub for reward and motivation. Conventional antidepressants offer limited benefit in MS, underscoring the need for therapies that address inflammation-driven mood pathology. We examined Maresin 1 (MaR1), a docosahexaenoic acid-",
+      "journal": "Research square",
+      "doi": "10.21203/rs.3.rs-11888684/v1",
+      "pmid": "43255370",
+      "first_author": "Fatma M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21203%2Frs.3.rs-11888684%2Fv1",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21203%2Frs.3.rs-11888684%2Fv1"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255370/"
+        }
+      ],
+      "summary": "This study investigates whether Maresin-1 (MaR1), a docosahexaenoic acid-derived pro-resolving lipid mediator, can reverse demyelination-induced depression-like behavior by reprogramming oligodendrocyte metabolism in the nucleus accumbens. The work links neuroinflammation and metabolic impairment in cortico-accumbal circuits to depression in multiple sclerosis, a condition where conventional antidepressants offer limited benefit.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9a22f485f6f0",
+      "title": "The c-Abl Inhibitor PD180970 Attenuates Dopaminergic Neurodegeneration in a Progressive SynFib Mouse Model of Parkinson's Disease.",
+      "abstract": "The non-receptor tyrosine kinase c-Abl has been implicated in Parkinson's disease (PD) pathogenesis through phosphorylation of α-synuclein at tyrosine 39, inhibition of Parkin-mediated mitochondrial quality control, and suppression of autophagic flux. Several c-Abl inhibitors have shown neuroprotective efficacy in acute toxin-based PD models, but these models do not recapitulate the progressive, α-synuclein-driven pathology characteristic of human PD.",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN57339",
+      "pmid": "43252605",
+      "first_author": "Subramanya SK",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN57339",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN57339"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252605/"
+        }
+      ],
+      "summary": "This study tests the c-Abl inhibitor PD180970 in a progressive SynFib mouse model of Parkinson's disease, which better mimics the α-synuclein-driven pathology of human PD than acute toxin models. The authors report that PD180970 attenuates dopaminergic neurodegeneration, supporting c-Abl inhibition as a neuroprotective strategy in progressive synucleinopathy.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "ada207d36915",
+      "title": "β-tACS for Lower-Limb Motor and Balance Recovery After Subacute Stroke: A Secondary Analysis of a Randomized Double-Blind Sham-Controlled Trial.",
+      "abstract": "Stroke-related lower-limb impairment limits functional independence and quality of life. β-band abnormalities are implicated in post-stroke motor network dysfunction. In this secondary lower-limb analysis of a registered randomized, double-blind, sham-controlled parent trial, we investigated whether 20-Hz transcranial alternating current stimulation (β-tACS) combined with rehabilitation was associated with lower-limb recovery and related high-density electroencephalography (HD-EEG) changes in subacute stroke.",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN55880",
+      "pmid": "43252608",
+      "first_author": "Xu Z",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN55880",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN55880"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252608/"
+        }
+      ],
+      "summary": "This secondary analysis of a randomized, double-blind, sham-controlled trial examined whether 20-Hz transcranial alternating current stimulation (β-tACS) combined with rehabilitation is associated with lower-limb motor and balance recovery in subacute stroke patients, along with related HD-EEG changes. The abstract describes the rationale (post-stroke β-band abnormalities linked to motor network dysfunction) and design but does not report the outcomes of the analysis.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L4",
+      "confidence_cue": "double-blind"
+    },
+    {
+      "id": "a72dafea1ba0",
+      "title": "Brain Structure-Function Coupling: A New Perspective From Biological Mechanisms to Clinical Diagnosis and Treatment of Brain Disorders.",
+      "abstract": "The emergence of higher-order cognitive functions relies on the anatomical structural network, yet functional activity is not rigidly constrained by this structure. Structure-function coupling serves as a core metric to quantify this complex dependency. In this article, we review recent advances in this field, highlighting the evolution from static whole-brain correlations to spatiotemporal dynamic analyses. First, based on the Tethering Hypothesis, we elucidate the hierarchical principal gradient of the cerebral cortex, ranging from strong coupling in sensory areas to decoupling in associatio",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN50362",
+      "pmid": "43252609",
+      "first_author": "Zhang Y",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN50362",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN50362"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252609/"
+        }
+      ],
+      "summary": "This review examines structure-function coupling in the brain, a metric quantifying how functional activity depends on anatomical connectivity. It traces the field's evolution from static whole-brain correlations to spatiotemporal dynamic analyses, and uses the Tethering Hypothesis to explain the cortical hierarchy from strong coupling in sensory areas to decoupling in association areas. The authors frame these advances as relevant to understanding biological mechanisms and to clinical diagnosis and treatment of brain disorders.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "review"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "6c52449f1bfb",
+      "title": "Neural Signal-Guided Closed-Loop Neuromodulation for Chronic Pain: From Neural Engagement to Pain-State-Responsive Stimulation.",
+      "abstract": "While neuromodulation is a vital therapy for refractory chronic pain, traditional open-loop systems fail to account for dynamic changes in neural excitability, posture, and symptom intensity. Closed-loop neuromodulation addresses this shortfall by using real-time feedback to dynamically tailor stimulation. This review summarizes different closed-loop neuromodulation systems that are controlled by neural-engagement biomarkers, pain-state neural signals, and contextual signals. Neural-engagement tracking via evoked compound action potentials represents the most clinically advanced strategy, stab",
+      "journal": "Journal of integrative neuroscience",
+      "doi": "10.31083/JIN56963",
+      "pmid": "43252610",
+      "first_author": "Li R",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FJIN56963",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FJIN56963"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252610/"
+        }
+      ],
+      "summary": "This review summarizes closed-loop neuromodulation systems for refractory chronic pain that use real-time feedback from neural-engagement biomarkers, pain-state neural signals, and contextual signals to dynamically adjust stimulation. It reports that tracking neural engagement via evoked compound action potentials is currently the most clinically advanced strategy.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c073c9e7425c",
+      "title": "Modulation of Distributed Brain Networks Through Focal Interventions in Movement Disorders.",
+      "abstract": "Deep brain stimulation (DBS) and magnetic resonance-guided focused ultrasound (MRgFUS) lesioning are applied to discrete anatomical targets, yet their clinical effects extend beyond the immediate site of intervention. Advances in structural and functional neuroimaging, together with electrophysiological techniques, have increasingly allowed these effects to be examined at the network level.",
+      "journal": "Revista de neurologia",
+      "doi": "10.31083/RN58239",
+      "pmid": "43252771",
+      "first_author": "Cabrera-Montes J",
+      "pub_date": "2026-12-07",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FRN58239",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FRN58239"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252771/"
+        }
+      ],
+      "summary": "This review discusses how focal interventions for movement disorders, such as deep brain stimulation and MR-guided focused ultrasound lesioning, produce clinical effects that extend beyond the targeted anatomical site. It highlights how structural and functional neuroimaging and electrophysiological techniques are enabling these effects to be studied at the level of distributed brain networks.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6b7e0b158857",
+      "title": "ReNU syndrome-associated RNU4-2 variants remodel nuclear speckles and delay neuronal maturation.",
+      "abstract": "Pathogenic variants in RNU4-2 , which encodes a U4 spliceosomal small nuclear RNA (snRNA), cause ReNU syndrome. Given the central role of U4 snRNA in pre-mRNA splicing, the pathogenesis of ReNU syndrome has been tentatively attributed to aberrant splice site usage. Here, we derived a seven-event splicing score from lymphocytes of 19 cases and 21 controls that near-perfectly discriminated a further 14 cases from 8,260 controls across two whole blood datasets, and that correlated with variant location and clinical severity. However, the signal was concentrated in few, mostly frame-preserving eve",
+      "journal": "medRxiv : the preprint server for health sciences",
+      "doi": "10.64898/2026.12.02.26369524",
+      "pmid": "43259800",
+      "first_author": "De Wispelaere K",
+      "pub_date": "2026-12-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.64898%2F2026.12.02.26369524",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.64898%2F2026.12.02.26369524"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259800/"
+        }
+      ],
+      "summary": "This study investigates how pathogenic variants in RNU4-2, which encodes the U4 spliceosomal snRNA, cause ReNU syndrome. The authors developed a seven-event splicing score from lymphocyte data that nearly perfectly distinguished cases from thousands of controls and correlated with variant location and clinical severity, but found the splicing signal was concentrated in few, mostly frame-preserving events. The title indicates the variants also remodel nuclear speckles and delay neuronal maturation, suggesting pathogenesis extends beyond aberrant splice site usage.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    },
+    {
+      "id": "8dc6a8940b06",
+      "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks.",
+      "abstract": "A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior. Homeostatic plasticity (HP) is a widely studied mechanism that stabilizes firing rates by adjusting synaptic strengths toward target setpoints. However, conventional formulations treat these setpoints independently across neurons and therefore do not account for the low-dimensional structure consistently observed in population activity, where a small number of latent modes captures most",
+      "journal": "PLoS computational biology",
+      "doi": "10.1371/journal.pcbi.1015035",
+      "pmid": "43262425",
+      "first_author": "Godin C",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015035",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pcbi.1015035"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262425/"
+        }
+      ],
+      "summary": "This computational study proposes a low-rank formulation of homeostatic plasticity, in which synaptic adjustments are constrained to a small number of latent modes rather than being set independently per neuron, to better match the low-dimensional structure observed in cortical population activity. The authors argue that this approach can stabilize responses to external inputs while preserving internally generated variability, addressing a central challenge in neuroscience.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "neural network"
+    },
+    {
+      "id": "ed00682ef681",
+      "title": "Fluid shear stress on astrocytes and microglia promotes neuronal toxicity in vitro via purinergic signaling.",
+      "abstract": "Fluid flow plays a critical role in maintaining homeostasis in neural tissue, and dysregulation of this flow has been associated with several neuropathologies, including traumatic brain injury, ischemic stroke, and glioma. Glial cells such as astrocytes and microglia are known to respond to mechanical forces like fluid shear stress (FSS), but it remains poorly understood how disrupted fluid flow and shear stress impact glial cell functionality and the downstream consequences. To begin addressing this knowledge gap, we applied FSS at a level predicted in neuropathologies to cultured human astro",
+      "journal": "APL bioengineering",
+      "doi": "10.1063/5.0353555",
+      "pmid": "43261601",
+      "first_author": "Tenney S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1063%2F5.0353555",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1063%2F5.0353555"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261601/"
+        }
+      ],
+      "summary": "This study applies fluid shear stress at levels predicted in neuropathologies to cultured human astrocytes and microglia to examine how disrupted fluid flow affects glial function. The authors report that FSS on these glial cells promotes neuronal toxicity in vitro via purinergic signaling, linking mechanical forces to downstream neuronal damage.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "6bb2ecaa5911",
+      "title": "One-carbon metabolism and epigenetic programming in neurodevelopment: mechanisms linking maternal folate, vitamin B12 insufficiency, and brain development.",
+      "abstract": "Maternal one-carbon metabolism (OCM) is linked to megaloblastic anemia and neural tube defects, and recent evidence suggests that it is critical for brain development and epigenetic programming. This review examines how B-vitamin-dependent one-carbon pathways, particularly those involving folate and vitamin B12, produce S-adenosylmethionine (SAM) and modulate the SAM/S-adenosylhomocysteine (SAH) ratio. We describe the biochemistry and regulation of the folate and methionine cycles and how tissue-specific SAM/SAH homeostasis and methionine adenosyltransferase (MAT) isoforms affect methylation i",
+      "journal": "Frontiers in molecular biosciences",
+      "doi": "10.3389/fmolb.2026.2006174",
+      "pmid": "43260866",
+      "first_author": "Sudhakaran G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmolb.2026.2006174",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmolb.2026.2006174"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260866/"
+        }
+      ],
+      "summary": "This review examines how maternal one-carbon metabolism, driven by folate and vitamin B12, generates S-adenosylmethionine (SAM) and regulates the SAM/SAH ratio to influence epigenetic methylation during brain development. It describes the biochemistry of the folate and methionine cycles and how tissue-specific SAM/SAH homeostasis and MAT isoforms affect methylation. The authors link maternal B-vitamin insufficiency to epigenetic programming relevant to neurodevelopment.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "metabolomics",
+        "neuroscience",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fe04c5ee36e0",
+      "title": "Neurodevelopmental dysregulation and neuronal fate reprogramming in glioma.",
+      "abstract": "Glioblastoma (GBM) is the most aggressive primary malignant tumor of the adult central nervous system. Its marked heterogeneity, invasiveness, and resistance to therapy have limited progress in improving patient prognosis. Recent multi-omic studies have revealed that GBM cells retain neural progenitor-like features and exhibit substantial cell-state plasticity. Genetic and epigenetic alterations may reshape developmental signaling and chromatin regulation, thereby influencing which cell states GBM cells occupy and how they respond to differentiation cues. Experimental studies indicate that rea",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2045839",
+      "pmid": "43260732",
+      "first_author": "Zhang G",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2045839",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2045839"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260732/"
+        }
+      ],
+      "summary": "This review discusses how glioblastoma cells retain neural progenitor-like features and exhibit cell-state plasticity, with genetic and epigenetic alterations reshaping developmental signaling and chromatin regulation. It highlights how these changes influence the cell states GBM cells occupy and their responses to differentiation cues, suggesting neuronal fate reprogramming as a potential therapeutic angle.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "epigenomics",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "47fa21fe2d2c",
+      "title": "A surrogate-assisted multi-objective optimization framework for electrode parameter selection in cervical spinal cord stimulation.",
+      "abstract": "Multi-contact cervical spinal cord stimulation (SCS) enables flexible electric field shaping but creates a high-dimensional programming problem. Selection of SCS parameters for multi-contact leads involves a trade-off between neural recruitment and power deposition. Exhaustive evaluation of electrode configurations using high-resolution electromagnetic and neuron simulations is computationally demanding. This study developed a surrogate-assisted multi-objective optimization framework for cervical SCS configuration.",
+      "journal": "Frontiers in human neuroscience",
+      "doi": "10.3389/fnhum.2026.2038540",
+      "pmid": "43259997",
+      "first_author": "Zeng YH",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnhum.2026.2038540",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnhum.2026.2038540"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259997/"
+        }
+      ],
+      "summary": "This study presents a surrogate-assisted multi-objective optimization framework to select electrode configurations for multi-contact cervical spinal cord stimulation, addressing the trade-off between neural recruitment and power deposition. The approach aims to reduce the computational burden of exhaustively evaluating electrode configurations with high-resolution electromagnetic and neuron simulations.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "machine-learning",
+        "neuroscience"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "b1dd1aac0578",
+      "title": "Perception-guided adaptation for sensory restoration.",
+      "abstract": "Sensory neurotechnologies can deliver information to surviving neural pathways, evoke structured percepts, and support useful behavior. Their continued development requires a clearer account of what an adaptive system should optimize. Neural responses, perceptual quality, and task performance provide related but distinct information, while the relationship between stimulation and experience can change with context and learning. We argue that adaptive sensory restoration should treat perceptual performance as an explicit objective and use neural measurements as calibrated information about the ",
+      "journal": "Frontiers in human neuroscience",
+      "doi": "10.3389/fnhum.2026.2055240",
+      "pmid": "43259968",
+      "first_author": "Zhang K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnhum.2026.2055240",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnhum.2026.2055240"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259968/"
+        }
+      ],
+      "summary": "This perspective paper argues that adaptive sensory neurotechnologies should explicitly optimize perceptual performance as a primary objective, rather than relying solely on neural responses or task performance. It notes that neural signals, perceptual quality, and behavioral outcomes are related but distinct, and that the mapping between stimulation and experience shifts with context and learning. The authors propose using neural measurements as calibrated information to guide adaptation.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5bd340424a2c",
+      "title": "Neural pattern recognition of deception-related prefrontal hemodynamic responses via truth-reference novelty detection using fNIRS.",
+      "abstract": "Lie detection is of great importance in forensic investigation and cognitive neuroscience. However, existing approaches mainly rely on supervised classification and are limited by the imbalance between truthful and deceptive samples. They also rarely consider complex cognitive states such as false memory and unsuccessful deception. In this study, we propose a truth-reference novelty detection framework based on the Local Outlier Factor (LOF) using a publicly available fNIRS DRM memory and deception dataset. LOF uses truthful responses to establish a normal hemodynamic pattern. Deception-relate",
+      "journal": "Frontiers in psychology",
+      "doi": "10.3389/fpsyg.2026.1993272",
+      "pmid": "43259933",
+      "first_author": "Xu M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpsyg.2026.1993272",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpsyg.2026.1993272"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259933/"
+        }
+      ],
+      "summary": "The authors propose a truth-reference novelty detection framework using Local Outlier Factor (LOF) on fNIRS prefrontal hemodynamic data to detect deception, training only on truthful responses to establish a normal pattern. This approach addresses the class imbalance between truthful and deceptive samples that limits supervised lie-detection methods, and is evaluated on a public fNIRS DRM memory and deception dataset that includes complex cognitive states such as false memory and unsuccessful deception.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "0921fbba2263",
+      "title": "Acupuncture and moxibustion for neurodegenerative diseases: symptom management, neuroprotective mechanisms, and research perspectives.",
+      "abstract": "Neurodegenerative diseases are characterized by progressive cognitive and/or motor impairment, often accompanied by non-motor symptoms; long-term symptom management and neuroprotection are central to intervention research in this field. In recent years, acupuncture and moxibustion, two traditional non-pharmacological therapies, have been investigated in clinical trials, neuroimaging studies, spatial transcriptomic analyses, and neural-circuit studies. Focusing mainly on Alzheimer's disease (AD) and Parkinson's disease (PD), this narrative review summarizes the effects of acupuncture and moxibu",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2057675",
+      "pmid": "43256226",
+      "first_author": "Zhao S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2057675",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2057675"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256226/"
+        }
+      ],
+      "summary": "This narrative review summarizes research on acupuncture and moxibustion as non-pharmacological interventions for neurodegenerative diseases, focusing mainly on Alzheimer's and Parkinson's disease. It covers symptom management, proposed neuroprotective mechanisms, and evidence from clinical trials, neuroimaging, spatial transcriptomics, and neural-circuit studies.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "neuroscience",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "af889291367f",
+      "title": "Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment.",
+      "abstract": "Bidirectional crosstalk between tumors and the nervous system is an important mechanism that shapes the tumor microenvironment by remodeling the structure and function of sensory and sympathetic nerves, while neural signals influence tumor progression by regulating immune cell infiltration, function, and spatial distribution. Previous studies have focused on individual nerve types, with limited integration of local sensory-sympathetic crosstalk, functional connections, and differences in immune regulation. Using a sensory-sympathetic coupling framework, this review summarizes tumor-induced str",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2024435",
+      "pmid": "43256004",
+      "first_author": "Yang Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2024435",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2024435"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256004/"
+        }
+      ],
+      "summary": "This review synthesizes evidence on bidirectional crosstalk between tumors and the nervous system, focusing on how tumors remodel sensory and sympathetic nerve structure and function and how neural signals regulate immune cell infiltration, function, and spatial distribution in the tumor microenvironment. It uses a sensory-sympathetic coupling framework to integrate local nerve-nerve crosstalk and differences in immune regulation that prior work on individual nerve types had not combined.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "immunology",
+        "cancer",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8a1287376b96",
+      "title": "Microglia at sensory and motor interfaces in the developing spinal cord.",
+      "abstract": "Microglia colonize the spinal cord early in embryonic development and transiently accumulate at distinct sites associated with developing sensory and motor circuits. In the embryonic dorsolateral spinal cord, microglia are found near the growing central projections of dorsal root ganglion neurons. Depletion studies implicate macrophage-lineage cells in sensory neuron development, but the specific contribution of dorsolateral microglia remains unclear. After birth, microglia contribute to the refinement of primary sensory projections in the dorsal horn. At the embryonic motor interface, microgl",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2020801",
+      "pmid": "43255895",
+      "first_author": "Tsuruta K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2020801",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2020801"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255895/"
+        }
+      ],
+      "summary": "This review discusses how microglia colonize the embryonic spinal cord and transiently accumulate at specific sites linked to developing sensory and motor circuits, including near growing dorsal root ganglion neuron projections in the dorsolateral cord and at the motor interface. It notes that depletion studies implicate macrophage-lineage cells in sensory neuron development, though the specific role of dorsolateral microglia remains unclear, and that after birth microglia help refine primary sensory projections in the dorsal horn.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e7edb9869dea",
+      "title": "Protein lactylation serves as the metabolic nexus for intercellular dialogue and homeostasis in the central nervous system.",
+      "abstract": "In the central nervous system, lactate is widely involved in metabolic regulation and functional modulation of various neural cells. Lactylation is a novel type of post-translational modification. It is directly driven by lactate and is dynamically reversible. In recent years, lactylation has emerged as a bridge linking cellular energy status to functional remodeling, and its roles in the nervous system are increasingly being uncovered. In this review, we focus on the precise and differential regulation of central nervous system cellular network functions by lactylation. We then discuss elabor",
+      "journal": "Frontiers in cellular neuroscience",
+      "doi": "10.3389/fncel.2026.2009879",
+      "pmid": "43249909",
+      "first_author": "Xiong Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffncel.2026.2009879",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffncel.2026.2009879"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249909/"
+        }
+      ],
+      "summary": "This review examines protein lactylation, a reversible post-translational modification directly driven by lactate, as a link between cellular energy status and functional remodeling in the central nervous system. It focuses on how lactylation differentially regulates the functions of neural cell networks and discusses its role in intercellular communication and homeostasis.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "metabolomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "775e222e6f5d",
+      "title": "Incorporation of a Coding Scheme Based on Neuronal Firing Patterns and Distributions Advances Noninvasive Brain Control of Robotic Devices.",
+      "abstract": "Brain-computer interfaces (BCIs) represent a breakthrough that enables individuals to restore motor function and extend their ability to interact with external environments. Although invasive BCIs have demonstrated remarkable performance in neuroprosthetic control by directly decoding intracranial neuronal activities related to movement intention, their application is inevitably limited by surgical risks. Meanwhile, although noninvasive BCIs based on scalp electroencephalography (EEG) signals are theoretically safer for broader use, they are limited by inefficient and poor movement control per",
+      "journal": "Cyborg and bionic systems (Washington, D.C.)",
+      "doi": "10.34133/cbsystems.0746",
+      "pmid": "43249811",
+      "first_author": "Zhou X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.34133%2Fcbsystems.0746",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.34133%2Fcbsystems.0746"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249811/"
+        }
+      ],
+      "summary": "This paper proposes a coding scheme based on neuronal firing patterns and distributions to improve noninvasive brain-computer interfaces for controlling robotic devices. The approach aims to address the inefficiency and poor movement control typically limiting scalp EEG-based BCIs, offering a safer alternative to invasive neuroprosthetic interfaces.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "machine-learning",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "9d17a15b4e06",
+      "title": "The Erbb family receptor ERBB4 is required for maintenance of inner hair cell - spiral ganglion neuron synapses and normal auditory function.",
+      "abstract": "ERBB receptor tyrosine kinases serve as key mediators of neuregulin signaling during neural development and maintenance. Previous studies have demonstrated important roles for ERBB2/3 signaling in the cochlea, including regulation of auditory neuron survival. However, the specific role of ERBB4 in the cochlear sensory epithelium remains unclear. This is primarily because loss of Erbb4 is embryonically lethal and previous dominant-negative mutation approaches affect multiple members of the ERBB receptor family. In this study, we investigated the cochlear function of ERBB4 using an Erbb4-null mo",
+      "journal": "Frontiers in cellular neuroscience",
+      "doi": "10.3389/fncel.2026.1984547",
+      "pmid": "43249560",
+      "first_author": "Du M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffncel.2026.1984547",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffncel.2026.1984547"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249560/"
+        }
+      ],
+      "summary": "Using a conditional Erbb4-null mouse model, this study shows that the ERBB4 receptor is required to maintain synapses between inner hair cells and spiral ganglion neurons in the cochlea. Loss of ERBB4 leads to synapse degeneration and impaired auditory function, revealing a specific role for ERBB4 in the cochlear sensory epithelium that was previously obscured by embryonic lethality and dominant-negative approaches.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c9ce0fdd9d38",
+      "title": "Wnt signaling in the neurogenic reprogramming of bone marrow-derived mesenchymal stem/stromal cells: mechanistic evidence and limits of neuronal conversion.",
+      "abstract": "Bone marrow-derived mesenchymal stem/stromal cells (BMSCs) have been widely investigated for neural repair. However, neural-like morphology and neuronal marker expression alone do not establish neuronal conversion. This review evaluates Wnt-associated mechanisms in BMSC neurogenic reprogramming and asks whether greater Wnt-specific mechanistic resolution is accompanied by stronger evidence of neuronal maturation. PubMed/MEDLINE, Web of Science Core Collection, and Scopus were searched on 27 August 2026. Of 853 retrieved records, 25 studies were included in the core evidence set. Studies were o",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2024538",
+      "pmid": "43248374",
+      "first_author": "Zheng J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2024538",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2024538"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248374/"
+        }
+      ],
+      "summary": "This review examines Wnt-associated mechanisms in the neurogenic reprogramming of bone marrow-derived mesenchymal stem/stromal cells (BMSCs) and asks whether greater mechanistic resolution on Wnt signaling translates into stronger evidence of true neuronal maturation. Across 25 included studies, the authors emphasize that neural-like morphology and neuronal marker expression alone do not establish neuronal conversion, highlighting limits in the current evidence for BMSC-to-neuron reprogramming.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "development",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a9d86ccfedbc",
+      "title": "NeuroGraphBench: interacting with Drosophila connectomes at scale for exploring the functional logic of neural circuits.",
+      "abstract": "Drosophila connectomic datasets provide increasingly comprehensive maps of neuronal morphology and synaptic connectivity, offering an unprecedented opportunity to explore the structural organization of its neural circuits. This calls for designing automated tools to interact with connectomic datasets at scale for efficiently exploring structural features embedded in the vast amounts of data. However, the central challenge remains the understanding of the functional logic of neural circuits. To formulate a connectome-grounded hypothesis for what a circuit computes, it is critical to (i) charact",
+      "journal": "Frontiers in computational neuroscience",
+      "doi": "10.3389/fncom.2026.1975699",
+      "pmid": "43248324",
+      "first_author": "Lazar AA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffncom.2026.1975699",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffncom.2026.1975699"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248324/"
+        }
+      ],
+      "summary": "NeuroGraphBench introduces an automated framework for interacting with Drosophila connectomic datasets at scale, aiming to make structural features of neural circuits efficiently explorable. The work addresses the challenge of formulating connectome-grounded hypotheses about what circuits compute, though the abstract is truncated before describing specific methods or results.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "tool"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "49d6005d2371",
+      "title": "Neural and neuroendocrine signaling in gynecologic cancers: sympathetic and sensory pathways.",
+      "abstract": "Peripheral nerves are increasingly recognized as active components of the tumor microenvironment, where neurotransmitters, neuropeptides and neurotrophic signals influence malignant, stromal, vascular and immune cells. In gynecologic cancers, neural regulation is highly context dependent and differs across ovarian, cervical and endometrial malignancies. Ovarian cancer currently provides the strongest evidence for functional innervation and bidirectional tumor-nerve interactions, including adrenergic regulation of tumor progression, neurotrophic remodeling and sensory neural activity. Cervical ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2038710",
+      "pmid": "43248207",
+      "first_author": "Liu X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2038710",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2038710"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248207/"
+        }
+      ],
+      "summary": "This review examines how peripheral nerves and neuroendocrine signaling—particularly sympathetic and sensory pathways—shape the tumor microenvironment in gynecologic cancers. It highlights that neural regulation is context-dependent across ovarian, cervical, and endometrial malignancies, with ovarian cancer showing the strongest evidence for functional innervation and bidirectional tumor-nerve interactions, including adrenergic control of tumor progression and neurotrophic remodeling.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "cancer",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c8657e69f6bf",
+      "title": "Adaptation and evaluation of virtual EEG electrodes for low-channel EEG-based BCI in major depressive disorder.",
+      "abstract": "Virtual electroencephalography (EEG)-electrode frameworks can expand the clinical utility of low-channel EEG systems used in brain-computer interfaces (BCIs). However, the performance and validity of these frameworks for psychiatric EEG data remain unclear.",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "doi": "10.3389/fbioe.2026.1938312",
+      "pmid": "43248120",
+      "first_author": "Han SS",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbioe.2026.1938312",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbioe.2026.1938312"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248120/"
+        }
+      ],
+      "summary": "This paper adapts and evaluates virtual EEG-electrode frameworks for use with low-channel EEG systems in brain-computer interfaces, specifically in the context of major depressive disorder. The authors address the open question of whether these frameworks perform validly on psychiatric EEG data, where signal characteristics may differ from healthy populations.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "340f9210ed04",
+      "title": "Astrocytic mitochondria in brain development and disease: from cellular maturation to circuit vulnerability.",
+      "abstract": "The glycolytic specialization of mature astrocytes has long overshadowed the contribution of their mitochondria to brain development and function. Emerging evidence shows that mitochondrial biogenesis, dynamics and signaling are integral to astrocyte maturation and to the acquisition of functions required to support neuronal circuits. Disruption of these processes may therefore influence how circuits form and how they respond to subsequent metabolic challenges. Here, we examine how astrocytic mitochondrial metabolism, organization and calcium signaling contribute to neuronal development and ci",
+      "journal": "Frontiers in neuroscience",
+      "doi": "10.3389/fnins.2026.2016170",
+      "pmid": "43248082",
+      "first_author": "Gonzalez L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnins.2026.2016170",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnins.2026.2016170"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248082/"
+        }
+      ],
+      "summary": "This review examines how astrocytic mitochondria contribute to brain development and circuit function, arguing that mitochondrial biogenesis, dynamics, and calcium signaling are integral to astrocyte maturation and to the support of neuronal circuits. The authors suggest that disruption of these processes may shape how circuits form and how they respond to later metabolic challenges.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "review",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "184cb78c699a",
+      "title": "U-Net ensembles for segmentation of high-density cell populations and organelles.",
+      "abstract": "The complex and highly intertwined morphology of activated platelets within blood clot thrombi poses significant challenges for segmentation. Here we develop a robust machine vision pipeline for cell and organelle segmentation within volume electron microscope (vEM) datasets and validate that against both model CREMI neuron segmentation challenge data and focused isotropic FIB-SEM imaged platelets and their organelles within a series of ferric chloride induced murine occlusive clots. Neural network predictions were collected obtained along multiple planes, capturing 3D correlations using only ",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1979678",
+      "pmid": "43247990",
+      "first_author": "Fulton SJ",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1979678",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1979678"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247990/"
+        }
+      ],
+      "summary": "The authors present a machine vision pipeline using U-Net ensembles to segment cells and organelles in volume electron microscopy datasets, addressing the challenge of densely intertwined activated platelets in blood clot thrombi. The pipeline was validated on the CREMI neuron segmentation benchmark and on isotropic FIB-SEM images of platelets and their organelles in murine ferric chloride-induced occlusive clots. Predictions were gathered across multiple planes to capture 3D correlations.",
+      "significance": "Medium",
+      "tags": [
+        "tool",
+        "methodology",
+        "deep-learning"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "murine"
+    },
+    {
+      "id": "37a87d8c513c",
+      "title": "The mechanisms and clinical applications of music-based interventions.",
+      "abstract": "Music-based interventions have emerged as a multidisciplinary field that integrates artistic practice with clinical science. This article provides a narrative review of modern music-based interventions (MBIs), a family that includes music therapy in the strict professional sense alongside music medicine, music listening, rhythmic auditory stimulation, and music-supported therapy, from two complementary perspectives: its historical and cultural foundations, with particular emphasis on Chinese traditional music therapy theory, and its contemporary neurobiological mechanisms and clinical applicat",
+      "journal": "Frontiers in psychology",
+      "doi": "10.3389/fpsyg.2026.1949184",
+      "pmid": "43247806",
+      "first_author": "Li Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpsyg.2026.1949184",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpsyg.2026.1949184"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247806/"
+        }
+      ],
+      "summary": "This narrative review surveys music-based interventions (MBIs), covering music therapy, music medicine, music listening, rhythmic auditory stimulation, and music-supported therapy. It examines both historical and cultural foundations—including Chinese traditional music therapy theory—and contemporary neurobiological mechanisms and clinical applications.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "neuroscience",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "9f8e24de90ee",
+      "title": "Neuroelectrophysiological approaches to mechanistic studies of acupuncture for sleep disorders: a narrative review.",
+      "abstract": "Sleep disorders can impair sleep quality, cognitive function, and quality of life. Acupuncture is used as a nonpharmacological intervention, and its neurophysiological mechanisms are increasingly being investigated. With high temporal resolution and dynamic recording capabilities, electrophysiological techniques offer complementary insights into brain activity, neuronal firing, synaptic transmission, and neural circuit function. This narrative review summarizes the application of electroencephalography/electromyography (EEG/EMG), polysomnography (PSG), in vivo multichannel electrophysiology, e",
+      "journal": "Frontiers in neuroscience",
+      "doi": "10.3389/fnins.2026.2009107",
+      "pmid": "43247350",
+      "first_author": "Dou T",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnins.2026.2009107",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnins.2026.2009107"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247350/"
+        }
+      ],
+      "summary": "This narrative review summarizes how electrophysiological techniques—including EEG/EMG, polysomnography, and in vivo multichannel electrophysiology—are used to investigate the neurophysiological mechanisms by which acupuncture may treat sleep disorders. It highlights the complementary value of these methods for capturing brain activity, neuronal firing, synaptic transmission, and neural circuit function with high temporal resolution.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "db269557896c",
+      "title": "Resting-state neural oscillations, beta-gamma PAC, and hearing sensitivity across aging.",
+      "abstract": "Age-related decline in speech perception cannot be fully explained by peripheral hearing loss, highlighting the role of central auditory-cognitive mechanisms. Prior task-based neuroimaging observed prefrontal over-recruitment during challenging speech processing, yet the resting-state electrophysiological signatures putatively linked to this adaptive neural reorganization remain incompletely defined. To tackle this fundamental question, we sought to characterize the relationship between low-frequency oscillatory activity and beta-gamma phase-amplitude coupling (PAC) in aging, and to determine ",
+      "journal": "Frontiers in aging neuroscience",
+      "doi": "10.3389/fnagi.2026.1957874",
+      "pmid": "43260314",
+      "first_author": "Huang W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnagi.2026.1957874",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnagi.2026.1957874"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260314/"
+        }
+      ],
+      "summary": "This study examines how resting-state low-frequency neural oscillations and beta-gamma phase-amplitude coupling relate to aging and hearing sensitivity, motivated by the observation that age-related speech perception decline is not fully explained by peripheral hearing loss. The authors aim to characterize these resting-state electrophysiological signatures as potential markers of adaptive central auditory-cognitive reorganization in aging.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "aging"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3e5431a74c28",
+      "title": "Aridanin from Tetrapleura tetraptera (Schumach. & Thonn) Taub. (Fabaceae) inhibits breast cancer growth and anxiety-like behavior: in vitro and in vivo evidence.",
+      "abstract": "Aridanin is a natural triterpenoid saponin isolated from the tropical plant Tetrapleura tetraptera with reported in vitro anticancer properties. The present study aimed to evaluate aridanin's potential to inhibit breast tumour growth and anxiety-like behaviour in a DMBA-induced breast cancer (BC) rat model.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1959792",
+      "pmid": "43260069",
+      "first_author": "Fomat BHP",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1959792",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1959792"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260069/"
+        }
+      ],
+      "summary": "This study evaluates aridanin, a natural triterpenoid saponin from Tetrapleura tetraptera, for its ability to inhibit breast tumor growth and anxiety-like behavior in a DMBA-induced breast cancer rat model, building on prior in vitro anticancer findings. The abstract reports both in vitro and in vivo evidence supporting these effects.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "neuroscience"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "979bc2af91cb",
+      "title": "Exploring covert awareness in patients with prolonged disorders of consciousness using fMRI based on a swallowing imagery task: a case-control study protocol.",
+      "abstract": "Accurately assessing the level of consciousness in patients with prolonged disorders of consciousness (pDOC) is extremely challenging, but important for guiding rehabilitation. Such assessment commonly relies on the revised Coma Recovery Scale, but that is no longer considered adequate for accurate clinical assessment.",
+      "journal": "Frontiers in neurology",
+      "doi": "10.3389/fneur.2026.1963423",
+      "pmid": "43255544",
+      "first_author": "Zou C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffneur.2026.1963423",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffneur.2026.1963423"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255544/"
+        }
+      ],
+      "summary": "This protocol describes a case-control study using fMRI with a swallowing imagery task to detect covert awareness in patients with prolonged disorders of consciousness. The authors note that the revised Coma Recovery Scale is no longer considered adequate for accurate clinical assessment, motivating the imaging-based approach.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "case-control"
+    },
+    {
+      "id": "1f5c24b7891b",
+      "title": "Differential patterns of brain reorganization: two axes of connectome reweighting explain post-stroke motor recovery.",
+      "abstract": "Recovery after stroke reflects large-scale network reorganization rather than single-connection changes, but compact and interpretable summaries of this process remain scarce.",
+      "journal": "Frontiers in neurology",
+      "doi": "10.3389/fneur.2026.1921244",
+      "pmid": "43255537",
+      "first_author": "Boddeda R",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffneur.2026.1921244",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffneur.2026.1921244"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255537/"
+        }
+      ],
+      "summary": "This paper addresses the challenge of summarizing large-scale brain network reorganization after stroke in a compact, interpretable way. The authors propose that post-stroke motor recovery can be explained by two distinct axes of connectome reweighting, offering a low-dimensional description of how brain connections change during recovery. The abstract does not report specific quantitative results or validation details.",
+      "significance": "Medium",
+      "tags": [
+        "network-analysis",
+        "neuroscience",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b560b5cd9dbf",
+      "title": "Beyond CSF-VDRL: host-derived molecular and immune biomarkers in cerebrospinal fluid for the diagnosis of neurosyphilis.",
+      "abstract": "Diagnosis of neurosyphilis remains a major clinical challenge. The cerebrospinal fluid (CSF) Venereal Disease Research Laboratory (VDRL) test is highly specific but insufficiently sensitive, whereas CSF pleocytosis and elevated protein are non-specific, particularly in people living with HIV (PLWH). Because the host response to central nervous system (CNS) invasion by Treponema pallidum is itself informative, host-derived molecular and immune biomarkers in CSF have been evaluated as precision adjuncts that do not require direct detection of the organism. The B-cell chemokine CXCL13 is the most",
+      "journal": "Frontiers in molecular biosciences",
+      "doi": "10.3389/fmolb.2026.2036438",
+      "pmid": "43249881",
+      "first_author": "Huang Q",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmolb.2026.2036438",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmolb.2026.2036438"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249881/"
+        }
+      ],
+      "summary": "This review examines host-derived molecular and immune biomarkers in cerebrospinal fluid as adjuncts for diagnosing neurosyphilis, since the standard CSF-VDRL test is specific but poorly sensitive and other markers like pleocytosis are non-specific, especially in people living with HIV. The B-cell chemokine CXCL13 is highlighted as the most promising candidate among these host-response markers.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "immunology",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d95ed0a996fa",
+      "title": "Brain structure-function coupling in flight cadets assessed using graph signal processing.",
+      "abstract": "Characterizing brain networks in flight cadets may help clarify the neural basis of flight skill acquisition. Most neuroimaging studies have examined brain structure and function separately. How the two are coupled remains poorly understood, particularly in cadets who have already accumulated flight experience.",
+      "journal": "Frontiers in neuroscience",
+      "doi": "10.3389/fnins.2026.2024605",
+      "pmid": "43249800",
+      "first_author": "Yan D",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffnins.2026.2024605",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffnins.2026.2024605"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249800/"
+        }
+      ],
+      "summary": "This study applies graph signal processing to neuroimaging data to characterize how brain structural connectivity and functional activity are coupled in flight cadets who have accumulated flight experience. The work addresses the gap that most neuroimaging studies examine brain structure and function separately, leaving structure-function coupling poorly understood in this population. The stated aim is to help clarify the neural basis of flight skill acquisition.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "network-analysis",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

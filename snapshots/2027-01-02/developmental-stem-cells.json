@@ -1,0 +1,1754 @@
+{
+  "channel": "developmental-stem-cells",
+  "generated_at": "2027-01-02T00:23:50.760154",
+  "count": 53,
+  "papers": [
+    {
+      "id": "e5d0f362a3f7",
+      "title": "Cobalt-doped MgAl layered double hydroxide nanotherapy promotes durable hyaline cartilage regeneration through reparative cell fate stabilization.",
+      "abstract": "Cartilage repair is often compromised by hypertrophic differentiation of reparative cells. Single-cell transcriptomics of rat cartilage defects identified a node at which mesenchymal stem cell trajectories diverged toward hyaline or hypertrophic chondrocyte fates. Peroxisome-associated reactive oxygen species (ROS) metabolism and vascular endothelial growth factor (VEGF) signaling were co-enriched at this node. Guided by these findings, we developed VEGFA-siR@LDH, a VEGFA siRNA-loaded cobalt-doped MgAl layered double hydroxide nanoplatform combining ROS scavenging with VEGFA silencing. The nan",
+      "journal": "Bioactive materials",
+      "doi": "10.1016/j.bioactmat.2026.12.020",
+      "pmid": "43260856",
+      "first_author": "Ren Y",
+      "pub_date": "2027-05-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.12.020",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bioactmat.2026.12.020"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260856/"
+        }
+      ],
+      "summary": "Using single-cell transcriptomics of rat cartilage defects, the authors identified a fate-divergence node where reparative mesenchymal stem cells choose between hyaline and hypertrophic chondrocyte fates, marked by co-enriched peroxisomal ROS metabolism and VEGF signaling. Guided by this, they built VEGFA-siR@LDH, a cobalt-doped MgAl layered double hydroxide nanoparticle that delivers VEGFA siRNA while scavenging ROS. The nanotherapy is reported to stabilize reparative cell fate and promote durable hyaline cartilage regeneration.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "synthetic-biology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "64355bfdac3b",
+      "title": "Autophagy-related gene expression during hepatogenic differentiation of human adipose-derived mesenchymal stem cells: an integrated experimental and bioinformatics analysis.",
+      "abstract": "Autophagy, a lysosome-dependent homeostatic pathway, has been implicated in cellular remodeling and stem cell fate; however, its transcriptional behavior during hepatogenic differentiation of human adipose-derived mesenchymal stem cells (AD-MSCs) remains poorly defined. This study aimed to characterize transcriptional dynamics of autophagy-related genes during hepatogenic differentiation of AD-MSCs and explore potential molecular associations using integrated bioinformatics.",
+      "journal": "Biochemistry and biophysics reports",
+      "doi": "10.1016/j.bbrep.2026.102939",
+      "pmid": "43261090",
+      "first_author": "Niayesh-Mehr R",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102939",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bbrep.2026.102939"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261090/"
+        }
+      ],
+      "summary": "This study characterizes how autophagy-related genes are transcriptionally regulated during the differentiation of human adipose-derived mesenchymal stem cells into hepatocyte-like cells, combining experimental measurements with bioinformatics analysis. The abstract describes the aim and approach but does not report specific findings or results.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "stem-cell",
+        "bioinformatics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6879aa37aa1e",
+      "title": "From autologous skeletal myoblast sheets to induced pluripotent stem cell-derived cardiomyocyte sheets: Insights from the HeartSheet experience for evaluating regenerative medicine products.",
+      "abstract": "Despite advances in the treatment of severe heart failure, many patients continue to deteriorate even with optimal medical and surgical interventions. Heart transplantation and mechanical circulatory support remain insufficient to address the full spectrum of patient needs. In Japan, the autologous skeletal myoblast sheet (HeartSheet®) became the first cell-based product for heart failure to enter routine clinical use, receiving conditional and time-limited marketing approval in 2015. However, post-marketing evaluation did not demonstrate superiority over an external control for the primary en",
+      "journal": "Regenerative therapy",
+      "doi": "10.1016/j.reth.2026.101235",
+      "pmid": "43249339",
+      "first_author": "Miyagawa S",
+      "pub_date": "2027-03-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.reth.2026.101235",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.reth.2026.101235"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249339/"
+        }
+      ],
+      "summary": "This paper reviews Japan's experience with HeartSheet, the first autologous skeletal myoblast sheet product approved (conditionally and time-limited) for heart failure in 2015, noting that post-marketing evaluation failed to show superiority over an external control for the primary endpoint. It draws lessons from this experience to inform the evaluation of next-generation induced pluripotent stem cell-derived cardiomyocyte sheets for regenerative medicine.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2a5f625fd98e",
+      "title": "Temporal gatekeeping role of Lmx1 during chordate neural tube morphogenesis.",
+      "abstract": "Neural tube closure is a critical developmental process for vertebrate central nervous system formation. It starts with the invagination of the neural plate. Its borders then converge, and tube closure propagates like a zipper. Afterward, cell intercalation and proliferation extend the tube. Neural tube morphogenesis involves thousands of cells in vertebrates. In contrast, tunicates such as Ciona, the closest invertebrates to vertebrates, close a hollow dorsal neural tube with fewer than 20 neural cells. This minimal model makes it easier to study the regulatory mechanisms governing closure. T",
+      "journal": "Developmental biology",
+      "doi": "10.1016/j.ydbio.2026.109415",
+      "pmid": "43160551",
+      "first_author": "Pérez-Benítez J",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.ydbio.2026.109415",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.ydbio.2026.109415"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160551/"
+        }
+      ],
+      "summary": "This study examines neural tube closure in the tunicate Ciona, a minimal chordate model that forms a hollow dorsal neural tube with fewer than 20 neural cells, making it easier to dissect the regulatory mechanisms of closure. The work identifies Lmx1 as playing a temporal gatekeeping role during chordate neural tube morphogenesis, linking this process to vertebrate central nervous system development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "evolution",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "822b839af67b",
+      "title": "MEN1 loss promotes differentiation and a neuroendocrine phenotype in human intestinal organoids with RB1 and TP53 deficiencies.",
+      "abstract": "The MEN1 gene is mutated in ileal neuroendocrine neoplasms (NENs) and other types of neuroendocrine malignancies. The function of MEN1 in the small intestine remains unclear. In this study, we have established a MEN1 knockout human small intestine organoid line and combined this mutation with other gene mutations involved in NEN development. We show that MEN1 deletion results in profound changes in the differentiation trajectory of these organoids. In combination with RB1 and TP53 deletions, MEN1 knockout recapitulates features of NENs such as increased neuroendocrine differentiation and loss ",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2602629124",
+      "pmid": "43250174",
+      "first_author": "Martinez-Silgado A",
+      "pub_date": "2027-01-05",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2602629124",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2602629124"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250174/"
+        }
+      ],
+      "summary": "Researchers created a MEN1-knockout human small intestine organoid line and combined it with RB1 and TP53 deletions to model ileal neuroendocrine neoplasms. MEN1 loss substantially altered the organoids' differentiation trajectory, and the triple-mutant organoids showed increased neuroendocrine differentiation and other features of NENs.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "CRISPR",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "52dbd405e991",
+      "title": "MYL7 Is Required for Early Myocardial Function and Normal Heart-Tube Morphogenesis Before Its Atrial Restriction.",
+      "abstract": "Myosin light chain 7 (Myl7, also known as Mlc2a) encodes a cardiac myosin regulatory light chain that is broadly expressed in the early myocardium and later becomes enriched in the atria. The phenotype of Myl7-null mice has therefore been interpreted largely in terms of atrial contractile failure. Here, we revisited the role of MYL7 before atrial function becomes predominant. Single-cell transcriptomic analysis and whole-mount in situ hybridization detected Myl7 expression along the cardiogenic lineage before formation of the cardiac crescent. An independently generated Myl7-null mouse line re",
+      "journal": "Development, growth & differentiation",
+      "doi": "10.1111/dgd.70088",
+      "pmid": "43230978",
+      "first_author": "Nishikawa K",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1111%2Fdgd.70088",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1111%2Fdgd.70088"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43230978/"
+        }
+      ],
+      "summary": "This study revisits the role of MYL7 (Mlc2a), a cardiac myosin regulatory light chain, showing that it is expressed along the cardiogenic lineage well before cardiac crescent formation, not just in the later atria. Using single-cell transcriptomics, whole-mount in situ hybridization, and an independently generated Myl7-null mouse line, the authors find that MYL7 is required for early myocardial function and normal heart-tube morphogenesis prior to its atrial restriction.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "transcriptomics",
+        "single-cell"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "6dc89e2e9930",
+      "title": "Gene therapy for granulin-related neurodegeneration: In vitro development of novel vectors for microglia-directed expression.",
+      "abstract": "Deficiency of progranulin (PGRN) due to GRN mutations causes inherited frontotemporal dementia (FTD) and neuronal ceroid lipofuscinosis type 11 (CLN11), two fatal neurodegenerative conditions with no disease-modifying treatment available. In this study, we set out to develop an ex vivo hematopoietic stem cell gene therapy to reconstitute PGRN expression in microglia and macrophages. We generated novel self-inactivating lentiviral vectors carrying myeloid/microglia-specific promoters and tested them in human cell models, including macrophages and microglia-like cells differentiated from hematop",
+      "journal": "Stem cell reports",
+      "doi": "10.1016/j.stemcr.2026.103193",
+      "pmid": "43263153",
+      "first_author": "Nubiè M",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103193",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103193"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263153/"
+        }
+      ],
+      "summary": "The authors developed novel self-inactivating lentiviral vectors that use myeloid/microglia-specific promoters to drive progranulin (PGRN) expression, aiming for an ex vivo hematopoietic stem cell gene therapy for GRN-related frontotemporal dementia and CLN11. The vectors were tested in human cell models, including macrophages and microglia-like cells differentiated from hematopoietic progenitors, to assess microglia-directed expression.",
+      "significance": "Medium",
+      "tags": [
+        "CRISPR",
+        "neuroscience",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "898b0b14b122",
+      "title": "Engineered dual-gastruloid model for foregut-pharyngeal mesoderm co-development.",
+      "abstract": "During mammalian gastrulation, progenitors of craniofacial and cardiopharyngeal muscles arise from anterior mesoderm adjacent to foregut endoderm, and they are controlled by gene regulatory networks and signaling pathways distinct from those of trunk mesoderm. While in vitro models capture aspects of posterior and heart development, a spatially organized interface between foregut-like endoderm and cranial-mesoderm-like tissue has not been described. Here, we introduce a dual-aggregate gastruloid model, formed by fusing two mouse embryonic stem cell aggregates patterned under distinct Nodal, fi",
+      "journal": "Stem cell reports",
+      "doi": "10.1016/j.stemcr.2026.103180",
+      "pmid": "43263152",
+      "first_author": "Mura G",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103180",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103180"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263152/"
+        }
+      ],
+      "summary": "This study introduces a dual-aggregate gastruloid model created by fusing two mouse embryonic stem cell aggregates patterned under different Nodal signaling conditions, generating a spatially organized interface between foregut-like endoderm and cranial-mesoderm-like tissue. This recapitulates aspects of foregut-pharyngeal mesoderm co-development that were previously not captured in vitro, complementing existing models of posterior and heart development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "synthetic-biology",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "34700a305bd9",
+      "title": "Integrating human in vitro germline differentiation and whole-exome sequencing to elucidate the genetic causes of Sertoli cell-only phenotype.",
+      "abstract": "Sertoli cell-only (SCO) syndrome is a common but severe form of male infertility characterized by the absence of germ cells in the testes due to defective germline stem cell differentiation or maintenance during prenatal or postnatal development. Most SCO cases are idiopathic and sporadic, with largely unknown genetic causes, in part due to the lack of human germline-relevant functional models. Herein, we establish a human embryonic stem cell-derived, stage-resolved platform for functional prioritization of SCO-associated genes and variants. Using this platform, we evaluated four candidate gen",
+      "journal": "Stem cell reports",
+      "doi": "10.1016/j.stemcr.2026.103181",
+      "pmid": "43263151",
+      "first_author": "Liu X",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103181",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.stemcr.2026.103181"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43263151/"
+        }
+      ],
+      "summary": "This study establishes a human embryonic stem cell-derived, stage-resolved in vitro germline differentiation platform to functionally prioritize candidate genes and variants associated with Sertoli cell-only syndrome, a severe idiopathic form of male infertility. The platform was used to evaluate four candidate genes, integrating in vitro germline differentiation with whole-exome sequencing data to help elucidate genetic causes of the phenotype.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "development",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "4926d1328531",
+      "title": "Tissue-specific transcriptional features and putative ceRNA-Like networks associated with residual disease following FOLFIRINOX in pancreatic ductal adenocarcinoma.",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy characterized by late diagnosis, aggressive progression, and profound therapeutic resistance. Although the FOLFIRINOX regimen has improved outcomes for eligible patients, residual disease after treatment remains clinical challenge, and the molecular features associated with this residual disease remain incompletely understood. The molecular features associated with residual disease following FOLFIRINOX remain incompletely understood, particularly regarding the contribution of the tumor microenvironment (TME) versus tumor cel",
+      "journal": "Translational oncology",
+      "doi": "10.1016/j.tranon.2026.103191",
+      "pmid": "43262803",
+      "first_author": "Mayeli A",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.tranon.2026.103191",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.tranon.2026.103191"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262803/"
+        }
+      ],
+      "summary": "This study investigates the transcriptional features and putative competing endogenous RNA (ceRNA)-like networks associated with residual disease after FOLFIRINOX treatment in pancreatic ductal adenocarcinoma, examining the relative contributions of the tumor microenvironment versus tumor cells. The abstract indicates a tissue-specific transcriptional analysis aimed at clarifying molecular features of treatment resistance, though the specific findings are not detailed in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "cancer",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a7f42148119e",
+      "title": "Quercetin alleviates bone marrow-derived mesenchymal stem cell senescence and promotes osteogenic differentiation by activating the Wnt/β-catenin pathway to enhance tumor necrosis factor receptor-associated factor 3 lactylation.",
+      "abstract": "Osteoporosis is characterized by reduced bone formation due to the senescence of bone marrow-derived mesenchymal stem cells (BMSCs). Quercetin has shown promising bone-protective potential. However, the mechanism through which quercetin mitigates BMSC senescence and enhances osteogenesis remains unclear. BMSCs were isolated from young and aged mice and characterized. Senescence and osteogenic differentiation were assessed using SA-β-gal and Alizarin Red S staining, respectively. Western blotting was performed to detect the expression of proteins. The regulation of lactate dehydrogenase A (LDHA",
+      "journal": "The Korean journal of physiology & pharmacology : official journal of the Korean Physiological Society and the Korean Society of Pharmacology",
+      "doi": "10.4196/kjpp.26.066",
+      "pmid": "43255268",
+      "first_author": "Gai J",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4196%2Fkjpp.26.066",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4196%2Fkjpp.26.066"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255268/"
+        }
+      ],
+      "summary": "This study investigates how the flavonoid quercetin protects bone marrow-derived mesenchymal stem cells (BMSCs) from senescence and promotes their differentiation into bone-forming cells. Using BMSCs from young and aged mice, the authors show that quercetin activates the Wnt/β-catenin signaling pathway and increases lactylation of tumor necrosis factor receptor-associated factor 3 (TRAF3), with lactate dehydrogenase A (LDHA) implicated in regulating this process. These findings suggest a mechanism by which quercetin could help counter age-related bone loss in osteoporosis.",
+      "significance": "Low",
+      "tags": [
+        "aging",
+        "epigenomics",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "2ded8bf9da8e",
+      "title": "β-catenin dynamics in regenerating Hydra.",
+      "abstract": "Body axis specification is essential for morphogenesis, yet how axial patterning is dynamically coordinated remains unclear. In Hydra, Wnt/β-catenin signaling is central to axial patterning, but its spatiotemporal dynamics are not well understood. Since nuclear β-catenin mediates Wnt-dependent transcription, its localization provides a relevant readout for pathway dynamics. Here, we track β-catenin abundance and nuclear localization in vivo during regeneration from bisected Hydra, tissue rings, and small tissue fragments. Following bisection, nuclear β-catenin is detected exclusively at the re",
+      "journal": "Biology open",
+      "doi": "10.1242/bio.062982",
+      "pmid": "43252482",
+      "first_author": "Garion L",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1242%2Fbio.062982",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1242%2Fbio.062982"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252482/"
+        }
+      ],
+      "summary": "This study tracks β-catenin abundance and nuclear localization in living Hydra during regeneration from bisected animals, tissue rings, and small fragments. Nuclear β-catenin, a readout of Wnt signaling, was detected exclusively at the regenerating end, revealing how axial patterning is dynamically coordinated during regeneration.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "systems-biology",
+        "microbiology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "15e06f70ef4b",
+      "title": "Asymmetric IGF1 signaling for targeted stem cell niche intervention in adolescent idiopathic scoliosis.",
+      "abstract": "Adolescent idiopathic scoliosis (AIS) is a complex three-dimensional spinal deformity with limited early intervention measures. Here, we propose that an intrinsic imbalance within the paraspinal muscle stem cell (MuSC) niche is a primary driver of AIS pathogenesis. Single-nucleus RNA sequencing revealed that this asymmetry stems from disrupted crosstalk between fibro-adipogenic progenitors (FAPs) and MuSCs. Specifically, FAPs on the concave side secrete significantly less IGF1, leading to reduced expression of IGF1R and impaired activation of the downstream MEK/ERK-ELK1-MYH1 axis in MuSCs, the",
+      "journal": "Cell reports. Medicine",
+      "doi": "10.1016/j.xcrm.2026.103239",
+      "pmid": "43250680",
+      "first_author": "Yang J",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103239",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.xcrm.2026.103239"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43250680/"
+        }
+      ],
+      "summary": "This study proposes that adolescent idiopathic scoliosis (AIS) is driven by an intrinsic imbalance in the paraspinal muscle stem cell (MuSC) niche. Using single-nucleus RNA sequencing, the authors found that fibro-adipogenic progenitors (FAPs) on the concave side of the spine secrete less IGF1, reducing IGF1R expression and impairing the downstream MEK/ERK-ELK1-MYH1 axis in MuSCs. This asymmetric IGF1 signaling is presented as a target for early stem cell niche intervention.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0c39b50a7e9a",
+      "title": "Developmentally timed regulation of noggin transcription by β-catenin and Groucho co-regulators during Xenopus gastrulation.",
+      "abstract": "In Xenopus embryos, Noggin is a secreted BMP antagonist expressed in the Spemann organizer and enriched in the dorsal marginal zone (DMZ). It is synthesized and secreted into the lateral mesoderm, where it directly binds BMP4 and inhibits BMP4/Smad1 signaling, thereby restricting the expansion of the ventral marginal zone (VMZ). Consistent with this role, ectopic expression of Noggin induces a secondary body axis by blocking BMP4 signaling in the VMZ. Therefore, precise spatiotemporal regulation of noggin expression is critical for normal dorsoventral (DV) axis patterning. Previous studies hav",
+      "journal": "Gene",
+      "doi": "10.1016/j.gene.2026.150555",
+      "pmid": "43243185",
+      "first_author": "Kumar S",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.gene.2026.150555",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.gene.2026.150555"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43243185/"
+        }
+      ],
+      "summary": "This study examines how noggin transcription is regulated during Xenopus gastrulation, focusing on control by β-catenin and Groucho co-regulators. Noggin is a secreted BMP antagonist expressed in the Spemann organizer that restricts ventral marginal zone expansion and is essential for dorsoventral axis patterning. The work addresses the developmental timing of this regulation.",
+      "significance": "Low",
+      "tags": [
+        "development",
+        "transcriptomics",
+        "evolution"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "d37f510c3d3b",
+      "title": "[Research progress on the mechanism of acupuncture promoting neurogenesis in the treatment of ischemic stroke].",
+      "abstract": "Acupuncture has demonstrated significant therapeutic efficacy in the treatment and rehabilitation of ischemic stroke, effectively improving patients' neurological function and daily living abilities. However, the underlying mechanisms by which it promotes neural repair have not yet been fully elucidated. This article systematically reviews and summarizes the research progress on acupuncture promoting neurogenesis after ischemic stroke. It elaborates on the biological basis of neurogenesis following ischemic stroke and its crucial role in functional recovery. The molecular mechanisms through wh",
+      "journal": "Zhen ci yan jiu = Acupuncture research",
+      "doi": "10.13702/j.1000-0607.20251170",
+      "pmid": "43251242",
+      "first_author": "Zhang S",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.13702%2Fj.1000-0607.20251170",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.13702%2Fj.1000-0607.20251170"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251242/"
+        }
+      ],
+      "summary": "This review summarizes research on how acupuncture promotes neurogenesis after ischemic stroke, describing the biological basis of post-stroke neurogenesis and its role in functional recovery. It outlines the molecular mechanisms through which acupuncture is proposed to enhance neural repair, though the abstract is truncated and does not report specific findings.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4a3e155f1804",
+      "title": "Cellular self-organization orchestrates ferroptosis propagation.",
+      "abstract": "Self-organization generates cellular patterns that guide morphogenesis, but how it regulates collective cell fate remains underexplored. We show that cellular self-organization constrains the propagation of ferroptosis, an iron-dependent form of oxidative cell death that can otherwise spread as unbounded trigger waves. The spatial patterning of cell density and alignment encodes transcriptional programs, priming cells toward ferroptosis-sensitive or -resistant fates. Low-density, misaligned regions with elevated YAP/TEAD1 activity are sensitive, whereas high-density, aligned regions with incre",
+      "journal": "Cell",
+      "doi": "10.1016/j.cell.2026.09.039",
+      "pmid": "42880281",
+      "first_author": "Cheng JH",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cell.2026.09.039",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cell.2026.09.039"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42880281/"
+        }
+      ],
+      "summary": "This study shows that cellular self-organization—specifically spatial patterns of cell density and alignment—constrains the spread of ferroptosis, an iron-dependent form of oxidative cell death that can otherwise propagate as unbounded trigger waves. Low-density, misaligned regions with elevated YAP/TEAD1 activity are primed to be ferroptosis-sensitive, while high-density, aligned regions appear resistant. The work links collective spatial patterning to transcriptional programs that determine cell fate sensitivity.",
+      "significance": "High",
+      "tags": [
+        "systems-biology",
+        "transcriptomics",
+        "cancer"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1b7f826c9c01",
+      "title": "Cohesin dysfunction impairs GnRH neuron ontogeny in Cornelia de Lange syndrome with hypogonadotropic hypogonadism.",
+      "abstract": "Cornelia de Lange syndrome (CdLS) is a cohesinopathy caused by pathogenic variants in genes encodingÁ components of the cohesin complex, characterized by neurodevelopmental impairment, growth restriction, and frequently reported pubertal failure. Whether congenital hypogonadotropic hypogonadism (CHH), a treatable disorder of gonadotropin-releasing hormone (GnRH) neuron development, underlies this reproductive phenotype has not been established. We identified five individuals fulfilling diagnostic criteria for both CdLS and CHH, four of whom carried pathogenic heterozygous variants in NIPBL or ",
+      "journal": "The Journal of clinical investigation",
+      "doi": "10.1172/JCI208776",
+      "pmid": "43258029",
+      "first_author": "Zhai J",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2FJCI208776",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2FJCI208776"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258029/"
+        }
+      ],
+      "summary": "This study identifies five individuals meeting diagnostic criteria for both Cornelia de Lange syndrome (CdLS) and congenital hypogonadotropic hypogonadism (CHH), with four carrying pathogenic heterozygous variants in NIPBL or other cohesin genes. The findings establish that cohesin dysfunction impairs GnRH neuron development, providing a mechanistic link between cohesinopathies and the frequently reported pubertal failure in CdLS.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "development",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "22cc671205c1",
+      "title": "An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning.",
+      "abstract": "In nature, complex multicellular structures originate from individual cells containing all essential information for differentiation, patterning, and morphogenesis. Synthetic biology enables a bottom-up approach to study these processes by engineering and combining individual modules to progressively increase the system's complexity. Here, we engineered a multi-step program mimicking cell differentiation in the model prokaryote Escherichia coli. Starting from genetically identical cells and without providing any external positional information, we generated autonomous spatial patterns of colon",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.110624",
+      "pmid": "43226196",
+      "first_author": "Boni E",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.110624",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.110624"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226196/"
+        }
+      ],
+      "summary": "The authors engineered a multi-step differentiation program in E. coli that, starting from genetically identical cells and without external positional cues, produces autonomous spatial patterns in growing colonies. This work demonstrates a bottom-up synthetic biology approach to mimicking multicellular differentiation and morphogenesis in a prokaryote.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "b21e0bba834b",
+      "title": "Reciprocal ZEB1-FGFR3 regulation controls skeletal development.",
+      "abstract": "Mesenchymal stem cell (MSC) lineage commitment during bone development is orchestrated by specific transcriptional factors, but the molecular drivers remain elusive. Here, we identified the zinc-finger transcription factor ZEB1 as a pivotal regulator of early skeletogenesis in perichondrial stem cells. Conditional deletion of Zeb1 in Prx1+ mesenchymal cells resulted in severe chondrodysplasia, characterized by impaired MSC proliferation and defective chondrogenic capacity, whereas osteogenic function was only minimally affected. Transcriptional profiling of Zeb1-deleted MSCs identified Fgfr3, ",
+      "journal": "JCI insight",
+      "doi": "10.1172/jci.insight.207846",
+      "pmid": "43226129",
+      "first_author": "Zang CZ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1172%2Fjci.insight.207846",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1172%2Fjci.insight.207846"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43226129/"
+        }
+      ],
+      "summary": "This study identifies the transcription factor ZEB1 as a key regulator of early skeletal development in perichondrial stem cells. Deleting Zeb1 in Prx1+ mesenchymal cells caused severe chondrodysplasia with impaired MSC proliferation and chondrogenic capacity, while osteogenic function was largely unaffected. Transcriptional profiling linked ZEB1 to Fgfr3, revealing a reciprocal ZEB1-FGFR3 regulatory relationship controlling skeletal development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "transcriptomics",
+        "genomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "1aa16221786e",
+      "title": "Lamins and lineage-relevant transcriptional machinery coordinate gene expression in lineage development.",
+      "abstract": "Lamins are intermediate filament proteins functioning as ubiquitous structural components of the nuclear lamina that interact with and organize the lamina-associated chromatin domains (LADs). LADs remodel during development, and lamins maintain LADs and cell-type-specific gene expression profiles. How ubiquitous lamins achieve cell-type-specific functions during development remains unknown. We show that lamin-A and -B1 are required for mouse midgestational embryogenesis and for maintaining LADs, 3D chromatin interactions, and gene expression in the yolk sac endoderm (YSE). Both lamin-regulated",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118468",
+      "pmid": "43191686",
+      "first_author": "Debic S",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118468",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118468"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191686/"
+        }
+      ],
+      "summary": "This study investigates how ubiquitous nuclear lamina proteins, lamin-A and lamin-B1, achieve cell-type-specific roles during mouse development. The authors show both lamins are required for midgestational embryogenesis and for maintaining lamina-associated chromatin domains, 3D chromatin interactions, and gene expression in yolk sac endoderm. The findings suggest lamins coordinate with lineage-relevant transcriptional machinery to regulate gene expression during lineage development.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "development",
+        "genomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "1e7bcad1d51f",
+      "title": "STAT3 regulates basal cell identity and morphogenesis during early esophageal development.",
+      "abstract": "The transcription factor STAT3 plays broad roles in epithelial biology, yet its function in human esophageal development remains undefined. Using 2D and 3D human induced pluripotent stem cell (hiPSC)-derived platforms, we show that STAT3 is dispensable for definitive endoderm and anterior foregut endoderm specification but becomes essential during the transition to esophageal progenitor-like cells. Moreover, inhibition of STAT3 impairs key progenitor and differentiation marker expression, including TP63, and disrupts 3D organoid formation in both hiPSC-derived and primary human fetal organoids",
+      "journal": "Cell reports",
+      "doi": "10.1016/j.celrep.2026.118449",
+      "pmid": "43138044",
+      "first_author": "Kariuki SW",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.celrep.2026.118449",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.celrep.2026.118449"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138044/"
+        }
+      ],
+      "summary": "Using 2D and 3D human induced pluripotent stem cell-derived models, the authors show that STAT3 is not required for early definitive endoderm or anterior foregut endoderm specification but becomes essential for the transition to esophageal progenitor-like cells. STAT3 inhibition reduced key progenitor and differentiation markers including TP63 and disrupted 3D organoid formation in both hiPSC-derived and primary human fetal organoids.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "CRISPR",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoid"
+    },
+    {
+      "id": "d5b35f18e1ff",
+      "title": "Single-cell transcriptomic analysis of normal mouse early eye development and role of Pax6 in the formation of lens and olfactory placodes.",
+      "abstract": "The bilateral ocular primordia are formed during late gastrulation-early organogenesis. In E9.5 mouse embryos, these structures are comprised from the ectoderm-derived lens placodes, neuroectoderm-derived optic vesicles, and periocular mesenchyme (POM). Here, we present single cell transcriptomic analysis (scRNA-seq) of E8.5-E9.5-E10.5 eye embryogenesis to define mechanisms of cell fate decisions that generate lens, olfactory and adenohypophyseal placodes, multipotent retinal progenitor cells (RPCs), early retinal pigment epithelium (RPE), and the optic stalk. The E9.5 Pax6 -/- embryos, lackin",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118236",
+      "pmid": "43105808",
+      "first_author": "Camerino MJ",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.isci.2026.118236",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.isci.2026.118236"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43105808/"
+        }
+      ],
+      "summary": "This study uses single-cell RNA sequencing of mouse embryos at E8.5, E9.5, and E10.5 to map the cell fate decisions underlying early eye development, including the formation of lens, olfactory, and adenohypophyseal placodes, retinal progenitor cells, retinal pigment epithelium, and the optic stalk. The authors also examine E9.5 Pax6-/- embryos to assess the role of Pax6 in lens and olfactory placode formation.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "977823786834",
+      "title": "Transcriptome-based analysis reveals stage- and lineage-specific metabolic programming during mammalian pre- to peri-implantation embryonic development.",
+      "abstract": "Early embryogenesis is accompanied by profound metabolic remodeling that supports energetic and biosynthetic demands. Although prior studies have described important metabolic changes during human embryo development, progress toward an integrated cross-stage and cross-lineage transcriptome-based comparison of metabolic pathway dynamics remains limited. Here, we leverage transcriptomic data to infer metabolic pathway activity, delineating temporal- and lineage-specific metabolic profiles across human pre- to peri-implantation development, and revealing metabolic remodeling coinciding with major",
+      "journal": "Molecular human reproduction",
+      "doi": "10.1093/molehr/gaag072",
+      "pmid": "43224609",
+      "first_author": "Liu Q",
+      "pub_date": "2026-12-21",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fmolehr%2Fgaag072",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fmolehr%2Fgaag072"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224609/"
+        }
+      ],
+      "summary": "This study uses transcriptomic data to infer metabolic pathway activity across human pre- to peri-implantation embryonic development, revealing stage- and lineage-specific metabolic programming. The analysis identifies metabolic remodeling that coincides with major developmental transitions, providing an integrated cross-stage and cross-lineage view of metabolic dynamics.",
+      "significance": "Medium",
+      "tags": [
+        "transcriptomics",
+        "metabolomics",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "81fc47608bac",
+      "title": "Bioprinting Microtissues Into a Methacrylate Xanthan Gum (XG-MA) Support Bath.",
+      "abstract": "Engineering grafts that mimic the structural and cellular complexity of biological tissues remain a major challenge. Conventional biofabrication techniques, including molding, casting, and the seeding of cells within or onto hydrogels and scaffolds, have been widely investigated for tissue engineering (TE) applications. Although these methods can support the deposition of tissue-specific extracellular matrix (ECM), they provide limited control over spatial organization and construct geometry. Bioprinting is a powerful biofabrication approach for generating cell-laden constructs with controlled",
+      "journal": "Bio-protocol",
+      "doi": "10.21769/BioProtoc.5940",
+      "pmid": "43249846",
+      "first_author": "Spagnuolo FD",
+      "pub_date": "2026-12-20",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21769%2FBioProtoc.5940",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21769%2FBioProtoc.5940"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249846/"
+        }
+      ],
+      "summary": "This protocol describes bioprinting cell-laden microtissues into a methacrylate xanthan gum (XG-MA) support bath, addressing the limited spatial control of conventional molding and casting approaches in tissue engineering. The method aims to generate cell-laden constructs with controlled geometry and spatial organization for tissue engineering grafts.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "tool",
+        "synthetic-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e9c679da0120",
+      "title": "Lineage-enriched cell proliferation code underlies spatio-temporal regulation of cell cycle dynamics in lymphatic vessels.",
+      "abstract": "Cell proliferation underpins organ formation, yet how spatio-temporal expansion of lymphatic endothelial cells (LECs) is controlled remains unclear. Using whole-organism time-course analyses, we show that spatially restricted bursts of LEC proliferation drive morphogenesis of lymphatic vascular beds during zebrafish embryonic and larval development. Vegfc-Vegfr3 (Flt4) signalling is necessary and sufficient for this proliferation by regulating cell cycle length. Single-cell transcriptomic analysis identifies genes forming a unique LEC proliferation code activated during the cell proliferation ",
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-79869-9",
+      "pmid": "43206386",
+      "first_author": "Gloger M",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1038%2Fs41467-026-79869-9",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1038%2Fs41467-026-79869-9"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43206386/"
+        }
+      ],
+      "summary": "Using whole-organism time-course imaging and single-cell transcriptomics in zebrafish, the authors show that spatially restricted bursts of lymphatic endothelial cell (LEC) proliferation drive lymphatic vascular morphogenesis during embryonic and larval development. Vegfc-Vegfr3 (Flt4) signaling is both necessary and sufficient for this proliferation by regulating cell cycle length, and single-cell analysis identifies a lineage-specific 'proliferation code' of genes activated during these proliferative bursts.",
+      "significance": "Medium",
+      "tags": [
+        "single-cell",
+        "development",
+        "transcriptomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "zebrafish"
+    },
+    {
+      "id": "56b07efc0a23",
+      "title": "EMERGE: an interactive online database of quantitative morphological dynamics during Caenorhabditis elegans embryonic development with resolved cell lineage.",
+      "abstract": "During development, spatiotemporal dynamics of cell morphology and gene expression are intricately linked to cell fate specification and physiological function. However, systematically integrating quantitative cell morphology features with gene expression levels at single-cell resolution across an organismal body remains a significant challenge. Here, we present EMERGE (cEll Morphology and gene Expression for embRyoGEnesis; https://emergedb.com), a comprehensive interactive online database dedicated to Caenorhabditis elegans embryogenesis. On top of time-lapse cell morphologies from 37 embryos",
+      "journal": "Nucleic acids research",
+      "doi": "10.1093/nar/gkag1182",
+      "pmid": "43189093",
+      "first_author": "Ye P",
+      "pub_date": "2026-12-15",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fnar%2Fgkag1182",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fnar%2Fgkag1182"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43189093/"
+        }
+      ],
+      "summary": "EMERGE is an interactive online database that integrates quantitative cell morphology dynamics with gene expression at single-cell resolution across Caenorhabditis elegans embryogenesis, built on time-lapse imaging of 37 embryos with resolved cell lineage. It addresses the challenge of systematically linking spatiotemporal morphological features to gene expression during development.",
+      "significance": "Medium",
+      "tags": [
+        "database",
+        "development",
+        "single-cell"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell line"
+    },
+    {
+      "id": "e35a3322fd48",
+      "title": "Polycomb Marked Promoter Methylation Gains in Aging and Cancer are Independent of Replication.",
+      "abstract": "DNA methylation alterations are hallmark features of aging and cancer, occurring early during tumor initiation. Yet how these changes evolve during early tumorigenesis, and whether oncogenic signaling actively drives them, remains poorly understood due to limitations in resolving this at the longitudinal and clonal level. Here we developed a genome-wide DNA methylation profiling method for low DNA amounts and applied it to single stem cell-derived clones from a BRAF V600E -inducible mouse colon organoid model, tracking nucleotide-level methylation heterogeneity over time. BRAF V600E induction ",
+      "journal": "Research square",
+      "doi": "10.21203/rs.3.rs-11569377/v1",
+      "pmid": "43255355",
+      "first_author": "Thursby SJ",
+      "pub_date": "2026-12-14",
+      "source": "PubMed",
+      "url": "https://doi.org/10.21203%2Frs.3.rs-11569377%2Fv1",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.21203%2Frs.3.rs-11569377%2Fv1"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255355/"
+        }
+      ],
+      "summary": "The authors developed a genome-wide DNA methylation profiling method suitable for low DNA inputs and applied it to single stem cell-derived clones from a BRAF V600E-inducible mouse colon organoid model, tracking nucleotide-level methylation heterogeneity longitudinally. They report that Polycomb-marked promoter methylation gains associated with aging and cancer occur independently of DNA replication.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "single-cell",
+        "cancer"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "7c9a0a473bc5",
+      "title": "Convergent Gene Family Evolution Underpins Repeated Transitions to Metamorphic Development across Pancrustacea.",
+      "abstract": "Arthropod developmental modes are highly diverse, ranging from direct development with little morphological change between molts to metamorphic life-stage progressions characterized by profound transformations. Metamorphosis can be defined as a postembryonic life-stage progression event leading to adulthood that is characterized by major morphological changes and changes in the adaptive landscape. Within this framework, we compare four independent evolutionary life history transitions to metamorphic development across Pancrustacea. Using a phylogenomic dataset of 54 species spanning 26 orders,",
+      "journal": "Molecular biology and evolution",
+      "doi": "10.1093/molbev/msag317",
+      "pmid": "43177880",
+      "first_author": "Campli G",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fmolbev%2Fmsag317",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fmolbev%2Fmsag317"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43177880/"
+        }
+      ],
+      "summary": "This study compares four independent evolutionary transitions to metamorphic development across Pancrustacea (crustaceans and insects) using a phylogenomic dataset of 54 species spanning 26 orders. The authors find that convergent gene family evolution underlies these repeated transitions, suggesting similar genomic mechanisms are recruited when metamorphic life histories evolve independently.",
+      "significance": "Medium",
+      "tags": [
+        "evolution",
+        "genomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "dataset"
+    },
+    {
+      "id": "45ad9f64b102",
+      "title": "Human stem cell-based embryo models of implantation and early post-implantation development.",
+      "abstract": "Human implantation and early post-implantation development are pivotal for pregnancy establishment, maternal-fetal interface formation, and early embryonic morphogenesis. Direct investigation remains difficult because these events occur within the uterus, access to human embryonic material is limited, and research is subject to ethical constraints. Human stem cell-based embryo models provide experimentally tractable systems for investigating these developmental processes. In this review, we discuss recent advances in these models, with a focus on implantation and early post-implantation develo",
+      "journal": "Cell regeneration (London, England)",
+      "doi": "10.1186/s13619-026-00313-w",
+      "pmid": "43170854",
+      "first_author": "Zhang X",
+      "pub_date": "2026-12-11",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13619-026-00313-w",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13619-026-00313-w"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43170854/"
+        }
+      ],
+      "summary": "This review discusses recent advances in human stem cell-based embryo models as tractable systems for studying implantation and early post-implantation development, processes that are difficult to investigate directly due to limited access to human embryonic material and ethical constraints. The authors focus on how these models enable research into pregnancy establishment, maternal-fetal interface formation, and early embryonic morphogenesis.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "review",
+        "stem-cells"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "edbd80bc57d8",
+      "title": "Asymmetric Translation of Regenerative Biology into Tissue Engineering: Achievements and Gaps.",
+      "abstract": "The translation of regenerative biology into tissue engineering has been uneven. This work critically analyzes this imbalance by examining the extent to which key principles such as positional control, dedifferentiation, nerve dependence, the niche, fibrosis resolution, and vascular patterning have been incorporated into the design of application strategies. The novelty of this perspective lies in understanding this gap as an unfinished task: although tissue engineering has advanced by emulating microenvironments and local niches, the spatiotemporal complexity of natural regeneration has been ",
+      "journal": "Journal of developmental biology",
+      "doi": "10.3390/jdb14040048",
+      "pmid": "43238639",
+      "first_author": "Herrera-Salazar JC",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjdb14040048",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjdb14040048"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238639/"
+        }
+      ],
+      "summary": "This perspective article critically analyzes the uneven translation of regenerative biology principles—such as positional control, dedifferentiation, nerve dependence, the niche, fibrosis resolution, and vascular patterning—into tissue engineering design strategies. The authors frame this gap as an unfinished task, noting that while tissue engineering has advanced by emulating microenvironments and local niches, the spatiotemporal complexity of natural regeneration remains incompletely captured.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "synthetic-biology",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "72c85af690b1",
+      "title": "From Signals to Structure: The Molecular Logic of Hepatic Organogenesis Across Species.",
+      "abstract": "During embryonic development, extracellular signals, transcription factors, and cellular interactions guide liver formation, hepatic specification, cell differentiation, and tissue organization. This narrative, comparative review synthesizes conserved mechanisms and species-specific features of liver development. We searched PubMed/MEDLINE, ScienceDirect, and Google Scholar for studies published between January 2000 and November 2026, prioritizing experimental investigations, lineage tracing, genetic and functional perturbations, fetal tissue analyses, single-cell and spatial approaches, and t",
+      "journal": "Cells",
+      "doi": "10.3390/cells15242251",
+      "pmid": "43238153",
+      "first_author": "de Oliveira VPS",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15242251",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15242251"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238153/"
+        }
+      ],
+      "summary": "This comparative review synthesizes conserved and species-specific molecular mechanisms governing liver development, covering how extracellular signals, transcription factors, and cell-cell interactions direct hepatic specification, differentiation, and tissue organization. It draws on experimental, lineage-tracing, genetic perturbation, fetal tissue, and single-cell/spatial studies published between 2000 and 2026.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "development",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c678c55d016d",
+      "title": "Intracellular pH Signaling in Development and Beyond.",
+      "abstract": "Intracellular pH (pHi) is rapidly emerging as a dynamic signaling factor rather than merely a homeostatic parameter. Metabolic activity and proton transport generate spatially and temporally patterned pHi changes that influence developmental processes. During embryogenesis, pHi shifts modulate signaling pathways through pH-sensitive protein interactions and post-translational modifications, thereby influencing cell fate decisions and tissue patterning. Similar mechanisms contribute to stem cell differentiation and tissue organization in vitro, where extracellular pH, bicarbonate buffering, and",
+      "journal": "Journal of biochemistry",
+      "doi": "10.1093/jb/mvag101",
+      "pmid": "43165266",
+      "first_author": "Oginuma M",
+      "pub_date": "2026-12-10",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fjb%2Fmvag101",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fjb%2Fmvag101"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165266/"
+        }
+      ],
+      "summary": "This review argues that intracellular pH (pHi) acts as a dynamic signaling factor rather than just a homeostatic parameter, with metabolic activity and proton transport generating spatially and temporally patterned pHi changes. During embryogenesis and in vitro stem cell differentiation, pHi shifts modulate signaling pathways via pH-sensitive protein interactions and post-translational modifications, influencing cell fate decisions and tissue patterning.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "development",
+        "systems-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "8033d1a0794b",
+      "title": "Establishment of Feather Follicle-Derived Epithelial Progenitor Lines for In Vitro Propagation of Non-Cell-Associated Marek's Disease Virus.",
+      "abstract": "Marek's disease virus (MDV) remains a major threat to global poultry production. A central challenge in serotype 1 MDV management is the inability to generate infectious, non-cell-associated virus in vitro. Consequently, commercial vaccines rely on cell-associated strains propagated in chicken embryo fibroblasts (CEFs), requiring an expensive and logistically demanding liquid nitrogen cold chain. While feather follicle epithelial cells naturally produce and shed infectious virus in vivo, establishing an in vitro host model that recapitulates this specialized microenvironment has remained elusi",
+      "journal": "Cells",
+      "doi": "10.3390/cells15232229",
+      "pmid": "43176657",
+      "first_author": "Anjum FR",
+      "pub_date": "2026-12-06",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fcells15232229",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fcells15232229"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43176657/"
+        }
+      ],
+      "summary": "This study reports the establishment of feather follicle-derived epithelial progenitor cell lines that can support in vitro propagation of non-cell-associated Marek's disease virus (MDV), a capability that has been elusive because serotype 1 MDV normally cannot produce infectious cell-free virus in culture. Since feather follicle epithelial cells are the natural site of infectious virus production and shedding in vivo, these progenitor lines offer a potential in vitro model to recapitulate that specialized microenvironment. This could enable production of non-cell-associated vaccines that avoid the costly liquid nitrogen cold chain required for current cell-associated CEF-propagated vaccines.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "methodology",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "31993c40fd4a",
+      "title": "Stem Cell-Based Therapies for Osteoarthritis and Sports Medicine-Related Musculoskeletal Conditions: Regulatory, Clinical, and Emerging Access Pathways in the United States.",
+      "abstract": "There has been a surge in interest in stem cell therapies among patients seeking treatment for musculoskeletal conditions. The United States has limited access to stem cell therapies for the management of orthopaedic conditions owing to strict regulations; however, there have been efforts within the United States to expand access to stem cells in the treatment of orthopaedic conditions.",
+      "journal": "Orthopaedic journal of sports medicine",
+      "doi": "10.1177/23259671261506769",
+      "pmid": "43260435",
+      "first_author": "Zhou FY",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1177%2F23259671261506769",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1177%2F23259671261506769"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260435/"
+        }
+      ],
+      "summary": "This paper reviews the regulatory landscape, clinical evidence, and emerging access pathways for stem cell-based therapies used to treat osteoarthritis and sports medicine-related musculoskeletal conditions in the United States. It notes that strict US regulations currently limit patient access to these therapies, while highlighting ongoing efforts to expand access for orthopaedic applications.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review",
+        "CRISPR"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "547a1d0f3048",
+      "title": "Bronchopulmonary Dysplasia in Preterm Infants: Clinical Features, Risk Factors, Pathogenesis, and Therapeutic Strategies.",
+      "abstract": "Bronchopulmonary dysplasia (BPD) is the most prevalent chronic lung disease of preterm infancy and a leading cause of long-term respiratory morbidity, disproportionately affecting infants born at extremely low gestational ages. The diagnostic model has shifted significantly, with the first oxygen-dependency criteria being replaced by the system, which groups the severity of BPD by the mode of respiratory support required at the age of 36 weeks post-menstrual age (PMA). This review synthesizes current evidence on the pathophysiology, epidemiology, clinical management, and emerging therapeutic s",
+      "journal": "Pediatric discovery",
+      "doi": "10.1002/pdi3.70087",
+      "pmid": "43252121",
+      "first_author": "Rahaman S",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fpdi3.70087",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fpdi3.70087"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252121/"
+        }
+      ],
+      "summary": "This review synthesizes current evidence on bronchopulmonary dysplasia (BPD), the most common chronic lung disease of preterm infants, covering its epidemiology, risk factors, pathophysiology, and clinical management. It highlights the shift in diagnostic criteria from oxygen-dependency measures to a system that grades BPD severity by the mode of respiratory support required at 36 weeks post-menstrual age, and discusses emerging therapeutic strategies.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "review",
+        "development"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "79981b7b0975",
+      "title": "Engineering Self-Organization for Bone Organoid Construction.",
+      "abstract": "Self-organization, as the foundation of bone organoids, includes three modes: self-assembly, self-patterning, and self-morphogenesis. However, current construction approaches rely exclusively on the spontaneous self-organization of stem cells, lacking precise regulation of these processes, leading to bottlenecks in practical applications such as batch-to-batch heterogeneity, size limitations, and single functionality. Here, we propose an innovative strategy for constructing bone organoids through engineered self-organization. We initially discuss the specific biological mechanisms underlying t",
+      "journal": "Exploration (Beijing, China)",
+      "doi": "10.1002/exp2.70258",
+      "pmid": "43178957",
+      "first_author": "Hong J",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fexp2.70258",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fexp2.70258"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43178957/"
+        }
+      ],
+      "summary": "This paper proposes an 'engineered self-organization' strategy for building bone organoids, arguing that current approaches rely solely on spontaneous stem cell self-organization and therefore suffer from batch-to-batch heterogeneity, size limitations, and limited functionality. The authors frame bone organoid construction around three modes—self-assembly, self-patterning, and self-morphogenesis—and discuss the biological mechanisms underlying these processes as a basis for more precise regulation.",
+      "significance": "Medium",
+      "tags": [
+        "synthetic-biology",
+        "methodology",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoid"
+    },
+    {
+      "id": "100c119396e0",
+      "title": "Prenatal Exposure to Maternal Stress Drives Neurodevelopmental Disruptions in the Fetal Hypothalamus.",
+      "abstract": "The hypothalamus plays a central role in integrating physiological stressors to maintain homeostasis, yet how fetal neurodevelopment in the hypothalamus is shaped by intrauterine maternal stress exposure remains understudied. This is especially true in the context of sex-divergent mechanisms underlying neurodevelopmental disorders, which are increasingly being linked to perturbation of the intrauterine environment. Herein, we utilize a mouse model of prenatal maternal cold stress exposure to study the impacts on neural stem and progenitor cell (NSPC) developmental programs in the fetal hypotha",
+      "journal": "eNeuro",
+      "doi": "10.1523/ENEURO.0192-26.2026",
+      "pmid": "43015090",
+      "first_author": "Bao K",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1523%2FENEURO.0192-26.2026",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1523%2FENEURO.0192-26.2026"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43015090/"
+        }
+      ],
+      "summary": "This study uses a mouse model of prenatal maternal cold stress to examine how intrauterine stress exposure affects neural stem and progenitor cell (NSPC) developmental programs in the fetal hypothalamus. The work focuses on sex-divergent mechanisms that may underlie neurodevelopmental disorders linked to perturbation of the intrauterine environment. The abstract is truncated, so specific findings on the nature and direction of the neurodevelopmental disruptions are not reported.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development",
+        "transcriptomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "f61a6d1e3d56",
+      "title": "Long-term functional 3D human skeletal muscle constructs from human induced pluripotent stem cells enable electrically controlled remodelling studies.",
+      "abstract": "Studying skeletal muscle remodelling across large temporal scales is difficult because most three-dimensional tissue-engineered skeletal muscle (3D-TESM) models cannot sustain stable development over prolonged culture. Skeletal muscle adaptation in vivo is strongly influenced by tissue activation and lengthening/shortening states. However, most 3D-TESM models are mechanically restrictive, limiting both passive and activation-dependent shortening/lengthening cycles, thereby constraining structural remodelling. Often, this restriction arises from rigid anchoring pillars that mechanically constra",
+      "journal": "Frontiers in physiology",
+      "doi": "10.3389/fphys.2026.1856775",
+      "pmid": "43261285",
+      "first_author": "Rivares Benitez C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphys.2026.1856775",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphys.2026.1856775"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261285/"
+        }
+      ],
+      "summary": "This paper describes a 3D tissue-engineered skeletal muscle model derived from human induced pluripotent stem cells that can be maintained over long culture periods, addressing the limited longevity of existing 3D muscle constructs. The constructs are designed to allow passive and activation-dependent lengthening/shortening rather than being mechanically restricted by rigid anchoring, and they enable electrically controlled stimulation for studying muscle remodelling. The work provides a platform for investigating skeletal muscle adaptation over extended timescales in vitro.",
+      "significance": "Medium",
+      "tags": [
+        "methodology",
+        "synthetic-biology",
+        "development"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "in vivo"
+    },
+    {
+      "id": "2b5ba9e5fd60",
+      "title": "From microsurgery to molecular medicine: a comprehensive review of azoospermia diagnosis and management.",
+      "abstract": "Azoospermia, defined as the complete absence of spermatozoa in the ejaculate, affects approximately 1% of men and represents a severe form of male infertility. Accurate differentiation between obstructive azoospermia (OA) and non-obstructive azoospermia (NOA) is essential, as treatment strategies and prognoses differ significantly.",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2006241",
+      "pmid": "43260701",
+      "first_author": "Luo H",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2006241",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2006241"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260701/"
+        }
+      ],
+      "summary": "This review addresses azoospermia, the complete absence of sperm in semen affecting about 1% of men, a severe form of male infertility. It emphasizes the clinical importance of distinguishing obstructive from non-obstructive azoospermia, since the two forms require different treatments and carry different prognoses.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "39c90ebbed50",
+      "title": "Thymic organoids for T-cell development and central tolerance: engineering strategies and functional assessment.",
+      "abstract": "Thymic organoids are being developed to reproduce selected thymic functions for developmental studies, disease modeling, T-cell production and immune reconstitution. Current platforms differ substantially in cellular composition, epithelial maturity, spatial organization and functional validation. This review compares stromal-cell-based artificial thymic organoids, pluripotent-stem-cell-derived multicellular constructs, primary thymic epithelial organoids, decellularized thymic extracellular-matrix scaffolds and defined-matrix or biofabrication systems. We distinguish evidence for tissue organ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2043965",
+      "pmid": "43260632",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2043965",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2043965"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260632/"
+        }
+      ],
+      "summary": "This review compares five major thymic organoid platforms—stromal-cell-based artificial thymic organoids, pluripotent-stem-cell-derived multicellular constructs, primary thymic epithelial organoids, decellularized extracellular-matrix scaffolds, and defined-matrix or biofabrication systems—for reproducing thymic functions such as T-cell development and central tolerance. It highlights substantial differences among platforms in cellular composition, epithelial maturity, spatial organization, and functional validation, and distinguishes evidence for tissue organization from functional outcomes.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "review",
+        "synthetic-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "038edfca3e15",
+      "title": "Patient iPSC-derived 3D chondrogenic cultures reveal defective ECM deposition and altered chondrogenic trajectory in Saul-Wilson syndrome.",
+      "abstract": "Saul-Wilson syndrome (SWS) is a skeletal dysplasia characterized by primordial dwarfism and progeroid features caused by a recurrent dominant COG4 variant (p.G516R). Although previous studies have established defects in Golgi trafficking and glycosylation associated with this variant, the developmental processes leading to skeletal abnormalities in SWS remain unclear.",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2009914",
+      "pmid": "43260202",
+      "first_author": "Mahajan S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2009914",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2009914"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260202/"
+        }
+      ],
+      "summary": "This study uses patient-derived iPSC 3D chondrogenic cultures to model Saul-Wilson syndrome, a skeletal dysplasia caused by a recurrent dominant COG4 variant (p.G516R). The authors report defective extracellular matrix deposition and an altered chondrogenic differentiation trajectory in SWS cells, extending prior findings of Golgi trafficking and glycosylation defects to skeletal development.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "CRISPR",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "993a5f7d8884",
+      "title": "Integrating mesenchymal stromal cells and complementary cell sources for bladder wall reconstruction.",
+      "abstract": "Bladder reconstruction remains challenging because tissue replacement does not necessarily restore physiological urine storage and emptying. Complications associated with intestinal substitutes motivate the development of engineered tissues that more closely reproduce the native wall. Mesenchymal stromal cells (MSCs) are attractive for their immunomodulatory activity, matrix production, paracrine repair mechanisms and differentiation potential. In vitro urothelial induction protocols have explored the capacity of MSCs to acquire an epithelial phenotype with urothelial-like characteristics. How",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2037719",
+      "pmid": "43260006",
+      "first_author": "Pasqua M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2037719",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2037719"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260006/"
+        }
+      ],
+      "summary": "This review addresses the challenge of bladder wall reconstruction, noting that intestinal tissue substitutes cause complications and that engineered tissues are needed to better mimic native bladder physiology. It highlights mesenchymal stromal cells (MSCs) as promising candidates due to their immunomodulatory, matrix-producing, paracrine, and differentiation properties, and discusses in vitro protocols for inducing MSCs toward a urothelial-like epithelial phenotype.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "synthetic-biology",
+        "clinical"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "3f6f2122edbd",
+      "title": "miR-29b regulates group 1 innate lymphoid cell development and function.",
+      "abstract": "Group 1 innate lymphoid cells incorporate both the well-studied natural killer (NK) cells and the relatively newly described type 1 innate lymphoid cell (ILC1). These cell types have been shown to be important in several homeostatic processes and in protecting the host from viral infection, especially herpesviruses including cytomegalovirus, as well as from malignancies such as acute myeloid leukemia (AML), among others. Despite their effector functions being well characterized, the mechanisms regulating group 1 ILC development and function remain relatively understudied. We have previously sh",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1859937",
+      "pmid": "43255574",
+      "first_author": "Lordo MR",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1859937",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1859937"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255574/"
+        }
+      ],
+      "summary": "This study investigates how the microRNA miR-29b regulates the development and function of group 1 innate lymphoid cells, which include NK cells and ILC1s. These cells are important for host defense against viral infections such as cytomegalovirus and against malignancies like acute myeloid leukemia. The work addresses previously understudied mechanisms controlling group 1 ILC biology.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "transcriptomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "2548163fea61",
+      "title": "Hotspots and Trends of Microglia in Hypoxic-Ischemic Encephalopathy: A Bibliometric Analysis from 2000 to 2025.",
+      "abstract": "Hypoxic-ischemic encephalopathy (HIE) is a severe neurological condition that occurs in both neonates and adults but differs substantially in etiology, pathophysiology, and therapeutic context. Microglia are core regulatory cells of neuroinflammation and critically modulate HIE pathological progression and neural repair in both settings. This study aimed to systematically sort out the research status, hotspots, evolution trends, and existing deficiencies of global research on microglia in HIE from 2000 to 2025, so as to provide novel perspectives and reliable evidence for subsequent basic rese",
+      "journal": "Journal of inflammation research",
+      "doi": "10.2147/JIR.S653061",
+      "pmid": "43252172",
+      "first_author": "Wu C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.2147%2FJIR.S653061",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.2147%2FJIR.S653061"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252172/"
+        }
+      ],
+      "summary": "This bibliometric analysis maps 25 years (2000–2025) of global research on microglia in hypoxic-ischemic encephalopathy, identifying research hotspots, evolution trends, and gaps across neonatal and adult HIE contexts. It provides a systematic overview of the field's status and deficiencies to guide future basic research.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "review",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "93ec265476b3",
+      "title": "Genetics of osteopetrosis: pathogenesis, clinical heterogeneity, and emerging therapies.",
+      "abstract": "Osteopetrosis comprises inherited disorders in which impaired osteoclast differentiation or bone resorption leads to osteosclerosis. Retention of primary bone and disruption of normal bone architecture help explain why elevated bone mineral density can coexist with skeletal fragility. Recurrent fractures and delayed healing are major clinical concerns in adults with autosomal dominant osteopetrosis (ADO), whereas severe infantile autosomal recessive osteopetrosis (ARO) may present with marrow failure, cranial nerve compression, and calcium-phosphate disturbances such as osteopetrorickets. This",
+      "journal": "Frontiers in endocrinology",
+      "doi": "10.3389/fendo.2026.2018331",
+      "pmid": "43252004",
+      "first_author": "Zhong K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffendo.2026.2018331",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffendo.2026.2018331"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43252004/"
+        }
+      ],
+      "summary": "This review covers inherited osteopetrosis disorders, in which defective osteoclast differentiation or bone resorption causes osteosclerosis, explaining how high bone mineral density can coexist with skeletal fragility. It contrasts the clinical presentation of autosomal dominant osteopetrosis (recurrent fractures and delayed healing in adults) with severe infantile autosomal recessive forms (marrow failure, cranial nerve compression, and calcium-phosphate disturbances such as osteopetrorickets), and discusses emerging therapies.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "genomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c265a4da3825",
+      "title": "Machine learning-based modeling and molecular dynamics simulations reveal a potential post-transcriptional mechanism of SOX2 autoregulation and suggest competition with HuR.",
+      "abstract": "SRY-box transcription factor 2 (SOX2) is a master regulator of development, stem cell identity, and pluripotency. Abnormal levels of SOX2 have been linked to numerous cancers as well as neurodegenerative diseases such as Alzheimer's and Parkinson's disease. While SOX2's transcriptional regulation of gene expression is well established, less is understood about its ability to bind RNA.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1969805",
+      "pmid": "43249635",
+      "first_author": "Doherty CF",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1969805"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249635/"
+        }
+      ],
+      "summary": "This study uses machine learning modeling and molecular dynamics simulations to investigate a potential post-transcriptional mechanism by which SOX2 autoregulates itself through RNA binding, and suggests that SOX2 may compete with the RNA-binding protein HuR. The work highlights an understudied RNA-binding role for SOX2 beyond its well-established transcriptional functions.",
+      "significance": "Low",
+      "tags": [
+        "machine-learning",
+        "methodology",
+        "transcriptomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "1e99679e3f76",
+      "title": "From resistance mechanism to formulation design: engineering polymeric and lipid-polymer hybrid nanoparticles for cancer resensitization.",
+      "abstract": "Therapeutic resistance is the principal cause of failure in cancer chemotherapy, and several major resistance mechanisms create a delivery barrier as well as a biological one. Polymeric nanoparticles are widely proposed as a solution, yet the literature is generally organized by platform, cancer type or resistance pathway, leaving the relationship between a specific barrier and the formulation characteristics required to overcome it insufficiently defined. This review examines four resistance-associated barriers in depth, namely transporter-mediated efflux, altered intracellular trafficking, s",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2034279",
+      "pmid": "43249490",
+      "first_author": "Eltaib L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2034279",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2034279"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43249490/"
+        }
+      ],
+      "summary": "This review examines four resistance-associated barriers in cancer chemotherapy—transporter-mediated efflux, altered intracellular trafficking, and others—and links each specific barrier to the formulation characteristics of polymeric and lipid-polymer hybrid nanoparticles needed to overcome it. The authors argue that the literature is typically organized by platform, cancer type, or resistance pathway, leaving the barrier-to-formulation relationship poorly defined, and they aim to bridge that gap to guide rational nanoparticle design for cancer resensitization.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3755757b142f",
+      "title": "Dynamic interplay between breast cancer stem cell plasticity and immune evasion: mechanistic evidence and therapeutic implications.",
+      "abstract": "Therapeutic resistance and disease recurrence remain major challenges in breast cancer treatment, and breast cancer stem cells (BCSCs) may contribute to these processes through their capacity for self-renewal, phenotypic plasticity, and interaction with the tumor immune microenvironment. This review first outlines the biological basis of BCSC plasticity and the major mechanisms of tumor immune evasion, including immunosuppressive signaling, impaired antigen presentation, and remodeling of the tumor immune microenvironment. We then examine the dynamic interplay between BCSC plasticity and immun",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2034574",
+      "pmid": "43248260",
+      "first_author": "Liu Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2034574",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2034574"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248260/"
+        }
+      ],
+      "summary": "This review examines how breast cancer stem cells (BCSCs) contribute to treatment resistance and recurrence through their self-renewal capacity, phenotypic plasticity, and interactions with the tumor immune microenvironment. It outlines the biological basis of BCSC plasticity alongside major immune evasion mechanisms—including immunosuppressive signaling, impaired antigen presentation, and immune microenvironment remodeling—and discusses the dynamic interplay between the two. The authors also consider therapeutic implications of targeting this interplay.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "6caea04db6d8",
+      "title": "Sustained epithelial ID2 drives hair follicle degeneration and progressive alopecia.",
+      "abstract": "The ID (Inhibitor of DNA binding) proteins regulate epithelial progenitor cell proliferation and differentiation, yet their roles at the level of the entire organ, such as hair follicle, remain incompletely defined. Here, we examined the effects of epithelial overexpression of ID2, a downstream effector of BMP signaling, on hair follicle development and long-term maintenance. Epithelial-driven ID2 activation in transgenic mice resulted in a striking phenotype marked by decreased hair density, aberrant hair shafts and early-onset alopecia. Although many mutant follicles completed morphogenesis ",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.1859509",
+      "pmid": "43248218",
+      "first_author": "Olczak-Cossu A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.1859509",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.1859509"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248218/"
+        }
+      ],
+      "summary": "This study shows that sustained overexpression of ID2, a downstream effector of BMP signaling, in the hair follicle epithelium of transgenic mice causes decreased hair density, abnormal hair shafts, and early-onset alopecia. The findings indicate that epithelial ID2 activity impairs hair follicle development and long-term maintenance, contributing to progressive hair loss.",
+      "significance": "Medium",
+      "tags": [
+        "development",
+        "epigenomics"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "40c530ced4e9",
+      "title": "Advances in chemotherapy and immunotherapy for small-cell lung cancer.",
+      "abstract": "Small-cell lung cancer (SCLC) is an aggressive neuroendocrine malignancy characterized by rapid growth, early dissemination, and almost universal relapse after initial therapy. Platinum plus etoposide remains the cytotoxic backbone, but its durability is restricted by profound intratumoral heterogeneity, lineage plasticity, and rapid acquisition of multidrug resistance. Immune checkpoint inhibition has changed the first-line treatment of extensive-stage disease and, more recently, consolidation durvalumab has extended immunotherapy into limited-stage SCLC. Nevertheless, the absolute survival i",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2042200",
+      "pmid": "43248187",
+      "first_author": "Jiao J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2042200",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2042200"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248187/"
+        }
+      ],
+      "summary": "This review summarizes the current treatment landscape for small-cell lung cancer, noting that platinum-etoposide chemotherapy remains the backbone but offers limited durability due to intratumoral heterogeneity, lineage plasticity, and rapid multidrug resistance. It highlights how immune checkpoint inhibition has changed first-line treatment for extensive-stage disease and, with consolidation durvalumab, extended immunotherapy into limited-stage SCLC, while noting that absolute survival benefits remain modest.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "cancer",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "dc9beb1d921c",
+      "title": "Biomaterials and high-throughput biofabrication for human-relevant 3D cancer models: towards functional precision oncology.",
+      "abstract": "Conventional two-dimensional cultures and animal models often provide limited prediction of how human tumours respond to therapy. Three-dimensional (3D) cancer models offer a more physiologically relevant alternative by reproducing important features of the tumour microenvironment, including extracellular matrix (ECM) interactions, mechanical cues, multicellular organisation and transport gradients. However, their value for drug development depends not only on biological relevance, but also on whether they can be generated reproducibly, at useful scale and with appropriate quality control. In ",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "doi": "10.3389/fbioe.2026.2037977",
+      "pmid": "43248056",
+      "first_author": "Paxinou A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbioe.2026.2037977",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbioe.2026.2037977"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43248056/"
+        }
+      ],
+      "summary": "This review argues that 3D cancer models—which better reproduce tumour microenvironment features like ECM interactions, mechanical cues, and multicellular organisation than 2D cultures or animal models—could improve prediction of therapy response. It emphasises that their value for drug development hinges on reproducible, scalable generation with appropriate quality control, pointing toward functional precision oncology.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "c2c34d3564b4",
+      "title": "Loss-of-function missense mutations in TBX2 contribute to sporadic congenital heart disease by impairing transcriptional regulation.",
+      "abstract": "Congenital heart disease (CHD) is the most common structural birth defect, yet the molecular etiology underlying sporadic cases remains incompletely understood. T-box transcription factor 2 (TBX2, OMIM: 600747) plays a critical transcriptional regulatory role in atrioventricular canal patterning and cardiac septation. This study aimed to screen for rare coding variants of TBX2 in pediatric patients with sporadic CHD and characterize their transcriptional functional consequences in vitro.",
+      "journal": "Frontiers in pediatrics",
+      "doi": "10.3389/fped.2026.2041808",
+      "pmid": "43260395",
+      "first_author": "Xu Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffped.2026.2041808",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffped.2026.2041808"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260395/"
+        }
+      ],
+      "summary": "This study screened pediatric patients with sporadic congenital heart disease for rare coding variants in the transcription factor gene TBX2 and functionally characterized the identified variants in vitro. Loss-of-function missense mutations in TBX2 were found to impair its transcriptional regulatory activity, suggesting a contribution to sporadic CHD.",
+      "significance": "Medium",
+      "tags": [
+        "genomics",
+        "transcriptomics",
+        "development"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "8a1287376b96",
+      "title": "Microglia at sensory and motor interfaces in the developing spinal cord.",
+      "abstract": "Microglia colonize the spinal cord early in embryonic development and transiently accumulate at distinct sites associated with developing sensory and motor circuits. In the embryonic dorsolateral spinal cord, microglia are found near the growing central projections of dorsal root ganglion neurons. Depletion studies implicate macrophage-lineage cells in sensory neuron development, but the specific contribution of dorsolateral microglia remains unclear. After birth, microglia contribute to the refinement of primary sensory projections in the dorsal horn. At the embryonic motor interface, microgl",
+      "journal": "Frontiers in cell and developmental biology",
+      "doi": "10.3389/fcell.2026.2020801",
+      "pmid": "43255895",
+      "first_author": "Tsuruta K",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcell.2026.2020801",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcell.2026.2020801"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255895/"
+        }
+      ],
+      "summary": "This review discusses how microglia colonize the embryonic spinal cord and transiently accumulate at sites tied to developing sensory and motor circuits, including near growing dorsal root ganglion neuron projections in the dorsolateral cord and at the motor interface. It notes that depletion studies implicate macrophage-lineage cells in sensory neuron development, though the specific role of dorsolateral microglia remains unclear, and that after birth microglia help refine primary sensory projections in the dorsal horn.",
+      "significance": "Low",
+      "tags": [
+        "neuroscience",
+        "development",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    }
+  ]
+}

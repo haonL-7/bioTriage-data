@@ -1,0 +1,1944 @@
+{
+  "channel": "pharmacology-chemical-biology",
+  "generated_at": "2027-01-02T00:28:31.404557",
+  "count": 59,
+  "papers": [
+    {
+      "id": "0d2c4bc71675",
+      "title": "Surface chemistry guided MetaSPR chips with tailored carboxyl interfaces for cross-scale molecular interaction and proteomic fishing.",
+      "abstract": "Metasurface plasmon resonance (MetaSPR) enables sensitive, label-free biomolecular analysis, but its use in affinity-based molecular fishing remains limited by insufficient surface capacity and inadequate matching between chip chemistry and assay format. A rational MetaSPR interface that can support both interaction analysis and small-molecule bait-mediated target enrichment is therefore urgently needed. Here, we develop a surface-chemistry-guided MetaSPR platform by comparing three carboxyl-terminated interfaces on a nanocup-array chip: short-chain thiol self-assembled monolayers (SAMs), an a",
+      "journal": "Materials today. Bio",
+      "doi": "10.1016/j.mtbio.2026.103928",
+      "pmid": "43219720",
+      "first_author": "Cheng W",
+      "pub_date": "2027-02-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103928",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.mtbio.2026.103928"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219720/"
+        }
+      ],
+      "summary": "The authors developed a surface-chemistry-guided MetaSPR platform by comparing three carboxyl-terminated interfaces on a nanocup-array chip to improve label-free biomolecular interaction analysis and affinity-based molecular fishing. The work addresses limited surface capacity and poor matching between chip chemistry and assay format, aiming to support both interaction analysis and small-molecule bait-mediated target enrichment.",
+      "significance": "Medium",
+      "tags": [
+        "proteomics",
+        "methodology",
+        "tool"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "85c59a6edb73",
+      "title": "Targeting DUSP6 attenuates neointimal hyperplasia through regulation of p27 and N-cadherin in vascular smooth muscle cells.",
+      "abstract": "Dual-specificity phosphatase 6 (DUSP6) has been implicated in multiple pathophysiological processes; however, its role in vascular remodelling remains unclear. This study aimed to investigate the function of DUSP6 in vascular smooth muscle cell (VSMC) phenotypic modulation and neointimal formation, and to explore associated molecular changes.",
+      "journal": "Clinical and translational medicine",
+      "doi": "10.1002/ctm2.70919",
+      "pmid": "43261748",
+      "first_author": "Hamdin CD",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fctm2.70919",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fctm2.70919"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261748/"
+        }
+      ],
+      "summary": "This study investigates the role of the phosphatase DUSP6 in vascular smooth muscle cell phenotypic modulation and neointimal formation, a process underlying vascular remodelling. The authors propose that targeting DUSP6 attenuates neointimal hyperplasia through regulation of p27 and N-cadherin, though the abstract reports only the study's aims rather than specific results.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ee35ad25ccbc",
+      "title": "Therapeutic management of arrhythmic mitral valve prolapse: a systematic review of literature.",
+      "abstract": "Arrhythmic mitral valve prolapse is an increasingly recognized cause of sudden cardiac death, yet its therapeutic management relies on observational evidence. This systematic review evaluated pharmacological therapy, catheter ablation, implantable cardioverter-defibrillator therapy, and mitral valve surgery and identified evidence gaps. MEDLINE and Embase were searched in May 2026 in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 statement (PROSPERO CRD420261449627). Syndromic forms, such as Marfan syndrome, were excluded. Of 1933 records, 13 studie",
+      "journal": "European heart journal open",
+      "doi": "10.1093/ehjopen/oeag216",
+      "pmid": "43260943",
+      "first_author": "Galanti K",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1093%2Fehjopen%2Foeag216",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1093%2Fehjopen%2Foeag216"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260943/"
+        }
+      ],
+      "summary": "This systematic review examined the therapeutic management of arrhythmic mitral valve prolapse, a condition increasingly recognized as a cause of sudden cardiac death, by evaluating pharmacological therapy, catheter ablation, implantable cardioverter-defibrillator therapy, and mitral valve surgery. Searching MEDLINE and Embase yielded 1933 records, of which 13 studies met inclusion criteria (excluding syndromic forms such as Marfan syndrome). The review identifies evidence gaps, underscoring that current management relies on observational evidence rather than randomized trials.",
+      "significance": "Medium",
+      "tags": [
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "2edfd70c1284",
+      "title": "Exploring the Phytochemical Diversity and Biological Activities of Tridax procumbens Linn.: A Systematic and Comprehensive Review.",
+      "abstract": "Tridax procumbens L. (Asteraceae), commonly known as coatbuttons, is a widely distributed plant of significant medicinal importance due to its rich diversity of phytochemical constituents. It has been traditionally used by various ethnic communities to treat wounds, infections, and metabolic disorders. This study provides a systematic review of the existing literature on the phytochemical composition, biological activities, and applications of T. procumbens, with a focus on its therapeutic potential and prospects for future drug development. A systematic review was conducted in accordance with",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72070",
+      "pmid": "43257705",
+      "first_author": "Raj K",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72070",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72070"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257705/"
+        }
+      ],
+      "summary": "This systematic review compiles existing literature on the phytochemical composition and biological activities of Tridax procumbens, a widely distributed medicinal plant traditionally used for wounds, infections, and metabolic disorders. It highlights the plant's therapeutic potential and prospects for future drug development.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "plants"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "62eec80399d8",
+      "title": "Highly Oxidized Enantiomeric Biphenyl Derivatives With Potent Anti-Inflammatory Activity From the Stems of Blachia pentzii.",
+      "abstract": "Two previously undescribed highly oxidized biphenyl derivatives, blachianols A and B (1 and 2), were isolated from the stems of Blachia pentzii, and two pairs of enantiomers (1a/1b and 2a/2b) were successfully separated by chiral resolution. Their structures were unambiguously characterized by comprehensive spectroscopic analyses, and a rare structural transformation phenomenon was observed. Bioactivity assays revealed that blachianol B (2) strongly inhibited LPS-induced NO production in RAW264.7 macrophages with an IC50 of 6.09 ± 0.88 µM, outperforming the positive control L-NMMA. Compound 2 ",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.72072",
+      "pmid": "43257687",
+      "first_author": "Zhang FC",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.72072",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.72072"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257687/"
+        }
+      ],
+      "summary": "Two new highly oxidized biphenyl derivatives, blachianols A and B, were isolated from the stems of Blachia pentzii, and their enantiomers were separated by chiral resolution and structurally characterized spectroscopically. Blachianol B strongly inhibited LPS-induced nitric oxide production in RAW264.7 macrophages (IC50 6.09 ± 0.88 µM), outperforming the positive control L-NMMA, indicating potent anti-inflammatory activity.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "plants",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c0a78d9e22b0",
+      "title": "Arbutin: An Updated Insights Into Pharmacological and Therapeutical Aspects.",
+      "abstract": "Arbutin, a natural hydroquinone glycoside found mainly in Arctostaphylos uva-ursi (bearberry) leaves, is widely studied for its skin-lightening and therapeutic properties. It inhibits tyrosinase, reducing melanin synthesis with relatively low cytotoxicity at therapeutic concentrations. Arbutin also exhibits antioxidant, anti-inflammatory, antimicrobial, and hepatoprotective activities, although evidence is primarily preclinical with limited clinical validation. However, arbutin's clinical effectiveness is limited by poor skin penetration, low bioavailability, and instability due to its hydroph",
+      "journal": "Chemistry & biodiversity",
+      "doi": "10.1002/cbdv.71940",
+      "pmid": "43257582",
+      "first_author": "Salman M",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbdv.71940",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbdv.71940"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257582/"
+        }
+      ],
+      "summary": "This review summarizes the pharmacology of arbutin, a natural hydroquinone glycoside from bearberry leaves, highlighting its tyrosinase-inhibiting skin-lightening activity along with antioxidant, anti-inflammatory, antimicrobial, and hepatoprotective effects. The authors note that most evidence is preclinical with limited clinical validation, and that poor skin penetration, low bioavailability, and instability constrain its therapeutic use.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "review",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "4f380442b0d6",
+      "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
+      "abstract": "Host microRNA (miRNA) dysregulation has recently been identified as a key mechanism that facilitates the synergistic relationship between viral pathogens and cellular transformation in virus-associated cancers. Oncogenic viruses, such as hepatitis B virus (HBV), hepatitis C virus (HCV), human papillomavirus (HPV), Epstein-Barr virus (EBV; human herpesvirus 4), Kaposi sarcoma-associated herpesvirus (KSHV; human herpesvirus 8), and human T-lymphotropic virus type 1 (HTLV-1) dysregulate host miRNA expression through viral oncoproteins, epigenetic remodeling, inflammatory signaling, and non-coding",
+      "journal": "Cancer pathogenesis and therapy",
+      "doi": "10.1016/j.cpt.2026.08.002",
+      "pmid": "43217055",
+      "first_author": "Khan YS",
+      "pub_date": "2027-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.cpt.2026.08.002",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.cpt.2026.08.002"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217055/"
+        }
+      ],
+      "summary": "This review examines how oncogenic viruses (HBV, HCV, HPV, EBV, KSHV, HTLV-1) dysregulate host microRNA expression through viral oncoproteins, epigenetic remodeling, inflammatory signaling, and non-coding RNA interactions, contributing to cellular transformation in virus-associated cancers. It spans molecular mechanisms through to potential therapeutic applications targeting miRNA dysregulation.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "cancer",
+        "microbiology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "191239fe122a",
+      "title": "The Ethanolic Extract of Myrrh Induces Apoptosis in Lung Cancer Cells via AKT Inhibition.",
+      "abstract": "Myrrh, an oleogum resin obtained from Commiphora myrrha, has traditionally been used in East Asian medicine to promote blood circulation and alleviate blood stasis. Although myrrh exerts various pharmacological effects, its anticancer effects against lung cancer remain unclear. This study investigated the apoptosis-inducing effects of the ethanolic extract of myrrh (ME) in human lung cancer cells and explored the underlying mechanisms.",
+      "journal": "Journal of pharmacopuncture",
+      "doi": "",
+      "pmid": "43255986",
+      "first_author": "Kim S",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255986/",
+      "links": [
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255986/"
+        }
+      ],
+      "summary": "This study investigates whether an ethanolic extract of myrrh, a traditional East Asian medicine resin, can induce apoptosis in human lung cancer cells and examines the underlying mechanism. The title indicates that the extract induces apoptosis via AKT inhibition, though the abstract itself provides only the study rationale without reporting specific results.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "26a773a7d50b",
+      "title": "Protonation and Protein Environment-Dependent Mechanisms of Transphosphorylation in the Catalytic Site of Dual Specificity Phosphatase 5: A DFT Mechanistic Study Using the pNPP Model.",
+      "abstract": "Dual-specificity phosphatase 5 (DUSP5) regulates nuclear ERK1/2 signaling through cysteine-mediated dephosphorylation, yet the intrinsic chemical factors governing the phosphoryl-transfer step remain incompletely understood. Here, density functional theory calculations were used to examine transphosphorylation of p-nitrophenyl phosphate (pNPP) by methanethiolate as a reduced model of Cys263 phosphorylation in DUSP5. A benchmarking analysis showed that the M06-2X/6-311++G(3df,3pd)//M06-2X/6-311+G(d,p) level of theory provides a balanced description of dianionic pNPP stability, transphosphorylat",
+      "journal": "The journal of physical chemistry. B",
+      "doi": "10.1021/acs.jpcb.6c06032",
+      "pmid": "43221961",
+      "first_author": "Atangulov AB",
+      "pub_date": "2026-12-31",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jpcb.6c06032",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jpcb.6c06032"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43221961/"
+        }
+      ],
+      "summary": "This study uses density functional theory calculations to model the phosphoryl-transfer step of DUSP5, a phosphatase that regulates nuclear ERK1/2 signaling, using p-nitrophenyl phosphate and methanethiolate as a reduced active-site model. The authors benchmark computational methods and examine how protonation states and the protein environment influence the transphosphorylation mechanism. The work provides mechanistic insight into the intrinsic chemical factors governing cysteine-mediated dephosphorylation in DUSP5.",
+      "significance": "Low",
+      "tags": [
+        "structural-biology",
+        "methodology",
+        "systems-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "696e40cf0bec",
+      "title": "In situ programmed death-ligand 1 reprogramming combined with BET inhibitor JQ1 for synergistically remodeling tumor immune microenvironment and metabolism.",
+      "abstract": "The immunosuppressive tumor microenvironment (TME) and metabolic reprogramming are the predominant characteristics that hinder the immunotherapy efficacy of triple-negative breast cancer (TNBC), as they can help the tumor evade immune surveillance and promote its progression.",
+      "journal": "Journal of advanced research",
+      "doi": "10.1016/j.jare.2026.12.023",
+      "pmid": "43258831",
+      "first_author": "Deng H",
+      "pub_date": "2026-12-30",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.jare.2026.12.023",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.jare.2026.12.023"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258831/"
+        }
+      ],
+      "summary": "This study investigates combining in situ programmed death-ligand 1 (PD-L1) reprogramming with the BET inhibitor JQ1 to address the immunosuppressive tumor microenvironment and metabolic reprogramming that limit immunotherapy efficacy in triple-negative breast cancer. The abstract frames the rationale around these two barriers to immune surveillance and tumor progression, but does not report specific results in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "immunology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "33f01dfaea1a",
+      "title": "Current Pharmacological Treatment and Emerging Therapies in Protozoan Parasitic Infections.",
+      "abstract": "Chemotherapy of protozoan infections remains challenging because of the limited availability of effective drugs, treatment-related toxicity, complex parasite life cycles, and the emergence and spread of antimicrobial resistance. In the context of climate change, globalization, and increased human mobility, protozoan diseases are increasingly encountered beyond traditionally endemic regions, underscoring the need for updated therapeutic strategies and novel agents. This review summarizes the principal pharmacological options for medically important protozoan infections, organized according to m",
+      "journal": "Turkiye parazitolojii dergisi",
+      "doi": "10.4274/tpd.galenos.2026.07742",
+      "pmid": "43256710",
+      "first_author": "Kırbaş G",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.4274%2Ftpd.galenos.2026.07742",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.4274%2Ftpd.galenos.2026.07742"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256710/"
+        }
+      ],
+      "summary": "This review summarizes current pharmacological treatments for medically important protozoan infections and highlights emerging therapeutic options. It emphasizes the challenges of limited effective drugs, toxicity, complex parasite life cycles, and growing antimicrobial resistance, while noting that climate change, globalization, and increased human mobility are expanding protozoan disease beyond traditionally endemic regions.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "8ffe53bfb358",
+      "title": "Characterization and evaluation of a transmembrane-targeted human STING agonist as a potent adjuvant for antiviral vaccines.",
+      "abstract": "The cyclic GMP-AMP synthase (cGAS)-stimulator of interferon genes (STING) signaling pathway plays a central role in innate immunity. Activation of the cGAS-STING axis is essential for antiviral and antitumor immunity. Most current STING agonists target the ligand-binding domain of STING, which could induce the death of the immune cell such as T cell, presenting significant limitations. Emerging evidence suggests that the transmembrane domain (TMD) of STING is an attractive alternative target for STING agonist development, offering potent efficacy and a more favorable pharmacological profile. H",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "doi": "10.1073/pnas.2605563123",
+      "pmid": "43227052",
+      "first_author": "Tang J",
+      "pub_date": "2026-12-29",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1073%2Fpnas.2605563123",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1073%2Fpnas.2605563123"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227052/"
+        }
+      ],
+      "summary": "This study characterizes and evaluates a human STING agonist designed to target the transmembrane domain rather than the conventional ligand-binding domain, aiming to avoid immune cell death associated with existing agonists. The work positions TMD-targeted STING activation as a potent adjuvant strategy for antiviral vaccines with a more favorable pharmacological profile.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "e2a385bbb819",
+      "title": "Live-Cell Fluorescent Imaging of Pyridine Nucleotide Coenzymes: Sensor Platforms, Biological Applications, and Pharmacological Opportunities.",
+      "abstract": "Pyridine nucleotide coenzymes, including NAD+/NADH and NADP+/NADPH redox couples, form a highly interconnected metabolic and signaling network that links cellular bioenergetics, biosynthesis, redox homeostasis, and stress responses. These cofactors are compartmentalized across the cytosol, mitochondria, and nucleus and are continuously remodeled by multiple biosynthetic, recycling, interconversion, and consumption pathways. Their spatiotemporal dynamics are further rewired in cancer, aging, neurodegeneration, and inflammation, making them informative reporters of pathway activity and attractiv",
+      "journal": "Chemical & biomedical imaging",
+      "doi": "10.1021/cbmi.6c00122",
+      "pmid": "43261292",
+      "first_author": "Leng Y",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Fcbmi.6c00122",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Fcbmi.6c00122"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261292/"
+        }
+      ],
+      "summary": "This review covers fluorescent sensor platforms for live-cell imaging of pyridine nucleotide coenzymes (NAD+/NADH and NADP+/NADPH), which link cellular energy metabolism, biosynthesis, and redox homeostasis across the cytosol, mitochondria, and nucleus. It discusses how these cofactors' spatiotemporal dynamics are altered in cancer, aging, neurodegeneration, and inflammation, and highlights pharmacological opportunities for targeting these pathways.",
+      "significance": "Medium",
+      "tags": [
+        "metabolomics",
+        "tool",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "453358527e8b",
+      "title": "Subtype-Specific Probe for Estrogen Receptor α (ERα) Reveals Imaging of PROTAC-Induced Degradation.",
+      "abstract": "Hormone receptor-positive breast cancers depend on estrogen receptor (ER) signaling for growth, yet the chemistry to directly visualize ERα dynamics under pharmacological perturbation remains limited. Proteolysis targeting chimera (PROTAC) offers an alternative approach by promoting the degradation of ERα rather than inhibiting it alone. Here, we present the design and chemical development of a nonsteroidal ERα-targeted probe, ERi-FL, enabling real-time visualization of ERα-specific dynamics in live cells, tissues, and animal models. ERi-FL, derived from a diaryltetrahydronaphthalene scaffold,",
+      "journal": "Chemical & biomedical imaging",
+      "doi": "10.1021/cbmi.6c00124",
+      "pmid": "43261235",
+      "first_author": "Mallik R",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Fcbmi.6c00124",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Fcbmi.6c00124"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261235/"
+        }
+      ],
+      "summary": "The authors developed ERi-FL, a nonsteroidal fluorescent probe targeting estrogen receptor alpha (ERα), enabling real-time imaging of ERα dynamics in live cells, tissues, and animal models. The probe was used to visualize PROTAC-induced ERα degradation, addressing a gap in the chemistry available to directly track ERα under pharmacological perturbation in hormone receptor-positive breast cancer contexts.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "tool"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "animal model"
+    },
+    {
+      "id": "933c9bb4ae33",
+      "title": "ZDHHC17-mediated SNAP25 palmitoylation ameliorates anesthesia and surgery-induced cognitive disorders by enhancing hippocampal mitophagy in aged mice.",
+      "abstract": "Perioperative neurocognitive disorders (PND) are prevalent neurological complications that may delay postoperative recovery in elderly patients, but effective preventive and therapeutic targets remain lacking. Protein S-palmitoylation is essential for normal neuronal function and synaptic plasticity, but its detailed role in PND development remains largely undefined. Here, we established a PND model of the aged mice using partial hepatectomy under isoflurane anesthesia. We found that anesthesia and surgery markedly reduced palmitoylation of the synaptosome-associated protein 25 (SNAP25) at fou",
+      "journal": "Redox biology",
+      "doi": "10.1016/j.redox.2026.104543",
+      "pmid": "43258139",
+      "first_author": "Liu Z",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.redox.2026.104543",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.redox.2026.104543"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258139/"
+        }
+      ],
+      "summary": "In an aged-mouse model of perioperative neurocognitive disorders (PND) induced by partial hepatectomy under isoflurane anesthesia, anesthesia and surgery markedly reduced palmitoylation of the synaptic protein SNAP25. The authors report that ZDHHC17-mediated SNAP25 palmitoylation ameliorates these cognitive deficits by enhancing hippocampal mitophagy, suggesting a potential preventive or therapeutic target for PND in elderly patients.",
+      "significance": "Medium",
+      "tags": [
+        "neuroscience",
+        "aging",
+        "clinical"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "ad65b572f628",
+      "title": "Inhibition of Virulence by Small-Molecule Activators of a Bacterial Two-Component System.",
+      "abstract": "The Burkholderia genus encompasses multiple human pathogens, including potential bioterrorism agents, and is often extensively antibiotic resistant. Previous work showed that mutations arising during chronic lung infection in the Burkholderia histidine kinase FixL of the oxygen-sensing two-component system FixLJ confer increased virulence while decreasing the activity of the FixLJ pathway. We hypothesized that small-molecule activators of the FixLJ pathway could serve as antivirulence therapies. Here, we developed a high-throughput screen of over 28,000 compounds and identified 11 that could s",
+      "journal": "ACS infectious diseases",
+      "doi": "10.1021/acsinfecdis.5c01025",
+      "pmid": "43245378",
+      "first_author": "Mansour KE",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facsinfecdis.5c01025",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facsinfecdis.5c01025"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245378/"
+        }
+      ],
+      "summary": "The authors screened over 28,000 compounds to find small-molecule activators of the Burkholderia FixLJ two-component system, based on prior evidence that reduced FixLJ activity correlates with increased virulence. They identified 11 hits capable of activating the pathway, proposing these as potential antivirulence therapies against antibiotic-resistant Burkholderia pathogens.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "457c172fe1a3",
+      "title": "Identification of small-molecule adjuvants that enhance sensitivity of Escherichia coli to nitrofurantoin: roles of Lon and MarA.",
+      "abstract": "The increasing incidence of resistance among urinary tract pathogens poses a significant threat to the continued clinical use of nitrofurantoin. In this study, we explored the molecular mechanisms underlying nitrofurantoin resistance. In our initial observation, deletion of the lon protease gene (Δlon) enhanced susceptibility to nitrofurantoin, and we identified the critical roles of Lon protease in regulating this process. Investigations revealed that the lon deletion strains showed higher amounts of marA and nfsA, which is likely to facilitate the conversion of nitrofurantoin from its pro fo",
+      "journal": "Microbiology spectrum",
+      "doi": "10.1128/spectrum.02449-26",
+      "pmid": "43244899",
+      "first_author": "Nandini SS",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1128%2Fspectrum.02449-26",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1128%2Fspectrum.02449-26"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43244899/"
+        }
+      ],
+      "summary": "This study investigated mechanisms of nitrofurantoin resistance in Escherichia coli and found that deleting the lon protease gene increased susceptibility to the drug, with lon deletion strains showing elevated levels of marA and nfsA, likely promoting conversion of nitrofurantoin from its prodrug form. The authors also identified small-molecule adjuvants that enhance E. coli sensitivity to nitrofurantoin, implicating Lon and MarA in the resistance process.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "c2f6c56e36bb",
+      "title": "Local Cytosine Chemistry Modulates Sequence-Dependent Primase Activity.",
+      "abstract": "DNA methylation regulates transcription by altering the size and shape of grooves in double-stranded DNA (dsDNA), thereby affecting the recognition of DNA by proteins. While cytosine methylation is recognized as a regulator of RNA transcription in eukaryotes, its role in prokaryotes remains disputed. Previous studies have considered primase-DNA interactions strictly sequence-specific, thereby neglecting potential epigenetic contributions to recognition. Here, we identify a previously undescribed epigenetic mechanism that regulates DNA replication via single-stranded DNA (ssDNA) methylation, in",
+      "journal": "Chembiochem : a European journal of chemical biology",
+      "doi": "10.1002/cbic.70648",
+      "pmid": "43237158",
+      "first_author": "Bhattarai S",
+      "pub_date": "2026-12-28",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fcbic.70648",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fcbic.70648"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43237158/"
+        }
+      ],
+      "summary": "This study reports a previously undescribed epigenetic mechanism in which cytosine methylation on single-stranded DNA modulates the sequence-dependent activity of primase, the enzyme that synthesizes RNA primers for DNA replication. The authors argue that prior work treated primase-DNA recognition as purely sequence-specific, overlooking potential epigenetic contributions, and propose that ssDNA methylation can regulate DNA replication.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "microbiology",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "fb454a1f2144",
+      "title": "From structure to ligand interaction: Established routes and neglected paths in deep learning for RNA.",
+      "abstract": "Deep learning has transformed protein structure prediction, but equivalent breakthroughs for RNA remain hindered by scarce experimental structures, high conformational flexibility, and shallow sequence alignments. Here, we survey recent deep learning advances in RNA secondary structure, tertiary structure, and small-molecule interaction prediction. Three observations frame this review. First, although various architectures have been explored, gains in generalization to unseen data have so far come mainly from richer biological and physical inputs. Second, generalization remains a critical weak",
+      "journal": "Current opinion in structural biology",
+      "doi": "10.1016/j.sbi.2026.103466",
+      "pmid": "43242868",
+      "first_author": "Mallet V",
+      "pub_date": "2026-12-26",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.sbi.2026.103466",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.sbi.2026.103466"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242868/"
+        }
+      ],
+      "summary": "This review surveys recent deep learning advances for RNA secondary structure, tertiary structure, and small-molecule interaction prediction, noting that RNA lags behind proteins due to scarce experimental structures, high conformational flexibility, and shallow sequence alignments. The authors observe that generalization gains have come mainly from richer biological and physical inputs rather than novel architectures, and that generalization to unseen data remains a critical weakness.",
+      "significance": "Medium",
+      "tags": [
+        "RNA",
+        "deep-learning",
+        "structural-biology",
+        "review"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "survey"
+    },
+    {
+      "id": "3c98500f881f",
+      "title": "Human Bone Marrow-on-a-Chip for Sustained High-Yield Multilineage Hematopoiesis and Continuous Physiologic Egress.",
+      "abstract": "Replicating the human bone marrow niche in vitro is necessary to understand the mechanisms governing hematopoiesis. Current bone marrow-on-a-chip models are limited by polydimethylsiloxane (PDMS)-related small-molecule absorption, complex external pumping, low throughput, and reliance on enzymatic digestion, precluding longitudinal tracking of output. To address these limitations, we developed the Scaffold-based System for Universal Niche (SSUN) chip, a monolithic, 3D-printable platform featuring a pumpless hydrostatic pressure-driven mechanism. This architecture supports omnidirectional nutri",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79189",
+      "pmid": "43242037",
+      "first_author": "Choi S",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1002%2Fadvs.79189",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1002%2Fadvs.79189"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242037/"
+        }
+      ],
+      "summary": "The authors developed the SSUN chip, a monolithic, 3D-printable bone marrow-on-a-chip platform that uses pumpless hydrostatic pressure-driven flow to sustain long-term, high-yield multilineage hematopoiesis. The design avoids PDMS-related small-molecule absorption, complex external pumping, and enzymatic digestion, enabling continuous physiologic egress and longitudinal tracking of hematopoietic output.",
+      "significance": "Medium",
+      "tags": [
+        "tool",
+        "methodology",
+        "single-cell"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in vitro"
+    },
+    {
+      "id": "a7e63ab7a769",
+      "title": "Fragment-Based Discovery and Optimization of Allosteric Inhibitors Targeting the TRPM2 NUDT9H Domain.",
+      "abstract": "Transient receptor potential melastatin 2 (TRPM2) is an ADP-ribose-gated, Ca2+-permeable cation channel that mediates Ca2+ influx in response to oxidative stress. Here, we report the fragment-based discovery and optimization of small-molecule inhibitors targeting the NUDT9H domain of TRPM2. Saturation transfer difference NMR screening identified fragment hits, and methyl chemical shift perturbation analysis together with computational docking suggested that the hits bind adjacent to the ADP-ribose-binding pocket. Structure-guided optimization, informed by Ca2+ influx assays, yielded inhibitors",
+      "journal": "Journal of medicinal chemistry",
+      "doi": "10.1021/acs.jmedchem.6c02520",
+      "pmid": "43241447",
+      "first_author": "Takahashi Y",
+      "pub_date": "2026-12-25",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jmedchem.6c02520",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jmedchem.6c02520"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43241447/"
+        }
+      ],
+      "summary": "This study reports the fragment-based discovery and optimization of small-molecule inhibitors that target the NUDT9H domain of the TRPM2 ion channel, an ADP-ribose-gated channel involved in calcium influx during oxidative stress. NMR screening (STD and methyl chemical shift perturbation) combined with computational docking indicated that fragment hits bind adjacent to the ADP-ribose-binding pocket, and structure-guided optimization using Ca2+ influx assays produced improved inhibitors.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "structural-biology",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "b87b917bf68e",
+      "title": "BTE Calculations for Characterizing Conductivity in Organic Semiconductors: Case Study with DATZAA Polymorphs.",
+      "abstract": "There is significant interest in understanding the directional conductivity in functionalized organic semiconductor materials. Boltzmann transport equations (BTE) have been shown to accurately calculate directional hole conductivity in small-molecule organic semiconductor crystals. Early applications of BTE focused on reproducing trends in closely related acene experiments where the main intermolecular interaction is π-π overlap. Here, the BTE conductivity responses of two representative polymorphs of the dipyrrolyldiketone BF2 complex (DATZAA yellow and vermilion) are computed in the constant",
+      "journal": "The journal of physical chemistry. C, Nanomaterials and interfaces",
+      "doi": "10.1021/acs.jpcc.6c04997",
+      "pmid": "43256272",
+      "first_author": "Mohanam LN",
+      "pub_date": "2026-12-24",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jpcc.6c04997",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jpcc.6c04997"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256272/"
+        }
+      ],
+      "summary": "This study applies Boltzmann transport equation (BTE) calculations to compute directional hole conductivity in two polymorphs of the dipyrrolyldiketone BF2 complex (DATZAA yellow and vermilion). The work extends earlier BTE applications, which focused on acene crystals dominated by π-π overlap, to a different small-molecule organic semiconductor system.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0e937361e0a2",
+      "title": "Discovery and Characterization of MDI-65656, a Conformationally Restricted Allosteric LIMK Inhibitor.",
+      "abstract": "Selectivity is a crucial characteristic of small-molecule probes used to decipher complex biological pathways and identify potential targets for drug discovery. Using a strategy of increased conformational rigidity, the dual LIMK1/2 allosteric inhibitor TH-257 (3) was modified to generate MDI-65656 (32). MDI-65656 (32) inhibits both LIMK isoforms in biochemical assays but displays an apparent preference for LIMK1 in cellular NanoBRET assays, highlighting the need for orthogonal validation of assay-dependent selectivity. Cellular cofilin phosphorylation and rat pharmacokinetic studies further c",
+      "journal": "Journal of medicinal chemistry",
+      "doi": "10.1021/acs.jmedchem.6c02921",
+      "pmid": "43231024",
+      "first_author": "Jones DH",
+      "pub_date": "2026-12-23",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1021%2Facs.jmedchem.6c02921",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1021%2Facs.jmedchem.6c02921"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43231024/"
+        }
+      ],
+      "summary": "Researchers used conformational rigidification to modify the dual LIMK1/2 allosteric inhibitor TH-257 into a new compound, MDI-65656, which inhibits both LIMK isoforms in biochemical assays but shows an apparent preference for LIMK1 in cellular NanoBRET assays. The work highlights that assay-dependent selectivity can differ between biochemical and cellular contexts, underscoring the need for orthogonal validation. Cellular cofilin phosphorylation and rat pharmacokinetic studies further characterize the compound.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "structural-biology",
+        "methodology"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "rat"
+    },
+    {
+      "id": "555ef2d5f92d",
+      "title": "GBP2 drives OMV-induced acute lung injury via TFAM sequestration and impaired mtDNA autophagic clearance: Therapeutic potential of Plantagoside D.",
+      "abstract": "Sepsis-induced acute lung injury (ALI) is a predominant cause of intensive care unit mortality, yet no targeted therapies have been approved for this condition. Outer membrane vesicles (OMVs) secreted by Gram-negative bacteria act as core virulence mediators of septic injury; however, their exact pathogenic mechanisms and druggable targets have not been fully elucidated.",
+      "journal": "International immunopharmacology",
+      "doi": "10.1016/j.intimp.2026.117839",
+      "pmid": "43227625",
+      "first_author": "Chen B",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.intimp.2026.117839",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.intimp.2026.117839"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227625/"
+        }
+      ],
+      "summary": "This study investigates how outer membrane vesicles (OMVs) from Gram-negative bacteria drive sepsis-induced acute lung injury, identifying GBP2 as a key mediator that sequesters TFAM and impairs autophagic clearance of mitochondrial DNA. The authors propose Plantagoside D as a potential therapeutic agent targeting this pathway.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "microbiology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0f433a136b9a",
+      "title": "Comment on 'A membrane-disruptive action of VBIT-4 challenges its role as a widely used VDAC1 oligomerization inhibitor'.",
+      "abstract": "In a recent eLife article Ravishankar and colleagues reported that VBIT-4 partitions into lipid bilayers, alter membrane permeability, does not measurably affect VDAC1 clustering or channel properties under the conditions tested, and causes VDAC1-independent cytotoxicity (Ravishankar et al., 2026). They therefore conclude that VBIT-4 acts primarily as a membrane-active compound rather than as an inhibitor of VDAC1 oligomerization. However, their study does not directly test whether VBIT-4 inhibits stress-induced VDAC1 oligomerization in intact cells-the mechanism for which VBIT-4 was developed",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.113529",
+      "pmid": "43227022",
+      "first_author": "Shoshan-Barmatz V",
+      "pub_date": "2026-12-22",
+      "source": "PubMed",
+      "url": "https://doi.org/10.7554%2FeLife.113529",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.7554%2FeLife.113529"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227022/"
+        }
+      ],
+      "summary": "This comment critiques a recent eLife study that argued VBIT-4 acts mainly as a membrane-disrupting compound rather than a VDAC1 oligomerization inhibitor. The authors point out that the original study did not directly test whether VBIT-4 inhibits stress-induced VDAC1 oligomerization in intact cells, which is the mechanism for which the compound was developed.",
+      "significance": "Low",
+      "tags": [
+        "methodology",
+        "structural-biology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bced3b16b4ee",
+      "title": "TREM2 agonism in Alzheimer's disease: beyond target engagement.",
+      "abstract": "VG3927 is an oral small-molecule agonist that activates triggering receptor expressed on myeloid cells 2 (TREM2) through a transmembrane mechanism. Dejanovic and colleagues demonstrate promising preclinical effects of VG3927 and the related compound VG3909, reporting target engagement in humans. These findings support further investigation of TREM2 agonism in Alzheimer's disease.",
+      "journal": "Trends in immunology",
+      "doi": "10.1016/j.it.2026.12.002",
+      "pmid": "43216860",
+      "first_author": "Bizzotto M",
+      "pub_date": "2026-12-19",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.it.2026.12.002",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.it.2026.12.002"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43216860/"
+        }
+      ],
+      "summary": "This commentary discusses VG3927, an oral small-molecule agonist that activates TREM2 via a transmembrane mechanism, and related compound VG3909. Dejanovic and colleagues report promising preclinical effects and demonstrate target engagement in humans, supporting further investigation of TREM2 agonism as a therapeutic strategy for Alzheimer's disease.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "immunology",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0e4804e68036",
+      "title": "Sorbicillin protects against acute liver injury by targeting the KEAP1/NRF2 axis.",
+      "abstract": "NRF2 is a key transcription factor that maintains cellular redox homeostasis and protects against oxidative stress by regulating downstream target genes. Studies have shown that modulating NRF2 activity represents a potential therapeutic strategy for various diseases. Through screening, we identified the natural product Sorbicillin (Sorb) as a compound capable of upregulating NRF2 protein levels and its downstream target genes. Mechanistic studies revealed that Sorb regulates NRF2 protein stability by inhibiting KEAP1-mediated NRF2 ubiquitination. Sorb induced a mobility shift of KEAP1 in a Cy",
+      "journal": "Bioorganic chemistry",
+      "doi": "10.1016/j.bioorg.2026.110939",
+      "pmid": "43217849",
+      "first_author": "Chen X",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1016%2Fj.bioorg.2026.110939",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1016%2Fj.bioorg.2026.110939"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43217849/"
+        }
+      ],
+      "summary": "The authors screened natural products and identified Sorbicillin as a compound that raises NRF2 protein levels and activates its downstream antioxidant target genes. Mechanistically, Sorbicillin stabilizes NRF2 by blocking KEAP1-mediated ubiquitination of NRF2, and it protected against acute liver injury in their model. The abstract is truncated, so the full details of the KEAP1 cysteine modification and in vivo results are not reported here.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "metabolomics",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "0e062070b0ff",
+      "title": "ABFormer: a transformer-based model to enhance antibody-drug conjugates activity prediction through contextualized antibody-antigen embedding.",
+      "abstract": "Computational screening is increasingly becoming a crucial aspect of Antibody-Drug Conjugate (ADC) research, enabling the elimination of dead ends at earlier stages and focusing on potential candidates, which can significantly reduce development costs. The current state-of-the-art deep learning model, ADCNet, usually considers antibodies, antigens, linkers, and payloads as distinct features. However, this overlooks the complex context of antibody-antigen binding, which is primarily responsible for the targeting and uptake of ADCs. To address this limitation, we present ABFormer, a transformer-",
+      "journal": "Journal of cheminformatics",
+      "doi": "10.1186/s13321-026-01364-6",
+      "pmid": "43212605",
+      "first_author": "Katabathuni R",
+      "pub_date": "2026-12-18",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1186%2Fs13321-026-01364-6",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1186%2Fs13321-026-01364-6"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43212605/"
+        }
+      ],
+      "summary": "ABFormer is a transformer-based deep learning model for predicting antibody-drug conjugate (ADC) activity that improves on the prior state-of-the-art ADCNet by incorporating contextualized antibody-antigen binding information rather than treating antibodies, antigens, linkers, and payloads as separate features. The authors argue that antibody-antigen binding context is central to ADC targeting and uptake, and that modeling it explicitly addresses a key limitation of existing computational screening approaches.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "deep-learning",
+        "protein-structure"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "computational"
+    },
+    {
+      "id": "6b32bd4bdc68",
+      "title": "Influence of amygdalin on genes expression of childhood B and T acute lymphoblastic leukemia cell lines.",
+      "abstract": "B and T acute lymphoblastic leukemias (ALL) are the most common malignancies in children. In recent years, thanks to advances in the field of pharmacology and genetics, the 5-year survival rate for children and adolescents suffering from ALL has improved to more than 90%. However, because of toxicities and adverse effects of current treatment, the incorporations of novel therapeutic approaches are needed to enhance the quality of life of patients. Recent studies reveal that amygdalin is a potent inhibitor of cell growth in bladder, breast, pancreatic, prostate cancer, and renal cell carcinoma ",
+      "journal": "Annals of agricultural and environmental medicine : AAEM",
+      "doi": "10.26444/aaem/236743",
+      "pmid": "43256851",
+      "first_author": "Wojciechowska K",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.26444%2Faaem%2F236743",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.26444%2Faaem%2F236743"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256851/"
+        }
+      ],
+      "summary": "This study examines how amygdalin affects gene expression in childhood B and T acute lymphoblastic leukemia cell lines, motivated by the need for less toxic therapeutic options given the adverse effects of current ALL treatments. The abstract notes prior evidence that amygdalin inhibits cell growth in several other cancer types, but does not report specific gene-expression findings or outcomes from this study.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "transcriptomics",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "cell lines"
+    },
+    {
+      "id": "b919039e24e3",
+      "title": "In Silico Identification of Small-Molecule Hit Compounds Targeting the BauA Siderophore Receptor of Acinetobacter baumannii.",
+      "abstract": "Acinetobacter baumannii is a major multidrug-resistant (MDR) Gram-negative pathogen that employs multiple iron acquisition systems to overcome iron limitation within the host. One of these systems relies on acinetobactin, a siderophore essential for growth on host iron sources. BauA, a TonB-dependent outer membrane receptor, mediates the uptake of the ferric (pre)acinetobactin complex. Although siderophore uptake has attracted considerable interest as a target for antibiotic development, the potential of small molecules that directly target the BauA binding site remains largely unexplored. Her",
+      "journal": "Journal of xenobiotics",
+      "doi": "10.3390/jox16080246",
+      "pmid": "43238715",
+      "first_author": "Choi S",
+      "pub_date": "2026-12-17",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjox16080246",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjox16080246"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238715/"
+        }
+      ],
+      "summary": "This study uses computational (in silico) methods to identify small-molecule hit compounds that bind the BauA siderophore receptor, a TonB-dependent outer membrane protein that mediates iron uptake via acinetobactin in the multidrug-resistant pathogen Acinetobacter baumannii. The work explores targeting the BauA binding site directly as a potential antibiotic development strategy, an approach the authors note has been largely unexplored.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "microbiology",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "in silico"
+    },
+    {
+      "id": "c663a1aceea9",
+      "title": "METTL14-Dependent m6A Methylation Orchestrates Cardiovascular Pathologies.",
+      "abstract": "N6-methyladenosine (m6A) RNA (ribonucleic acid) modification is a prevalent epitranscriptomic mechanism that dynamically regulates gene expression. Methyltransferase-like protein 14 (METTL14), a core component of the m6A writer complex, has emerged as a critical regulator in cardiovascular health and disease. METTL14 orchestrates m6A modification on various RNA substrates, including mRNAs, lncRNAs, and pri-miRNAs, thereby modulating RNA stability, splicing, translation, and miRNA maturation. Cardiovascular support is firm for mRNA and pri-miRNA mechanisms and partial for lncRNAs, whereas alter",
+      "journal": "Journal of cardiovascular development and disease",
+      "doi": "10.3390/jcdd13120670",
+      "pmid": "43238415",
+      "first_author": "Wu Z",
+      "pub_date": "2026-12-16",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Fjcdd13120670",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Fjcdd13120670"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43238415/"
+        }
+      ],
+      "summary": "This review examines how METTL14, a core component of the m6A RNA methylation writer complex, regulates cardiovascular health and disease by modifying mRNAs, lncRNAs, and pri-miRNAs to control RNA stability, splicing, translation, and miRNA maturation. The authors note that evidence is strong for mRNA and pri-miRNA mechanisms but only partial for lncRNAs.",
+      "significance": "Low",
+      "tags": [
+        "epigenomics",
+        "transcriptomics",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "bd875f239bb3",
+      "title": "Cross-Reactivity Spectra of Anti-Mycotoxin Antibodies: Empirical Evidence, Assay Dependence, and Prospects for Descriptor-Based Prediction.",
+      "abstract": "Antibodies used to screen food and feed for mycotoxins frequently recognize related compounds, but the magnitude and direction of this cross-reactivity are difficult to anticipate. The practical cost is assay-dependent: a response to an analogue may improve family-level coverage, bias a parent-specific result, or mask an uneven response to mixtures. This critical review uses aflatoxins and deoxynivalenol to examine how hapten presentation, carrier and loading, antibody format, analogue structure, and assay conditions shape measured cross-reactivity spectra. A published aflatoxin polyclonal ant",
+      "journal": "Toxins",
+      "doi": "10.3390/toxins18120534",
+      "pmid": "43239446",
+      "first_author": "Zhi A",
+      "pub_date": "2026-12-09",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3390%2Ftoxins18120534",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3390%2Ftoxins18120534"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43239446/"
+        }
+      ],
+      "summary": "This critical review examines why antibodies used to screen food and feed for mycotoxins often cross-react with related compounds, using aflatoxins and deoxynivalenol as case studies. It shows that measured cross-reactivity spectra depend heavily on hapten presentation, carrier and loading, antibody format, analogue structure, and assay conditions, making the magnitude and direction of cross-reactivity hard to anticipate. The authors discuss how this assay dependence can improve family-level coverage, bias parent-specific results, or mask uneven responses to mixtures, and they outline prospects for descriptor-based prediction.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "methodology",
+        "immunology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "314a62c1ef06",
+      "title": "Diabetes Mellitus and Coronary Artery Bypass Grafting: A Comprehensive Narrative Review of Perioperative Management, Outcomes, and Emerging Strategies.",
+      "abstract": "Diabetes mellitus (DM) affects 25-40% of patients undergoing coronary artery bypass grafting (CABG) and is associated with poor short- and long-term outcomes. Thus, understanding the pathophysiological mechanisms, perioperative risks, and optimal management in this population is essential to improving surgical outcomes. We conducted a comprehensive narrative review, focusing on epidemiology and pathophysiology, perioperative complications, glycemic management strategies, pharmacological considerations, and revascularization decisions. We synthesized primary articles, randomized trials, systema",
+      "journal": "Reviews in cardiovascular medicine",
+      "doi": "10.31083/RCM54639",
+      "pmid": "43256159",
+      "first_author": "Martínez-Sellés H",
+      "pub_date": "2026-12-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.31083%2FRCM54639",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.31083%2FRCM54639"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256159/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on diabetes mellitus in patients undergoing coronary artery bypass grafting, covering epidemiology, pathophysiology, perioperative complications, glycemic management, pharmacology, and revascularization decisions. It highlights that diabetes affects 25-40% of CABG patients and is linked to poorer short- and long-term outcomes, underscoring the need for optimized perioperative management strategies.",
+      "significance": "Low",
+      "tags": [
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "fe8c467eaf93",
+      "title": "TRPM8 as a candidate therapeutic target for cold pain in chemotherapy-induced peripheral neuropathy: mechanisms, neuroimmune signaling, pharmacology, and clinical translation.",
+      "abstract": "Chemotherapy-induced peripheral neuropathy (CIPN) is a common dose-limiting complication of neurotoxic chemotherapy and a major cause of persistent pain and functional loss in cancer survivors. Cold allodynia and cold hyperalgesia are among the most disabling CIPN phenotypes, are especially characteristic of oxaliplatin-associated CIPN, and still lack an approved mechanism-based treatment. Transient receptor potential melastatin 8 (TRPM8) is a principal cold-sensing channel and a target of menthol. Its expression in sensory neurons and non-neuronal cells provides a possible link between cold t",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.2060135",
+      "pmid": "43261338",
+      "first_author": "Zhang W",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.2060135",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.2060135"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261338/"
+        }
+      ],
+      "summary": "This review examines TRPM8, the principal cold-sensing ion channel, as a candidate therapeutic target for cold allodynia and cold hyperalgesia in chemotherapy-induced peripheral neuropathy (CIPN), particularly oxaliplatin-associated CIPN. It synthesizes mechanisms, neuroimmune signaling, pharmacology, and clinical translation considerations, noting that no approved mechanism-based treatment currently exists for these disabling CIPN phenotypes.",
+      "significance": "Medium",
+      "tags": [
+        "review",
+        "clinical",
+        "neuroscience",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a88cd4fdbd37",
+      "title": "Emerging pharmacological therapies for treatment-resistant head and neck squamous cell carcinoma: proteolysis-targeting chimeras, antibody-drug conjugates, bispecific antibodies, and combination strategies.",
+      "abstract": "Therapeutic resistance remains a major cause of treatment failure in head and neck squamous cell carcinoma (HNSCC), driven by alterations in therapeutic targets and activation of bypass signaling pathways, tumor heterogeneity and cell-intrinsic adaptive resistance, and tumor microenvironmental alterations. These mechanisms may coexist or evolve after platinum-based chemotherapy, epidermal growth factor receptor (EGFR)-targeted treatment, or programmed cell death protein 1 (PD-1)/programmed death-ligand 1 (PD-L1) blockade, producing biologically distinct resistance states. As emerging therapeut",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1998938",
+      "pmid": "43261165",
+      "first_author": "Wang L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1998938",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1998938"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261165/"
+        }
+      ],
+      "summary": "This review examines emerging pharmacological strategies for treatment-resistant head and neck squamous cell carcinoma (HNSCC), focusing on proteolysis-targeting chimeras (PROTACs), antibody-drug conjugates, bispecific antibodies, and combination approaches. It outlines resistance mechanisms including target alterations, bypass signaling, tumor heterogeneity, adaptive resistance, and microenvironmental changes that arise after platinum-based chemotherapy, EGFR-targeted therapy, or PD-1/PD-L1 blockade.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "54b830173ec7",
+      "title": "Pyroptosis: an inflammatory \"amplifier\" in acute lung injury and its molecular mechanism.",
+      "abstract": "Acute lung injury (ALI) is characterized by uncontrolled pulmonary inflammation and alveolar-capillary barrier disruption. Pyroptosis, a pro-inflammatory form of programmed cell death, has recently been identified as a central pathogenic mechanism of inflammatory activation and amplification in ALI. In this review, we systematically summarize the role of pyroptosis in the pathogenesis of ALI. Current studies indicate that diverse upstream regulators, including transcriptional regulatory factors, kinase signaling cascades, pattern-recognition receptor pathways, and post-transcriptional regulato",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2055857",
+      "pmid": "43261046",
+      "first_author": "Wu RY",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2055857",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2055857"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261046/"
+        }
+      ],
+      "summary": "This review summarizes evidence that pyroptosis, a pro-inflammatory form of programmed cell death, acts as a central pathogenic mechanism amplifying inflammation in acute lung injury (ALI). It surveys diverse upstream regulators of pyroptosis, including transcriptional factors, kinase signaling cascades, pattern-recognition receptor pathways, and post-transcriptional regulators, and their contributions to ALI pathogenesis.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "immunology",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "7dd3e699be44",
+      "title": "NLRP3 inflammasome signaling in autoimmune and inflammatory skin diseases: molecular regulation, disease-specific evidence, and therapeutic boundaries.",
+      "abstract": "The NLRP3 inflammasome integrates cellular stress signals with interleukin (IL)-1β/IL-18 maturation and, in many settings, gasdermin D-dependent pyroptosis. Yet NLRP3 expression, inflammasome assembly, and causal disease involvement cannot be treated as synonymous, especially across the heterogeneous cell populations and diseases of the skin. In this critical narrative review, we compare molecular requirements and the strengths of patient, ex vivo, and experimental evidence across atopic and contact dermatitis, seborrheic dermatitis, acne, psoriasis, autoimmune blistering disorders, lupus eryt",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2024871",
+      "pmid": "43261030",
+      "first_author": "Kuang L",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2024871",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2024871"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261030/"
+        }
+      ],
+      "summary": "This critical narrative review examines NLRP3 inflammasome signaling across autoimmune and inflammatory skin diseases, comparing molecular requirements and the strength of patient, ex vivo, and experimental evidence. It emphasizes that NLRP3 expression, inflammasome assembly, and causal disease involvement are distinct concepts that should not be conflated across heterogeneous skin cell populations and diseases. The review also outlines therapeutic boundaries for targeting this pathway.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "d28213d431b8",
+      "title": "Protein lactylation in rheumatoid arthritis: substrate-specific effects, evidence strength, and therapeutic selectivity.",
+      "abstract": "Protein lactylation links the lactate-rich synovial environment in rheumatoid arthritis (RA) to chromatin regulation and protein function. Its functional effects vary across substrates and cellular contexts, creating a need to distinguish disease-promoting mechanisms from inflammation-restraining responses. This critical narrative review synthesizes evidence from patient samples, RA-related cellular systems, and experimental arthritis, evaluating modification identity, mechanistic specificity, and disease relevance. Histone lactylation-associated programs connect transcriptional regulation to ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2002461",
+      "pmid": "43260787",
+      "first_author": "Hu Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2002461",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2002461"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260787/"
+        }
+      ],
+      "summary": "This narrative review synthesizes evidence on protein lactylation in rheumatoid arthritis, linking the lactate-rich synovial environment to chromatin regulation and protein function. It evaluates substrate-specific effects across patient samples, cellular systems, and experimental arthritis models, distinguishing disease-promoting mechanisms from inflammation-restraining responses. The review highlights the need to assess modification identity, mechanistic specificity, and disease relevance when interpreting lactylation findings.",
+      "significance": "Medium",
+      "tags": [
+        "epigenomics",
+        "immunology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "504511c0ccdb",
+      "title": "Intravenous versus oral coenzyme Q10 in cardiovascular medicine: a narrative review of pharmacokinetics, clinical evidence, and translational perspective.",
+      "abstract": "Coenzyme Q10 (CoQ10) is a lipophilic mitochondrial cofactor involved in cellular bioenergetics and antioxidant defense. Oral CoQ10 has been studied extensively, whereas human experience with intravenous (IV) administration is limited.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1956391",
+      "pmid": "43260334",
+      "first_author": "Bashir SA",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1956391",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1956391"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260334/"
+        }
+      ],
+      "summary": "This narrative review compares intravenous and oral coenzyme Q10 (CoQ10) in cardiovascular medicine, covering pharmacokinetics, clinical evidence, and translational perspectives. It notes that oral CoQ10 has been studied extensively, while human experience with intravenous administration remains limited. CoQ10 is described as a lipophilic mitochondrial cofactor involved in cellular bioenergetics and antioxidant defense.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "metabolomics"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "4c38f0732683",
+      "title": "EWSR1 suppression limits the development of experimental liver fibrosis and attenuates hepatic stellate cell activation and fibrosis-associated responses.",
+      "abstract": "Liver fibrosis is driven by sustained inflammation, oxidative stress, profibrotic signaling, and extracellular matrix accumulation mediated largely by activated hepatic stellate cells. Ewing sarcoma breakpoint region 1 (EWSR1) is a multifunctional RNA-binding protein involved in cellular stress responses, inflammatory regulation, and apoptosis-associated signaling. However, its role in hepatic fibrogenesis remains insufficiently defined. This study investigated whether EWSR1 suppression limits the development of experimental liver fibrosis and modulates hepatic stellate cell activation.",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1930327",
+      "pmid": "43260318",
+      "first_author": "Zhang S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1930327",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1930327"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260318/"
+        }
+      ],
+      "summary": "This study investigates whether suppressing the RNA-binding protein EWSR1 reduces experimental liver fibrosis and dampens hepatic stellate cell activation. The authors frame EWSR1 as a regulator of stress responses, inflammation, and apoptosis-associated signaling, and test its role in fibrogenesis. The abstract states the aim of determining whether EWSR1 suppression limits fibrosis development and modulates stellate cell activation, though specific results are not reported in the provided text.",
+      "significance": "Low",
+      "tags": [
+        "transcriptomics",
+        "clinical",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "80dbbc49b213",
+      "title": "The role and molecular mechanisms of the EZH2 inhibitor SHR2554 in preventing acute graft-versus-host disease in mice.",
+      "abstract": "Excessive activation and proinflammatory differentiation of donor T cells are central pathological processes driving the onset and progression of acute graft-versus-host disease (aGVHD), leading to multi-organ inflammatory injury and poor transplantation outcomes. SHR2554 is a novel enhancer of zeste homolog 2 (EZH2) inhibitor that has previously been reported to modulate T-cell immune function and suppress inflammatory responses. However, its therapeutic effects and underlying molecular mechanisms in aGVHD remain largely unexplored. This study focuses on the prophylactic efficacy of SHR2554 a",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1996915",
+      "pmid": "43260056",
+      "first_author": "Ren X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1996915",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1996915"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43260056/"
+        }
+      ],
+      "summary": "This study investigates whether the novel EZH2 inhibitor SHR2554 can prevent acute graft-versus-host disease (aGVHD) in mice by curbing excessive donor T-cell activation and proinflammatory differentiation. The abstract frames the rationale that EZH2 inhibition may modulate T-cell immune function and suppress inflammatory responses, though the reported findings are not detailed in the available text.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "epigenomics",
+        "drug-discovery"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mice"
+    },
+    {
+      "id": "b3636a48fe1f",
+      "title": "Effects of drugs on musical performance in classical musicians-a systematic review.",
+      "abstract": "Medication and pharmacologically active substances are used by musicians to enhance musical performance or to manage affecting conditions. This systematic review assessed the reported drug intake, indications, and performance-enhancing or -impairing effects among classical musicians.",
+      "journal": "Frontiers in psychology",
+      "doi": "10.3389/fpsyg.2026.2061586",
+      "pmid": "43259893",
+      "first_author": "Bindel LJ",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffpsyg.2026.2061586",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffpsyg.2026.2061586"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43259893/"
+        }
+      ],
+      "summary": "This systematic review examines reported medication and pharmacologically active substance use among classical musicians, including the reasons for use and whether these substances enhance or impair musical performance. It aggregates evidence on both performance-enhancing and performance-impairing effects of drugs in this population.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "clinical",
+        "neuroscience"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "c635749e75e8",
+      "title": "From virtual screening to dynamic simulation: Mechanism exploration and experimental verification of luteolin against colorectal cancer.",
+      "abstract": "Colorectal cancer (CRC) is a common malignancy of the digestive tract and ranks third among cancers in incidence. In clinical practice, non-surgical treatments such as chemoradiotherapy and targeted therapy are widely used, yet their benefits are often offset by considerable adverse effects, high costs, and the emergence of drug resistance. These limitations motivate the search for more affordable and better-tolerated therapeutic options. Natural bioactive compounds are often considered promising candidates because of their relatively high activity and low toxicity. Luteolin, a naturally occur",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364972",
+      "pmid": "43257871",
+      "first_author": "Wang Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364972",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364972"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43257871/"
+        }
+      ],
+      "summary": "This study uses virtual screening, molecular dynamics simulations, and experimental validation to explore how the natural flavonoid luteolin acts against colorectal cancer. The authors identify candidate molecular targets and verify the compound's anti-CRC effects experimentally, supporting luteolin as a low-cost, low-toxicity therapeutic candidate.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "cancer",
+        "methodology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "simulat"
+    },
+    {
+      "id": "38b962c23cba",
+      "title": "TRACKS: a conceptual framework for evaluating the mechanistic sufficiency of AI-generated drug mechanism explanations.",
+      "abstract": "With the rapid advancement of artificial intelligence (AI), learners are increasingly using large language models (LLMs) to supplement traditional resources when studying pharmacology. While students may be able to verify the factual accuracy of an AI-generated drug mechanism explanation, a factually correct explanation is not necessarily educationally sufficient for learning. Therefore, we propose TRACKS, a conceptual framework for evaluating the mechanistic sufficiency of AI-generated drug mechanism explanations for learning. TRACKS guides learners through six components: Target, Route, Arc,",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1961549",
+      "pmid": "43255984",
+      "first_author": "Pham A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1961549",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1961549"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255984/"
+        }
+      ],
+      "summary": "The authors propose TRACKS, a conceptual framework for evaluating whether AI-generated drug mechanism explanations are educationally sufficient for learning, not merely factually correct. The framework guides learners through six components, beginning with Target, Route, and Arc (the abstract is truncated). It addresses the growing use of LLMs in pharmacology education.",
+      "significance": "Low",
+      "tags": [
+        "LLM",
+        "methodology",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "3baa1d4df5f4",
+      "title": "Dual IL-4Rα and IL-5/IL-5Rα blockade in type-2 inflammatory disorders: mechanistic framework, hierarchical evidence synthesis, and biomarker-driven clinical principles.",
+      "abstract": "Type-2 inflammatory disorders are jointly driven by IL-4/IL-13 epithelial-mucosal signaling and the IL-5-eosinophil axis, yet existing reviews summarize biologics targeting either pathway in isolation, and case-based overviews of dual biologic therapy rarely adopt an overarching mechanistic framework to interpret heterogeneous, organ-dissociated treatment responses. This narrative review introduces a compartmentalized type-2 inflammation framework: incomplete therapeutic responses under monotherapy frequently arise from divergent dominant inflammatory pathways across distinct tissue compartmen",
+      "journal": "Frontiers in medicine",
+      "doi": "10.3389/fmed.2026.2035160",
+      "pmid": "43255913",
+      "first_author": "Liu J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffmed.2026.2035160",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffmed.2026.2035160"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255913/"
+        }
+      ],
+      "summary": "This narrative review proposes a compartmentalized framework for type-2 inflammation, arguing that incomplete responses to single-pathway biologics often reflect divergent dominant inflammatory pathways across different tissue compartments. It synthesizes evidence on dual blockade of IL-4Rα and the IL-5/IL-5Rα axis and outlines biomarker-driven clinical principles for selecting and monitoring dual biologic therapy.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "clinical",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": "review"
+    },
+    {
+      "id": "b32f3a4f5789",
+      "title": "Machine learning-guided virtual screening of the COCONUT natural product collection identifies candidate steroidal binders of the androgen receptor ligand-binding domain: a QSAR, docking, and molecular dynamics study.",
+      "abstract": "The androgen receptor (AR; UniProt: P10275) remains a principal therapeutic target in prostate cancer, including castration-resistant prostate cancer (CRPC). The identification of structurally diverse AR ligands is essential to complement existing steroidal and nonsteroidal therapeutic agents. This study aimed to identify potential natural product-derived AR ligand-binding domain (LBD) binders through an integrated computational drug discovery framework.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.1974351",
+      "pmid": "43255756",
+      "first_author": "Kumar V",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.1974351",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.1974351"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255756/"
+        }
+      ],
+      "summary": "This study applies an integrated computational pipeline—QSAR modeling, molecular docking, and molecular dynamics simulations—to virtually screen the COCONUT natural product collection for candidate steroidal binders of the androgen receptor ligand-binding domain, a key target in prostate cancer including castration-resistant disease. The work aims to identify structurally diverse natural product-derived AR ligands to complement existing steroidal and nonsteroidal therapies.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "cancer"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "molecular dynamics"
+    },
+    {
+      "id": "52f112b2c2e9",
+      "title": "Exploring the mechanism of phytochemicals from herbs in the treatment of ovarian cancer based on bioinformatics, network pharmacology and molecular dynamics analysis.",
+      "abstract": "Ovarian cancer (OC) is a highly malignant gynecological tumor with the highest case-fatality rate, poor prognosis and high recurrence rate. Chinese herbs have a long history of treating OC, with observational data suggesting possible survival advantages, but the mechanisms of bioactive phytochemicals for the anti-OC effects remain unknown.",
+      "journal": "Frontiers in bioinformatics",
+      "doi": "10.3389/fbinf.2026.2015693",
+      "pmid": "43255672",
+      "first_author": "Wang X",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbinf.2026.2015693",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbinf.2026.2015693"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255672/"
+        }
+      ],
+      "summary": "This study outlines a computational workflow combining bioinformatics, network pharmacology, and molecular dynamics to investigate how bioactive phytochemicals from Chinese herbs might act against ovarian cancer. The abstract frames the clinical problem of ovarian cancer's poor prognosis and notes that herb-derived compounds' anti-cancer mechanisms remain unknown, but no specific findings or results are reported.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "network-analysis",
+        "drug-discovery"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "observational"
+    },
+    {
+      "id": "b312158eb386",
+      "title": "Ascites-derived organoids for assessment of treatment response and clinical management in ovarian cancer: a case report observation.",
+      "abstract": "High-grade serous ovarian cancer patients initially respond to platinum-based chemotherapy but usually relapse within 2 years and ultimately develop therapy resistance. Management of response and effective clinical decisions are currently based on nonspecific biomarkers and limited imaging techniques, illustrating the clear clinical need for reliable predictors of response. In this Case Report, we present a proof-of-concept study to evaluate the performance of patient-derived organoids generated from ascitic fluid at diagnosis and pharmacologically tested in parallel to the patient's clinical ",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "doi": "10.3389/fbioe.2026.1976833",
+      "pmid": "43255658",
+      "first_author": "Arias-Diaz AE",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbioe.2026.1976833",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbioe.2026.1976833"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255658/"
+        }
+      ],
+      "summary": "This case report describes a proof-of-concept study using patient-derived organoids generated from ascitic fluid of a high-grade serous ovarian cancer patient at diagnosis, pharmacologically tested in parallel with the patient's clinical treatment. The work aims to address the need for reliable predictors of chemotherapy response, since current management relies on nonspecific biomarkers and limited imaging. The abstract is truncated, so specific outcomes of the organoid-drug testing are not reported.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "clinical",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "organoids"
+    },
+    {
+      "id": "97be1ce8d9cb",
+      "title": "Nanocarriers for mechanical disuse muscle atrophy: a formulation-to-function appraisal of the evidence and a phase-aware minimum data package.",
+      "abstract": "Mechanical disuse during limb immobilization, bed rest, or unloading rapidly erodes skeletal muscle mass and contractile function across adult age groups, whereas incomplete recovery after remobilization poses a disproportionate clinical burden in older adults. Although this age-related recovery deficit motivates pharmacological adjuncts, direct nanocarrier interventions have thus far been evaluated exclusively in preclinical rodent models. From 189 deduplicated records screened in Europe PMC, nine controlled rodent studies met direct-evidence criteria: six evaluated preventive dosing during u",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "doi": "10.3389/fbioe.2026.2035831",
+      "pmid": "43255583",
+      "first_author": "Li Y",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffbioe.2026.2035831",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffbioe.2026.2035831"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255583/"
+        }
+      ],
+      "summary": "This review appraises the preclinical evidence for nanocarrier-based interventions against mechanical disuse muscle atrophy, identifying nine controlled rodent studies from 189 screened records. The authors propose a phase-aware minimum data package to standardize reporting and support translation, noting that direct nanocarrier evidence exists only in rodent models so far.",
+      "significance": "Low",
+      "tags": [
+        "review",
+        "drug-discovery",
+        "methodology"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "5cabf04ed295",
+      "title": "Compound mechanism-of-action classification from high-content fluorescence microscopy: a reproducible, leakage-controlled benchmark on BBBC021.",
+      "abstract": "High-content fluorescence microscopy is widely used to characterize drug mechanism-of-action (MOA), but automated pipelines that translate images into MOA calls are only as trustworthy as their validation. Two issues are common in this literature and both applied to our own earlier analysis of this dataset: (i) image-level train/test splitting, which lets near-duplicate fields from the same compound and well appear in both partitions and can inflate apparent performance, particularly for pixel-based deep learning models; and (ii) fusing multi-channel fluorescence images into a single grayscale",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.1926843",
+      "pmid": "43255515",
+      "first_author": "Nanda S",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.1926843",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.1926843"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255515/"
+        }
+      ],
+      "summary": "This paper presents a reproducible, leakage-controlled benchmark for classifying drug mechanism-of-action from high-content fluorescence microscopy images using the BBBC021 dataset. It highlights two common validation pitfalls—image-level train/test splitting that allows near-duplicate fields to leak across partitions, and fusing multi-channel fluorescence into grayscale—and addresses them in a corrected evaluation pipeline. The work shows how such issues can inflate apparent performance, especially for pixel-based deep learning models.",
+      "significance": "Medium",
+      "tags": [
+        "machine-learning",
+        "methodology",
+        "drug-discovery"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "benchmark"
+    },
+    {
+      "id": "5260c423d95a",
+      "title": "Platycodin D suppresses hepatocellular carcinoma progression by inhibiting ZNF70 to downregulate JAK2/STAT3 signaling pathway.",
+      "abstract": "Hepatocellular carcinoma (HCC) remains one of the most lethal malignancies, and effective molecular targets for its treatment are still limited. Platycodin D (PLD), a triterpenoid saponin from Platycodon grandiflorum, exhibits broad pharmacological activities, yet whether it targets HCC and through which molecular node remains undefined. Here, using network pharmacology and molecular docking followed by experimental validation in TNF-α-stimulated BMDMs, Hep3B cells, and a DEN/CCl4-induced primary HCC mouse model, we identify ZNF70 as the critical upstream target through which PLD acts. PLD dow",
+      "journal": "Frontiers in oncology",
+      "doi": "10.3389/fonc.2026.2039607",
+      "pmid": "43255501",
+      "first_author": "Zhang J",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffonc.2026.2039607",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffonc.2026.2039607"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255501/"
+        }
+      ],
+      "summary": "This study uses network pharmacology, molecular docking, and experimental validation in cell and mouse models to identify ZNF70 as the key target through which the natural compound Platycodin D acts against hepatocellular carcinoma. PLD is reported to inhibit ZNF70, which in turn downregulates JAK2/STAT3 signaling and suppresses HCC progression.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "drug-discovery",
+        "network-analysis"
+      ],
+      "confidence": "L2",
+      "confidence_cue": "mouse"
+    },
+    {
+      "id": "ae4a73db3f35",
+      "title": "Structure-based screening of the high mobility group box 1 B-box and preliminary assessment of tizanidine in Drosophila.",
+      "abstract": "Myocardial infarction can lead to heart failure through maladaptive ventricular remodeling. Sterile inflammation contributes to this process when damage-associated molecular patterns (DAMPs) such as high mobility group box 1 (HMGB1) leak from necrotic cells. This study aimed to identify a repurposable, FDA-approved small molecule predicted to interact with the Cys106-containing B-box region of HMGB1, which is implicated in pro-inflammatory signaling.",
+      "journal": "Drug target insights",
+      "doi": "10.33393/dti.2026.3801",
+      "pmid": "43256368",
+      "first_author": "Desai A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.33393%2Fdti.2026.3801",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.33393%2Fdti.2026.3801"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43256368/"
+        }
+      ],
+      "summary": "This study used structure-based screening to identify FDA-approved small molecules predicted to bind the Cys106-containing B-box region of HMGB1, a damage-associated molecular pattern implicated in sterile inflammation after myocardial infarction. Tizanidine was selected as a candidate and preliminarily assessed in a Drosophila model. The work presents a repurposing screen targeting HMGB1 pro-inflammatory signaling.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "structural-biology",
+        "protein-structure"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ed56254ea3a2",
+      "title": "Advances in DNA-encoded library screening of macrocyclic peptides.",
+      "abstract": "Macrocyclic peptides have emerged as a promising class of ligands for targeting challenging biomolecular interfaces, particularly protein-protein interactions. Compared with linear peptides, macrocyclic peptides exhibit enhanced conformational stability, improved binding affinity and selectivity, and increased resistance to proteolytic degradation. However, their discovery and optimization remain constrained by the limited library size and low throughput of conventional screening methods. DNA-Encoded Library (DEL) technology provides a powerful solution by enabling the construction and screeni",
+      "journal": "Frontiers in pharmacology",
+      "doi": "10.3389/fphar.2026.2030743",
+      "pmid": "43255519",
+      "first_author": "Zhao C",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffphar.2026.2030743",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffphar.2026.2030743"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43255519/"
+        }
+      ],
+      "summary": "This review discusses how DNA-Encoded Library (DEL) technology addresses the limitations of conventional screening for macrocyclic peptides, which are promising ligands for hard-to-target protein-protein interfaces due to their stability and binding properties. DEL enables construction and screening of much larger libraries at higher throughput than traditional methods, supporting discovery and optimization of these peptides.",
+      "significance": "Medium",
+      "tags": [
+        "drug-discovery",
+        "methodology",
+        "review"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "62a28c16f0d8",
+      "title": "The role of ferroptosis in hepatocellular carcinoma: mechanisms, targeted strategies and translational prospects.",
+      "abstract": "Hepatocellular carcinoma (HCC) remains one of the most prevalent and fatal human malignancies worldwide, characterized by insidious onset, strong tumor heterogeneity, limited therapeutic options and widespread treatment resistance. As a newly identified iron-dependent non-apoptotic regulated cell death modality, ferroptosis is driven by excessive lipid peroxidation and tightly governed by iron homeostasis, lipid metabolism and cellular antioxidant systems. Accumulating evidence demonstrates that dysregulated ferroptosis critically participates in the entire pathological process of HCC, includi",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.2039269",
+      "pmid": "43247821",
+      "first_author": "Ruan Z",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.2039269",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.2039269"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247821/"
+        }
+      ],
+      "summary": "This review examines how ferroptosis, an iron-dependent form of regulated cell death driven by lipid peroxidation, contributes to the development and progression of hepatocellular carcinoma (HCC). It discusses the mechanisms governing ferroptosis—iron homeostasis, lipid metabolism, and antioxidant systems—and outlines targeted therapeutic strategies and translational prospects for exploiting ferroptosis in HCC treatment.",
+      "significance": "Medium",
+      "tags": [
+        "cancer",
+        "review",
+        "drug-discovery"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "a0156c614361",
+      "title": "Beyond empiricism: a host- and pathogen-centric framework for rational vaccine adjuvant design and reverse translation.",
+      "abstract": "Although vaccine adjuvants have evolved from empirically selected immunostimulants to mechanistically engineered immune modulators, an integrated host- and pathogen-centric framework for rational vaccine adjuvant design remains lacking, leaving vaccine development largely dependent on iterative empirical optimization. To address this gap, we map the evolution of adjuvant science across four developmental eras (classical, modern, COVID-19, and next-generation) and classify adjuvants into two functional categories: immune potentiators (including pattern recognition receptor [PRR] agonists, cytok",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1949380",
+      "pmid": "43247517",
+      "first_author": "Lee MJ",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1949380",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1949380"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43247517/"
+        }
+      ],
+      "summary": "This review maps the evolution of vaccine adjuvant science across four eras (classical, modern, COVID-19, and next-generation) and proposes an integrated host- and pathogen-centric framework for rational adjuvant design and reverse translation. It classifies adjuvants into functional categories such as immune potentiators, including pattern recognition receptor agonists and cytokines, to move vaccine development beyond iterative empirical optimization.",
+      "significance": "Medium",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "ee595b769e07",
+      "title": "A metal-chelating anti-virulence agent, 1,10-phenanthroline, attenuates Pseudomonas aeruginosa virulence and synergizes with antibiotics.",
+      "abstract": "Multidrug-resistant Pseudomonas aeruginosa (P. aeruginosa) poses a growing threat, driving the need for non-antibiotic strategies. Anti-virulence approaches targeting the quorum sensing (QS) network offer a promising alternative by disabling pathogenicity without inducing resistance. The QS system of P. aeruginosa comprises three interconnected pathways-Las, Rhl, and Pqs-that control virulence and biofilm formation. Metal chelators have emerged as potential QS inhibitors due to the cross-regulation between iron metabolism and QS signaling. In this study, we first performed phenotypic screening",
+      "journal": "Frontiers in cellular and infection microbiology",
+      "doi": "10.3389/fcimb.2026.1946158",
+      "pmid": "43246227",
+      "first_author": "Yang N",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffcimb.2026.1946158",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffcimb.2026.1946158"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246227/"
+        }
+      ],
+      "summary": "This study investigates 1,10-phenanthroline, a metal-chelating agent, as an anti-virulence strategy against multidrug-resistant Pseudomonas aeruginosa. The authors report that the compound attenuates P. aeruginosa virulence and acts synergistically with antibiotics, leveraging the link between iron metabolism and quorum sensing signaling.",
+      "significance": "Medium",
+      "tags": [
+        "microbiology",
+        "drug-discovery",
+        "metabolomics"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "hela"
+    },
+    {
+      "id": "fdb0ac4748e6",
+      "title": "Machine learning-assisted large-scale virtual screening and molecular docking prioritize candidate ligands for the SIDT2 zinc-containing cavity.",
+      "abstract": "SID1 transmembrane family member 2 (SIDT2) is a lysosomal membrane protein with a structurally resolved zinc-containing cavity but no established small-molecule ligand series. We hypothesized that inexpensive machine-learning triage followed by scaffold-aware hierarchical docking could prioritize chemically diverse molecules with proposed binding modes in this cavity. A collection of 5,851,899 structures was standardized to 5,452,748 unique parents and screened with the random matrix discriminant classifier PyRMD. Independent evaluation of the deployed settings yielded a balanced accuracy of 0",
+      "journal": "Frontiers in genetics",
+      "doi": "10.3389/fgene.2026.2058036",
+      "pmid": "43246083",
+      "first_author": "Alghubayshi A",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffgene.2026.2058036",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffgene.2026.2058036"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43246083/"
+        }
+      ],
+      "summary": "This study applies a machine-learning classifier (PyRMD) to triage a library of ~5.45 million unique compounds, followed by scaffold-aware hierarchical molecular docking, to prioritize candidate small-molecule ligands for the zinc-containing cavity of the lysosomal membrane protein SIDT2, which currently lacks any established ligand series. The authors report independent evaluation of the deployed classifier settings with a balanced accuracy value (truncated in the abstract). The work is a computational prioritization exercise proposing binding modes rather than experimental validation of hits.",
+      "significance": "Low",
+      "tags": [
+        "drug-discovery",
+        "machine-learning",
+        "structural-biology"
+      ],
+      "confidence": "L1a",
+      "confidence_cue": "docking"
+    },
+    {
+      "id": "95775c356525",
+      "title": "Interplay-governed inflammasome signaling in multisystem inflammatory disorders: pathogenic cascades and novel therapeutic strategies.",
+      "abstract": "Inflammasomes are multiprotein complexes assembled by intracellular pattern recognition receptors and constitute an essential part of innate immunity. Decades of in-depth research have identified multiple inflammasome subtypes, including NLR family pyrin domain-containing 3 (NLRP3), NLR family pyrin domain-containing 1 (NLRP1), caspase recruitment domain family member 8 (CARD8), absent in melanoma 2 (AIM2), NLR family CARD domain-containing 4 (NLRC4), and Pyrin, each exhibiting distinct structural properties and self-assembly patterns. Accumulating evidence demonstrates that inflammasome activ",
+      "journal": "Frontiers in immunology",
+      "doi": "10.3389/fimmu.2026.1985456",
+      "pmid": "43236039",
+      "first_author": "Su B",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.3389%2Ffimmu.2026.1985456",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.3389%2Ffimmu.2026.1985456"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43236039/"
+        }
+      ],
+      "summary": "This review describes the multiple inflammasome subtypes (NLRP3, NLRP1, CARD8, AIM2, NLRC4, and Pyrin) and their distinct structural properties and self-assembly patterns as key components of innate immunity. It discusses how interplay among these inflammasome pathways governs signaling in multisystem inflammatory disorders, outlining pathogenic cascades and emerging therapeutic strategies.",
+      "significance": "Low",
+      "tags": [
+        "immunology",
+        "review",
+        "clinical"
+      ],
+      "confidence": "unknown",
+      "confidence_cue": ""
+    },
+    {
+      "id": "08304d6c7259",
+      "title": "ALDH18A1 promotes Ewing sarcoma via THBS1-dependent PI3K-Akt signaling.",
+      "abstract": "Ewing sarcoma (EwS) is a highly malignant small round cell sarcoma derived from mesenchymal progenitor cells, characterized by prominent metastatic potential and high recurrence rates, with a 5-year survival rate below 30% in patients with recurrent disease. Accumulating evidence has demonstrated that aldehyde dehydrogenase 18 family member A1 (ALDH18A1) protein is aberrantly expressed in multiple human malignancies and closely correlates with poor prognosis. However, its specific biological functions and underlying molecular mechanisms in EwS remain elusive. Herein, we aimed to explore the on",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0364155",
+      "pmid": "43222384",
+      "first_author": "Li M",
+      "pub_date": "2026-01-01",
+      "source": "PubMed",
+      "url": "https://doi.org/10.1371%2Fjournal.pone.0364155",
+      "links": [
+        {
+          "type": "doi",
+          "label": "DOI",
+          "url": "https://doi.org/10.1371%2Fjournal.pone.0364155"
+        },
+        {
+          "type": "pubmed",
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222384/"
+        }
+      ],
+      "summary": "This study investigates the role of ALDH18A1 in Ewing sarcoma, a highly malignant bone and soft-tissue cancer with poor outcomes in recurrent disease. The authors report that ALDH18A1 promotes Ewing sarcoma progression through a THBS1-dependent PI3K-Akt signaling pathway, suggesting it as a potential prognostic marker or therapeutic target.",
+      "significance": "Low",
+      "tags": [
+        "cancer",
+        "systems-biology"
+      ],
+      "confidence": "L1b",
+      "confidence_cue": "correlat"
+    }
+  ]
+}
